@@ -30,12 +30,13 @@ Tooling note: marimo is not installed on this machine, so the step notebooks are
 | 14 | Final test | done | ONE touch: hard AUC 0.835 (CV 0.883), all 0.919, precision 0.898, false-tick rate 0.067 (app rule 0.144) |
 | 15 | Deployment | done | app/marker.json (8 weights + scaler, threshold 0.65); reload check 6e-7; browser vs training tick agreement 99.0% on 389 pairs |
 | 16 | Monitoring and retraining | done | plan below: his tick corrections are the live labels; override rates trigger a retrain on real answers |
-| D | Gate D | todo | |
+| D | Gate D | approved-gate | wrap-up report approved by the user 2026-11-29; PR to main |
 
 ## Gate approvals
 - Gate A: approved 2026-11-29
 - Gate B: approved 2026-11-29
 - Gate C: approved 2026-11-29
+- Gate D: approved 2026-11-29
 
 ## Step 1: data inspection
 - Source: ml/data/answers.jsonl (written for this project: four answers per card, strong, partial, misconception,
