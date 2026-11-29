@@ -1,0 +1,125 @@
+{
+  "protocol": "5-fold StratifiedGroupKFold by card on train+val, nested 4-fold grouped grid search, seed 2027",
+  "n_dev_pairs": 2112,
+  "n_dev_cards": 198,
+  "n_hard_pairs": 1056,
+  "models": {
+    "dummy (majority)": {
+      "auc_all": 0.5,
+      "auc_hard": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_tick_rate": 0.0,
+      "ece": 0.46638257575757575,
+      "mark_error": 1.2436868686868687,
+      "auc_hard_fold_sd": 0.0
+    },
+    "app rule (hand-set)": {
+      "auc_all": 0.8568699075304365,
+      "auc_hard": 0.800303569406341,
+      "precision": 0.8411588411588412,
+      "recall": 0.8548223350253807,
+      "f1": 0.8479355488418933,
+      "false_tick_rate": 0.14108251996450755,
+      "ece": 0.1429924242424242,
+      "mark_error": 0.33585858585858586,
+      "auc_hard_fold_sd": 0.03118674096753559
+    },
+    "LR similarity only": {
+      "auc_all": 0.9101320157283836,
+      "auc_hard": 0.8518464399089656,
+      "precision": 0.8306288032454361,
+      "recall": 0.8314720812182741,
+      "f1": 0.8310502283105022,
+      "false_tick_rate": 0.1481810115350488,
+      "ece": 0.031089227247907535,
+      "mark_error": 0.375,
+      "auc_hard_fold_sd": 0.022196412131081943
+    },
+    "LR lexical only": {
+      "auc_all": 0.9141204131177961,
+      "auc_hard": 0.8607891343340287,
+      "precision": 0.8587628865979381,
+      "recall": 0.8456852791878172,
+      "f1": 0.8521739130434782,
+      "false_tick_rate": 0.12156166814551908,
+      "ece": 0.032255035681209486,
+      "mark_error": 0.32954545454545453,
+      "auc_hard_fold_sd": 0.024665273941189496
+    },
+    "LR all 9 features": {
+      "auc_all": 0.9438660655169152,
+      "auc_hard": 0.8679052980350184,
+      "precision": 0.8711967545638946,
+      "recall": 0.8720812182741117,
+      "f1": 0.8716387620497209,
+      "false_tick_rate": 0.1126885536823425,
+      "ece": 0.01552025780556283,
+      "mark_error": 0.2916666666666667,
+      "auc_hard_fold_sd": 0.02444484944714162
+    },
+    "LR without length": {
+      "auc_all": 0.9363964345393865,
+      "auc_hard": 0.8833796663293673,
+      "precision": 0.8643724696356275,
+      "recall": 0.867005076142132,
+      "f1": 0.8656867714140902,
+      "false_tick_rate": 0.1188997338065661,
+      "ece": 0.01920477744851687,
+      "mark_error": 0.29924242424242425,
+      "auc_hard_fold_sd": 0.018702734340904664
+    },
+    "GBM depth<=3 (reference)": {
+      "auc_all": 0.9459609312716479,
+      "auc_hard": 0.8785466660334693,
+      "precision": 0.8717171717171717,
+      "recall": 0.8761421319796955,
+      "f1": 0.8739240506329113,
+      "false_tick_rate": 0.1126885536823425,
+      "ece": 0.019046970644225475,
+      "mark_error": 0.2840909090909091,
+      "auc_hard_fold_sd": 0.02370807647075562
+    }
+  },
+  "shipped": {
+    "model": "LR without length",
+    "features": [
+      "sim_full",
+      "sim_max",
+      "kw",
+      "overlap",
+      "num_frac",
+      "has_num",
+      "neg",
+      "sim_x_kw"
+    ],
+    "paired_vs_all9": {
+      "vs": "LR all 9 features",
+      "mean_fold_diff": 0.01334983601094879,
+      "folds_better": 5,
+      "n_folds": 5
+    },
+    "C": 1,
+    "C_curve_auc_all": {
+      "0.01": 0.9309525266472309,
+      "0.03": 0.9341309423568914,
+      "0.1": 0.9367449364398034,
+      "0.3": 0.9376776312920398,
+      "1": 0.9376859948800215,
+      "3": 0.9375519358590575,
+      "10": 0.9375411832841992
+    },
+    "threshold_p90": 0.65,
+    "metrics_at_p90": {
+      "auc_all": 0.9363964345393865,
+      "auc_hard": 0.8833796663293673,
+      "precision": 0.9006849315068494,
+      "recall": 0.8010152284263959,
+      "f1": 0.8479312197743148,
+      "false_tick_rate": 0.0771960958296362,
+      "ece": 0.01920477744851687,
+      "mark_error": 0.3371212121212121
+    }
+  }
+}

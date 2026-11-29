@@ -1,0 +1,36 @@
+model,fold,params,auc_hard,auc_all
+dummy (majority),0,{},0.5,0.5
+dummy (majority),1,{},0.5,0.5
+dummy (majority),2,{},0.5,0.5
+dummy (majority),3,{},0.5,0.5
+dummy (majority),4,{},0.5,0.5
+app rule (hand-set),0,{},0.794977749523204,0.8493034280730786
+app rule (hand-set),1,{},0.7825757575757575,0.845610119047619
+app rule (hand-set),2,{},0.7730317529360591,0.8456019962570182
+app rule (hand-set),3,{},0.8610213316095668,0.9001913265306122
+app rule (hand-set),4,{},0.790806927044952,0.843902938699324
+LR similarity only,0,"{""logisticregression__C"": 10}",0.8351648351648352,0.891992218072855
+LR similarity only,1,"{""logisticregression__C"": 10}",0.8429924242424243,0.9101795014880952
+LR similarity only,2,"{""logisticregression__C"": 10}",0.832361896476729,0.9053068599823606
+LR similarity only,3,"{""logisticregression__C"": 10}",0.8869701726844584,0.9362700437317784
+LR similarity only,4,"{""logisticregression__C"": 10}",0.8748157700810612,0.9117934943434022
+LR lexical only,0,"{""logisticregression__C"": 3}",0.8567795840523114,0.9187705449585188
+LR lexical only,1,"{""logisticregression__C"": 3}",0.8516098484848484,0.9094935825892857
+LR lexical only,2,"{""logisticregression__C"": 0.03}",0.8566333188342758,0.91424484264418
+LR lexical only,3,"{""logisticregression__C"": 0.3}",0.9172130390617785,0.9436725583090378
+LR lexical only,4,"{""logisticregression__C"": 0.3}",0.8581890198968313,0.9106553458833171
+LR all 9 features,0,"{""logisticregression__C"": 1}",0.8704023249477795,0.9440506272501621
+LR all 9 features,1,"{""logisticregression__C"": 0.1}",0.8515151515151516,0.9349655877976191
+LR all 9 features,2,"{""logisticregression__C"": 1}",0.8474989125706829,0.9389291629918042
+LR all 9 features,3,"{""logisticregression__C"": 0.3}",0.9163357650752608,0.9650829081632653
+LR all 9 features,4,"{""logisticregression__C"": 0.3}",0.8703942520265291,0.9440258587330131
+LR without length,0,"{""logisticregression__C"": 1}",0.8708564163109618,0.9301415505713455
+LR without length,1,"{""logisticregression__C"": 0.3}",0.874715909090909,0.9324776785714285
+LR without length,2,"{""logisticregression__C"": 10}",0.86820356676816,0.9345193279841676
+LR without length,3,"{""logisticregression__C"": 1}",0.9186443808292548,0.9561543367346939
+LR without length,4,"{""logisticregression__C"": 3}",0.8904753131908621,0.9338735744690538
+GBM depth<=3 (reference),0,"{""learning_rate"": 0.03, ""max_depth"": 2, ""max_iter"": 300, ""min_samples_leaf"": 20}",0.8696757787666878,0.9417138129206825
+GBM depth<=3 (reference),1,"{""learning_rate"": 0.03, ""max_depth"": 2, ""max_iter"": 300, ""min_samples_leaf"": 20}",0.8721590909090908,0.9450218563988095
+GBM depth<=3 (reference),2,"{""learning_rate"": 0.03, ""max_depth"": 2, ""max_iter"": 300, ""min_samples_leaf"": 20}",0.8581557198782079,0.9430163271452234
+GBM depth<=3 (reference),3,"{""learning_rate"": 0.03, ""max_depth"": 3, ""max_iter"": 300, ""min_samples_leaf"": 50}",0.9256164004063164,0.962520499271137
+GBM depth<=3 (reference),4,"{""learning_rate"": 0.03, ""max_depth"": 2, ""max_iter"": 300, ""min_samples_leaf"": 50}",0.8706705969049373,0.9410211467983884
