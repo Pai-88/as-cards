@@ -1,0 +1,2146 @@
+[
+ {
+  "id": "c-i-3211-001",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.1",
+  "topic": "Periodic Table blocks",
+  "type": "definition",
+  "front": "What decides whether an element is classified as s, p, d or f block?",
+  "back": "The sub-shell that holds its highest-energy (outer) electron. This follows from its position in the Periodic Table, which is set by its proton number.",
+  "marks": [
+   "Block = <b>sub-shell</b> (s, p, d or f) of the <b>highest-energy electron</b>",
+   "Position in the table is determined by <b>proton number</b>"
+  ],
+  "trap": "Saying 'the number of outer electrons' decides the block. Group number and block are different ideas.",
+  "source": "Spec 3.2.1.1; MS 7404/1 Jun 2022 Q20, ER 2022 Q20",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3211-002",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.1",
+  "topic": "Periodic Table blocks",
+  "type": "recall",
+  "front": "Give the block for each element: calcium, titanium, selenium, samarium.",
+  "back": "Ca: s block (outer 4s)<br>Ti: d block (3d)<br>Se: p block (4p)<br>Sm: f block (lanthanide, 4f)",
+  "marks": [
+   "Ca <b>s</b>",
+   "Ti <b>d</b>",
+   "Se <b>p</b>",
+   "Sm <b>f</b>"
+  ],
+  "trap": "Lanthanides and actinides (the two rows printed below the table) are f block.",
+  "source": "MS 7404/1 Jun 2022 Q20 (samarium, f block), ER 2022 Q20 (85% correct)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3211-003",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.1",
+  "topic": "Periodic Table blocks",
+  "type": "recall",
+  "front": "Which Period 3 elements are in the s block and which are in the p block? Explain.",
+  "back": "Na (3s<sup>1</sup>) and Mg (3s<sup>2</sup>) are s block. Al to Ar are p block because their highest-energy electrons are in the 3p sub-shell (3p<sup>1</sup> to 3p<sup>6</sup>).",
+  "marks": [
+   "Na, Mg: outer electron in <b>3s</b> so <b>s block</b>",
+   "Al to Ar: outer electron in <b>3p</b> so <b>p block</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-3212-001",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "explain",
+  "front": "Explain the trend in atomic radius across Period 3 from Na to Cl.",
+  "back": "Atomic radius decreases. Nuclear charge increases (one more proton each time) while the outer electrons go into the same shell with similar shielding, so the outer electrons are attracted more strongly and pulled closer.",
+  "marks": [
+   "Radius <b>decreases</b>",
+   "<b>Nuclear charge increases</b> / more protons",
+   "Electrons added to the <b>same shell</b> / <b>similar shielding</b>",
+   "<b>Stronger attraction</b> between nucleus and outer electrons"
+  ],
+  "trap": "Do not say shielding increases across a period. Do not say 'more electrons so bigger'.",
+  "source": "Spec 3.2.1.2; MS 7404/1 Jun 2018 Q12, ER 2018 Q12",
+  "freq": 3,
+  "img": "p3radii"
+ },
+ {
+  "id": "c-i-3212-002",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "explain",
+  "front": "Explain the general trend in first ionisation energy across Period 3.",
+  "back": "It increases. Nuclear charge increases, the electron is removed from the same energy level with similar shielding, and the atom is smaller, so the outer electron is held more strongly.",
+  "marks": [
+   "General <b>increase</b>",
+   "<b>Increasing nuclear charge</b> / more protons",
+   "<b>Same energy level</b> / similar shielding",
+   "<b>Stronger attraction</b> for the outer electron (smaller atom)"
+  ],
+  "trap": "ER 2019: students mixed up Period 2 and Period 3 (writing 2s/2p for Period 3, or 3s/3p for Period 2). Use 3s and 3p for Period 3.",
+  "source": "Spec 3.2.1.2; ER 7404/1 Jun 2019 Q4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3212-003",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "explain",
+  "front": "Explain why the first ionisation energy of aluminium is lower than that of magnesium.",
+  "back": "Al's outer electron is in the 3p sub-shell, Mg's is in 3s. The 3p electron is higher in energy (slightly further from the nucleus) and is partly shielded by the 3s electrons, so less energy is needed to remove it.",
+  "marks": [
+   "Al electron removed from <b>3p</b> (Mg from <b>3s</b>)",
+   "3p is <b>higher in energy</b> / further from the nucleus",
+   "3p electron <b>shielded by the 3s</b> electrons"
+  ],
+  "trap": "Answers that just say 'Al has more shielding' with no sub-shell named do not score. Name 3s and 3p.",
+  "source": "Spec 3.2.1.2; ER 7404/1 Jun 2019 Q4 (deviations needed)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3212-004",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "explain",
+  "front": "Explain why the first ionisation energy of sulfur is lower than that of phosphorus.",
+  "back": "In S (3p<sup>4</sup>) the electron is removed from a 3p orbital that holds two electrons. The paired electrons repel each other, so less energy is needed to remove one. In P (3p<sup>3</sup>) each 3p electron is unpaired.",
+  "marks": [
+   "S: electron removed from a <b>3p orbital containing a pair</b> of electrons",
+   "<b>Repulsion between the paired electrons</b> so it is easier to remove"
+  ],
+  "trap": "Say 'orbital', not 'sub-shell', for the pair. P has a half-filled 3p sub-shell; avoid vague 'stability' answers with no repulsion.",
+  "source": "Spec 3.2.1.2; ER 7404/1 Jun 2019 Q4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3212-005",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "recall",
+  "front": "Which Period 3 element has the highest first ionisation energy? Give its full electron configuration.",
+  "back": "Argon: 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup>",
+  "marks": [
+   "<b>Argon</b>",
+   "<b>1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup></b>"
+  ],
+  "trap": "ER 2018 Q18: many chose sulfur. ER 2023 Q01.1: some gave a Period 2 configuration or the configuration of Na or Cl.",
+  "source": "MS 7404/1 Jun 2023 Q01.1, ER 2023; ER 2018 Q18",
+  "freq": 2,
+  "img": "ar"
+ },
+ {
+  "id": "c-i-3212-006",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "data",
+  "front": "Na 496, Mg 738, Al 578, Si 789, P 1012, S 1000, Cl 1251, Ar 1521 (first IE, kJ mol<sup>−1</sup>). Which two elements break the rising trend, and why does sodium have the lowest value?",
+  "back": "Al (below Mg) and S (below P) break the trend. Na has the lowest value because it has the smallest nuclear charge in the period, so its 3s electron is the least strongly attracted.",
+  "marks": [
+   "<b>Al</b> and <b>S</b> are lower than the trend predicts",
+   "Na: <b>smallest nuclear charge</b> in the period so <b>weakest attraction</b> for the 3s electron"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.2 (data-book values)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-3212-007",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "recall",
+  "front": "State the structure of each Period 3 element at room temperature, Na to Ar.",
+  "back": "Na, Mg, Al: giant metallic lattice<br>Si: macromolecular (giant covalent)<br>P (P<sub>4</sub>), S (S<sub>8</sub>), Cl (Cl<sub>2</sub>): simple molecular<br>Ar: single atoms (monatomic)",
+  "marks": [
+   "Na, Mg, Al <b>metallic</b>",
+   "Si <b>macromolecular</b> / giant covalent",
+   "P<sub>4</sub>, S<sub>8</sub>, Cl<sub>2</sub> <b>simple molecular</b>",
+   "Ar <b>monatomic</b>"
+  ],
+  "trap": "Silicon is not metallic and is not simple molecular.",
+  "source": "Spec 3.2.1.2",
+  "freq": 2,
+  "img": "p4"
+ },
+ {
+  "id": "c-i-3212-008",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "explain",
+  "front": "Explain why the melting point increases from sodium to magnesium to aluminium.",
+  "back": "All three are metallic. From Na<sup>+</sup> to Mg<sup>2+</sup> to Al<sup>3+</sup> the ions have a higher charge and are smaller, and each atom gives more delocalised electrons (1, 2, 3). So the attraction between the cations and the delocalised electrons gets stronger and more energy is needed to overcome it.",
+  "marks": [
+   "<b>Metallic</b> bonding",
+   "Ion <b>charge increases</b> / ions smaller / <b>more delocalised electrons</b> per atom",
+   "<b>Stronger attraction</b> between <b>cations and delocalised electrons</b>",
+   "<b>More energy</b> needed to overcome it"
+  ],
+  "trap": "MS Nov 2020: 'Not attraction for outer electrons'. The attraction is between the positive ions and the sea of delocalised electrons.",
+  "source": "MS 7404/1 Nov 2020 Q05.1; Spec 3.2.1.2",
+  "freq": 3,
+  "img": "al_lat"
+ },
+ {
+  "id": "c-i-3212-009",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "explain",
+  "front": "Explain why magnesium has a higher melting point than sodium.",
+  "back": "Mg<sup>2+</sup> has a higher charge than Na<sup>+</sup> (and is smaller), and Mg gives two delocalised electrons per atom, not one. So the metallic bonding (attraction between the ions and the delocalised electrons) is stronger.",
+  "marks": [
+   "Mg<sup>2+</sup> <b>higher charge</b> / smaller / greater charge density / <b>more delocalised electrons</b>",
+   "<b>Stronger attraction</b> to the <b>delocalised sea of electrons</b> / stronger metallic bonding"
+  ],
+  "trap": "MS Nov 2020 rejects 'attraction for outer electrons'.",
+  "source": "MS 7404/1 Nov 2020 Q05.1",
+  "freq": 2,
+  "img": "na_lat"
+ },
+ {
+  "id": "c-i-3212-010",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "definition",
+  "front": "Describe the structure and bonding in magnesium.",
+  "back": "A giant lattice of Mg<sup>2+</sup> ions in a sea of delocalised electrons. Metallic bonding is the electrostatic attraction between the Mg<sup>2+</sup> ions and the delocalised electrons.",
+  "marks": [
+   "<b>(Giant) lattice</b> of <b>Mg<sup>2+</sup> ions</b> (cations)",
+   "<b>Electrostatic attraction</b> between the ions and the <b>delocalised electrons</b>"
+  ],
+  "trap": "ER 2023: students did not say which particles attract. 'Incorrect structure type loses M1' (e.g. calling it ionic or molecular).",
+  "source": "MS 7404/1 Nov 2021 Q02.2, Jun 2023 Q02.1, ER 2023",
+  "freq": 2,
+  "img": "mg_lat"
+ },
+ {
+  "id": "c-i-3212-011",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "explain",
+  "front": "Explain why silicon has the highest melting point in Period 3.",
+  "back": "Silicon is macromolecular (giant covalent). Every atom is held by strong covalent bonds, and many of these bonds must be broken to melt it, which needs a lot of energy.",
+  "marks": [
+   "<b>Macromolecular</b> / giant covalent structure",
+   "<b>Many strong covalent bonds</b>",
+   "<b>Lots of energy</b> needed to <b>break</b> them"
+  ],
+  "trap": "Do not mention intermolecular forces for silicon; there are no separate molecules.",
+  "source": "Spec 3.2.1.2",
+  "freq": 3,
+  "img": "si_lat"
+ },
+ {
+  "id": "c-i-3212-012",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "explain",
+  "front": "Explain why phosphorus, sulfur, chlorine and argon have low melting points.",
+  "back": "They are simple molecular (P<sub>4</sub>, S<sub>8</sub>, Cl<sub>2</sub>) or single atoms (Ar). Melting only overcomes the weak van der Waals forces between molecules or atoms, which needs little energy. The covalent bonds inside the molecules are not broken.",
+  "marks": [
+   "<b>Simple molecular</b> (or monatomic Ar)",
+   "<b>Weak van der Waals</b> forces <b>between molecules</b>",
+   "<b>Little energy</b> needed to overcome them"
+  ],
+  "trap": "Saying covalent bonds break on melting loses the marks (MS 2016: 'If Br<sub>2</sub> covalent bonds broken lose M3 and M4'; ER 2022 Q04.5).",
+  "source": "MS 7404/1 Jun 2016 Q04.1, ER 2022 Q04.5; Spec 3.2.1.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3212-013",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "explain",
+  "front": "Explain the order of melting points: S<sub>8</sub> > P<sub>4</sub> > Cl<sub>2</sub> > Ar.",
+  "back": "All have only van der Waals forces between particles. S<sub>8</sub> molecules are the largest (most electrons), then P<sub>4</sub>, then Cl<sub>2</sub>, and Ar is a single atom. Bigger particles with more electrons have stronger van der Waals forces, so more energy is needed.",
+  "marks": [
+   "Molecule size: <b>S<sub>8</sub> > P<sub>4</sub> > Cl<sub>2</sub> > Ar</b>",
+   "<b>More electrons</b> so <b>stronger van der Waals</b> forces",
+   "More energy to overcome"
+  ],
+  "trap": "Compare the size of the molecules (S<sub>8</sub> vs P<sub>4</sub>), not the size of the atoms.",
+  "source": "Spec 3.2.1.2",
+  "freq": 3,
+  "img": "s8"
+ },
+ {
+  "id": "c-i-3212-014",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "data",
+  "front": "Melting points / K: Na 371, Mg 923, Al 933, Si 1687, P 317, S 388, Cl<sub>2</sub> 172, Ar 84. Explain the very large drop from Si to P.",
+  "back": "Melting Si means breaking strong covalent bonds in a giant structure. Melting P<sub>4</sub> only overcomes weak van der Waals forces between small molecules, so far less energy is needed.",
+  "marks": [
+   "Si: <b>covalent bonds broken</b> (macromolecular)",
+   "P: only <b>weak van der Waals</b> between <b>P<sub>4</sub> molecules</b> overcome"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3212-015",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "recall",
+  "front": "Across Period 3, which of these increases overall: atomic radius, first ionisation energy, melting point?",
+  "back": "First ionisation energy (general increase). Atomic radius decreases. Melting point rises to a maximum at Si and then falls.",
+  "marks": [
+   "<b>First IE</b> increases (overall)",
+   "Atomic radius <b>decreases</b>",
+   "Melting point <b>peaks at Si</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2017 Q11, ER 2017 Q11; MS Jun 2018 Q12, ER 2018 Q12 (77.6% correct)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3212-016",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.1.2",
+  "topic": "Period 3 physical properties",
+  "type": "recall",
+  "front": "Why is argon usually left out when comparing atomic radii across Period 3?",
+  "back": "Atomic radii of Na to Cl are measured from bonds (metallic or covalent radius). Argon forms no bonds, so its radius is measured differently (van der Waals radius) and is not comparable.",
+  "marks": [
+   "Argon <b>forms no bonds</b>",
+   "Its radius is <b>not measured the same way</b> so not comparable"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-001",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "explain",
+  "front": "Explain the trend in atomic radius down Group 2 from Mg to Ba.",
+  "back": "Atomic radius increases because each element has one more occupied electron shell (energy level) than the one above.",
+  "marks": [
+   "Radius <b>increases</b>",
+   "<b>Number of electron energy levels (shells) increases</b>"
+  ],
+  "trap": "MS 2023: 'Ignore increase in shielding' for this mark. ER 2023: students did not mention the extra energy levels.",
+  "source": "MS 7404/1 Jun 2023 Q02.2, ER 2023",
+  "freq": 3,
+  "img": "g2shells"
+ },
+ {
+  "id": "c-i-322-002",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "explain",
+  "front": "Explain why the first ionisation energy decreases down Group 2.",
+  "back": "The outer electron is in a higher energy level, further from the nucleus, with more shielding. This outweighs the larger nuclear charge, so the attraction between the nucleus and the outer electron is weaker.",
+  "marks": [
+   "Outer electron in a <b>higher energy level</b> / more shells / <b>more shielding</b> / larger atom",
+   "<b>Weaker attraction</b> between the <b>nucleus and the outer electron</b>"
+  ],
+  "trap": "ER 2022: refer to the outer electron, not 'electrons' in general.",
+  "source": "MS 7404/1 Jun 2022 Q01.1, ER 2022 Q01.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-003",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "explain",
+  "front": "Explain the general trend in melting point down Group 2.",
+  "back": "Melting point generally decreases (Ca to Ba; Mg is lower than expected because of its different crystal structure). The ions all have a 2+ charge and give 2 delocalised electrons, but the ions get larger, so the attraction between the cations and the delocalised electrons gets weaker.",
+  "marks": [
+   "Melting point <b>decreases</b> down the group (Mg anomalous)",
+   "Same charge, but <b>larger ions</b> / delocalised electrons further from the nucleus",
+   "<b>Weaker attraction</b> between <b>cations and delocalised electrons</b> (weaker metallic bonding)"
+  ],
+  "trap": "Do not talk about intermolecular forces or ionic bonds: Group 2 elements are metallic.",
+  "source": "Spec 3.2.2 (Mg 923 K, Ca 1115 K, Sr 1050 K, Ba 1000 K)",
+  "freq": 2,
+  "img": "mg_lat"
+ },
+ {
+  "id": "c-i-322-004",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "explain",
+  "front": "State and explain the trend in reactivity of Group 2 metals with water.",
+  "back": "Reactivity increases down the group. The first and second ionisation energies decrease, so the outer electrons are lost more easily to form M<sup>2+</sup>.",
+  "marks": [
+   "Reactivity <b>increases</b> down the group",
+   "<b>Ionisation energies decrease</b> / outer electrons <b>lost more easily</b>"
+  ],
+  "trap": "ER 2019 Q17: most knew Sr reacts more vigorously than Ca.",
+  "source": "MS 7404/1 Jun 2019 Q17, ER 2019 Q17",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-005",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "equation",
+  "front": "Write an equation, with state symbols, for magnesium reacting with steam. Give two observations.",
+  "back": "Mg(s) + H<sub>2</sub>O(g) → MgO(s) + H<sub>2</sub>(g)<br>Bright white light (flame); white powder (solid) forms.",
+  "marks": [
+   "<b>Mg(s) + H<sub>2</sub>O(g) → MgO(s) + H<sub>2</sub>(g)</b> (state symbols essential)",
+   "<b>Bright white light</b> / white flame",
+   "<b>White powder</b> / ash / solid"
+  ],
+  "trap": "ER 2023: Mg(OH)<sub>2</sub> given as the product (wrong with steam); 'fizzing' and 'precipitate' are wrong observations (MS: 'Do not allow ppt').",
+  "source": "MS 7404/1 Nov 2021 Q02.1, Jun 2023 Q02.3, ER 2023; MS Jun 2022 Q22, ER 2022 Q22",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-006",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "equation",
+  "front": "Write an equation for magnesium with cold water and describe the reaction.",
+  "back": "Mg(s) + 2H<sub>2</sub>O(l) → Mg(OH)<sub>2</sub>(s) + H<sub>2</sub>(g)<br>Very slow: only a few bubbles of hydrogen over a long time.",
+  "marks": [
+   "<b>Mg + 2H<sub>2</sub>O → Mg(OH)<sub>2</sub> + H<sub>2</sub></b>",
+   "<b>Very slow</b> reaction"
+  ],
+  "trap": "Cold water gives the hydroxide; steam gives the oxide. Do not mix them up.",
+  "source": "Spec 3.2.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-007",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "equation",
+  "front": "Write an equation for calcium reacting with water and give the observations.",
+  "back": "Ca(s) + 2H<sub>2</sub>O(l) → Ca(OH)<sub>2</sub>(aq) + H<sub>2</sub>(g)<br>Fizzing, calcium disappears, solution warms and turns cloudy white (some Ca(OH)<sub>2</sub> comes out because it is only slightly soluble).",
+  "marks": [
+   "<b>Ca + 2H<sub>2</sub>O → Ca(OH)<sub>2</sub> + H<sub>2</sub></b>",
+   "<b>Effervescence</b> / fizzing; Ca <b>dissolves</b>",
+   "<b>Cloudy</b> / white solid (Ca(OH)<sub>2</sub> sparingly soluble)"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2 (practical opportunity)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-008",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "equation",
+  "front": "Write an equation for barium reacting with water. How does the solution compare with the one from calcium?",
+  "back": "Ba(s) + 2H<sub>2</sub>O(l) → Ba(OH)<sub>2</sub>(aq) + H<sub>2</sub>(g)<br>Faster fizzing; a colourless solution forms (Ba(OH)<sub>2</sub> is much more soluble) with a higher pH.",
+  "marks": [
+   "<b>Ba + 2H<sub>2</sub>O → Ba(OH)<sub>2</sub> + H<sub>2</sub></b>",
+   "<b>More vigorous</b>",
+   "Ba(OH)<sub>2</sub> <b>more soluble</b> so <b>more alkaline</b> / higher pH"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-009",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "recall",
+  "front": "Give the general equation for Group 2 metals M (Ca to Ba) with water. How does the pH of the solution formed change down the group?",
+  "back": "M(s) + 2H<sub>2</sub>O(l) → M(OH)<sub>2</sub>(aq) + H<sub>2</sub>(g)<br>The pH increases down the group, because the hydroxides become more soluble so there are more OH<sup>−</sup> ions in solution.",
+  "marks": [
+   "<b>M + 2H<sub>2</sub>O → M(OH)<sub>2</sub> + H<sub>2</sub></b>",
+   "pH <b>increases</b> down the group",
+   "Hydroxides <b>more soluble</b> so <b>more OH<sup>−</sup></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-010",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "equation",
+  "front": "Write the equation for the extraction of titanium using magnesium and state the role of magnesium.",
+  "back": "TiCl<sub>4</sub> + 2Mg → Ti + 2MgCl<sub>2</sub><br>Magnesium is the reducing agent (electron donor).",
+  "marks": [
+   "<b>TiCl<sub>4</sub> + 2Mg → Ti + 2MgCl<sub>2</sub></b> (allow multiples)",
+   "Mg is a <b>reducing agent</b> / electron donor"
+  ],
+  "trap": "MS 2019: 'electron donor' allowed but not 'electron pair donor'. ER 2019: the equation was not well known.",
+  "source": "MS 7404/1 Jun 2019 Q07.1, ER 2019; MS Nov 2020 Q05.2; ER 2018 Q14 (74% correct)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-011",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "explain",
+  "front": "Use oxidation states to explain why magnesium acts as a reducing agent in the extraction of titanium from TiCl<sub>4</sub>.",
+  "back": "Mg goes from 0 to +2, so it loses electrons (is oxidised). Ti goes from +4 to 0, so it gains those electrons (is reduced). A species that gives electrons to another is a reducing agent.",
+  "marks": [
+   "Mg <b>0 → +2</b>, <b>loses electrons</b>",
+   "Ti <b>+4 → 0</b>, gains electrons"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Nov 2020 Q05.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-012",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "calculation",
+  "front": "Calculate the minimum mass of magnesium needed to extract all the titanium from 1.00 kg of TiCl<sub>4</sub>. (A<sub>r</sub>: Ti 47.9, Cl 35.5, Mg 24.3)",
+  "back": "M<sub>r</sub>(TiCl<sub>4</sub>) = 189.9<br>n(TiCl<sub>4</sub>) = 1000 ÷ 189.9 = 5.266 mol<br>n(Mg) = 2 × 5.266 = 10.53 mol<br>mass = 10.53 × 24.3 = <b>256 g</b> (3 s.f.)",
+  "marks": [
+   "n(TiCl<sub>4</sub>) = <b>5.27 mol</b>",
+   "<b>× 2</b> for Mg (1 : 2 ratio)",
+   "<b>256 g</b>"
+  ],
+  "trap": "Forgetting the 1 : 2 ratio gives 128 g. Convert kg to g first.",
+  "source": "Spec 3.2.2 (style of MS 7404/1 Jun 2019 Q07)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-013",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "recall",
+  "front": "State the trend in solubility of the Group 2 hydroxides. Which is sparingly soluble?",
+  "back": "Solubility increases down the group: Mg(OH)<sub>2</sub> is sparingly soluble, Ba(OH)<sub>2</sub> is the most soluble.",
+  "marks": [
+   "Solubility <b>increases down</b> the group",
+   "<b>Mg(OH)<sub>2</sub></b> is <b>sparingly soluble</b>"
+  ],
+  "trap": "ER 2019 Q17: many thought Ca(OH)<sub>2</sub> is more soluble than Sr(OH)<sub>2</sub>. It is the other way round.",
+  "source": "Spec 3.2.2; ER 7404/1 Jun 2019 Q17",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-014",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "recall",
+  "front": "State the trend in solubility of the Group 2 sulfates. Which one is insoluble?",
+  "back": "Solubility decreases down the group (the opposite trend to the hydroxides): MgSO<sub>4</sub> is soluble, BaSO<sub>4</sub> is insoluble.",
+  "marks": [
+   "Solubility <b>decreases down</b> the group",
+   "<b>BaSO<sub>4</sub></b> is <b>insoluble</b>"
+  ],
+  "trap": "Mixing up the two trends. Hydroxides up, sulfates down.",
+  "source": "Spec 3.2.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-015",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "recall",
+  "front": "Give a use of magnesium hydroxide in medicine and write an equation for how it works.",
+  "back": "Antacid (milk of magnesia): it neutralises excess stomach acid to relieve indigestion; also a laxative.<br>Mg(OH)<sub>2</sub> + 2HCl → MgCl<sub>2</sub> + 2H<sub>2</sub>O",
+  "marks": [
+   "<b>Neutralise (excess stomach) acid</b> / indigestion relief / laxative",
+   "<b>Mg(OH)<sub>2</sub> + 2HCl → MgCl<sub>2</sub> + 2H<sub>2</sub>O</b>"
+  ],
+  "trap": "ER 2018 Q17 and ER 2023: uses of Mg(OH)<sub>2</sub>, Ca(OH)<sub>2</sub> and BaSO<sub>4</sub> were often confused.",
+  "source": "MS 7404/1 Nov 2021 Q02.4; ER 2018 Q17, ER 2023 Q02.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-016",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "recall",
+  "front": "Give a use of calcium hydroxide in agriculture and write an equation for how it works.",
+  "back": "Slaked lime is spread on fields to neutralise acidic soil (raise the pH).<br>Ca(OH)<sub>2</sub> + 2H<sup>+</sup> → Ca<sup>2+</sup> + 2H<sub>2</sub>O",
+  "marks": [
+   "<b>Neutralise acidic soil</b> / raise soil pH",
+   "<b>Ca(OH)<sub>2</sub> + 2H<sup>+</sup> → Ca<sup>2+</sup> + 2H<sub>2</sub>O</b> (or with a named acid)"
+  ],
+  "trap": "Do not swap with the medical use of Mg(OH)<sub>2</sub> (ER 2018 Q17).",
+  "source": "Spec 3.2.2; ER 7404/1 Jun 2018 Q17",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-017",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "explain",
+  "front": "Suggest why magnesium hydroxide, rather than sodium hydroxide, is used as an antacid.",
+  "back": "Mg(OH)<sub>2</sub> is only sparingly soluble, so the concentration of OH<sup>−</sup> in solution stays low and it is not corrosive, but the solid still neutralises the acid. NaOH is very soluble and strongly alkaline, so it would damage the mouth and gut.",
+  "marks": [
+   "Mg(OH)<sub>2</sub> <b>sparingly soluble</b> so <b>low [OH<sup>−</sup>]</b> / weakly alkaline",
+   "NaOH is <b>corrosive</b> / strongly alkaline"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-018",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "calculation",
+  "front": "A 0.250 g antacid tablet (active ingredient Mg(OH)<sub>2</sub>) is added to 25.0 cm<sup>3</sup> of 0.300 mol dm<sup>−3</sup> HCl (excess). The unreacted HCl needs 18.40 cm<sup>3</sup> of 0.150 mol dm<sup>−3</sup> NaOH. Find the % by mass of Mg(OH)<sub>2</sub> in the tablet. (M<sub>r</sub> Mg(OH)<sub>2</sub> = 58.3)",
+  "back": "n(HCl) added = 0.0250 × 0.300 = 7.50 × 10<sup>−3</sup> mol<br>n(HCl) left = n(NaOH) = 0.01840 × 0.150 = 2.76 × 10<sup>−3</sup> mol<br>n(HCl) used by tablet = 4.74 × 10<sup>−3</sup> mol<br>n(Mg(OH)<sub>2</sub>) = 4.74 × 10<sup>−3</sup> ÷ 2 = 2.37 × 10<sup>−3</sup> mol<br>mass = 2.37 × 10<sup>−3</sup> × 58.3 = 0.138 g; % = 0.138 ÷ 0.250 × 100 = <b>55.3%</b>",
+  "marks": [
+   "n(HCl) added <b>7.50 × 10<sup>−3</sup></b>",
+   "excess HCl = n(NaOH) <b>2.76 × 10<sup>−3</sup></b>",
+   "<b>subtract</b>: 4.74 × 10<sup>−3</sup> mol reacted",
+   "<b>÷ 2</b> for Mg(OH)<sub>2</sub>",
+   "mass <b>0.138 g</b>",
+   "<b>55.3%</b>"
+  ],
+  "trap": "ER 2023 Q02.6: students did not see that the NaOH measures the excess acid, so the acid used by the tablet is found by subtraction; many also missed the 1 : 2 ratio.",
+  "source": "Style of MS 7404/1 Jun 2023 Q02.6, ER 2023 (numbers changed)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-019",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "equation",
+  "front": "Write equations to show how calcium oxide and calcium carbonate remove sulfur dioxide from flue gases.",
+  "back": "CaO + SO<sub>2</sub> → CaSO<sub>3</sub><br>CaCO<sub>3</sub> + SO<sub>2</sub> → CaSO<sub>3</sub> + CO<sub>2</sub><br>(With air and water the product is oxidised to calcium sulfate, gypsum: 2CaCO<sub>3</sub> + 2SO<sub>2</sub> + O<sub>2</sub> → 2CaSO<sub>4</sub> + 2CO<sub>2</sub>)",
+  "marks": [
+   "<b>CaO + SO<sub>2</sub> → CaSO<sub>3</sub></b>",
+   "<b>CaCO<sub>3</sub> + SO<sub>2</sub> → CaSO<sub>3</sub> + CO<sub>2</sub></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2; MS 7404/1 Jun 2017 Q06",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-020",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "explain",
+  "front": "Give two reasons why sulfur dioxide is removed from flue gases, and explain why CaO can remove it.",
+  "back": "SO<sub>2</sub> causes acid rain (damages buildings and ecosystems) and is toxic (breathing problems). SO<sub>2</sub> is an acidic oxide and CaO is a basic oxide, so they react (neutralisation).",
+  "marks": [
+   "Prevents <b>acid rain</b>",
+   "SO<sub>2</sub> is <b>toxic</b> / causes breathing problems",
+   "SO<sub>2</sub> <b>acidic</b>, CaO / CaCO<sub>3</sub> <b>basic</b>: neutralisation"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2017 Q06.2, ER 2017 (86% scored at least one mark)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-021",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "calculation",
+  "front": "What mass of CaCO<sub>3</sub>, in tonnes, removes 1.00 tonne of SO<sub>2</sub>? (CaCO<sub>3</sub> + SO<sub>2</sub> → CaSO<sub>3</sub> + CO<sub>2</sub>; M<sub>r</sub>: SO<sub>2</sub> 64.1, CaCO<sub>3</sub> 100.1)",
+  "back": "n(SO<sub>2</sub>) = 1.00 × 10<sup>6</sup> g ÷ 64.1 = 1.560 × 10<sup>4</sup> mol<br>n(CaCO<sub>3</sub>) = 1.560 × 10<sup>4</sup> mol (1 : 1)<br>mass = 1.560 × 10<sup>4</sup> × 100.1 = 1.56 × 10<sup>6</sup> g = <b>1.56 tonnes</b>",
+  "marks": [
+   "Convert tonnes to g (<b>× 10<sup>6</sup></b>)",
+   "n(SO<sub>2</sub>) = <b>1.56 × 10<sup>4</sup> mol</b>",
+   "<b>1.56 tonnes</b>"
+  ],
+  "trap": "ER 2017 Q06.3: unit changes in an unfamiliar industrial context were the main cause of zero marks.",
+  "source": "Spec 3.2.2; ER 7404/1 Jun 2017 Q06.3 (unit conversion)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-022",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "test",
+  "front": "Describe the test for sulfate ions and write the ionic equation.",
+  "back": "Add dilute hydrochloric (or nitric) acid, then barium chloride solution. A white precipitate of barium sulfate shows sulfate.<br>Ba<sup>2+</sup>(aq) + SO<sub>4</sub><sup>2−</sup>(aq) → BaSO<sub>4</sub>(s)",
+  "marks": [
+   "Add <b>acidified BaCl<sub>2</sub></b> (or Ba(NO<sub>3</sub>)<sub>2</sub>)",
+   "<b>White precipitate</b>",
+   "<b>Ba<sup>2+</sup> + SO<sub>4</sub><sup>2−</sup> → BaSO<sub>4</sub></b>"
+  ],
+  "trap": "MS 2022: if the reagent is wrong, the observation mark cannot be scored. ER 2022: the sulfate test was well known.",
+  "source": "MS 7404/1 Jun 2022 Q08.3, ER 2022; MS Nov 2021 Q04.1; MS Jun 2017 Q07.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-023",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "explain",
+  "front": "Why is the barium chloride solution acidified in the sulfate test?",
+  "back": "The acid removes carbonate (and sulfite) ions, which would otherwise react with Ba<sup>2+</sup> to give a white precipitate (e.g. BaCO<sub>3</sub>) and a false positive. 2H<sup>+</sup> + CO<sub>3</sub><sup>2−</sup> → CO<sub>2</sub> + H<sub>2</sub>O",
+  "marks": [
+   "Acid <b>removes carbonate</b> (or sulfite) ions",
+   "These would also form a <b>white precipitate</b> with Ba<sup>2+</sup>"
+  ],
+  "trap": "Never acidify with sulfuric acid: it adds sulfate ions itself.",
+  "source": "Spec 3.2.2 (students should be able to explain why it is acidified)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-024",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "explain",
+  "front": "Explain why barium chloride solution is used to test for sulfate ions.",
+  "back": "Barium sulfate is insoluble, so Ba<sup>2+</sup> gives a clear white precipitate with even small amounts of sulfate. The other Group 2 sulfates are more soluble, so their precipitates would be faint or absent.",
+  "marks": [
+   "<b>BaSO<sub>4</sub> is insoluble</b>",
+   "Gives a <b>white precipitate</b> (others too soluble)"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2 (students should be able to explain why BaCl<sub>2</sub> is used)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-025",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "recall",
+  "front": "Give the medical use of barium sulfate.",
+  "back": "A barium meal: the patient swallows a BaSO<sub>4</sub> suspension, which absorbs X-rays, so the gut (digestive tract) shows up on an X-ray image.",
+  "marks": [
+   "<b>BaSO<sub>4</sub></b>",
+   "<b>X-rays</b> (of the digestive tract) / <b>barium meal</b>"
+  ],
+  "trap": "ER 2023: some wrote a sulfide (BaS) instead of BaSO<sub>4</sub>, or gave the uses of Ca(OH)<sub>2</sub> or Mg(OH)<sub>2</sub>.",
+  "source": "MS 7404/1 Jun 2023 Q02.4, ER 2023; MS Nov 2021 Q22; ER 2018 Q15 (81% correct)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-026",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "explain",
+  "front": "Barium ions are toxic. Explain why a barium meal is safe to swallow.",
+  "back": "Barium sulfate is insoluble, so it does not dissolve and very few Ba<sup>2+</sup> ions are absorbed into the blood. It passes out of the body.",
+  "marks": [
+   "<b>BaSO<sub>4</sub> insoluble</b>",
+   "<b>Not absorbed</b> into the blood / bloodstream"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2 (research: BaSO<sub>4</sub> in medicine)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-027",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "test",
+  "front": "Give a reagent to distinguish sodium chloride solution from barium chloride solution, and the observation for each.",
+  "back": "Add dilute sulfuric acid (or sodium sulfate solution).<br>BaCl<sub>2</sub>: white precipitate (BaSO<sub>4</sub>)<br>NaCl: no visible change",
+  "marks": [
+   "Reagent: <b>H<sub>2</sub>SO<sub>4</sub> / Na<sub>2</sub>SO<sub>4</sub> / any soluble sulfate</b>",
+   "BaCl<sub>2</sub>: <b>white precipitate</b>",
+   "NaCl: <b>no (visible) change</b>"
+  ],
+  "trap": "ER 2019: many chose silver nitrate, which cannot work because both contain chloride. MS: 'nothing' and 'no observation' are not allowed.",
+  "source": "MS 7404/1 Jun 2019 Q08.1, ER 2019 Q08.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-028",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "test",
+  "front": "Sodium hydroxide solution is added to separate solutions of MgCl<sub>2</sub> and BaCl<sub>2</sub>. Give the observation for each and the ionic equation for the change seen.",
+  "back": "MgCl<sub>2</sub>: white precipitate of Mg(OH)<sub>2</sub><br>BaCl<sub>2</sub>: no visible change (colourless solution)<br>Mg<sup>2+</sup>(aq) + 2OH<sup>−</sup>(aq) → Mg(OH)<sub>2</sub>(s)",
+  "marks": [
+   "MgCl<sub>2</sub>: <b>white precipitate</b>",
+   "BaCl<sub>2</sub>: <b>no (visible) change</b> / colourless solution",
+   "<b>Mg<sup>2+</sup> + 2OH<sup>−</sup> → Mg(OH)<sub>2</sub></b>"
+  ],
+  "trap": "MS Nov 2020: 'Do not allow nothing / no observation'.",
+  "source": "MS 7404/1 Nov 2020 Q05.3; MS Jun 2017 Q07.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-029",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "recall",
+  "front": "Radium is below barium in Group 2. Predict how its atomic radius, first ionisation energy, reaction with water, and the solubilities of its hydroxide and sulfate compare with barium.",
+  "back": "Larger atomic radius; lower first IE; reacts more vigorously with water; Ra(OH)<sub>2</sub> more soluble; RaSO<sub>4</sub> less soluble (insoluble).",
+  "marks": [
+   "Radius <b>larger</b>",
+   "First IE <b>lower</b>",
+   "<b>More reactive</b> with water",
+   "Hydroxide <b>more soluble</b>, sulfate <b>less soluble</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2019 Q16, ER 2019 Q16 (half correct), Q18",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-030",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "calculation",
+  "front": "Excess BaCl<sub>2</sub>(aq) is added to a solution of 1.20 g of a mixture of Na<sub>2</sub>SO<sub>4</sub> and NaCl. 1.40 g of dry BaSO<sub>4</sub> forms. Calculate the % by mass of Na<sub>2</sub>SO<sub>4</sub>. (M<sub>r</sub>: BaSO<sub>4</sub> 233.4, Na<sub>2</sub>SO<sub>4</sub> 142.1)",
+  "back": "n(BaSO<sub>4</sub>) = 1.40 ÷ 233.4 = 6.00 × 10<sup>−3</sup> mol<br>n(Na<sub>2</sub>SO<sub>4</sub>) = 6.00 × 10<sup>−3</sup> mol (1 : 1)<br>mass = 6.00 × 10<sup>−3</sup> × 142.1 = 0.852 g<br>% = 0.852 ÷ 1.20 × 100 = <b>71.0%</b>",
+  "marks": [
+   "Precipitate is <b>BaSO<sub>4</sub></b>",
+   "n = <b>6.00 × 10<sup>−3</sup> mol</b>",
+   "mass Na<sub>2</sub>SO<sub>4</sub> <b>0.852 g</b>",
+   "<b>71.0%</b>"
+  ],
+  "trap": "NaCl gives no precipitate with BaCl<sub>2</sub>; only the sulfate counts.",
+  "source": "Style of MS 7404/1 Jun 2016 Q09.1 (numbers changed)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-322-031",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.2",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "calculation",
+  "front": "0.200 g of calcium reacts completely with water. Calculate the volume of hydrogen formed at 100 kPa and 298 K. (A<sub>r</sub> Ca 40.1; R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup>)",
+  "back": "n(Ca) = 0.200 ÷ 40.1 = 4.99 × 10<sup>−3</sup> mol = n(H<sub>2</sub>)<br>V = nRT ÷ p = 4.99 × 10<sup>−3</sup> × 8.31 × 298 ÷ 100 000 = 1.24 × 10<sup>−4</sup> m<sup>3</sup> = <b>124 cm<sup>3</sup></b>",
+  "marks": [
+   "n(H<sub>2</sub>) = n(Ca) = <b>4.99 × 10<sup>−3</sup> mol</b>",
+   "<b>V = nRT/p</b> with p in Pa",
+   "<b>1.24 × 10<sup>−4</sup> m<sup>3</sup></b> (124 cm<sup>3</sup>)"
+  ],
+  "trap": "Pressure must be in Pa (100 000), and the volume comes out in m<sup>3</sup>.",
+  "source": "Spec 3.2.2 with ideal gas equation (3.1.2)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-001",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "definition",
+  "front": "Define electronegativity.",
+  "back": "The power of an atom to attract the pair of electrons in a covalent bond.",
+  "marks": [
+   "<b>Power of an atom to attract</b>",
+   "<b>the pair of electrons in a covalent bond</b> (bonding / shared pair)"
+  ],
+  "trap": "MS 2017: not 'lone pair', not 'element'. ER 2022 Q04.2: some wrote attraction for a lone pair.",
+  "source": "MS 7404/1 Jun 2017 Q05.1, ER 2017; ER 2022 Q04.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-002",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "explain",
+  "front": "Explain why electronegativity decreases down Group 7.",
+  "back": "The atoms get larger (more shells, more shielding), so the bonding pair of electrons is further from the nucleus. The attraction between the nucleus and the bonding pair is weaker.",
+  "marks": [
+   "<b>Larger atoms</b> / more shells / more shielding / bonding pair <b>further from the nucleus</b>",
+   "<b>Weaker attraction</b> between the <b>nucleus and the bonding pair</b>"
+  ],
+  "trap": "ER 2023: students wrote 'attraction for the outer electrons'. MS: 'Ignore references to outer electrons'. It must be the bonding (shared) pair.",
+  "source": "MS 7404/1 Jun 2023 Q06.1, ER 2023 Q06.1 (only a quarter scored 2)",
+  "freq": 3,
+  "img": "halogens"
+ },
+ {
+  "id": "c-i-3231-003",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "explain",
+  "front": "Explain why the boiling points of the halogens increase from fluorine to iodine.",
+  "back": "The molecules get larger with more electrons, so the van der Waals forces between molecules get stronger and more energy is needed to overcome them.",
+  "marks": [
+   "<b>Larger molecules</b> / <b>more electrons</b>",
+   "<b>Stronger van der Waals</b> forces <b>between molecules</b>",
+   "<b>More energy</b> to overcome"
+  ],
+  "trap": "Boiling does not break the X−X covalent bond. Say 'between molecules'.",
+  "source": "Spec 3.2.3.1; ER 7404/1 Jun 2022 Q04.5 (IMF vs covalent bonds)",
+  "freq": 3,
+  "img": "halogens"
+ },
+ {
+  "id": "c-i-3231-004",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "recall",
+  "front": "Give the colour and state at room temperature of chlorine, bromine and iodine.",
+  "back": "Chlorine: pale green (yellow-green) gas<br>Bromine: red-brown liquid<br>Iodine: grey-black solid (gives a purple vapour on warming)",
+  "marks": [
+   "Cl<sub>2</sub> <b>green gas</b>",
+   "Br<sub>2</sub> <b>red-brown liquid</b>",
+   "I<sub>2</sub> <b>grey-black solid</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3.1",
+  "freq": 2,
+  "img": "halogens"
+ },
+ {
+  "id": "c-i-3231-005",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "explain",
+  "front": "State and explain the trend in oxidising ability of the halogens down Group 7.",
+  "back": "Oxidising ability decreases. The atoms are larger with more shielding, so an incoming electron is attracted less strongly by the nucleus and the halogen gains electrons less readily.",
+  "marks": [
+   "Oxidising ability <b>decreases</b>",
+   "<b>Larger atoms</b> / more shielding",
+   "<b>Less attraction for an extra electron</b> / gains electrons less easily"
+  ],
+  "trap": "ER 2019 Q19: many confused oxidising ability of the halogens with reducing ability of the halide ions. Halogens = oxidising agents; halide ions = reducing agents.",
+  "source": "MS 7404/1 Jun 2022 Q16; ER 2019 Q19",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-006",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "equation",
+  "front": "Chlorine water is added to potassium bromide solution. Give the ionic equation and the observation.",
+  "back": "Cl<sub>2</sub>(aq) + 2Br<sup>−</sup>(aq) → 2Cl<sup>−</sup>(aq) + Br<sub>2</sub>(aq)<br>Colourless solution turns yellow-orange.",
+  "marks": [
+   "<b>Cl<sub>2</sub> + 2Br<sup>−</sup> → 2Cl<sup>−</sup> + Br<sub>2</sub></b>",
+   "<b>Orange</b> / yellow solution"
+  ],
+  "trap": "No precipitate forms in displacement reactions.",
+  "source": "Spec 3.2.3.1 (practical opportunity); MS 7404/1 Nov 2021 Q04.3 alternative (orange-brown solution with bromide)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-007",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "equation",
+  "front": "Chlorine water is added to potassium iodide solution. Give the ionic equation and the observation.",
+  "back": "Cl<sub>2</sub>(aq) + 2I<sup>−</sup>(aq) → 2Cl<sup>−</sup>(aq) + I<sub>2</sub>(aq)<br>Colourless solution turns brown (a black solid may form if a lot of iodine is made).",
+  "marks": [
+   "<b>Cl<sub>2</sub> + 2I<sup>−</sup> → 2Cl<sup>−</sup> + I<sub>2</sub></b>",
+   "<b>Brown solution</b> (or black solid)"
+  ],
+  "trap": "MS 2018: 'Not purple. Not red. Not brown ppt/solid'. ER 2018: many said purple fumes or purple solution. Iodine in water is brown.",
+  "source": "MS 7404/1 Jun 2018 Q07.4, ER 2018 Q07.4; MS Jun 2016 Q08.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-008",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "equation",
+  "front": "Bromine water is added to sodium iodide solution. Give the ionic equation and the colour change.",
+  "back": "Br<sub>2</sub>(aq) + 2I<sup>−</sup>(aq) → 2Br<sup>−</sup>(aq) + I<sub>2</sub>(aq)<br>Orange (yellow) solution turns brown.",
+  "marks": [
+   "<b>Br<sub>2</sub> + 2I<sup>−</sup> → 2Br<sup>−</sup> + I<sub>2</sub></b>",
+   "Orange to <b>brown</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Nov 2021 Q19 (NaI(aq) + Br<sub>2</sub>(aq) reacts)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-009",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "recall",
+  "front": "Which halogen and halide combinations give NO displacement reaction in aqueous solution? Why?",
+  "back": "Br<sub>2</sub> + Cl<sup>−</sup>, I<sub>2</sub> + Cl<sup>−</sup>, I<sub>2</sub> + Br<sup>−</sup>. A halogen can only oxidise the halide ions of halogens below it; Br<sub>2</sub> and I<sub>2</sub> are weaker oxidising agents than the halogen in the halide.",
+  "marks": [
+   "<b>Br<sub>2</sub>/Cl<sup>−</sup>, I<sub>2</sub>/Cl<sup>−</sup>, I<sub>2</sub>/Br<sup>−</sup></b> no reaction",
+   "Halogen must be a <b>stronger oxidising agent</b> (higher in group)"
+  ],
+  "trap": "MS Nov 2020 Q22: I<sub>2</sub> + 2KBr → Br<sub>2</sub> + 2KI is the reaction that does not happen.",
+  "source": "MS 7404/1 Nov 2020 Q22",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-010",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "explain",
+  "front": "In the reaction Cl<sub>2</sub> + 2I<sup>−</sup> → 2Cl<sup>−</sup> + I<sub>2</sub>, identify the oxidising agent and the reducing agent in terms of electrons.",
+  "back": "Chlorine is the oxidising agent: it gains electrons (Cl<sub>2</sub> + 2e<sup>−</sup> → 2Cl<sup>−</sup>). Iodide ions are the reducing agent: they lose electrons (2I<sup>−</sup> → I<sub>2</sub> + 2e<sup>−</sup>).",
+  "marks": [
+   "Cl<sub>2</sub> <b>oxidising agent</b>, <b>electron acceptor</b>",
+   "I<sup>−</sup> <b>reducing agent</b>, electron donor",
+   "Iodide ions <b>reduce chlorine to chloride ions</b>"
+  ],
+  "trap": "MS 2022 Q06.1: 'electron acceptor' is credited, 'electron pair acceptor' is not.",
+  "source": "MS 7404/1 Jun 2022 Q18 and Q06.1; ER 2022 Q18 (under a third correct)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-011",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "practical",
+  "front": "How can you make the halogen produced in a displacement reaction easier to identify? Give the colours seen.",
+  "back": "Add a few drops of hexane (or cyclohexane), shake and let the layers separate. The halogen dissolves in the upper organic layer: chlorine pale green or colourless, bromine orange-red, iodine purple (violet).",
+  "marks": [
+   "Add <b>hexane</b> / cyclohexane and shake",
+   "Organic layer: <b>Br<sub>2</sub> orange</b>, <b>I<sub>2</sub> purple</b>"
+  ],
+  "trap": "Purple is only correct for iodine in an organic solvent (or as a vapour). In water iodine is brown.",
+  "source": "Spec 3.2.3.1 practical opportunity (Cl<sub>2</sub>/Br<sub>2</sub>/I<sub>2</sub> with KCl/KBr/KI)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-012",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "explain",
+  "front": "Explain the trend in reducing ability of the halide ions.",
+  "back": "Reducing ability increases from F<sup>−</sup> to I<sup>−</sup>. The ions get larger, so the outer electrons are further from the nucleus and more shielded. They are held less strongly and are lost more easily.",
+  "marks": [
+   "Reducing ability <b>increases down</b> the group",
+   "<b>Larger ions</b> / outer electrons <b>further from the nucleus</b> / more shielding",
+   "Electron <b>lost more easily</b>"
+  ],
+  "trap": "Ionic radius increases F<sup>−</sup>, Cl<sup>−</sup>, Br<sup>−</sup>, I<sup>−</sup> (ER 2022 Q17: many picked the smallest ion as the largest).",
+  "source": "Spec 3.2.3.1; ER 7404/1 Jun 2022 Q17; ER 2019 Q22",
+  "freq": 3,
+  "img": "halides"
+ },
+ {
+  "id": "c-i-3231-013",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "equation",
+  "front": "Solid sodium chloride reacts with concentrated sulfuric acid. Give the equation, the observation and the type of reaction.",
+  "back": "NaCl(s) + H<sub>2</sub>SO<sub>4</sub>(l) → NaHSO<sub>4</sub>(s) + HCl(g)<br>Misty (steamy) white fumes of HCl. This is an acid-base reaction, not redox. NaF does the same, giving HF.",
+  "marks": [
+   "<b>NaCl + H<sub>2</sub>SO<sub>4</sub> → NaHSO<sub>4</sub> + HCl</b>",
+   "<b>Misty white fumes</b>",
+   "<b>Acid-base</b> (not redox)"
+  ],
+  "trap": "ER 2018 Q04.1: conc H<sub>2</sub>SO<sub>4</sub> cannot tell NaCl from NaF; both just give misty fumes.",
+  "source": "MS 7404/1 Jun 2023 Q06.2; ER 2018 Q04.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-014",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "explain",
+  "front": "Why do chloride and fluoride ions not reduce concentrated sulfuric acid?",
+  "back": "F<sup>−</sup> and Cl<sup>−</sup> are small ions whose outer electrons are held strongly by the nucleus, so they are too weak as reducing agents to reduce sulfur from +6.",
+  "marks": [
+   "Cl<sup>−</sup>/F<sup>−</sup> are <b>not strong enough reducing agents</b>",
+   "<b>Small ions</b>, electrons held strongly"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-015",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "equation",
+  "front": "Give the two equations for solid sodium bromide with concentrated sulfuric acid, and the change in oxidation state of sulfur.",
+  "back": "NaBr + H<sub>2</sub>SO<sub>4</sub> → NaHSO<sub>4</sub> + HBr<br>2HBr + H<sub>2</sub>SO<sub>4</sub> → Br<sub>2</sub> + SO<sub>2</sub> + 2H<sub>2</sub>O<br>Sulfur: +6 → +4",
+  "marks": [
+   "<b>NaBr + H<sub>2</sub>SO<sub>4</sub> → NaHSO<sub>4</sub> + HBr</b>",
+   "<b>2HBr + H<sub>2</sub>SO<sub>4</sub> → Br<sub>2</sub> + SO<sub>2</sub> + 2H<sub>2</sub>O</b>",
+   "S <b>+6 → +4</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3.1; MS 7404/1 Jun 2023 Q06.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-016",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "test",
+  "front": "List the observations when concentrated sulfuric acid is added to solid sodium bromide.",
+  "back": "Misty white fumes (HBr); orange-brown (red-brown) fumes or vapour (Br<sub>2</sub>); a colourless choking gas (SO<sub>2</sub>).",
+  "marks": [
+   "<b>Misty fumes</b>",
+   "<b>Red-brown / orange fumes</b> (Br<sub>2</sub>)",
+   "<b>Choking gas</b> SO<sub>2</sub>"
+  ],
+  "trap": "ER 2023 Q06.2: observations were confused with silver nitrate tests; no white or cream precipitates form here.",
+  "source": "MS 7404/1 Jun 2023 Q06.2, ER 2023 Q06.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-017",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "explain",
+  "front": "Write an overall ionic equation for bromide ions with concentrated sulfuric acid and say which species is oxidised.",
+  "back": "2Br<sup>−</sup> + 2H<sup>+</sup> + H<sub>2</sub>SO<sub>4</sub> → Br<sub>2</sub> + SO<sub>2</sub> + 2H<sub>2</sub>O<br>Bromide ions are oxidised (−1 → 0); they are the reducing agent. Sulfuric acid is reduced.",
+  "marks": [
+   "<b>2Br<sup>−</sup> + 2H<sup>+</sup> + H<sub>2</sub>SO<sub>4</sub> → Br<sub>2</sub> + SO<sub>2</sub> + 2H<sub>2</sub>O</b>",
+   "<b>Bromide ions oxidised</b> / bromide ions <b>reduce sulfur</b> in sulfuric acid"
+  ],
+  "trap": "ER 2018 Q16: many thought bromide ions were reduced. They lose electrons, so they are oxidised.",
+  "source": "ER 7404/1 Jun 2018 Q16 (47.6% correct); MS Jun 2023 Q06.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-018",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "equation",
+  "front": "Write the half-equation for concentrated sulfuric acid being reduced to sulfur dioxide.",
+  "back": "H<sub>2</sub>SO<sub>4</sub> + 2H<sup>+</sup> + 2e<sup>−</sup> → SO<sub>2</sub> + 2H<sub>2</sub>O",
+  "marks": [
+   "<b>H<sub>2</sub>SO<sub>4</sub> + 2H<sup>+</sup> + 2e<sup>−</sup> → SO<sub>2</sub> + 2H<sub>2</sub>O</b> (allow SO<sub>4</sub><sup>2−</sup> + 4H<sup>+</sup> + 2e<sup>−</sup>)"
+  ],
+  "trap": "Check that atoms and charge both balance (ER 2022 general comment).",
+  "source": "Spec 3.2.3.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-019",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "recall",
+  "front": "Name the sulfur-containing products, with the oxidation state of sulfur, when solid sodium iodide reacts with concentrated sulfuric acid.",
+  "back": "SO<sub>2</sub> (+4), S (0) and H<sub>2</sub>S (−2). Iodide is the strongest halide reducing agent, so it reduces sulfur all the way from +6 to −2.",
+  "marks": [
+   "<b>SO<sub>2</sub> +4</b>",
+   "<b>S 0</b>",
+   "<b>H<sub>2</sub>S −2</b>"
+  ],
+  "trap": "ER 2017 Q23: students did not realise that a range of sulfur products forms with iodide.",
+  "source": "ER 7404/1 Jun 2017 Q23; MS Nov 2020 Q07.2 ('SO<sub>2</sub> or H<sub>2</sub>S')",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-020",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "test",
+  "front": "List the observations when concentrated sulfuric acid is added to solid sodium iodide.",
+  "back": "Misty fumes (HI); purple vapour and a black solid (I<sub>2</sub>); a yellow solid (S); a smell of bad eggs (H<sub>2</sub>S).",
+  "marks": [
+   "<b>Black solid</b> / <b>purple fumes</b> (I<sub>2</sub>)",
+   "<b>Yellow solid</b> (S)",
+   "<b>Bad egg smell</b> (H<sub>2</sub>S)",
+   "Misty fumes (HI)"
+  ],
+  "trap": "ER 2022 Q06.3: most could name the foul-smelling gas H<sub>2</sub>S. Do not describe a precipitate as with AgNO<sub>3</sub>.",
+  "source": "MS 7404/1 Jun 2022 Q06.3, ER 2022; ER 2023 Q06.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-021",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "equation",
+  "front": "Write the half-equation for sulfuric acid being reduced to sulfur, and the overall equation for its reaction with iodide ions.",
+  "back": "H<sub>2</sub>SO<sub>4</sub> + 6H<sup>+</sup> + 6e<sup>−</sup> → S + 4H<sub>2</sub>O<br>6I<sup>−</sup> + 6H<sup>+</sup> + H<sub>2</sub>SO<sub>4</sub> → 3I<sub>2</sub> + S + 4H<sub>2</sub>O",
+  "marks": [
+   "<b>H<sub>2</sub>SO<sub>4</sub> + 6H<sup>+</sup> + 6e<sup>−</sup> → S + 4H<sub>2</sub>O</b>",
+   "<b>6I<sup>−</sup> + 6H<sup>+</sup> + H<sub>2</sub>SO<sub>4</sub> → 3I<sub>2</sub> + S + 4H<sub>2</sub>O</b> (allow 6HI, or 8H<sup>+</sup> + SO<sub>4</sub><sup>2−</sup>)"
+  ],
+  "trap": "ER 2022 Q06.3: many wrote an equation forming SO<sub>2</sub> when asked for S.",
+  "source": "MS 7404/1 Nov 2020 Q07.2; MS Jun 2022 Q06.3, ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-022",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "equation",
+  "front": "Write the half-equation for sulfuric acid being reduced to hydrogen sulfide, and the overall equation with iodide ions.",
+  "back": "H<sub>2</sub>SO<sub>4</sub> + 8H<sup>+</sup> + 8e<sup>−</sup> → H<sub>2</sub>S + 4H<sub>2</sub>O<br>2I<sup>−</sup> → I<sub>2</sub> + 2e<sup>−</sup> (× 4)<br>H<sub>2</sub>SO<sub>4</sub> + 8H<sup>+</sup> + 8I<sup>−</sup> → 4I<sub>2</sub> + H<sub>2</sub>S + 4H<sub>2</sub>O",
+  "marks": [
+   "<b>2I<sup>−</sup> → I<sub>2</sub> + 2e<sup>−</sup></b>",
+   "<b>H<sub>2</sub>SO<sub>4</sub> + 8H<sup>+</sup> + 8e<sup>−</sup> → H<sub>2</sub>S + 4H<sub>2</sub>O</b>",
+   "<b>H<sub>2</sub>SO<sub>4</sub> + 8H<sup>+</sup> + 8I<sup>−</sup> → 4I<sub>2</sub> + H<sub>2</sub>S + 4H<sub>2</sub>O</b> (allow 8HI)"
+  ],
+  "trap": "ER 2023 Q06.3: the H<sub>2</sub>S half-equation was hard, and many did not cancel the electrons in the overall equation.",
+  "source": "MS 7404/1 Jun 2023 Q06.3, ER 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-023",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "data",
+  "front": "Summarise what each sodium halide gives with concentrated sulfuric acid.",
+  "back": "NaF, NaCl: HF / HCl only (misty fumes); acid-base<br>NaBr: HBr, then Br<sub>2</sub> + SO<sub>2</sub> (S to +4)<br>NaI: HI, then I<sub>2</sub> + SO<sub>2</sub>, S and H<sub>2</sub>S (S to +4, 0, −2)<br>The further the sulfur is reduced, the stronger the halide reducing agent.",
+  "marks": [
+   "F<sup>−</sup>, Cl<sup>−</sup>: <b>no redox</b>",
+   "Br<sup>−</sup>: <b>SO<sub>2</sub></b>",
+   "I<sup>−</sup>: <b>SO<sub>2</sub>, S, H<sub>2</sub>S</b>",
+   "Reducing power <b>I<sup>−</sup> > Br<sup>−</sup> > Cl<sup>−</sup> > F<sup>−</sup></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3.1; ER 7404/1 Jun 2019 Q22",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-024",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "explain",
+  "front": "Compare the reactions of solid NaCl and solid NaBr with concentrated sulfuric acid: give one similarity and one difference.",
+  "back": "Similarity: both form a hydrogen halide (misty white fumes) and NaHSO<sub>4</sub> in an acid-base reaction.<br>Difference: only bromide is oxidised (redox), giving red-brown Br<sub>2</sub> fumes and SO<sub>2</sub>.",
+  "marks": [
+   "Similarity: <b>hydrogen halide</b> / <b>misty white fumes</b> / NaHSO<sub>4</sub> / acid-base",
+   "Difference: <b>bromide ions oxidised</b> / <b>red-brown fumes</b> / SO<sub>2</sub> with bromide"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2023 Q06.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-025",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "practical",
+  "front": "Why are the reactions of sodium halides with concentrated sulfuric acid done in a fume cupboard?",
+  "back": "Toxic and corrosive gases are made: hydrogen halides, SO<sub>2</sub>, H<sub>2</sub>S and halogen vapour. Concentrated sulfuric acid is also corrosive (wear gloves and goggles).",
+  "marks": [
+   "<b>Toxic gases</b> (HX, SO<sub>2</sub>, H<sub>2</sub>S, Br<sub>2</sub>)",
+   "<b>Fume cupboard</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3.1 practical opportunity",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-026",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "explain",
+  "front": "Why can hydrogen iodide not be made pure by reacting NaI with concentrated sulfuric acid?",
+  "back": "Iodide (and HI) is a strong enough reducing agent to reduce the sulfuric acid, so the HI formed is oxidised to iodine, mixing the product with I<sub>2</sub>, SO<sub>2</sub>, S and H<sub>2</sub>S.",
+  "marks": [
+   "HI is <b>oxidised</b> by the sulfuric acid",
+   "Product <b>contaminated</b> with I<sub>2</sub> and sulfur products"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-027",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "test",
+  "front": "Describe the test to identify halide ions in solution, with the result for each halide.",
+  "back": "Add dilute nitric acid, then silver nitrate solution.<br>Cl<sup>−</sup>: white precipitate (AgCl)<br>Br<sup>−</sup>: cream precipitate (AgBr)<br>I<sup>−</sup>: yellow precipitate (AgI)<br>F<sup>−</sup>: no visible change (AgF is soluble)",
+  "marks": [
+   "<b>Acidify with HNO<sub>3</sub></b>, add <b>AgNO<sub>3</sub>(aq)</b>",
+   "<b>White</b> Cl<sup>−</sup>, <b>cream</b> Br<sup>−</sup>, <b>yellow</b> I<sup>−</sup>",
+   "F<sup>−</sup>: <b>no (visible) change</b> / no precipitate"
+  ],
+  "trap": "ER 2022: students need to recall the tests for inorganic ions. MS 2018: an extra wrong observation loses the point.",
+  "source": "MS 7404/1 Jun 2018 Q04.1, ER 2018; MS Jun 2023 Q21; ER 2022 general comments",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-028",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "equation",
+  "front": "Write the ionic equation, with state symbols, for the formation of silver bromide in the halide test.",
+  "back": "Ag<sup>+</sup>(aq) + Br<sup>−</sup>(aq) → AgBr(s)",
+  "marks": [
+   "<b>Ag<sup>+</sup>(aq) + Br<sup>−</sup>(aq) → AgBr(s)</b>"
+  ],
+  "trap": "ER 2018 Q04.1: equations were well written but often lacked the state symbols asked for. The precipitate is (s).",
+  "source": "MS 7404/1 Jun 2018 Q04.1 (state symbols must match), ER 2018",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-029",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "explain",
+  "front": "Why is the solution acidified with nitric acid before adding silver nitrate?",
+  "back": "To remove ions such as carbonate (and hydroxide) that would also give a precipitate with Ag<sup>+</sup> (e.g. Ag<sub>2</sub>CO<sub>3</sub>) and confuse the result.",
+  "marks": [
+   "<b>Removes carbonate</b> / hydroxide ions",
+   "These would <b>form a precipitate with silver ions</b> (false result)"
+  ],
+  "trap": "ER 2019 Q08.2: students using acidified AgNO<sub>3</sub> to test Na<sub>2</sub>CO<sub>3</sub> did not see that the carbonate reacts with the acid (fizzes).",
+  "source": "Spec 3.2.3.1 (explain why it is acidified); MS 7404/1 Jun 2019 Q08.2, ER 2019",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-030",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "explain",
+  "front": "Why must hydrochloric acid not be used to acidify the solution in the silver nitrate test?",
+  "back": "HCl adds chloride ions, which would give a white AgCl precipitate whatever halide was in the sample. (Sulfuric acid is also avoided as silver sulfate can precipitate.)",
+  "marks": [
+   "HCl <b>adds Cl<sup>−</sup> ions</b>",
+   "Would give a <b>white precipitate</b> of AgCl anyway"
+  ],
+  "trap": "MS 2019: if HCl is given with AgNO<sub>3</sub> the reagent mark is lost. MS 2018: HCl with AgNO<sub>3</sub> caps the level.",
+  "source": "MS 7404/1 Jun 2019 Q08.2; MS Jun 2018 Q04.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-031",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "explain",
+  "front": "Why is ammonia solution added after the silver nitrate test?",
+  "back": "The white, cream and yellow precipitates look similar, so their different solubilities in ammonia are used to tell them apart and confirm which halide is present.",
+  "marks": [
+   "Precipitate <b>colours are similar</b> / hard to distinguish",
+   "Silver halides have <b>different solubilities in ammonia</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3.1 (explain why ammonia solution is added)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-032",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "recall",
+  "front": "Describe the solubility of AgCl, AgBr and AgI in ammonia solution.",
+  "back": "AgCl: dissolves in dilute ammonia<br>AgBr: dissolves only in concentrated ammonia<br>AgI: insoluble, even in concentrated ammonia<br>Solubility in ammonia decreases from AgCl to AgI.",
+  "marks": [
+   "AgCl <b>dissolves in dilute</b> NH<sub>3</sub>",
+   "AgBr <b>dissolves in concentrated</b> NH<sub>3</sub>",
+   "AgI <b>insoluble in concentrated</b> NH<sub>3</sub>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3.1; MS 7404/1 Nov 2021 Q04.3; MS Jun 2022 Q08.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-033",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "test",
+  "front": "A silver nitrate test gives a pale precipitate that could be AgCl or AgBr. Describe how to decide which it is.",
+  "back": "Add dilute ammonia solution. If the precipitate dissolves, chloride was present. If it does not dissolve, bromide was present (it would dissolve in concentrated ammonia).",
+  "marks": [
+   "Add <b>dilute ammonia</b>",
+   "<b>Dissolves</b>: chloride",
+   "<b>Does not dissolve</b>: bromide"
+  ],
+  "trap": "MS Nov 2021 also credits adding chlorine water to the original solution: no visible change for chloride, orange-brown solution for bromide.",
+  "source": "MS 7404/1 Nov 2021 Q04.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-034",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "practical",
+  "front": "A solution contains both Cl<sup>−</sup> and I<sup>−</sup>. Excess acidified AgNO<sub>3</sub> is added, the precipitate is weighed, then dilute ammonia is added and the solid is weighed again. What happens to the mass and why?",
+  "back": "The mass decreases. AgCl dissolves in dilute ammonia, while AgI does not, so only AgI is left.",
+  "marks": [
+   "Second mass is <b>smaller</b>",
+   "<b>AgCl dissolves in dilute ammonia</b> (AgI does not)"
+  ],
+  "trap": "ER 2022 Q08.4: students knew the solubility trend but did not apply it to the method.",
+  "source": "MS 7404/1 Jun 2022 Q08.4, ER 2022",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-035",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "explain",
+  "front": "Explain why silver nitrate solution is used to identify halide ions.",
+  "back": "Silver ions form insoluble silver halides with Cl<sup>−</sup>, Br<sup>−</sup> and I<sup>−</sup>, and each precipitate has a different colour, so the halide can be identified.",
+  "marks": [
+   "Ag<sup>+</sup> forms <b>insoluble silver halide precipitates</b>",
+   "<b>Different colours</b> for each halide"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3.1 (explain why silver nitrate is used)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-036",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "explain",
+  "front": "Why does a fluoride solution give no precipitate with acidified silver nitrate?",
+  "back": "Silver fluoride is soluble in water, so no solid forms.",
+  "marks": [
+   "<b>AgF is soluble</b>"
+  ],
+  "trap": "Record this as 'no visible change', not 'nothing' (MS 2018: NaF 'no (visible) change / no ppt').",
+  "source": "MS 7404/1 Jun 2018 Q04.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3231-037",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.1",
+  "topic": "Halogens: trends in properties",
+  "type": "calculation",
+  "front": "Excess acidified AgNO<sub>3</sub> added to 25.0 cm<sup>3</sup> of a chloride solution gives 0.287 g of dry AgCl. Calculate the concentration of chloride ions. (M<sub>r</sub> AgCl = 143.4)",
+  "back": "n(AgCl) = 0.287 ÷ 143.4 = 2.00 × 10<sup>−3</sup> mol = n(Cl<sup>−</sup>)<br>[Cl<sup>−</sup>] = 2.00 × 10<sup>−3</sup> ÷ 0.0250 = <b>0.0800 mol dm<sup>−3</sup></b>",
+  "marks": [
+   "n(AgCl) = <b>2.00 × 10<sup>−3</sup> mol</b>",
+   "1 : 1 with Cl<sup>−</sup>",
+   "<b>0.0800 mol dm<sup>−3</sup></b>"
+  ],
+  "trap": "Excess AgNO<sub>3</sub> is used to make sure all the halide ions precipitate (MS Nov 2020 Q07.3).",
+  "source": "Style of MS 7404/1 Nov 2020 Q07.3 to 07.6 (numbers changed)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3232-001",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.2",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "equation",
+  "front": "Write the equation for chlorine reacting with water to form chloride ions and chlorate(I) ions.",
+  "back": "Cl<sub>2</sub> + H<sub>2</sub>O ⇌ HCl + HClO<br>(as ions: Cl<sub>2</sub> + H<sub>2</sub>O ⇌ 2H<sup>+</sup> + Cl<sup>−</sup> + ClO<sup>−</sup>)",
+  "marks": [
+   "<b>Cl<sub>2</sub> + H<sub>2</sub>O ⇌ HCl + HClO</b>"
+  ],
+  "trap": "ER 2022 Q21: only about a third could identify the products of chlorine with water.",
+  "source": "MS 7404/1 Nov 2020 Q07.1, Nov 2021 Q05.2; ER 2022 Q21",
+  "freq": 3,
+  "img": "cl2"
+ },
+ {
+  "id": "c-i-3232-002",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.2",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "explain",
+  "front": "Give the oxidation states of chlorine in Cl<sub>2</sub>, HCl and HClO, and name this type of redox reaction.",
+  "back": "Cl<sub>2</sub> 0, HCl −1, HClO +1. Disproportionation: the same element is oxidised and reduced at the same time.",
+  "marks": [
+   "HClO <b>+1</b>, HCl <b>−1</b>",
+   "<b>Disproportionation</b>: same element <b>simultaneously oxidised and reduced</b>"
+  ],
+  "trap": "ER 2018 Q07.1: well answered (83.8%).",
+  "source": "MS 7404/1 Jun 2018 Q07.1, ER 2018",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3232-003",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.2",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "equation",
+  "front": "Write the oxidation and reduction half-equations for chlorine reacting with water.",
+  "back": "Oxidation: Cl<sub>2</sub> + 2H<sub>2</sub>O → 2HClO + 2H<sup>+</sup> + 2e<sup>−</sup><br>Reduction: Cl<sub>2</sub> + 2e<sup>−</sup> → 2Cl<sup>−</sup>",
+  "marks": [
+   "<b>Cl<sub>2</sub> + 2H<sub>2</sub>O → 2HClO + 2H<sup>+</sup> + 2e<sup>−</sup></b>",
+   "<b>Cl<sub>2</sub> + 2e<sup>−</sup> → 2Cl<sup>−</sup></b> (or Cl<sub>2</sub> + 2H<sup>+</sup> + 2e<sup>−</sup> → 2HCl)"
+  ],
+  "trap": "ER 2018 Q07.2: very few could write the oxidation half-equation.",
+  "source": "MS 7404/1 Jun 2018 Q07.2, ER 2018",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-3232-004",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.2",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "equation",
+  "front": "Write the equation for chlorine reacting with water in bright sunlight.",
+  "back": "2Cl<sub>2</sub> + 2H<sub>2</sub>O → 4HCl + O<sub>2</sub><br>(Chlorine water decomposes, giving chloride ions and oxygen.)",
+  "marks": [
+   "<b>2Cl<sub>2</sub> + 2H<sub>2</sub>O → 4HCl + O<sub>2</sub></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3.2; MS 7404/1 Nov 2020 Q07.1, Nov 2021 Q05.2 (either equation credited)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3232-005",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.2",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "recall",
+  "front": "Why is chlorine added to drinking water?",
+  "back": "To kill bacteria (microorganisms, pathogens), which sterilises (disinfects) the water and prevents diseases such as cholera.",
+  "marks": [
+   "<b>Kills bacteria</b> / microorganisms / pathogens",
+   "<b>Sterilise</b> / disinfect water"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Nov 2020 Q07.1, Nov 2021 Q05.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3232-006",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.2",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "explain",
+  "front": "Chlorine is toxic. Explain why it is still used to treat drinking water.",
+  "back": "The health benefit of killing disease-causing bacteria outweighs the risk, because chlorine is used only in very low concentrations.",
+  "marks": [
+   "<b>Health benefit outweighs the risk</b> / toxic effects",
+   "Used in <b>small quantities</b> / <b>low concentrations</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Nov 2020 Q07.1; Spec 3.2.3.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3232-007",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.2",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "recall",
+  "front": "Give two risks of treating water with chlorine.",
+  "back": "Chlorine gas is toxic (harms the lungs) if leaked. Chlorine reacts with organic matter in the water to form chlorinated hydrocarbons, some of which may cause cancer.",
+  "marks": [
+   "Cl<sub>2</sub> is <b>toxic</b>",
+   "Forms <b>chlorinated hydrocarbons</b> (possible carcinogens)"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3.2 (research: chlorine in drinking water)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-3232-008",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.2",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "explain",
+  "front": "Adding chlorine or fluoride to public water supplies is a decision made by society. What must be weighed up?",
+  "back": "The benefits to public health (fewer infections; for fluoride, less tooth decay) against the risks (toxicity, by-products, fluorosis at high fluoride levels) and the fact that people cannot choose whether to drink treated water.",
+  "marks": [
+   "<b>Benefits vs risks</b> to health",
+   "Individuals have <b>no choice</b> / consent issue"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3.2 (appreciate that society assesses advantages and disadvantages)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-3232-009",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.2",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "recall",
+  "front": "Why is sodium fluoride added to some water supplies, and what is the concern?",
+  "back": "Fluoride ions reduce tooth decay. Concerns: too much fluoride is toxic and causes fluorosis (mottled teeth), and people have no choice about taking it.",
+  "marks": [
+   "<b>Reduces tooth decay</b>",
+   "Concern: <b>toxic</b> in excess / fluorosis / no consent"
+  ],
+  "trap": "ER 2018 Q02: the NaF toxicity calculation tripped students on mg and kg unit changes.",
+  "source": "Spec 3.2.3.2 (research: NaF in water); MS 7404/1 Jun 2018 Q02, ER 2018",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-3232-010",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.2",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "equation",
+  "front": "Write the equation for chlorine with cold, dilute aqueous sodium hydroxide.",
+  "back": "Cl<sub>2</sub> + 2NaOH → NaCl + NaClO + H<sub>2</sub>O<br>(ionic: Cl<sub>2</sub> + 2OH<sup>−</sup> → Cl<sup>−</sup> + ClO<sup>−</sup> + H<sub>2</sub>O)",
+  "marks": [
+   "<b>Cl<sub>2</sub> + 2NaOH → NaCl + NaClO + H<sub>2</sub>O</b> (allow NaOCl, or ionic)"
+  ],
+  "trap": "ER 2018 Q07.3: only 23.1% could recall this equation from the specification.",
+  "source": "MS 7404/1 Jun 2018 Q07.3, ER 2018; MS Nov 2021 Q05.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-3232-011",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.2",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "recall",
+  "front": "Name NaClO and give a use of the solution made from chlorine and cold sodium hydroxide.",
+  "back": "Sodium chlorate(I). The solution is bleach, used as a disinfectant and to kill bacteria (and to treat water).",
+  "marks": [
+   "<b>Sodium chlorate(I)</b>",
+   "<b>Bleach</b> / disinfectant / kills bacteria"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-3232-012",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.2",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "test",
+  "front": "A few drops of universal indicator are added to chlorine water. What is seen and why?",
+  "back": "It turns red first (HCl and HClO make the solution acidic), then becomes colourless because HClO bleaches the indicator.",
+  "marks": [
+   "<b>Red</b> (acidic)",
+   "Then <b>colourless</b> / bleached (by HClO)"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-3232-013",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.2",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "explain",
+  "front": "Household bleach (NaClO) must not be mixed with acidic toilet cleaner. Write the equation that explains why.",
+  "back": "ClO<sup>−</sup> + Cl<sup>−</sup> + 2H<sup>+</sup> → Cl<sub>2</sub> + H<sub>2</sub>O<br>Toxic chlorine gas is released.",
+  "marks": [
+   "<b>ClO<sup>−</sup> + Cl<sup>−</sup> + 2H<sup>+</sup> → Cl<sub>2</sub> + H<sub>2</sub>O</b>",
+   "<b>Toxic Cl<sub>2</sub></b> released"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2016 Q08.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-3232-014",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.2",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "test",
+  "front": "Sodium chlorate(I) solution is added to acidified potassium iodide. What is seen and why?",
+  "back": "The solution turns brown (a black solid may form) because iodide ions are oxidised to iodine by the chlorate(I) ions.",
+  "marks": [
+   "<b>Brown</b> solution (allow black solid)",
+   "Due to <b>iodine</b>",
+   "<b>I<sup>−</sup> oxidised</b>"
+  ],
+  "trap": "MS 2016: black solid allowed, but NOT black solution or purple.",
+  "source": "MS 7404/1 Jun 2016 Q08.4",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-3232-015",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "3.2.3.2",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "recall",
+  "front": "In which species does chlorine have the highest oxidation state: Cl<sub>2</sub>, NaClO, ClO<sub>4</sub><sup>−</sup>, HCl?",
+  "back": "ClO<sub>4</sub><sup>−</sup> (+7). Cl<sub>2</sub> 0, NaClO +1, HCl −1.",
+  "marks": [
+   "<b>ClO<sub>4</sub><sup>−</sup> = +7</b>",
+   "NaClO <b>+1</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2023 Q16 (ClO<sub>4</sub><sup>−</sup>), ER 2023 (82% correct)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-rp4-001",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "RP4",
+  "topic": "Required practical 4: ion tests",
+  "type": "test",
+  "front": "Describe the test for ammonium ions and write the ionic equation.",
+  "back": "Add sodium hydroxide solution and warm. Hold damp red litmus paper at the mouth of the test tube: it turns blue (ammonia gas).<br>NH<sub>4</sub><sup>+</sup>(aq) + OH<sup>−</sup>(aq) → NH<sub>3</sub>(g) + H<sub>2</sub>O(l)",
+  "marks": [
+   "<b>(Warm with) NaOH</b>",
+   "<b>Damp red litmus</b> at the <b>mouth of the tube</b> turns <b>blue</b>",
+   "<b>NH<sub>4</sub><sup>+</sup> + OH<sup>−</sup> → NH<sub>3</sub> + H<sub>2</sub>O</b>"
+  ],
+  "trap": "MS 2022: 'Do not allow red litmus dipped in solution' (NaOH itself turns it blue). ER 2022 Q08.3: very few could describe this test.",
+  "source": "MS 7404/1 Jun 2022 Q08.3, ER 2022; MS Nov 2021 Q04.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-rp4-002",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "RP4",
+  "topic": "Required practical 4: ion tests",
+  "type": "test",
+  "front": "Describe the test for carbonate ions and write the ionic equation.",
+  "back": "Add a dilute acid (e.g. HCl). Effervescence; the gas turns limewater milky (cloudy), showing CO<sub>2</sub>.<br>CO<sub>3</sub><sup>2−</sup> + 2H<sup>+</sup> → CO<sub>2</sub> + H<sub>2</sub>O",
+  "marks": [
+   "Add <b>dilute acid</b>",
+   "<b>Effervescence</b> / bubbles / fizzing",
+   "Gas turns <b>limewater milky</b> / cloudy / white ppt (CO<sub>2</sub>)"
+  ],
+  "trap": "ER 2022 Q08.1: many did not identify the gas as CO<sub>2</sub>; both the gas and the limewater result were needed.",
+  "source": "MS 7404/1 Jun 2022 Q08.1, ER 2022; MS Jun 2019 Q08.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-rp4-003",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "RP4",
+  "topic": "Required practical 4: ion tests",
+  "type": "equation",
+  "front": "Write the equation for carbon dioxide turning limewater milky.",
+  "back": "Ca(OH)<sub>2</sub>(aq) + CO<sub>2</sub>(g) → CaCO<sub>3</sub>(s) + H<sub>2</sub>O(l)<br>The milkiness is a white precipitate of calcium carbonate.",
+  "marks": [
+   "<b>Ca(OH)<sub>2</sub> + CO<sub>2</sub> → CaCO<sub>3</sub> + H<sub>2</sub>O</b>",
+   "<b>White precipitate</b> of CaCO<sub>3</sub>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2022 Q08.1 ('a white ppt formed')",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-rp4-004",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "RP4",
+  "topic": "Required practical 4: ion tests",
+  "type": "test",
+  "front": "How can you show that a solution contains hydroxide ions?",
+  "back": "It turns red litmus paper blue (pH above 7 with universal indicator). Confirm by adding magnesium sulfate or chloride solution: a white precipitate of Mg(OH)<sub>2</sub> forms.<br>Mg<sup>2+</sup>(aq) + 2OH<sup>−</sup>(aq) → Mg(OH)<sub>2</sub>(s)",
+  "marks": [
+   "<b>Red litmus turns blue</b> / alkaline",
+   "Add Mg<sup>2+</sup>: <b>white precipitate</b>",
+   "<b>Mg<sup>2+</sup> + 2OH<sup>−</sup> → Mg(OH)<sub>2</sub></b>"
+  ],
+  "trap": "ER 2017 Q07.2: identifying OH<sup>−</sup> from the reverse direction (using a metal ion) was poorly understood.",
+  "source": "MS 7404/1 Jun 2017 Q07.2, ER 2017; Spec RP4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-rp4-005",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "RP4",
+  "topic": "Required practical 4: ion tests",
+  "type": "data",
+  "front": "Sodium hydroxide solution is added drop by drop to solutions of Mg<sup>2+</sup>, Ca<sup>2+</sup>, Sr<sup>2+</sup> and Ba<sup>2+</sup>. Give the observation for each.",
+  "back": "Mg<sup>2+</sup>: white precipitate<br>Ca<sup>2+</sup>: slight white precipitate<br>Sr<sup>2+</sup>: very slight white precipitate<br>Ba<sup>2+</sup>: no visible change<br>(Hydroxides get more soluble down the group.)",
+  "marks": [
+   "Mg<sup>2+</sup> <b>white precipitate</b>",
+   "Ca<sup>2+</sup>, Sr<sup>2+</sup> <b>slight</b> precipitate",
+   "Ba<sup>2+</sup> <b>no visible change</b>"
+  ],
+  "trap": "Write 'no visible change', never 'nothing'.",
+  "source": "Spec 3.2.2 / RP4; MS 7404/1 Nov 2020 Q05.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-rp4-006",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "RP4",
+  "topic": "Required practical 4: ion tests",
+  "type": "data",
+  "front": "Dilute sulfuric acid is added to solutions of Mg<sup>2+</sup>, Ca<sup>2+</sup>, Sr<sup>2+</sup> and Ba<sup>2+</sup>. Give the observation for each.",
+  "back": "Mg<sup>2+</sup>: no visible change<br>Ca<sup>2+</sup>: slight white precipitate<br>Sr<sup>2+</sup>: white precipitate<br>Ba<sup>2+</sup>: dense white precipitate<br>(Sulfates get less soluble down the group.)",
+  "marks": [
+   "Mg<sup>2+</sup> <b>no visible change</b>",
+   "Ca<sup>2+</sup> <b>slight</b> white precipitate",
+   "Sr<sup>2+</sup>, Ba<sup>2+</sup> <b>white precipitate</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2 / RP4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-rp4-007",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "RP4",
+  "topic": "Required practical 4: ion tests",
+  "type": "data",
+  "front": "Solution X gives a white precipitate with NaOH(aq) but no visible change with dilute H<sub>2</sub>SO<sub>4</sub>. Solution Y gives no visible change with NaOH(aq) but a white precipitate with dilute H<sub>2</sub>SO<sub>4</sub>. Identify the Group 2 ion in each.",
+  "back": "X: Mg<sup>2+</sup> (Mg(OH)<sub>2</sub> insoluble, MgSO<sub>4</sub> soluble)<br>Y: Ba<sup>2+</sup> (Ba(OH)<sub>2</sub> soluble, BaSO<sub>4</sub> insoluble)",
+  "marks": [
+   "X <b>Mg<sup>2+</sup></b>",
+   "Y <b>Ba<sup>2+</sup></b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2023 Q19 to Q23 (test-tube deductions, e.g. MgCl<sub>2</sub>, BaBr<sub>2</sub>), ER 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-rp4-008",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "RP4",
+  "topic": "Required practical 4: ion tests",
+  "type": "practical",
+  "front": "Plan how to identify three white solids: sodium carbonate, sodium chloride and sodium fluoride.",
+  "back": "Dissolve each in water. Add dilute nitric acid to each: only Na<sub>2</sub>CO<sub>3</sub> fizzes (CO<sub>2</sub>). Then add silver nitrate to the other two: NaCl gives a white precipitate (AgCl), NaF shows no visible change.<br>Na<sub>2</sub>CO<sub>3</sub> + 2HNO<sub>3</sub> → 2NaNO<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O; Ag<sup>+</sup> + Cl<sup>−</sup> → AgCl",
+  "marks": [
+   "<b>Make into solutions</b>",
+   "Acid: <b>Na<sub>2</sub>CO<sub>3</sub> fizzes</b>",
+   "AgNO<sub>3</sub>: <b>NaCl white ppt</b>; <b>NaF no visible change</b>",
+   "Equations with matching state symbols"
+  ],
+  "trap": "ER 2018 Q04.1: students forgot to dissolve the solids, used HCl with AgNO<sub>3</sub>, or chose conc H<sub>2</sub>SO<sub>4</sub>, which gives similar results for all three. Ammonia was not needed.",
+  "source": "MS 7404/1 Jun 2018 Q04.1 (levels of response), ER 2018",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-rp4-009",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "RP4",
+  "topic": "Required practical 4: ion tests",
+  "type": "test",
+  "front": "Give a reagent to distinguish sodium chloride solution from sodium carbonate solution, and the observation with each.",
+  "back": "Add dilute nitric (or hydrochloric) acid.<br>Na<sub>2</sub>CO<sub>3</sub>: effervescence (CO<sub>2</sub>)<br>NaCl: no visible change",
+  "marks": [
+   "Reagent: <b>H<sub>2</sub>SO<sub>4</sub> / HCl / HNO<sub>3</sub></b>",
+   "Na<sub>2</sub>CO<sub>3</sub>: <b>effervescence</b>",
+   "NaCl: <b>no (visible) change</b>"
+  ],
+  "trap": "ER 2019 Q08.2: acidified AgNO<sub>3</sub> was chosen without realising the carbonate also reacts with the acid. 'Nothing' and 'no fizzing' alone (observation by omission) are not credited.",
+  "source": "MS 7404/1 Jun 2019 Q08.2, ER 2019",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-i-rp4-010",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "RP4",
+  "topic": "Required practical 4: ion tests",
+  "type": "test",
+  "front": "A solution fizzes with sodium carbonate and gives a white precipitate with acidified silver nitrate. What can you deduce?",
+  "back": "The fizzing (CO<sub>2</sub>) shows H<sup>+</sup> ions, so the solution is acidic. The white precipitate (AgCl) shows chloride ions. So it is consistent with hydrochloric acid.",
+  "marks": [
+   "Effervescence so <b>H<sup>+</sup> ions</b> / acidic",
+   "White ppt so <b>chloride ions</b>"
+  ],
+  "trap": "ER 2022 Q08.2: students did not link each observation to an ion.",
+  "source": "MS 7404/1 Jun 2022 Q08.2, ER 2022",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-rp4-011",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "RP4",
+  "topic": "Required practical 4: ion tests",
+  "type": "practical",
+  "front": "A solution may contain carbonate, sulfate and halide ions. In what order should the tests be done, and why?",
+  "back": "Carbonate first (add dilute acid), then sulfate (acidified BaCl<sub>2</sub>), then halide (acidified AgNO<sub>3</sub>). Carbonate would give precipitates with both Ba<sup>2+</sup> and Ag<sup>+</sup>, and sulfate can give a precipitate of silver sulfate, so each is ruled out or removed before the next test.",
+  "marks": [
+   "<b>Carbonate, then sulfate, then halide</b>",
+   "Carbonate <b>interferes</b> with both precipitate tests; sulfate can precipitate with Ag<sup>+</sup>"
+  ],
+  "trap": "",
+  "source": "Spec RP4 (AQA practical guidance)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-rp4-012",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "RP4",
+  "topic": "Required practical 4: ion tests",
+  "type": "practical",
+  "front": "How should you record a test where nothing appears to happen?",
+  "back": "Write 'no visible change' (or 'no reaction', 'stays colourless'). Each observation must be stated positively for each substance tested.",
+  "marks": [
+   "<b>No (visible) change</b>",
+   "State an observation for <b>every</b> substance"
+  ],
+  "trap": "MS 2019 and Nov 2020: 'Do not allow nothing, no observation, and observations by omission (e.g. no ppt)'.",
+  "source": "MS 7404/1 Jun 2019 Q08.1 and Q08.2; MS Nov 2020 Q05.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-i-rp4-013",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "RP4",
+  "topic": "Required practical 4: ion tests",
+  "type": "practical",
+  "front": "In the ammonium ion test, why is the mixture warmed and why must the litmus paper be damp?",
+  "back": "Warming releases ammonia gas from the solution (ammonia is very soluble in water). The litmus must be damp because NH<sub>3</sub> has to dissolve in water to form OH<sup>−</sup> ions before it can change the colour.",
+  "marks": [
+   "<b>Warming releases NH<sub>3</sub> gas</b>",
+   "<b>Damp</b>: NH<sub>3</sub> dissolves to give <b>OH<sup>−</sup></b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2022 Q08.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-i-rp4-014",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "spec": "RP4",
+  "topic": "Required practical 4: ion tests",
+  "type": "test",
+  "front": "Two solutions contain either Na<sub>2</sub>SO<sub>4</sub> or NaI. Give a single test to tell them apart and the results.",
+  "back": "Add acidified silver nitrate: NaI gives a yellow precipitate, Na<sub>2</sub>SO<sub>4</sub> shows no visible change. (Or acidified BaCl<sub>2</sub>: white precipitate with Na<sub>2</sub>SO<sub>4</sub>, no visible change with NaI.)",
+  "marks": [
+   "<b>Acidified AgNO<sub>3</sub></b>: NaI <b>yellow precipitate</b>",
+   "Na<sub>2</sub>SO<sub>4</sub>: <b>no visible change</b>"
+  ],
+  "trap": "If the reagent is wrong, the observation marks cannot be scored (MS 2019).",
+  "source": "Spec RP4; MS 7404/1 Jun 2019 Q08 (rules)",
+  "freq": 2,
+  "img": ""
+ }
+]
