@@ -18,4 +18,4 @@ jobs:
       - name: Tests
         run: |
           python -m pytest -q tests
-          for t in tests/*.test.mjs; do [ -e "$t" ] && node "$t"; done; true
+          node --test tests/*.test.mjs

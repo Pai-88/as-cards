@@ -1,0 +1,11 @@
+{
+  "what": "browser (transformers.js 2.17.2, onnxruntime-web WASM) vs training features (onnxruntime CPU), same model_quantized.onnx (sha256 afdb6f1a0e45b715...)",
+  "sample": "150 random development answers, 389 (answer, mark point) pairs, seed 1",
+  "tick_agreement_at_0.65": 0.9897,
+  "flips": 4,
+  "flips_note": "all four have probabilities within 0.04 of the threshold on both sides",
+  "prob_abs_diff": {"mean": 0.0075, "p95": 0.0316, "max": 0.0733},
+  "lexical_features": "identical (max diff 3e-6)",
+  "cause": "dynamic int8 quantization kernels differ between runtimes, and quantization scales depend on batch padding",
+  "date": "2026-11-29"
+}

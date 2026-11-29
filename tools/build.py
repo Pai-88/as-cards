@@ -54,7 +54,7 @@ for old in glob.glob(os.path.join(APP, "img", "*.jpg")):
 for n in used:
     shutil.copy(os.path.join(IMG, n + ".jpg"), os.path.join(APP, "img", n + ".jpg"))
 
-files = ["./", "index.html", "cards.json", "manifest.webmanifest", "version.js", "icons/icon-180.png", "icons/icon-192.png",
+files = ["./", "index.html", "cards.json", "manifest.webmanifest", "version.js", "ml.js", "marker.json", "vendor/transformers.min.js", "icons/icon-180.png", "icons/icon-192.png",
          "icons/icon-512.png", "icons/icon-32.png"] + [f"img/{n}.jpg" for n in used]
 h = hashlib.sha1()
 for f in files[1:]:

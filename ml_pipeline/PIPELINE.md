@@ -26,10 +26,10 @@ Tooling note: marimo is not installed on this machine, so the step notebooks are
 | 11 | Tuning | done | nested grouped grid search; shipped LR C=1, tick threshold 0.65 (precision >= 0.90 on CV) |
 | 12 | Evaluation | done | shipped = LR without length: hard AUC 0.883, all 0.936, ECE 0.019; GBM reference 0.879 |
 | C | Gate C | approved-gate | approved by the user 2026-11-29 (shipped: LR without length, threshold 0.65) |
-| 13 | Error analysis | todo | |
-| 14 | Final test | todo | |
-| 15 | Deployment | todo | |
-| 16 | Monitoring and retraining | todo | |
+| 13 | Error analysis | done | 77% of false ticks are misconception answers that reuse the mark's words in a swapped or wrong statement; calculation cards weakest (AUC 0.84) |
+| 14 | Final test | done | ONE touch: hard AUC 0.835 (CV 0.883), all 0.919, precision 0.898, false-tick rate 0.067 (app rule 0.144) |
+| 15 | Deployment | done | app/marker.json (8 weights + scaler, threshold 0.65); reload check 6e-7; browser vs training tick agreement 99.0% on 389 pairs |
+| 16 | Monitoring and retraining | done | plan below: his tick corrections are the live labels; override rates trigger a retrain on real answers |
 | D | Gate D | todo | |
 
 ## Gate approvals
@@ -130,6 +130,82 @@ Model rationale:
 - Honest limit: every number here is on AI-written answers marked by one AI examiner. They show the marker learns that
   marking standard; how well it transfers to real student answers is unknown until real answers are labelled.
 
+## Step 13: error analysis (ml_pipeline/04_eval.py errors; out-of-fold predictions on the development set, threshold 0.65)
+- Slices (reports/slices_*.csv): by kind, false-tick rate is 0% strong, 4% partial, 19% misconception, 2% vague; recall is
+  84% strong, 74% partial, 77% misconception. By area, false-tick rate 0.03 (Cells) to 0.11 (Physical). By card type the
+  weakest is calculation (AUC 0.84, recall 0.65); explain, practical, recall and data cards are 0.93 to 0.97.
+- 88 false ticks: 68 misconception, 10 partial, 10 vague. Only 5 contain a negation word, so negation is NOT the failure.
+  9.7% of answers get at least one wrong tick.
+- Failure patterns in the worst false ticks, each with a hypothesis:
+  1. Swapped order or direction: "green to orange" for "orange to green", "dna has uracil and mrna has thymine",
+     "PVR = tidal volume / breathing rate" for "x". Embeddings and word matching are order-blind. Fix idea: a direction
+     feature for "X to Y" pairs and for operators in equations.
+  2. Right word, wrong attachment: "6 after meiosis II" credited for "6 after meiosis I"; "0.623" matched "32.1" in a
+     mark that needs 623. Fix idea: compare the number next to its qualifier, and units/scale.
+  3. Lost tokens: oxidation-state numerals vanish (the tokenizer drops 1-letter tokens, so chlorate(I) = chlorate(V)).
+     Fix idea: keep roman numerals in brackets as tokens. This is a small, clear feature bug.
+  4. Marking-policy cases: "silver mirror" credited after the wrong reagent (silver nitrate, not Tollens'); "the electron
+     microscope has a shorter wavelength" for "electrons have a shorter wavelength". A strict examiner refuses both;
+     the model cannot know the context rule.
+- Failure patterns in the worst misses (197): formula vs name ("sulfur dioxide" for SO2), symbols ("M = I/A"), and mark
+  points that describe a METHOD rather than content ("weighted mean equation with unknown mass", "no recurring dot"),
+  which no similarity score can match. Fix ideas: formula-name synonyms; for calculation cards, do not pre-tick and let
+  him self-mark.
+- Decision: these fixes change features, so they would reopen steps 7 to 12. The Gate C model goes to the final test
+  unchanged; the fixes are the v2 backlog (step 16), to be evaluated on a fresh labelled set, never on this test set.
+
+## Step 14: final test (ml_pipeline/04_eval.py test; touched once through guard.final_test)
+- Model: LR without length, C=1, fit on all 2,112 development pairs; threshold 0.65 fixed at Gate C. 532 pairs, 52 unseen cards.
+- Hard-subset ROC-AUC 0.835 (cross-validation said 0.883); all pairs 0.919 (CV 0.936).
+- At 0.65: precision 0.898 (the 0.90 target held), recall 0.676 (CV 0.80), false-tick rate 0.067,
+  calibration error 0.042, mark error 0.42 per answer.
+- Same rows, the app's current hand-set rule: precision 0.821, recall 0.761, false-tick rate
+  0.144. The model halves wrong ticks; it ticks fewer earned marks (0.68 vs 0.76) because it is stricter.
+- The test number is lower than cross-validation (about 2.5 fold-SDs). A likely part of the reason, checked on the card
+  mix only (no predictions looked at): the 52 test cards hold more of the weakest slices found at step 13 (calculation 14%
+  vs 9%, Physical 23% vs 11%) and fewer explain cards (22% vs 35%). With 52 cards, one card-mix draw moves the score a lot.
+  Nothing was retuned after seeing this number.
+- Incident, no test touch: the first call was refused by the guard (fingerprint mismatch) BEFORE any prediction, because
+  pandas' fast CSV float parser changed the last bit of some values. 04_eval.py now reads every split with
+  float_precision="round_trip"; the second call matched the frozen fingerprint and was the one touch.
+
+## Step 15: deployment (asked for by the user: ML in the Recall app)
+- Artifact: app/marker.json, written by `python3 ml_pipeline/04_eval.py export` from the Gate C pipeline (StandardScaler +
+  logistic regression, C=1) fit on all 2,112 development pairs. It holds feature names, scaler mean/scale, 8 weights,
+  intercept, threshold 0.65 and the final-test metrics. Reload check: JSON arithmetic reproduces sklearn to 6.3e-7.
+- Inference contract (app/index.html autoMark): input = card mark points + typed answer. The app embeds the mark points and
+  the answer's clauses with Xenova/all-MiniLM-L6-v2 (quantized, mean pooling, L2 norm) through transformers.js, computes
+  the features by name exactly as ml/features.py does, and ticks a mark when ML.markerProb >= threshold. If the embedding
+  model has never been downloaded (offline first run), it falls back to a strict scoring-word rule (kw >= 0.67).
+- Train/serve skew, measured in the browser on 150 development answers (reports/serving_skew.json): the lexical features
+  are identical; the embedding similarities differ (same model file, sha256 afdb6f1a...; onnxruntime-web WASM vs
+  onnxruntime CPU int8 kernels, and quantization scales depend on batch padding). Tick agreement 98.97% (4 of 389 flips,
+  all within 0.04 of the threshold); probability difference mean 0.0075, p95 0.032, max 0.073.
+- Human in the loop: every confirmed set of ticks is stored on the phone (localStorage markEx, latest per card). Once there
+  are 20 or more, ML.tuneMarker refits the weights on his own corrections with an L2 pull towards the shipped model.
+  The final mark is always his: ticks are suggestions he can change before grading.
+- Checked in the running app: a partial answer to the Period 3 ionisation-energy card got 2 of 4 ticks, the grade was
+  pre-selected from the ticks, and the confirmed ticks were saved as labelled examples. No console errors.
+
+## Step 16: monitoring and retraining plan
+- Live labels: his confirmed ticks. For each marked answer the phone keeps the features and his final ticks, so the
+  model's own predictions can be recomputed and compared.
+- What to watch (all computed on the phone, nothing leaves it):
+  1. Removal rate: share of model ticks he un-ticks (real false-tick rate). Alert if above 15% over the last 50 pairs
+     (the final test said 10%: 1 - precision 0.90).
+  2. Addition rate: share of earned marks he had to tick himself (1 - recall). Expected about 30% at threshold 0.65;
+     above 45% over 50 pairs means the marker is too strict for his writing.
+  3. Input drift: mean sim_max and kw of his answers against the development set (0.58 and 0.44). A shift of more than
+     0.1 means his answers look unlike the training answers (for example, very short or symbol-heavy).
+- Retraining trigger: any alert above, or 200 confirmed pairs, whichever comes first.
+- Retraining reuses this pipeline from step 1 with his confirmed pairs as a NEW, real labelled dataset: profile and EDA,
+  split by card, a fresh test set made only of real answers that no model has seen, the same gates. The synthetic set
+  becomes extra training data, never the test.
+- v2 backlog, in order: (1) compute training features with transformers.js in Node so training and serving share one
+  runtime (removes the skew); (2) keep bracketed roman numerals as tokens (chlorate(I) vs chlorate(V)); (3) formula and
+  name synonyms (SO2 = sulfur dioxide); (4) a direction feature for "X to Y" and operators in equations; (5) no
+  pre-ticks on calculation cards whose mark points describe a method. Each is judged on a new labelled set.
+
 ## Figures
 - Figure 01_missingness.png: No column has missing values.
 - Figure 02_target_balance.png: label=0 is 53.4% of 2,644 rows, so a majority-class dummy scores 53.4%; the minority share is 46.6%.
@@ -143,3 +219,6 @@ Model rationale:
 - Figure 12_calibration_cv.png: Predicted probabilities against how often the mark was really earned. The shipped model's calibration error is 0.019, so its percentages can be shown to the student as they are.
 - Figure 12_threshold_confusion_cv.png: Raising the threshold from 0.5 to 0.65 brings out-of-fold precision to 0.90 (false-tick rate 0.077) while still ticking 80% of earned marks; the threshold was chosen on cross-validation only, never on the test set.
 - Figure 12_coefficients.png: Standardised weights of the shipped logistic regression fit on the whole development set. The largest weight is on sim_max; orange bars lower the chance of a tick.
+- Figure 13_slices.png: Out-of-fold errors at threshold 0.65. Misconception answers are where it fails: 19% of their unearned marks get ticked, against 2% for vague answers. Areas range from 0.03 to 0.11, with no area far outside the rest.
+- Figure 13_scores_by_kind.png: Out-of-fold scores per answer kind. Strong and vague answers sit cleanly on either side of the dashed threshold; the orange (not earned) points above it are mostly misconception answers that reuse the mark point's own words, which a similarity-and-keyword model cannot tell apart from a correct statement.
+- Step 14 final test: auc_hard=0.8353 (touch 1, 2026-11-29)
