@@ -1,0 +1,2804 @@
+[
+ {
+  "id": "b-m-311-001",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.1",
+  "topic": "Monomers and polymers",
+  "type": "definition",
+  "front": "Define the terms <b>monomer</b> and <b>polymer</b>.",
+  "back": "Monomers are smaller units from which larger molecules are made.<br>Polymers are molecules made from a large number of monomers joined together.",
+  "marks": [
+   "Monomer: <b>smaller units</b> from which larger molecules are made",
+   "Polymer: <b>many monomers joined</b> together"
+  ],
+  "trap": "Calling a triglyceride a polymer: it is not made of repeating monomers.",
+  "source": "Spec 3.1.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-311-002",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.1",
+  "topic": "Monomers and polymers",
+  "type": "definition",
+  "front": "What is a <b>condensation</b> reaction?",
+  "back": "A reaction that joins two molecules together with the formation of a chemical bond and involves the <b>elimination of a molecule of water</b>.",
+  "marks": [
+   "<b>joins two molecules</b> / forms a chemical bond",
+   "<b>releases / eliminates water</b>"
+  ],
+  "trap": "Writing 'hydrolysis releases water': condensation releases water, hydrolysis uses it.",
+  "source": "Spec 3.1.1; MS 7401/1 Jun 2022 Q05.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-311-003",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.1",
+  "topic": "Monomers and polymers",
+  "type": "definition",
+  "front": "What is a <b>hydrolysis</b> reaction?",
+  "back": "A reaction that breaks a chemical bond between two molecules and involves the <b>use of a water molecule</b>.",
+  "marks": [
+   "<b>breaks a bond</b> between two molecules",
+   "<b>uses / adds water</b>"
+  ],
+  "trap": "Saying hydrolysis breaks hydrogen bonds: it breaks covalent bonds such as glycosidic, peptide and ester bonds (ER 7401/2 2023 Q06.1).",
+  "source": "Spec 3.1.1; MS 7401/2 Jun 2023 Q06.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-311-004",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.1",
+  "topic": "Monomers and polymers",
+  "type": "recall",
+  "front": "Name the three types of monomer in the specification and the polymer each forms.",
+  "back": "Monosaccharides form polysaccharides.<br>Amino acids form polypeptides (proteins).<br>Nucleotides form polynucleotides (DNA and RNA).",
+  "marks": [
+   "<b>monosaccharide</b> to polysaccharide",
+   "<b>amino acid</b> to polypeptide",
+   "<b>nucleotide</b> to polynucleotide"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-311-005",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.1",
+  "topic": "Monomers and polymers",
+  "type": "recall",
+  "front": "Name the bond formed by condensation in each case: two monosaccharides; two amino acids; two nucleotides; glycerol and a fatty acid.",
+  "back": "Glycosidic bond; peptide bond; phosphodiester bond; ester bond.",
+  "marks": [
+   "<b>glycosidic</b>",
+   "<b>peptide</b>",
+   "<b>phosphodiester</b>",
+   "<b>ester</b>"
+  ],
+  "trap": "Saying phospholipids contain phosphodiester bonds: the fatty acids are joined by ester bonds (ER 7401/1 2023 Q03.2).",
+  "source": "Spec 3.1.2 to 3.1.5",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-311-006",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.1",
+  "topic": "Monomers and polymers",
+  "type": "calculation",
+  "front": "A polysaccharide chain is made from 50 glucose molecules. How many water molecules were released when it formed?",
+  "back": "49. Each glycosidic bond releases one water molecule, and a chain of n monomers has n − 1 bonds.",
+  "marks": [
+   "n − 1 = <b>49</b>"
+  ],
+  "trap": "Answering 50: the number of bonds, not monomers, sets the number of water molecules.",
+  "source": "Spec 3.1.1 (MS 0.1)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-007",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "recall",
+  "front": "Name three monosaccharides in the specification.",
+  "back": "Glucose, galactose and fructose.",
+  "marks": [
+   "<b>glucose</b>",
+   "<b>galactose</b>",
+   "<b>fructose</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-008",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "recall",
+  "front": "Give the monosaccharides that make up maltose, sucrose and lactose.",
+  "back": "Maltose = glucose + glucose<br>Sucrose = glucose + fructose<br>Lactose = glucose + galactose",
+  "marks": [
+   "maltose: <b>glucose + glucose</b>",
+   "sucrose: <b>glucose + fructose</b>",
+   "lactose: <b>glucose + galactose</b>"
+  ],
+  "trap": "Saying sucrose is two glucose molecules.",
+  "source": "Spec 3.1.2; MS 7401/2 Jun 2023 Q03.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-009",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "definition",
+  "front": "How is a glycosidic bond formed?",
+  "back": "By a condensation reaction between two monosaccharides, releasing a molecule of water.",
+  "marks": [
+   "<b>condensation</b> (reaction)",
+   "between two <b>monosaccharides</b>, water released"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-010",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "recall",
+  "front": "What is the structural difference between α-glucose and β-glucose?",
+  "back": "They are isomers. On carbon 1, the OH group is below the ring in α-glucose and above the ring in β-glucose (H and OH are reversed).",
+  "marks": [
+   "<b>isomers</b>",
+   "position of <b>OH (and H) on carbon 1</b> is reversed"
+  ],
+  "trap": "Saying the OH is on a different carbon: only carbon 1 differs.",
+  "source": "Spec 3.1.2; MS 7401/2 Jun 2022 Q02.1 (isomer)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-011",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "calculation",
+  "front": "Glucose is C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>. Give the molecular formula of maltose.",
+  "back": "C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>. Two glucose molecules (C<sub>12</sub>H<sub>24</sub>O<sub>12</sub>) minus one H<sub>2</sub>O lost in condensation.",
+  "marks": [
+   "2 × C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> − H<sub>2</sub>O = <b>C<sub>12</sub>H<sub>22</sub>O<sub>11</sub></b>"
+  ],
+  "trap": "Forgetting to subtract the water lost in condensation.",
+  "source": "Spec 3.1.2 (MS 0.1)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-012",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "calculation",
+  "front": "A trisaccharide is formed from three hexose molecules, each C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>. Give its molecular formula.",
+  "back": "C<sub>18</sub>H<sub>32</sub>O<sub>16</sub>. Three hexoses (C<sub>18</sub>H<sub>36</sub>O<sub>18</sub>) minus two H<sub>2</sub>O (two glycosidic bonds).",
+  "marks": [
+   "C = <b>18</b>, H = <b>32</b>, O = <b>16</b>"
+  ],
+  "trap": "Subtracting only one water: three monomers need two bonds.",
+  "source": "MS 7401/1 Jun 2020 Q01.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-013",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "recall",
+  "front": "Which polysaccharides are made of α-glucose and which of β-glucose?",
+  "back": "Starch and glycogen: α-glucose.<br>Cellulose: β-glucose.",
+  "marks": [
+   "starch and glycogen: <b>α-glucose</b>",
+   "cellulose: <b>β-glucose</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.2; MS 7401/1 Jun 2020 Q01.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-014",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "explain",
+  "front": "Describe the structure of starch and explain how it suits its role as a storage molecule in plants.",
+  "back": "Polysaccharide of α-glucose (1,4 and 1,6 glycosidic bonds). Amylose is coiled (helical) so compact; amylopectin is branched, giving many ends for rapid hydrolysis. Insoluble, so it does not affect water potential; large, so it cannot leave the cell.",
+  "marks": [
+   "<b>α-glucose</b> polymer",
+   "<b>coiled / helical so compact</b>",
+   "<b>branched</b> so many ends for <b>faster hydrolysis</b>",
+   "<b>insoluble</b> so does not affect <b>water potential</b> / osmosis",
+   "large so cannot cross membranes / leave cell"
+  ],
+  "trap": "Saying starch is a good store because it is soluble: it is insoluble, which is the point.",
+  "source": "Spec 3.1.2; MS 7401/1 Jun 2021 Q05.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-015",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "explain",
+  "front": "Explain how the structure of glycogen is related to its function.",
+  "back": "Highly branched, so many ends for enzymes to hydrolyse at once, releasing glucose rapidly for respiration. Coiled and branched, so compact. Insoluble, so it does not affect water potential and is not lost from the cell. A polymer of glucose, so it is easily hydrolysed to respiratory substrate.",
+  "marks": [
+   "<b>branched</b> so <b>more ends</b> for <b>faster hydrolysis</b>",
+   "<b>helix / coiled / branched so compact</b>",
+   "polymer of <b>glucose</b> so provides <b>respiratory substrate</b>",
+   "<b>insoluble</b> so does not affect <b>water potential</b> / not lost from cell"
+  ],
+  "trap": "Writing 'compact' without the link to the function, or 'branched so it is stronger'.",
+  "source": "MS 7401/1 Jun 2021 Q05.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-016",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "explain",
+  "front": "Glycogen is more branched than starch. Suggest why this suits animals.",
+  "back": "More branches give more ends for hydrolysis, so glucose can be released more rapidly. Animals are more active and have a higher metabolic rate than plants, so need glucose for respiration quickly.",
+  "marks": [
+   "<b>more ends</b> so <b>faster hydrolysis</b> / glucose release",
+   "animals have <b>higher metabolic / respiratory rate</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-017",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "explain",
+  "front": "Describe the structure of cellulose and explain how it provides strength.",
+  "back": "Long, straight, unbranched chains of β-glucose; alternate molecules are rotated 180°. Many hydrogen bonds form between parallel chains, giving microfibrils (then fibres) with high tensile strength.",
+  "marks": [
+   "<b>β-glucose</b>",
+   "<b>straight / unbranched</b> chains",
+   "chains run <b>parallel</b> with <b>hydrogen bonds</b> between them (cross-links)",
+   "form <b>microfibrils</b> giving <b>strength</b>"
+  ],
+  "trap": "Calling cellulose coiled or branched: those describe starch and glycogen.",
+  "source": "Spec 3.1.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-018",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "explain",
+  "front": "Explain why cellulose cell walls are important to plant cells.",
+  "back": "They provide strength and rigidity and resist the pressure of water entering by osmosis, so the cell becomes turgid and does not burst; turgid cells support the plant.",
+  "marks": [
+   "<b>strength / rigidity</b>",
+   "prevents cell <b>bursting</b> when water enters by <b>osmosis</b>",
+   "<b>turgid</b> cells give support"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-019",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "explain",
+  "front": "Give two differences between the structures of starch and cellulose.",
+  "back": "Starch is made of α-glucose, cellulose of β-glucose.<br>Starch is coiled / branched, cellulose is straight and unbranched.<br>Cellulose chains are held parallel by hydrogen bonds into microfibrils, starch chains are not.",
+  "marks": [
+   "<b>α-glucose</b> in starch <b>v β-glucose</b> in cellulose",
+   "<b>coiled / branched v straight / unbranched</b>",
+   "<b>microfibrils</b> (H bonds between chains) only in cellulose"
+  ],
+  "trap": "Writing two separate descriptions: each point must state both sides of the comparison.",
+  "source": "Spec 3.1.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-020",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "test",
+  "front": "Describe the test for a reducing sugar.",
+  "back": "Add Benedict's reagent to the sample and heat in a boiling water bath. A colour change from blue to green, yellow, orange or brick-red precipitate shows reducing sugar.",
+  "marks": [
+   "add <b>Benedict's</b> and <b>heat</b> (water bath)",
+   "<b>blue</b> to <b>brick-red / orange / green</b> (precipitate)"
+  ],
+  "trap": "Forgetting to heat, or giving only the final colour.",
+  "source": "Spec 3.1.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-021",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "test",
+  "front": "A sample gives a negative Benedict's test. Describe how you would show that it contains a non-reducing sugar.",
+  "back": "Heat with dilute hydrochloric acid to hydrolyse the glycosidic bonds, then neutralise with sodium hydrogencarbonate. Heat with Benedict's reagent: a red precipitate (colour change) shows non-reducing sugar was present.",
+  "marks": [
+   "<b>heat with acid</b> and <b>neutralise</b> (e.g. HCl, NaHCO<sub>3</sub>)",
+   "<b>heat with Benedict's</b>",
+   "<b>red precipitate</b> / colour change"
+  ],
+  "trap": "Missing the neutralising step; Benedict's does not work in acid.",
+  "source": "MS 7401/1 Jun 2020 Q01.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-022",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "test",
+  "front": "Describe the test for starch.",
+  "back": "Add iodine in potassium iodide solution. Colour changes from orange-brown to blue-black if starch is present.",
+  "marks": [
+   "<b>iodine (in potassium iodide)</b>",
+   "<b>orange / brown to blue-black</b>"
+  ],
+  "trap": "Giving only 'turns blue' with no starting colour.",
+  "source": "Spec 3.1.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-023",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "practical",
+  "front": "Benedict's test results judged by eye are subjective. Give one method that makes the test quantitative.",
+  "back": "Filter and dry the precipitate, then find its mass. Or measure absorbance or transmission with a colorimeter and use a calibration curve.",
+  "marks": [
+   "<b>filter and dry</b> the precipitate",
+   "<b>find the mass</b> / weigh",
+   "OR use a <b>colorimeter</b> (absorbance / transmission)"
+  ],
+  "trap": "Saying 'use a colorimeter' without what it measures.",
+  "source": "MS 7401/1 Jun 2019 Q03.2, Q03.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-024",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "practical",
+  "front": "Samples were heated with Benedict's and the mixtures read in a colorimeter. Which samples contain most reducing sugar?",
+  "back": "Those with the highest absorbance (lowest transmission), because more precipitate forms and less light passes through. (If the precipitate is filtered off and the blue filtrate read, the reverse holds.)",
+  "marks": [
+   "<b>higher absorbance</b> = more sugar",
+   "OR <b>lower transmission</b> = more sugar"
+  ],
+  "trap": "Only saying the colour is redder, with no link to absorbance or transmission (ER 7401/2 2022 Q02.2).",
+  "source": "MS 7401/2 Jun 2022 Q02.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-025",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "practical",
+  "front": "Describe how you would use a calibration curve to find the glucose concentration of an unknown solution.",
+  "back": "Make a dilution series of glucose of known concentrations. Do the Benedict's test on each in the same way and measure absorbance with a colorimeter. Plot absorbance against concentration. Test the unknown, then read its concentration off the curve (interpolate).",
+  "marks": [
+   "<b>known concentrations</b> / <b>dilution series</b>",
+   "same Benedict's method; measure <b>absorbance / transmission</b>",
+   "<b>plot</b> absorbance against concentration",
+   "read unknown off the curve (<b>interpolate</b>)"
+  ],
+  "trap": "Explaining how to make the curve but not how to read the unknown value from it (ER 7401/1 2022 Q04.3).",
+  "source": "Spec 3.1.2 (AT c); ER 7401/1 2022 Q04.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-026",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "calculation",
+  "front": "How would you make 10 cm<sup>3</sup> of 0.2 mol dm<sup>−3</sup> glucose from a 1.0 mol dm<sup>−3</sup> stock?",
+  "back": "Volume of stock = 0.2 ÷ 1.0 × 10 = 2 cm<sup>3</sup>. Mix 2 cm<sup>3</sup> stock with 8 cm<sup>3</sup> distilled water.",
+  "marks": [
+   "<b>2 cm<sup>3</sup></b> stock",
+   "<b>8 cm<sup>3</sup></b> water"
+  ],
+  "trap": "Giving only the stock volume and forgetting the water (ER 7401/2 2023 Q08.1: dilutions poorly answered).",
+  "source": "Spec 3.1.2 (AT c); ER 7401/2 2023 Q08.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-027",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "practical",
+  "front": "In a quantitative Benedict's test, name variables that must be kept the same.",
+  "back": "Volume and concentration of Benedict's reagent; volume of sample; temperature of the water bath; duration of heating.",
+  "marks": [
+   "<b>volume</b> of Benedict's",
+   "<b>concentration</b> of Benedict's",
+   "<b>volume of sample</b>",
+   "<b>temperature</b>",
+   "<b>time</b> heated"
+  ],
+  "trap": "Writing 'amount' instead of volume: not accepted (ER 7401/2 2022 Q02.3).",
+  "source": "MS 7401/2 Jun 2022 Q02.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-028",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "calculation",
+  "front": "In chromatography of sugars, a spot moved 3.6 cm and the solvent front 8.0 cm. Calculate the R<sub>f</sub> value.",
+  "back": "R<sub>f</sub> = distance moved by spot ÷ distance moved by solvent front = 3.6 ÷ 8.0 = 0.45 (no units).",
+  "marks": [
+   "R<sub>f</sub> = spot ÷ solvent front",
+   "= <b>0.45</b>"
+  ],
+  "trap": "Putting units on R<sub>f</sub>, or dividing the wrong way (answer must be below 1).",
+  "source": "Spec 3.1.2 (AT g)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-029",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "explain",
+  "front": "Starch in a sample was hydrolysed by amylase. Explain why the water potential of the sample decreased.",
+  "back": "Starch is insoluble so does not affect water potential. Hydrolysis produces maltose (or glucose), which is soluble, so the water potential falls.",
+  "marks": [
+   "<b>starch hydrolysed</b>",
+   "<b>maltose / glucose is soluble</b> (starch insoluble)"
+  ],
+  "trap": "Saying evaporation of water lowered the water potential (ER 7401/2 2022 Q02.5).",
+  "source": "MS 7401/2 Jun 2022 Q02.5",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-312-030",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.2",
+  "topic": "Carbohydrates",
+  "type": "recall",
+  "front": "Sucrose is a non-reducing sugar. What must happen to it before it gives a positive Benedict's test?",
+  "back": "Its glycosidic bond must be hydrolysed (by boiling with acid) into glucose and fructose, which are reducing sugars.",
+  "marks": [
+   "<b>hydrolysis</b> of glycosidic bond",
+   "to <b>glucose and fructose</b> (reducing)"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-313-031",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.3",
+  "topic": "Lipids",
+  "type": "recall",
+  "front": "Describe the structure of a triglyceride.",
+  "back": "One molecule of glycerol joined to three fatty acids by ester bonds, formed by condensation reactions.",
+  "marks": [
+   "<b>glycerol</b>",
+   "<b>three fatty acids</b>",
+   "<b>ester bonds</b> (condensation)"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-313-032",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.3",
+  "topic": "Lipids",
+  "type": "recall",
+  "front": "How is an ester bond formed in a triglyceride?",
+  "back": "By a condensation reaction between glycerol and a fatty acid (the OH of glycerol and the COOH of the fatty acid), releasing water.",
+  "marks": [
+   "<b>condensation</b> / loss of water",
+   "between <b>glycerol and fatty acid</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2020 Q02.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-313-033",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.3",
+  "topic": "Lipids",
+  "type": "definition",
+  "front": "What is the difference between a saturated and an unsaturated fatty acid?",
+  "back": "Saturated: no carbon-carbon double bonds in the hydrocarbon chain (R group).<br>Unsaturated: at least one C=C double bond in the chain.",
+  "marks": [
+   "saturated: <b>no C=C double bonds</b>",
+   "unsaturated: <b>one or more C=C double bonds</b>"
+  ],
+  "trap": "Mixing them up when reading a diagram: count the C=C bonds (ER 7401/1 2023 Q03.4).",
+  "source": "Spec 3.1.3; ER 7401/1 2023 Q03.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-313-034",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.3",
+  "topic": "Lipids",
+  "type": "recall",
+  "front": "In a fatty acid, which part is the R group?",
+  "back": "The hydrocarbon chain: everything except the carboxyl (COOH) group.",
+  "marks": [
+   "<b>all of the molecule except the COOH</b>"
+  ],
+  "trap": "Most students could not identify it in 2023; many boxed the COOH group.",
+  "source": "MS 7401/1 Jun 2023 Q03.1; ER 7401/1 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-313-035",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.3",
+  "topic": "Lipids",
+  "type": "recall",
+  "front": "Give the general formula of a saturated fatty acid.",
+  "back": "CH<sub>3</sub>(CH<sub>2</sub>)<sub>n</sub>COOH: a hydrocarbon chain with a carboxyl group at one end.",
+  "marks": [
+   "hydrocarbon chain + <b>COOH</b> group"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-313-036",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.3",
+  "topic": "Lipids",
+  "type": "explain",
+  "front": "Give two differences between the structure of a triglyceride and a phospholipid.",
+  "back": "Triglyceride has 3 fatty acids, phospholipid has 2.<br>Triglyceride has 3 ester bonds, phospholipid 2 (to fatty acids).<br>Phospholipid has a phosphate-containing group, triglyceride does not.",
+  "marks": [
+   "<b>3 fatty acids rather than 2</b>",
+   "<b>3 ester bonds rather than 2</b>",
+   "<b>no phosphate group</b> in triglyceride"
+  ],
+  "trap": "Saying phospholipids contain phosphodiester bonds, or calling phosphate a 'phosphorus group' (ER 7401/1 2023 Q03.2).",
+  "source": "MS 7401/1 Jun 2023 Q03.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-313-037",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.3",
+  "topic": "Lipids",
+  "type": "explain",
+  "front": "Explain why phospholipids form a bilayer in water but triglycerides do not.",
+  "back": "Phospholipids have a hydrophilic phosphate head (charged, attracts water) and hydrophobic fatty acid tails. Heads face the water on either side, tails point inwards away from water. Triglycerides are only hydrophobic (non-polar), so they cannot.",
+  "marks": [
+   "phospholipid both <b>hydrophobic and hydrophilic</b> / phosphate is <b>charged</b>",
+   "triglycerides <b>only hydrophobic</b> / non-polar",
+   "<b>phosphate (head) attracts water</b>, tails point away"
+  ],
+  "trap": "Calling the phosphate head hydrophobic, or not linking the head to attracting water.",
+  "source": "MS 7401/1 Jun 2023 Q03.3; MS 7401/1 Jun 2020 Q02.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-313-038",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.3",
+  "topic": "Lipids",
+  "type": "explain",
+  "front": "Explain how the structure of triglycerides suits them as energy stores.",
+  "back": "High ratio of energy-storing C-H bonds to carbon atoms, so they release a lot of energy per gram. Insoluble, so they do not affect water potential. Low mass for the energy stored. Release water when oxidised.",
+  "marks": [
+   "many <b>C-H bonds</b> so <b>lots of energy per gram</b>",
+   "<b>insoluble</b> so no effect on <b>water potential</b>",
+   "release <b>water when oxidised</b> (metabolic water)"
+  ],
+  "trap": "Writing 'more energy' without 'per gram' / unit mass.",
+  "source": "Spec 3.1.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-313-039",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.3",
+  "topic": "Lipids",
+  "type": "test",
+  "front": "Describe the emulsion test for lipids.",
+  "back": "Shake the sample with ethanol, then pour the ethanol into water and shake. A milky-white emulsion shows lipid is present.",
+  "marks": [
+   "shake with <b>ethanol</b>",
+   "add to <b>water</b>",
+   "<b>milky / white emulsion</b>"
+  ],
+  "trap": "Adding water before ethanol: the lipid must dissolve in ethanol first.",
+  "source": "Spec 3.1.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-313-040",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.3",
+  "topic": "Lipids",
+  "type": "explain",
+  "front": "Explain why a milky emulsion forms in the emulsion test.",
+  "back": "Lipids dissolve in ethanol but are insoluble in water. When the ethanol solution is added to water, the lipid comes out of solution as tiny droplets that scatter light.",
+  "marks": [
+   "lipid <b>dissolves in ethanol</b>",
+   "<b>insoluble in water</b> so forms <b>droplets</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-313-041",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.3",
+  "topic": "Lipids",
+  "type": "explain",
+  "front": "Explain how increasing the proportion of unsaturated fatty acids in membrane phospholipids affects membrane fluidity.",
+  "back": "Unsaturated fatty acids have C=C double bonds that cause kinks (bends) in the tails, so phospholipids cannot pack closely and are further apart. The membrane becomes more fluid.",
+  "marks": [
+   "<b>double bonds</b> cause <b>kinks / bends</b> in tails",
+   "phospholipids <b>further apart</b> / less tightly packed",
+   "<b>more fluid</b>"
+  ],
+  "trap": "Writing about cholesterol when the data are about fatty acids (ER 7401/1 2023 Q03.4).",
+  "source": "MS 7401/1 Jun 2023 Q03.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-313-042",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.3",
+  "topic": "Lipids",
+  "type": "calculation",
+  "front": "How many water molecules are released when one triglyceride is formed?",
+  "back": "3: one for each ester bond between glycerol and a fatty acid.",
+  "marks": [
+   "<b>3</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-313-043",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.3",
+  "topic": "Lipids",
+  "type": "recall",
+  "front": "Explain why a triglyceride is not a polymer.",
+  "back": "It is not made of many repeating monomers: it is one glycerol joined to three fatty acids.",
+  "marks": [
+   "no <b>repeating monomers</b>",
+   "glycerol + 3 fatty acids only"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.1, 3.1.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-313-044",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.3",
+  "topic": "Lipids",
+  "type": "recall",
+  "front": "Describe the hydrolysis of a triglyceride by lipase.",
+  "back": "Lipase hydrolyses the ester bonds, adding water, producing glycerol (or monoglycerides) and fatty acids.",
+  "marks": [
+   "<b>breaking of ester bonds</b>",
+   "<b>by addition of water</b>"
+  ],
+  "trap": "Saying hydrogen bonds or glycosidic bonds are broken (ER 7401/2 2023 Q06.1).",
+  "source": "MS 7401/2 Jun 2023 Q06.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-313-045",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.3",
+  "topic": "Lipids",
+  "type": "explain",
+  "front": "Explain how the structure of phospholipids relates to their role in membranes.",
+  "back": "Hydrophilic heads and hydrophobic tails make them form a bilayer. The hydrophobic core stops water-soluble (polar, charged) substances passing, so the membrane controls what enters and leaves.",
+  "marks": [
+   "form a <b>bilayer</b> (hydrophilic heads out, hydrophobic tails in)",
+   "<b>hydrophobic core</b> stops <b>polar / charged / water-soluble</b> substances"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3; MS 7401/2 Jun 2019 Q09.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-046",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "recall",
+  "front": "Describe the general structure of an amino acid.",
+  "back": "A central carbon atom bonded to an amine group (NH<sub>2</sub>), a carboxyl group (COOH), a hydrogen atom and a variable side chain (R group).",
+  "marks": [
+   "<b>amine / NH<sub>2</sub></b> group",
+   "<b>carboxyl / COOH</b> group",
+   "<b>R group</b> (and H on central C)"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.1; MS 7401/1 Jun 2017 Q05.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-047",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "recall",
+  "front": "How do the 20 amino acids found in proteins differ from one another?",
+  "back": "Only in their side chain (R group).",
+  "marks": [
+   "different <b>R groups</b>"
+  ],
+  "trap": "Saying they differ in their amine or carboxyl groups: these are the same in all.",
+  "source": "Spec 3.1.4.1; MS 7401/1 Jun 2019 Q08.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-048",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "explain",
+  "front": "Give similarities and one difference between the structures of two different amino acids.",
+  "back": "Similarities: both have an amine (NH<sub>2</sub>) group, a carboxyl (COOH) group, and contain C, H, O and N. Difference: different R groups.",
+  "marks": [
+   "<b>amine / NH<sub>2</sub></b> in both",
+   "<b>carboxyl / COOH</b> in both",
+   "difference: <b>variable / different R group</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2019 Q08.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-049",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "recall",
+  "front": "Describe how a peptide bond is formed.",
+  "back": "Condensation reaction between the amine group of one amino acid and the carboxyl group of another, releasing a molecule of water.",
+  "marks": [
+   "<b>condensation</b> (water released)",
+   "between <b>amine</b> group and <b>carboxyl</b> group"
+  ],
+  "trap": "Saying a peptide bond forms by hydrolysis.",
+  "source": "Spec 3.1.4.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-050",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "definition",
+  "front": "Define dipeptide and polypeptide.",
+  "back": "Dipeptide: two amino acids joined by a peptide bond (condensation).<br>Polypeptide: many amino acids joined by peptide bonds. A functional protein may contain one or more polypeptides.",
+  "marks": [
+   "dipeptide: <b>two amino acids</b>",
+   "polypeptide: <b>many amino acids</b>, peptide bonds"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-051",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "definition",
+  "front": "Describe the primary structure of a protein.",
+  "back": "The sequence (order) of amino acids in a polypeptide chain, joined by peptide bonds formed in condensation reactions.",
+  "marks": [
+   "<b>sequence / order of amino acids</b>",
+   "joined by <b>peptide bonds</b>",
+   "(formed by <b>condensation</b>)"
+  ],
+  "trap": "Writing 'a chain of amino acids' without sequence or order, or 'amino acid base sequence' (ER 7401/1 2022 Q05.1, 2023 Q01.1).",
+  "source": "MS 7401/1 Jun 2022 Q05.1; MS 7401/1 Jun 2023 Q01.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-052",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "recall",
+  "front": "Describe the secondary structure of a protein.",
+  "back": "The polypeptide chain coils into an α-helix or folds into a β-pleated sheet, held by hydrogen bonds between the N-H and C=O groups of the chain.",
+  "marks": [
+   "<b>α-helix</b> or <b>β-pleated sheet</b>",
+   "held by <b>hydrogen bonds</b>"
+  ],
+  "trap": "Saying secondary structure is held by peptide bonds.",
+  "source": "Spec 3.1.4.1; MS 7401/1 Jun 2023 Q09.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-053",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "recall",
+  "front": "Describe the tertiary structure of a protein.",
+  "back": "Further folding of the polypeptide into a specific 3D shape, held by hydrogen bonds, ionic bonds and disulfide bridges between R groups.",
+  "marks": [
+   "further folding into <b>specific 3D shape</b>",
+   "<b>hydrogen</b> and <b>ionic bonds</b> and <b>disulfide bridges</b>",
+   "between <b>R groups</b>"
+  ],
+  "trap": "Giving only hydrogen bonds; name all three if the marks allow.",
+  "source": "Spec 3.1.4.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-054",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "definition",
+  "front": "What is the quaternary structure of a protein? Give an example.",
+  "back": "A protein made of more than one polypeptide chain joined together, e.g. haemoglobin (four polypeptides) or an antibody.",
+  "marks": [
+   "<b>more than one polypeptide</b>",
+   "example: <b>haemoglobin</b> / antibody"
+  ],
+  "trap": "Confusing quaternary with tertiary structure (ER 7401/2 2023 Q02.1).",
+  "source": "Spec 3.1.4.1; ER 7401/2 2023 Q02.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-055",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "recall",
+  "front": "What is a disulfide bridge?",
+  "back": "A strong covalent bond between the sulfur atoms of two cysteine R groups. It helps hold tertiary (and quaternary) structure.",
+  "marks": [
+   "<b>covalent</b> bond between <b>sulfur</b> atoms (cysteine R groups)"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-056",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "explain",
+  "front": "Explain how a change in one amino acid can stop a protein working.",
+  "back": "The primary structure changes, so hydrogen bonds, ionic bonds or disulfide bridges form in different places. The tertiary structure (3D shape) changes, so the active site or binding site is no longer complementary.",
+  "marks": [
+   "change in <b>primary structure</b>",
+   "bonds (H, ionic, disulfide) form in <b>different places</b>",
+   "<b>tertiary structure</b> changes",
+   "active / binding site <b>no longer complementary</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-057",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "test",
+  "front": "Describe the biuret test for protein.",
+  "back": "Add biuret reagent (sodium hydroxide and copper(II) sulfate solution) to the sample. No heating. Colour changes from blue to purple (lilac) if protein is present.",
+  "marks": [
+   "add <b>biuret</b> (NaOH + CuSO<sub>4</sub>)",
+   "<b>purple / lilac / violet</b>"
+  ],
+  "trap": "Heating the mixture, other final colours, or writing 'burette' (rejected).",
+  "source": "MS 7401/1 Jun 2019 Q08.1; MS 7401/1 Jun 2017 Q05.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-058",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "recall",
+  "front": "Name an element found in all amino acids but not in carbohydrates.",
+  "back": "Nitrogen (in the amine group). Some amino acids also contain sulfur.",
+  "marks": [
+   "<b>nitrogen</b>"
+  ],
+  "trap": "Writing the symbol N alone was ignored in 2017: write the name.",
+  "source": "MS 7401/1 Jun 2017 Q05.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-059",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "calculation",
+  "front": "How many water molecules are needed to hydrolyse completely a polypeptide of 150 amino acids?",
+  "back": "149: one for each peptide bond.",
+  "marks": [
+   "<b>149</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.1 (MS 0.1)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-060",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "calculation",
+  "front": "How many different tripeptides could be made from the 20 amino acids?",
+  "back": "20 × 20 × 20 = 20<sup>3</sup> = 8000.",
+  "marks": [
+   "20<sup>3</sup> = <b>8000</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.1 (MS 0.1)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-061",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "explain",
+  "front": "Which bonds in tertiary structure are most easily broken by heat and pH, and which are more resistant?",
+  "back": "Hydrogen bonds and ionic bonds are broken by high temperature and by changes in pH. Disulfide bridges (covalent) are stronger and more resistant.",
+  "marks": [
+   "<b>hydrogen and ionic bonds</b> broken",
+   "<b>disulfide bridges</b> stronger / covalent"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-062",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "practical",
+  "front": "How could amino acids in a mixture be identified by chromatography?",
+  "back": "Run the mixture on chromatography paper with a solvent, develop the spots (e.g. ninhydrin), calculate the R<sub>f</sub> value of each spot and compare with R<sub>f</sub> values of known amino acids run under the same conditions.",
+  "marks": [
+   "calculate <b>R<sub>f</sub></b> (spot ÷ solvent front)",
+   "<b>compare</b> with known amino acids / standards"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.1 (AT g)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-3141-063",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.1",
+  "topic": "Proteins",
+  "type": "recall",
+  "front": "What groups are found at each end of a polypeptide chain?",
+  "back": "An amine (NH<sub>2</sub>) group at one end and a carboxyl (COOH) group at the other.",
+  "marks": [
+   "<b>NH<sub>2</sub></b> at one end",
+   "<b>COOH</b> at the other"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.1; MS 7401/1 Jun 2019 Q08.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-064",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "recall",
+  "front": "How do enzymes speed up reactions?",
+  "back": "They lower the activation energy of the reaction they catalyse.",
+  "marks": [
+   "<b>lower / reduce activation energy</b>"
+  ],
+  "trap": "Writing 'provide an alternative pathway' or 'catalyse the reaction' alone; also never 'give energy' (ER 7401/1 2022 Q05.3).",
+  "source": "MS 7401/1 Jun 2022 Q05.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-065",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Describe the induced-fit model of enzyme action.",
+  "back": "The substrate binds to the active site, which is not quite complementary. The active site changes shape slightly to fit around the substrate, forming an enzyme-substrate complex. This puts strain on bonds in the substrate, so bonds break (or form) more easily, lowering activation energy.",
+  "marks": [
+   "<b>active site changes shape</b> as substrate binds",
+   "<b>enzyme-substrate complex</b> forms",
+   "<b>strain / stress on bonds</b>, bonds break or form",
+   "<b>lowers activation energy</b>"
+  ],
+  "trap": "Saying the enzyme or the substrate changes shape: it is the active site (ER 7401/1 2022 Q05.2).",
+  "source": "MS 7401/1 Jun 2019 Q07.1; Spec 3.1.4.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-066",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Give one similarity and one difference between the lock-and-key and induced-fit models.",
+  "back": "Similarity: in both, the substrate binds to the active site to form an enzyme-substrate complex.<br>Difference: in induced fit the active site changes shape (flexible); in lock and key it does not (rigid). Or: in induced fit the active site is not initially complementary; in lock and key it is.",
+  "marks": [
+   "similarity: substrate <b>binds to active site</b> / <b>enzyme-substrate complex</b>",
+   "difference: active site <b>changes shape</b> in induced fit, <b>does not</b> in lock and key"
+  ],
+  "trap": "Saying the active site is complementary in both models, or giving only one side of the difference. Only 20% got both marks (ER 2022).",
+  "source": "MS 7401/1 Jun 2022 Q05.2; ER 7401/1 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-067",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Why was the lock-and-key model replaced by the induced-fit model?",
+  "back": "New evidence: enzymes were found to change shape when substrate binds, and lock and key cannot explain how strain on bonds lowers activation energy. Scientific models change when new evidence does not fit.",
+  "marks": [
+   "<b>new evidence</b> (active site changes shape)",
+   "lock and key could not explain lowering of activation energy / flexibility"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-068",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Explain why enzymes are specific.",
+  "back": "The amino acid sequence (primary structure) determines the tertiary structure, so the active site has a specific shape. Only one substrate is complementary to it and can form an enzyme-substrate complex.",
+  "marks": [
+   "<b>tertiary structure</b> gives specific <b>active site</b> shape",
+   "only one substrate is <b>complementary</b>",
+   "forms <b>enzyme-substrate complexes</b>"
+  ],
+  "trap": "Writing 'enzyme is complementary to the substrate' with no mention of the active site; writing 'same shape' (ER 7401/2 2023 Q02.2, Q03.3).",
+  "source": "MS 7401/2 Jun 2023 Q03.3; ER 7401/2 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-069",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Explain why the rate of an enzyme reaction increases as temperature rises to the optimum.",
+  "back": "Molecules gain kinetic energy, so enzyme and substrate move faster and there are more successful collisions per unit time, so more enzyme-substrate complexes form.",
+  "marks": [
+   "more <b>kinetic energy</b>",
+   "more <b>(successful) collisions</b>",
+   "more <b>enzyme-substrate complexes</b>"
+  ],
+  "trap": "Writing 'E-S' as an abbreviation: not accepted (ER 7401/2 2023).",
+  "source": "Spec 3.1.4.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-070",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Explain why the rate of an enzyme reaction falls above the optimum temperature.",
+  "back": "Hydrogen bonds and ionic bonds in the tertiary structure break. The active site changes shape, so the substrate is no longer complementary and fewer enzyme-substrate complexes form. The enzyme is denatured.",
+  "marks": [
+   "<b>hydrogen / ionic bonds break</b>",
+   "<b>tertiary structure</b> / <b>active site changes shape</b>",
+   "<b>not complementary</b>, <b>fewer enzyme-substrate complexes</b>",
+   "<b>denatured</b>"
+  ],
+  "trap": "Saying the enzyme is killed; enzymes are not alive.",
+  "source": "Spec 3.1.4.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-071",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Explain how a pH away from the optimum reduces enzyme activity.",
+  "back": "H<sup>+</sup> or OH<sup>−</sup> ions interact with charged R groups and break ionic and hydrogen bonds in the tertiary structure. The active site changes shape, so fewer enzyme-substrate complexes form.",
+  "marks": [
+   "H<sup>+</sup> / OH<sup>−</sup> ions affect <b>ionic / hydrogen bonds</b>",
+   "<b>tertiary structure / active site</b> changes",
+   "<b>fewer enzyme-substrate complexes</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-072",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "On a graph of rate against substrate concentration, explain the rising part and the plateau.",
+  "back": "Rising: more substrate means more collisions and more enzyme-substrate complexes. Plateau: all active sites are occupied (saturated), so enzyme concentration is now the limiting factor.",
+  "marks": [
+   "rise: <b>more enzyme-substrate complexes</b>",
+   "plateau: <b>all active sites occupied / saturated</b>",
+   "<b>enzyme concentration limiting</b>"
+  ],
+  "trap": "Saying the substrate has run out: on this graph substrate is in excess at the plateau.",
+  "source": "Spec 3.1.4.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-073",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Explain the effect of enzyme concentration on the rate of reaction.",
+  "back": "With excess substrate, rate rises in proportion to enzyme concentration because more active sites are available. If substrate is limited, the rate levels off when substrate concentration becomes the limiting factor.",
+  "marks": [
+   "more <b>active sites</b> available",
+   "levels off when <b>substrate is limiting</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-074",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Explain how a competitive inhibitor reduces the rate of an enzyme-controlled reaction.",
+  "back": "It has a similar shape to the substrate, so it binds to (is complementary to) the active site. This prevents substrate binding, so fewer enzyme-substrate complexes form. Increasing substrate concentration reduces its effect.",
+  "marks": [
+   "<b>similar shape to substrate</b>",
+   "binds to <b>active site</b>",
+   "<b>fewer enzyme-substrate complexes</b>",
+   "effect overcome by <b>more substrate</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-075",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Explain how a non-competitive inhibitor reduces the rate of an enzyme-controlled reaction.",
+  "back": "It binds to a site other than the active site. This changes the tertiary structure, so the active site changes shape and the substrate is no longer complementary. Fewer enzyme-substrate complexes form; adding more substrate does not overcome it.",
+  "marks": [
+   "binds <b>away from the active site</b>",
+   "changes <b>tertiary structure / active site shape</b>",
+   "substrate <b>not complementary</b>, fewer ES complexes",
+   "<b>more substrate has no effect</b>"
+  ],
+  "trap": "Saying the inhibitor changes the substrate.",
+  "source": "Spec 3.1.4.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-076",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "data",
+  "front": "Rate was measured at increasing substrate concentrations with an inhibitor. At very high substrate concentration the rate reached the same maximum as without the inhibitor. Which type of inhibitor is it? Explain.",
+  "back": "Competitive. At high substrate concentration, substrate molecules outnumber inhibitor molecules, so they occupy most active sites and the rate reaches the same maximum.",
+  "marks": [
+   "<b>competitive</b>",
+   "substrate <b>outcompetes</b> inhibitor for <b>active sites</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-077",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "calculation",
+  "front": "Calculate the pH of a solution with [H<sup>+</sup>] = 2.5 × 10<sup>−4</sup> mol dm<sup>−3</sup>.",
+  "back": "pH = −log<sub>10</sub>[H<sup>+</sup>] = −log<sub>10</sub>(2.5 × 10<sup>−4</sup>) = 3.60",
+  "marks": [
+   "pH = −log<sub>10</sub>[H<sup>+</sup>]",
+   "= <b>3.60</b> (3.6)"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.2 (MS 0.5)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-078",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "calculation",
+  "front": "Blood has a pH of 7.4. Calculate its H<sup>+</sup> concentration.",
+  "back": "[H<sup>+</sup>] = 10<sup>−pH</sup> = 10<sup>−7.4</sup> = 3.98 × 10<sup>−8</sup> mol dm<sup>−3</sup> (4.0 × 10<sup>−8</sup>).",
+  "marks": [
+   "[H<sup>+</sup>] = 10<sup>−pH</sup>",
+   "= <b>3.98 × 10<sup>−8</sup> mol dm<sup>−3</sup></b>"
+  ],
+  "trap": "Forgetting that a lower pH means a higher H<sup>+</sup> concentration.",
+  "source": "Spec 3.1.4.2 (MS 0.5)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-079",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "practical",
+  "front": "Describe how to find the initial rate of reaction from a curve of product against time.",
+  "back": "Draw a tangent to the curve at time zero. Choose two points far apart on the tangent and calculate change in y ÷ change in x. Give units (e.g. cm<sup>3</sup> s<sup>−1</sup>).",
+  "marks": [
+   "<b>tangent at t = 0</b>",
+   "<b>gradient</b> = change in y ÷ change in x",
+   "<b>units</b>"
+  ],
+  "trap": "Dividing the final amount by total time: that gives the mean rate, which is lower.",
+  "source": "Spec 3.1.4.2 (MS 3.6)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-080",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "calculation",
+  "front": "A tangent drawn at time zero passes through (0 s, 0 cm<sup>3</sup>) and (40 s, 2.8 cm<sup>3</sup>) of oxygen. Calculate the initial rate.",
+  "back": "Rate = 2.8 ÷ 40 = 0.07 cm<sup>3</sup> s<sup>−1</sup>.",
+  "marks": [
+   "gradient = 2.8 ÷ 40",
+   "<b>0.07 cm<sup>3</sup> s<sup>−1</sup></b>"
+  ],
+  "trap": "Leaving out units.",
+  "source": "Spec 3.1.4.2 (MS 3.6)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-081",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "calculation",
+  "front": "A disc took 25 s to rise in hydrogen peroxide. Calculate the rate as 1/time, to 2 significant figures.",
+  "back": "Rate = 1 ÷ 25 = 0.040 s<sup>−1</sup>.",
+  "marks": [
+   "1 ÷ t",
+   "<b>0.040 s<sup>−1</sup></b> (2 s.f.)"
+  ],
+  "trap": "Wrong number of significant figures (MS 2019 allowed only 1 mark).",
+  "source": "MS 7401/1 Jun 2019 Q07.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-082",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "practical",
+  "front": "Required practical 1: outline a method to investigate the effect of temperature on the rate of an enzyme-controlled reaction (e.g. amylase and starch).",
+  "back": "Set water baths at a range of temperatures (e.g. 20 to 60 °C). Equilibrate buffered enzyme and starch separately, then mix. Take samples at regular intervals into iodine on a spotting tile; record time until no blue-black (starch gone). Rate = 1/time. Repeat at each temperature and calculate a mean.",
+  "marks": [
+   "<b>range of temperatures</b> using <b>water baths</b>",
+   "<b>equilibrate</b> enzyme and substrate before mixing",
+   "measure <b>time</b> (or product) and calculate <b>rate</b>",
+   "keep <b>pH (buffer)</b>, volumes and concentrations constant",
+   "<b>repeat</b> and calculate <b>mean</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.2 (RP1)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-083",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "practical",
+  "front": "In RP1, why should enzyme and substrate be placed separately in the water bath before mixing?",
+  "back": "So both reach the required temperature first; otherwise the reaction would start at a different temperature and the rate would be inaccurate.",
+  "marks": [
+   "reach <b>temperature of water bath</b> before reaction starts"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.2 (RP1)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-084",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "practical",
+  "front": "Why is a buffer used in enzyme investigations?",
+  "back": "To keep the pH constant, so pH is not a variable affecting the tertiary structure and active site of the enzyme.",
+  "marks": [
+   "keeps <b>pH constant</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.2 (RP1); MS 7401/1 Jun 2019 Q05.6",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-085",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "practical",
+  "front": "Suggest a suitable control for an experiment on the effect of an enzyme.",
+  "back": "Repeat with boiled (denatured) enzyme, or with water instead of enzyme, everything else the same, to show the enzyme causes the change.",
+  "marks": [
+   "<b>boiled / denatured enzyme</b> (or no enzyme)",
+   "shows change is <b>due to enzyme</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.2 (RP1)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-086",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "calculation",
+  "front": "A 20 cm<sup>3</sup> cylinder (± 0.5 cm<sup>3</sup>) and a 2 cm<sup>3</sup> pipette (± 0.05 cm<sup>3</sup>) were used. Calculate the total percentage error.",
+  "back": "% error = uncertainty ÷ value × 100. Cylinder: 0.5 ÷ 20 × 100 = 2.5%. Pipette: 0.05 ÷ 2 × 100 = 2.5%. Total = 5%.",
+  "marks": [
+   "each: <b>uncertainty ÷ measured value × 100</b>",
+   "add them: <b>5%</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2019 Q03.5 (PS 3.3)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-087",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "calculation",
+  "front": "Repeat readings were 12.1, 12.5, 3.2 and 12.3 cm<sup>3</sup>. Calculate a suitable mean.",
+  "back": "3.2 is anomalous, so ignore it: (12.1 + 12.5 + 12.3) ÷ 3 = 12.3 cm<sup>3</sup>.",
+  "marks": [
+   "<b>exclude anomaly</b>",
+   "mean = <b>12.3 cm<sup>3</sup></b>"
+  ],
+  "trap": "Including the anomalous value in the mean (ER 7401/1 2023 Q05.2).",
+  "source": "MS 7401/1 Jun 2023 Q05.2; ER 7401/1 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-088",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "practical",
+  "front": "An anomalous result is found in a set of repeats. What should be done?",
+  "back": "Ignore it when calculating the mean, and repeat that trial (with fresh materials, e.g. a new undamaged sample) to replace it.",
+  "marks": [
+   "<b>exclude</b> from mean",
+   "<b>repeat that reading</b> with new / undamaged sample"
+  ],
+  "trap": "Just writing 'repeat': you must say what is repeated and how (ER 7401/1 2023 Q05.3).",
+  "source": "MS 7401/1 Jun 2023 Q05.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-089",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "definition",
+  "front": "Define independent, dependent and control variables.",
+  "back": "Independent: the variable you change. Dependent: the variable you measure. Control: variables kept constant so they do not affect the dependent variable.",
+  "marks": [
+   "independent: <b>changed</b>",
+   "dependent: <b>measured</b>",
+   "control: <b>kept the same</b>"
+  ],
+  "trap": "Naming the substrate as the IV when the enzyme concentration was varied (ER 7401/1 2022 Q05.5).",
+  "source": "ER 7401/1 2022 Q05.5 (PS 2.4)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-090",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "practical",
+  "front": "What makes a good graph of RP1 results?",
+  "back": "Independent variable on x axis, rate on y axis, linear scales using over half the grid, both axes labelled with units, points plotted accurately, joined point to point or with a smooth curve (not a ruled line of best fit through curved data, no extrapolation).",
+  "marks": [
+   "IV on <b>x axis</b>, <b>linear scales</b>",
+   "<b>labels with units</b>",
+   "<b>accurate plotting</b>, point-to-point or smooth curve"
+  ],
+  "trap": "Drawing a bar chart for continuous data.",
+  "source": "MS 7401/1 Jun 2019 Q07.4 (MS 3.2)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-091",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Explain why the rate of an enzyme reaction decreases over time even at constant temperature.",
+  "back": "Substrate is used up, so substrate concentration falls, there are fewer collisions and fewer enzyme-substrate complexes form.",
+  "marks": [
+   "<b>substrate used up</b>",
+   "<b>fewer enzyme-substrate complexes</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-092",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "calculation",
+  "front": "5 × 10<sup>6</sup> enzyme molecules formed 2.4 × 10<sup>9</sup> product molecules in 60 s. Calculate the number of product molecules made per enzyme molecule per second.",
+  "back": "2.4 × 10<sup>9</sup> ÷ 60 = 4 × 10<sup>7</sup> per second; ÷ 5 × 10<sup>6</sup> = 8 per enzyme per second.",
+  "marks": [
+   "÷ time and ÷ number of enzymes",
+   "<b>8</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2022 Q05.4 (style)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-093",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "recall",
+  "front": "Give one example of an intracellular and one of an extracellular enzyme.",
+  "back": "Intracellular: DNA polymerase, ATP hydrolase, ATP synthase, catalase. Extracellular: amylase, lipase, endopeptidases released into the gut.",
+  "marks": [
+   "intracellular, e.g. <b>DNA polymerase / ATP synthase</b>",
+   "extracellular, e.g. <b>amylase / lipase</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-094",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "practical",
+  "front": "Suggest two ways to increase the rate of a catalase reaction using potato chips in hydrogen peroxide.",
+  "back": "Cut the potato into smaller pieces or discs (larger surface area), increase hydrogen peroxide concentration, or raise the temperature towards the optimum (below about 40 °C).",
+  "marks": [
+   "<b>increase surface area</b> of potato",
+   "<b>increase temperature</b> (below optimum) / substrate concentration"
+  ],
+  "trap": "Suggesting temperatures above 40 °C: rejected.",
+  "source": "MS 7401/1 Jun 2019 Q07.5",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-095",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Explain why a competitive inhibitor has less effect at high substrate concentration.",
+  "back": "The substrate and inhibitor compete for the active site. With much more substrate, a substrate molecule is more likely to collide with and occupy each active site, so more enzyme-substrate complexes form.",
+  "marks": [
+   "substrate and inhibitor <b>compete for active site</b>",
+   "more substrate so <b>more enzyme-substrate complexes</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3142-096",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.4.2",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "An enzyme catalyses the synthesis of ATP from ADP and P<sub>i</sub>. Use enzyme ideas to explain how it does this.",
+  "back": "Its active site is complementary to ADP and P<sub>i</sub>, so they bind and form an enzyme-substrate complex, which lowers the activation energy for the condensation reaction.",
+  "marks": [
+   "<b>active site complementary</b> to ADP + P<sub>i</sub>",
+   "<b>enzyme-substrate complex</b> forms (write it in full)"
+  ],
+  "trap": "Writing 'E-S' alone: insufficient.",
+  "source": "MS 7401/2 Jun 2023 Q02.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-097",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "recall",
+  "front": "Name the three components of a DNA nucleotide.",
+  "back": "Deoxyribose (pentose sugar), a phosphate group and a nitrogen-containing organic base: adenine, cytosine, guanine or thymine.",
+  "marks": [
+   "<b>deoxyribose</b>",
+   "<b>phosphate</b>",
+   "<b>base</b> (A, C, G or T)"
+  ],
+  "trap": "Writing ribose for DNA.",
+  "source": "Spec 3.1.5.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-098",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "recall",
+  "front": "Name the components of an RNA nucleotide.",
+  "back": "Ribose (pentose sugar), a phosphate group and one of the bases adenine, cytosine, guanine or uracil.",
+  "marks": [
+   "<b>ribose</b>",
+   "<b>phosphate</b>",
+   "base with <b>uracil</b> (not thymine)"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-099",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "recall",
+  "front": "How is a phosphodiester bond formed?",
+  "back": "By a condensation reaction between the phosphate group of one nucleotide and the pentose sugar (deoxyribose) of the next, forming the sugar-phosphate backbone.",
+  "marks": [
+   "<b>condensation</b>",
+   "between <b>phosphate</b> of one nucleotide and <b>pentose / deoxyribose</b> of another"
+  ],
+  "trap": "Saying phosphodiester bonds join the bases.",
+  "source": "Spec 3.1.5.1; MS 7401/1 Jun 2017 Q01.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-100",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "recall",
+  "front": "Name the bond between complementary bases and the bond between adjacent nucleotides in DNA.",
+  "back": "Between complementary bases: hydrogen bonds. Between adjacent nucleotides in a strand: phosphodiester bonds.",
+  "marks": [
+   "bases: <b>hydrogen</b>",
+   "nucleotides: <b>phosphodiester</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2021 Q01.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-101",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "recall",
+  "front": "Describe the structure of a DNA molecule.",
+  "back": "Two polynucleotide strands wound into a double helix. Each strand has a sugar-phosphate backbone of nucleotides joined by phosphodiester bonds. The strands are held by hydrogen bonds between complementary base pairs: adenine with thymine, cytosine with guanine.",
+  "marks": [
+   "<b>double helix</b> of two <b>polynucleotides</b>",
+   "<b>sugar-phosphate backbone</b> / phosphodiester bonds",
+   "<b>hydrogen bonds</b> between <b>complementary base pairs</b>",
+   "<b>A-T, C-G</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.1",
+  "freq": 3,
+  "img": "helix"
+ },
+ {
+  "id": "b-m-3151-102",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "explain",
+  "front": "Give three differences between the structure of DNA and mRNA.",
+  "back": "DNA has deoxyribose, mRNA has ribose.<br>DNA has thymine, mRNA has uracil.<br>DNA is double-stranded (double helix), mRNA single-stranded.<br>DNA is long, mRNA short.<br>DNA has hydrogen bonds / base pairing between strands, mRNA does not.",
+  "marks": [
+   "<b>deoxyribose v ribose</b>",
+   "<b>thymine v uracil</b>",
+   "<b>double v single stranded</b>",
+   "<b>long v short</b>",
+   "<b>hydrogen bonds / base pairing v none</b>"
+  ],
+  "trap": "Using letters (T, U) instead of the full base names, and not writing paired comparisons (ER 7401/1 2022 Q02.2; ER 7401/2 2023 Q10.1).",
+  "source": "MS 7401/1 Jun 2022 Q02.2; MS 7401/2 Jun 2023 Q10.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-103",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "explain",
+  "front": "Give similarities between the structures of DNA and RNA.",
+  "back": "Both are polymers of nucleotides; each nucleotide has a pentose, a nitrogen-containing base and a phosphate group; both contain adenine, cytosine and guanine; both have phosphodiester bonds.",
+  "marks": [
+   "<b>polymers of nucleotides</b>",
+   "nucleotide = <b>pentose + base + phosphate</b>",
+   "both have <b>adenine, cytosine, guanine</b>",
+   "both have <b>phosphodiester bonds</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2023 Q10.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-104",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "recall",
+  "front": "What are ribosomes made of?",
+  "back": "Ribosomal RNA (rRNA) and proteins.",
+  "marks": [
+   "<b>RNA / rRNA</b>",
+   "<b>protein</b>"
+  ],
+  "trap": "Writing tRNA or mRNA: rejected. Only 18% got both marks in 2022.",
+  "source": "MS 7401/1 Jun 2022 Q02.1; ER 7401/1 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-105",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "recall",
+  "front": "State the roles of DNA and RNA.",
+  "back": "DNA holds genetic information. RNA transfers genetic information from DNA to the ribosomes. Ribosomes are formed from RNA and proteins.",
+  "marks": [
+   "DNA <b>holds genetic information</b>",
+   "RNA <b>transfers it from DNA to ribosomes</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-106",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "calculation",
+  "front": "In a DNA molecule, 31% of the bases are adenine. Calculate the percentage of guanine.",
+  "back": "A = T = 31%, so A + T = 62%. C + G = 38%, and C = G, so guanine = 19%.",
+  "marks": [
+   "A = T so <b>T = 31%</b>",
+   "<b>G = (100 − 62) ÷ 2 = 19%</b>"
+  ],
+  "trap": "Assuming G equals A.",
+  "source": "Spec 3.1.5.1 (MS 0.3)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-107",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "calculation",
+  "front": "One DNA strand has 20% A, 30% T and 22% C. Give the percentage of each base in the complementary strand.",
+  "back": "Strand 1 G = 100 − 72 = 28%. Complementary strand: T = 20%, A = 30%, G = 22%, C = 28%.",
+  "marks": [
+   "strand 1 <b>G = 28%</b>",
+   "complementary: <b>T 20, A 30, G 22, C 28</b>"
+  ],
+  "trap": "Applying A = T within one strand: the rule only holds between strands.",
+  "source": "Spec 3.1.5.1 (MS 0.3)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-108",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "calculation",
+  "front": "A DNA molecule has 4000 nucleotides; 18% are thymine. How many are guanine?",
+  "back": "A = 18%, so A + T = 36%; G = (100 − 36) ÷ 2 = 32%. 0.32 × 4000 = 1280.",
+  "marks": [
+   "<b>G = 32%</b>",
+   "<b>1280</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.1 (MS 0.3)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-109",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "calculation",
+  "front": "Each base pair adds 0.34 nm to the length of DNA. How many nucleotides are in a DNA molecule 1.7 μm long?",
+  "back": "1.7 μm = 1700 nm. 1700 ÷ 0.34 = 5000 base pairs = 10 000 nucleotides.",
+  "marks": [
+   "convert to <b>1700 nm</b>",
+   "<b>5000 base pairs</b>",
+   "× 2 = <b>10 000 nucleotides</b>"
+  ],
+  "trap": "Forgetting to convert μm to nm, or forgetting each base pair is two nucleotides.",
+  "source": "Spec 3.1.5.1 (MS 0.1)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-110",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "explain",
+  "front": "Why did many scientists doubt that DNA carried the genetic code?",
+  "back": "DNA seemed too simple: it has only four different bases (nucleotides), whereas proteins are made of 20 different amino acids and are more varied.",
+  "marks": [
+   "only <b>four bases</b> / chemically simple",
+   "proteins have <b>20 amino acids</b> (more variety)"
+  ],
+  "trap": "Saying DNA was too small.",
+  "source": "Spec 3.1.5.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-111",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "explain",
+  "front": "Explain how the structure of DNA is related to its functions.",
+  "back": "Two strands, so each can act as a template for replication. Weak hydrogen bonds, so strands separate easily. Many hydrogen bonds overall and sugar-phosphate backbone, so stable. Long, so it carries a lot of information. Complementary base pairing allows accurate copying. Bases inside the helix are protected.",
+  "marks": [
+   "two strands: <b>both act as templates</b>",
+   "<b>hydrogen bonds</b> break easily for replication",
+   "<b>stable</b> (many H bonds, backbone)",
+   "<b>complementary base pairing</b> gives accurate copying",
+   "<b>long</b> so stores much information"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-112",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "definition",
+  "front": "What is meant by complementary base pairing?",
+  "back": "Each base pairs only with one specific base by hydrogen bonds: adenine with thymine (uracil in RNA), cytosine with guanine.",
+  "marks": [
+   "specific pairs held by <b>hydrogen bonds</b>",
+   "<b>A-T (A-U)</b>, <b>C-G</b>"
+  ],
+  "trap": "Writing A pairs with G.",
+  "source": "Spec 3.1.5.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-113",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "recall",
+  "front": "In a drawing of a nucleotide, where are the phosphate and the base attached to the pentose?",
+  "back": "Phosphate is attached to carbon 5 of the pentose; the base is attached to carbon 1.",
+  "marks": [
+   "phosphate on <b>C5</b>",
+   "base on <b>C1</b>"
+  ],
+  "trap": "Drawing the base joined to the phosphate.",
+  "source": "Spec 3.1.5.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-3151-114",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.1",
+  "topic": "DNA and RNA structure",
+  "type": "recall",
+  "front": "Describe the structure of RNA as stated in the specification.",
+  "back": "A relatively short polynucleotide chain, single-stranded, with ribose and the bases A, C, G and U.",
+  "marks": [
+   "<b>relatively short</b>",
+   "<b>single</b> polynucleotide chain"
+  ],
+  "trap": "Saying RNA is double-stranded.",
+  "source": "Spec 3.1.5.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3152-115",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.2",
+  "topic": "DNA replication",
+  "type": "definition",
+  "front": "What is meant by semi-conservative replication?",
+  "back": "Each new DNA molecule contains one original (parental) strand and one newly synthesised strand.",
+  "marks": [
+   "<b>one original strand</b> and <b>one new strand</b> in each molecule"
+  ],
+  "trap": "Saying half the molecules are new.",
+  "source": "Spec 3.1.5.2",
+  "freq": 3,
+  "img": "daughter_a"
+ },
+ {
+  "id": "b-m-3152-116",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.2",
+  "topic": "DNA replication",
+  "type": "explain",
+  "front": "Describe the process of semi-conservative DNA replication.",
+  "back": "DNA helicase unwinds the helix and breaks hydrogen bonds between bases. Both strands act as templates. Free DNA nucleotides are attracted to exposed bases by complementary base pairing. DNA polymerase joins adjacent nucleotides by condensation, forming phosphodiester bonds. Each new molecule has one old and one new strand.",
+  "marks": [
+   "<b>DNA helicase</b> breaks <b>hydrogen bonds</b>",
+   "both strands act as <b>templates</b>",
+   "free nucleotides join by <b>complementary base pairing</b>",
+   "<b>DNA polymerase</b> joins nucleotides by <b>condensation</b> / phosphodiester bonds",
+   "one <b>original</b> and one <b>new</b> strand"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3152-117",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.2",
+  "topic": "DNA replication",
+  "type": "recall",
+  "front": "What is the role of DNA helicase in replication?",
+  "back": "It unwinds the double helix and breaks the hydrogen bonds between complementary bases, separating the two strands.",
+  "marks": [
+   "<b>breaks hydrogen bonds</b> (between bases / strands)",
+   "unwinds DNA"
+  ],
+  "trap": "Writing only 'unwinds' or 'unzips', or 'hydrolyses hydrogen bonds' (rejected in 2023).",
+  "source": "MS 7401/1 Jun 2017 Q01.3; MS 7401/1 Jun 2023 Q06.2; ER 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3152-118",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.2",
+  "topic": "DNA replication",
+  "type": "recall",
+  "front": "What is the role of DNA polymerase in replication?",
+  "back": "It joins adjacent nucleotides of the new strand in condensation reactions, forming phosphodiester bonds (the sugar-phosphate backbone).",
+  "marks": [
+   "joins <b>adjacent nucleotides</b>",
+   "<b>condensation</b> / forms <b>phosphodiester bonds</b>"
+  ],
+  "trap": "Saying it forms hydrogen bonds, forms ester bonds, joins complementary bases or joins the two strands: all rejected (ER 2023).",
+  "source": "MS 7401/1 Jun 2017 Q01.3; MS 7401/1 Jun 2023 Q06.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3152-119",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.2",
+  "topic": "DNA replication",
+  "type": "explain",
+  "front": "In replication, give the role of the original strands and of the free nucleotides.",
+  "back": "Original strands act as templates that determine the order of bases. Free nucleotides form complementary base pairs (A-T, C-G) with the exposed bases, forming the complementary strand.",
+  "marks": [
+   "strands are <b>templates</b>",
+   "determine <b>order of bases / nucleotides</b>",
+   "nucleotides form <b>complementary pairs</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2019 Q03.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3152-120",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.2",
+  "topic": "DNA replication",
+  "type": "explain",
+  "front": "Why is semi-conservative replication important?",
+  "back": "It ensures genetic continuity: each daughter cell receives an identical copy of the DNA, because the template strand ensures the new strand has the complementary base sequence.",
+  "marks": [
+   "<b>genetic continuity</b> between generations of cells",
+   "<b>identical copies</b> via template / complementary pairing"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3152-121",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.2",
+  "topic": "DNA replication",
+  "type": "recall",
+  "front": "Who proposed the double helix model of DNA?",
+  "back": "Watson and Crick (1953).",
+  "marks": [
+   "<b>Watson and Crick</b>"
+  ],
+  "trap": "Misspelling: correct spelling required.",
+  "source": "MS 7401/2 Jun 2019 Q03.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-3152-122",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.2",
+  "topic": "DNA replication",
+  "type": "practical",
+  "front": "Outline the Meselson and Stahl experiment.",
+  "back": "Bacteria were grown in medium with heavy nitrogen (<sup>15</sup>N) so all DNA was heavy, then moved to light nitrogen (<sup>14</sup>N). DNA was extracted after each generation and centrifuged; its position (band) in the tube shows its density.",
+  "marks": [
+   "grown in <b><sup>15</sup>N</b> then transferred to <b><sup>14</sup>N</b>",
+   "DNA extracted and <b>centrifuged</b>",
+   "band position shows <b>density</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3152-123",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.2",
+  "topic": "DNA replication",
+  "type": "data",
+  "front": "In the Meselson and Stahl experiment, what band was seen after one generation in <sup>14</sup>N, and what did it rule out?",
+  "back": "One intermediate band (hybrid <sup>15</sup>N/<sup>14</sup>N DNA). This rules out conservative replication, which would give one heavy and one light band.",
+  "marks": [
+   "<b>one intermediate band</b>",
+   "rules out <b>conservative</b> (heavy + light)"
+  ],
+  "trap": "Saying a heavy and a light band were seen after one generation.",
+  "source": "Spec 3.1.5.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3152-124",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.2",
+  "topic": "DNA replication",
+  "type": "data",
+  "front": "What did Meselson and Stahl see after two generations in <sup>14</sup>N, and why does this support semi-conservative replication?",
+  "back": "Two bands: half intermediate and half light. Each hybrid molecule separated, and each strand was a template for a new light strand, giving one hybrid and one light molecule. Dispersive replication would give a single band.",
+  "marks": [
+   "<b>intermediate and light</b> bands (1:1)",
+   "matches semi-conservative; <b>dispersive</b> ruled out"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-3152-125",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.2",
+  "topic": "DNA replication",
+  "type": "calculation",
+  "front": "Bacteria with all-<sup>15</sup>N DNA are grown for three generations in <sup>14</sup>N. What percentage of DNA molecules contain <sup>15</sup>N?",
+  "back": "After 3 generations there are 2<sup>3</sup> = 8 molecules; only 2 contain an original <sup>15</sup>N strand. 2 ÷ 8 × 100 = 25%.",
+  "marks": [
+   "<b>8 molecules</b>, <b>2 hybrid</b>",
+   "<b>25%</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.2 (MS 0.3)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3152-126",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.2",
+  "topic": "DNA replication",
+  "type": "data",
+  "front": "What would conservative replication have predicted after one generation in <sup>14</sup>N?",
+  "back": "Two bands: one heavy (the original molecule intact) and one light (entirely new molecule).",
+  "marks": [
+   "<b>one heavy and one light band</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-3152-127",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.5.2",
+  "topic": "DNA replication",
+  "type": "explain",
+  "front": "How did the Meselson and Stahl experiment help validate the Watson-Crick model?",
+  "back": "Watson and Crick predicted that the two strands separate and each acts as a template (semi-conservative). The observed bands matched only the semi-conservative prediction, supporting the model.",
+  "marks": [
+   "Watson-Crick model predicts <b>semi-conservative</b>",
+   "results matched prediction; <b>conservative and dispersive rejected</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-316-128",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.6",
+  "topic": "ATP",
+  "type": "recall",
+  "front": "Describe the structure of ATP.",
+  "back": "A nucleotide derivative: adenine, ribose and three phosphate groups.",
+  "marks": [
+   "<b>adenine</b>",
+   "<b>ribose</b>",
+   "<b>three phosphate</b> groups"
+  ],
+  "trap": "Writing deoxyribose: ATP is related to an RNA nucleotide.",
+  "source": "Spec 3.1.6",
+  "freq": 3,
+  "img": "atp"
+ },
+ {
+  "id": "b-m-316-129",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.6",
+  "topic": "ATP",
+  "type": "explain",
+  "front": "Give two differences between the structure of ATP and a DNA nucleotide.",
+  "back": "ATP has ribose, a DNA nucleotide has deoxyribose.<br>ATP has three phosphate groups, a DNA nucleotide has one.<br>ATP's base is always adenine; in DNA nucleotides the base varies (A, T, C or G).",
+  "marks": [
+   "<b>ribose v deoxyribose</b>",
+   "<b>3 phosphates v 1</b>",
+   "base <b>always adenine</b> v can vary"
+  ],
+  "trap": "Naming uracil as a DNA base (rejected).",
+  "source": "MS 7401/1 Jun 2017 Q01.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-316-130",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.6",
+  "topic": "ATP",
+  "type": "equation",
+  "front": "Write the equation for ATP hydrolysis and name the enzyme.",
+  "back": "ATP + H<sub>2</sub>O → ADP + P<sub>i</sub> (energy released). Catalysed by ATP hydrolase.",
+  "marks": [
+   "ATP + water → <b>ADP + P<sub>i</sub></b>",
+   "<b>ATP hydrolase</b>"
+  ],
+  "trap": "Saying ATP synthase hydrolyses ATP.",
+  "source": "Spec 3.1.6",
+  "freq": 3,
+  "img": "adp"
+ },
+ {
+  "id": "b-m-316-131",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.6",
+  "topic": "ATP",
+  "type": "recall",
+  "front": "How is ATP resynthesised, and where?",
+  "back": "By condensation of ADP and P<sub>i</sub>, catalysed by ATP synthase, during respiration and photosynthesis.",
+  "marks": [
+   "<b>condensation</b> of ADP + P<sub>i</sub>",
+   "<b>ATP synthase</b>",
+   "in <b>respiration</b> and <b>photosynthesis</b>"
+  ],
+  "trap": "Saying ATP is made by hydrolysis.",
+  "source": "Spec 3.1.6",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-316-132",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.6",
+  "topic": "ATP",
+  "type": "explain",
+  "front": "Explain why ATP is suitable as the immediate energy source in cells.",
+  "back": "Hydrolysis releases energy in small, manageable amounts, in a single step, so energy is available quickly; it is soluble and moves easily within cells; it is quickly resynthesised; P<sub>i</sub> can phosphorylate other molecules, making them more reactive.",
+  "marks": [
+   "<b>small, manageable amounts</b> of energy",
+   "<b>single-step</b> hydrolysis, quick",
+   "<b>resynthesised</b> quickly",
+   "<b>phosphorylates</b> other compounds"
+  ],
+  "trap": "Calling ATP a long-term energy store.",
+  "source": "Spec 3.1.6",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-316-133",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.6",
+  "topic": "ATP",
+  "type": "recall",
+  "front": "How is ATP hydrolysis used to drive energy-requiring reactions?",
+  "back": "Hydrolysis is coupled to energy-requiring reactions in the cell (e.g. active transport, muscle contraction, protein synthesis): the energy released is used directly.",
+  "marks": [
+   "<b>coupled</b> to energy-requiring reactions"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.6",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-316-134",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.6",
+  "topic": "ATP",
+  "type": "recall",
+  "front": "What is the role of the inorganic phosphate released from ATP?",
+  "back": "It can be added to (phosphorylate) other compounds, often making them more reactive.",
+  "marks": [
+   "<b>phosphorylates</b> other compounds",
+   "making them <b>more reactive</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.6; MS 7401/2 Jun 2019 Q09.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-316-135",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.6",
+  "topic": "ATP",
+  "type": "recall",
+  "front": "Mitochondria are described as the site of ATP production. Which wording scores and which is rejected?",
+  "back": "Scores: site of aerobic respiration; ATP is made / ADP is phosphorylated. Energy is released, never 'produced' or 'made'.",
+  "marks": [
+   "<b>aerobic respiration</b>",
+   "<b>ATP made / ADP phosphorylated</b>"
+  ],
+  "trap": "'Energy is produced' is rejected (MS 2017 Q07.3, Q10.3; ER 7401/2 2022 Q01.4).",
+  "source": "MS 7401/1 Jun 2017 Q07.3; ER 7401/2 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-316-136",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.6",
+  "topic": "ATP",
+  "type": "explain",
+  "front": "Explain why cells cannot store large amounts of ATP.",
+  "back": "ATP is an immediate, short-term energy source: it is unstable and is hydrolysed rapidly, so it is continually resynthesised. Long-term energy stores are glycogen, starch and triglycerides.",
+  "marks": [
+   "<b>not a long-term store</b> / unstable",
+   "<b>continually resynthesised</b>",
+   "stores are <b>glycogen / starch / triglycerides</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.6",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-316-137",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.6",
+  "topic": "ATP",
+  "type": "explain",
+  "front": "Explain the role of ATP in translation.",
+  "back": "Hydrolysis of ATP releases energy for the formation of peptide bonds between amino acids (and for attaching amino acids to tRNA).",
+  "marks": [
+   "<b>releases / provides energy</b>",
+   "for <b>peptide bonds</b> / amino acid joining tRNA"
+  ],
+  "trap": "'Produces energy' is rejected.",
+  "source": "MS 7401/2 Jun 2022 Q01.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-316-138",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.6",
+  "topic": "ATP",
+  "type": "explain",
+  "front": "Explain why fewer mitochondria in muscle cells could cause muscle weakness.",
+  "back": "Less aerobic respiration, so less ATP is made for muscle contraction.",
+  "marks": [
+   "<b>less (aerobic) respiration</b>",
+   "<b>less ATP</b> for contraction"
+  ],
+  "trap": "'Less energy produced' is rejected.",
+  "source": "MS 7401/1 Jun 2017 Q10.3; ER 7401/1 2023 Q09.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-317-139",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.7",
+  "topic": "Water",
+  "type": "explain",
+  "front": "Explain why hydrogen bonds form between water molecules.",
+  "back": "Water is polar: oxygen is δ− and hydrogens are δ+. The δ+ H of one molecule is attracted to the δ− O of another, forming hydrogen bonds.",
+  "marks": [
+   "water is <b>polar</b> (δ+ H, δ− O)",
+   "attraction forms <b>hydrogen bonds</b> between molecules"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.7",
+  "freq": 2,
+  "img": "water5"
+ },
+ {
+  "id": "b-m-317-140",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.7",
+  "topic": "Water",
+  "type": "recall",
+  "front": "Explain why water is an important metabolite.",
+  "back": "It is used in hydrolysis reactions and produced in condensation reactions.",
+  "marks": [
+   "used in <b>hydrolysis</b>",
+   "produced in <b>condensation</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.7",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-317-141",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.7",
+  "topic": "Water",
+  "type": "recall",
+  "front": "Explain why water is important as a solvent.",
+  "back": "Water is polar, so polar and ionic substances dissolve in it; metabolic reactions take place in solution and substances are transported dissolved in water.",
+  "marks": [
+   "<b>solvent</b> in which <b>metabolic reactions</b> occur",
+   "polar / ionic substances dissolve"
+  ],
+  "trap": "Saying 'polar' unqualified as a property: not accepted on its own.",
+  "source": "Spec 3.1.7; MS 7401/1 Jun 2017 Q08.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-317-142",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.7",
+  "topic": "Water",
+  "type": "explain",
+  "front": "Explain how the high heat capacity of water is important to organisms.",
+  "back": "Hydrogen bonds mean a lot of energy is needed to raise its temperature, so water buffers changes in temperature, giving a stable environment for enzymes and aquatic organisms.",
+  "marks": [
+   "<b>high (specific) heat capacity</b>",
+   "<b>buffers changes in temperature</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2020 Q02.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-317-143",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.7",
+  "topic": "Water",
+  "type": "explain",
+  "front": "Explain how the large latent heat of vaporisation of water is important to organisms.",
+  "back": "A lot of energy is needed to evaporate water, so evaporation (e.g. sweating) provides a cooling effect with little loss of water.",
+  "marks": [
+   "<b>large latent heat of vaporisation</b>",
+   "<b>cooling</b> with <b>little loss of water</b>"
+  ],
+  "trap": "Saying sweat cools because water is cold.",
+  "source": "Spec 3.1.7",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-317-144",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.7",
+  "topic": "Water",
+  "type": "explain",
+  "front": "Explain the importance of cohesion between water molecules.",
+  "back": "Hydrogen bonds cause cohesion, which supports columns of water in the xylem of plants and produces surface tension where water meets air (allowing small organisms to walk on it).",
+  "marks": [
+   "<b>cohesion</b> from <b>hydrogen bonds</b>",
+   "supports <b>columns of water in xylem</b>",
+   "<b>surface tension</b>"
+  ],
+  "trap": "Confusing cohesion (water to water) with adhesion (water to walls).",
+  "source": "Spec 3.1.7; MS 7401/2 Jun 2019 Q05.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-317-145",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.7",
+  "topic": "Water",
+  "type": "recall",
+  "front": "Give three properties of water that are important in biology.",
+  "back": "Metabolite; solvent; relatively high heat capacity; relatively large latent heat of vaporisation; strong cohesion (hydrogen bonds between molecules).",
+  "marks": [
+   "<b>metabolite</b>",
+   "<b>solvent</b>",
+   "<b>high heat capacity</b>",
+   "<b>large latent heat of vaporisation</b>",
+   "<b>cohesion</b>"
+  ],
+  "trap": "Writing just 'polar' without saying what it allows.",
+  "source": "MS 7401/1 Jun 2017 Q08.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-317-146",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.7",
+  "topic": "Water",
+  "type": "explain",
+  "front": "For any water property in an exam, what three things should a full answer include?",
+  "back": "The property, the reason (hydrogen bonding) and its importance to the organism.",
+  "marks": [
+   "<b>property</b>",
+   "<b>reason</b> (hydrogen bonds)",
+   "<b>importance</b> to living things"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.7",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-318-147",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.8",
+  "topic": "Inorganic ions",
+  "type": "recall",
+  "front": "Where do inorganic ions occur in organisms?",
+  "back": "In solution in the cytoplasm and body fluids, some in high and some in very low concentrations; each has a specific role related to its properties.",
+  "marks": [
+   "in <b>solution</b> in <b>cytoplasm and body fluids</b>",
+   "<b>specific role</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.8",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-m-318-148",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.8",
+  "topic": "Inorganic ions",
+  "type": "recall",
+  "front": "What is the role of hydrogen ions?",
+  "back": "They determine pH: the higher the H<sup>+</sup> concentration, the lower the pH. pH affects enzyme tertiary structure and activity.",
+  "marks": [
+   "H<sup>+</sup> concentration <b>determines pH</b>",
+   "affects <b>enzymes</b> / proteins"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.8",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-318-149",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.8",
+  "topic": "Inorganic ions",
+  "type": "explain",
+  "front": "Explain the role of iron ions in transporting oxygen.",
+  "back": "Fe<sup>2+</sup> is part of the haem group in haemoglobin; oxygen binds (associates) to it, forming oxyhaemoglobin, so oxygen is transported.",
+  "marks": [
+   "iron is <b>part of haem(oglobin)</b> / charged",
+   "<b>oxygen binds</b> / forms <b>oxyhaemoglobin</b> / transports oxygen"
+  ],
+  "trap": "Writing that oxygen 'bonds' to haemoglobin; use 'binds' or 'associates' (ER 7401/1 2022 Q06.1).",
+  "source": "MS 7401/1 Jun 2022 Q06.1; ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-318-150",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.8",
+  "topic": "Inorganic ions",
+  "type": "explain",
+  "front": "Explain the role of sodium ions in absorbing glucose from the ileum.",
+  "back": "Na<sup>+</sup> is actively transported out of the epithelial cell into the blood, creating a Na<sup>+</sup> concentration gradient. Na<sup>+</sup> diffuses back in through a co-transporter protein, carrying glucose (or amino acids) with it.",
+  "marks": [
+   "<b>co-transport</b> of glucose / amino acids",
+   "Na<sup>+</sup> moved out by <b>active transport</b> (Na-K pump)",
+   "creates a <b>Na<sup>+</sup> concentration gradient</b>"
+  ],
+  "trap": "Saying sodium ions 'transport glucose' without co-transport.",
+  "source": "MS 7401/2 Jun 2019 Q09.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-m-318-151",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.8",
+  "topic": "Inorganic ions",
+  "type": "recall",
+  "front": "Give roles of phosphate ions in cells.",
+  "back": "Part of DNA and RNA nucleotides (sugar-phosphate backbone, phosphodiester bonds); part of ATP; used to phosphorylate other compounds; the hydrophilic part of phospholipids.",
+  "marks": [
+   "in <b>DNA / RNA</b> (backbone)",
+   "in <b>ATP</b>",
+   "<b>phosphorylates</b> compounds",
+   "<b>hydrophilic</b> part of <b>phospholipid</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2019 Q09.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-m-318-152",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "spec": "3.1.8",
+  "topic": "Inorganic ions",
+  "type": "explain",
+  "front": "Describe the roles of iron ions, sodium ions and phosphate ions in cells (a 5-mark summary).",
+  "back": "Iron: part of haemoglobin, binds oxygen for transport. Sodium: co-transport of glucose / amino acids; actively pumped out to create a gradient; affects water potential. Phosphate: in DNA, RNA and ATP; phosphorylates other molecules; hydrophilic head of phospholipids.",
+  "marks": [
+   "iron: <b>haemoglobin binds / transports oxygen</b>",
+   "sodium: <b>co-transport</b>, <b>active transport</b> out, <b>gradient</b>",
+   "phosphate: <b>nucleotides / ATP / phosphorylation / phospholipids</b>"
+  ],
+  "trap": "Writing 'ATP produces energy' (rejected).",
+  "source": "MS 7401/2 Jun 2019 Q09.1",
+  "freq": 2,
+  "img": ""
+ }
+]

@@ -1,0 +1,4778 @@
+[
+ {
+  "id": "c-p-3111-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.1",
+  "topic": "Fundamental particles",
+  "type": "recall",
+  "front": "Give the relative mass and relative charge of a proton, a neutron and an electron.",
+  "back": "Proton: mass 1, charge +1<br>Neutron: mass 1, charge 0<br>Electron: mass 1/1840 (about 0.0005), charge −1",
+  "marks": [
+   "proton <b>1</b> and <b>+1</b>",
+   "neutron <b>1</b> and <b>0</b>",
+   "electron <b>1/1840</b> (negligible) and <b>−1</b>"
+  ],
+  "trap": "Writing the electron's mass as 0: AQA expects 1/1840 or 'negligible'.",
+  "source": "Spec 3.1.1.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3111-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.1",
+  "topic": "Fundamental particles",
+  "type": "recall",
+  "front": "Describe the structure of an atom in the current model.",
+  "back": "A small, dense, positive <b>nucleus</b> containing protons and neutrons, surrounded by electrons in <b>energy levels</b> (shells, sub-shells and orbitals).",
+  "marks": [
+   "<b>nucleus contains protons and neutrons</b>",
+   "<b>electrons in energy levels / shells / orbitals</b>"
+  ],
+  "trap": "Saying only 'electrons orbit the nucleus' is ignored; the credited idea is energy levels.",
+  "source": "MS 7404/1 Jun 2018 Q01.1; Jun 2021 Q01.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3111-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.1",
+  "topic": "Fundamental particles",
+  "type": "explain",
+  "front": "State two ways in which the current model of the atom differs from the Rutherford (nuclear) model.",
+  "back": "The current model includes <b>neutrons</b> in the nucleus (with protons), and places electrons in <b>different energy levels / orbitals</b>. Rutherford's model had a positive nucleus with electrons around it, but no neutrons and no energy levels.",
+  "marks": [
+   "current model includes <b>neutrons and protons</b> in the nucleus",
+   "electrons in <b>different energy levels / orbitals</b>"
+  ],
+  "trap": "ER 2018: answers did not make a comparison, so it was unclear which model was meant. Say 'the current model has..., Rutherford's did not'.",
+  "source": "MS 7404/1 Jun 2021 Q01.1; ER 7404/1 2018 Q01.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3111-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.1",
+  "topic": "Fundamental particles",
+  "type": "recall",
+  "front": "Put these models of the atom in historical order: Bohr, Dalton, Rutherford, Thomson.",
+  "back": "Dalton (solid indivisible spheres) → Thomson (plum pudding: electrons in a sphere of positive charge) → Rutherford (nuclear model, from gold-foil scattering) → Bohr (electrons in fixed energy levels).",
+  "marks": [
+   "Dalton → Thomson → Rutherford → Bohr"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.1.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "definition",
+  "front": "Define <b>mass number</b> and <b>atomic number</b>.",
+  "back": "Mass number (A): number of <b>protons + neutrons</b> in the nucleus.<br>Atomic (proton) number (Z): number of <b>protons</b> in the nucleus.",
+  "marks": [
+   "A = <b>number of protons and neutrons</b>",
+   "Z = <b>number of protons</b>"
+  ],
+  "trap": "ER 2022 Q09: some forgot that protons also contribute to the mass number.",
+  "source": "Spec 3.1.1.2; ER 7404/1 2022 Q09",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "calculation",
+  "front": "How many protons, neutrons and electrons are in one <sup>34</sup>S<sup>2−</sup> ion? (Z of S = 16)",
+  "back": "Protons 16; neutrons 34 − 16 = 18; electrons 16 + 2 = 18.",
+  "marks": [
+   "<b>16 protons</b>",
+   "<b>18 neutrons</b>",
+   "<b>18 electrons</b> (2- ion has gained 2)"
+  ],
+  "trap": "A negative ion has MORE electrons than protons; the charge changes electrons only.",
+  "source": "Spec 3.1.1.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "definition",
+  "front": "What are isotopes, and why do isotopes of an element have the same chemical properties?",
+  "back": "Atoms of the same element with the <b>same number of protons but different numbers of neutrons</b>. They have the <b>same electron configuration</b>, so they react in the same way; physical properties that depend on mass (e.g. density) differ.",
+  "marks": [
+   "<b>same number of protons, different number of neutrons</b>",
+   "chemical properties same because <b>same electron configuration</b>"
+  ],
+  "trap": "Saying 'different mass number' without neutrons, or 'different electrons'.",
+  "source": "Spec 3.1.1.2; ER 7404/1 2022 Q13",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "recall",
+  "front": "Name the four stages of a time of flight (TOF) mass spectrometer in order, and say what happens in each.",
+  "back": "1 <b>Ionisation</b>: sample turned into positive ions (electron impact or electrospray).<br>2 <b>Acceleration</b>: an electric field gives all ions the <b>same kinetic energy</b>.<br>3 <b>Ion drift</b>: ions travel through the flight tube; lighter ions move faster.<br>4 <b>Detection</b>: ions hit the detector, gain electrons and create a current.",
+  "marks": [
+   "ionisation",
+   "acceleration to <b>same kinetic energy</b>",
+   "ion drift (lighter ions <b>faster</b>)",
+   "detection (<b>current</b>)"
+  ],
+  "trap": "ER 2017 Q12: TOF uses an electric field, NOT a magnetic field (that was the old magnetic-sector instrument).",
+  "source": "Spec 3.1.1.2; ER 7404/1 2017 Q12",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "explain",
+  "front": "Describe how a sample is ionised by <b>electrospray ionisation</b>, and write an equation for it.",
+  "back": "The sample is <b>dissolved in a volatile solvent</b> (e.g. water or methanol) and <b>injected through a fine needle at high voltage</b>. Each molecule <b>gains a proton (H<sup>+</sup>)</b>:<br>X(g) + H<sup>+</sup> → XH<sup>+</sup>(g)",
+  "marks": [
+   "<b>dissolved</b> in a (volatile) solvent",
+   "injected through a <b>needle / nozzle at high voltage</b> (positively charged)",
+   "each molecule <b>gains a proton / H<sup>+</sup></b>"
+  ],
+  "trap": "ER 2019: many described electron impact instead. Do NOT say atoms gain a proton (MS rejects 'atoms').",
+  "source": "MS 7404/1 Jun 2019 Q02.1; ER 7404/1 2019 Q02.1; MS Jun 2021 Q11",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "explain",
+  "front": "Describe <b>electron impact</b> ionisation and write the equation for germanium.",
+  "back": "The sample is vaporised and <b>high-energy electrons from an electron gun knock out one electron</b> from each atom or molecule:<br>Ge(g) + e<sup>−</sup> → Ge<sup>+</sup>(g) + 2e<sup>−</sup><br>(or Ge(g) → Ge<sup>+</sup>(g) + e<sup>−</sup>)",
+  "marks": [
+   "<b>high energy electrons</b> (from an electron gun)",
+   "<b>knock out one electron</b> from each particle",
+   "equation with <b>(g)</b> state symbols"
+  ],
+  "trap": "ER 2023: say ONE electron is knocked off each molecule. State symbols are essential in the equation.",
+  "source": "MS 7404/1 Jun 2019 Q02.3; Jun 2023 Q07.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "explain",
+  "front": "When is electrospray ionisation used rather than electron impact?",
+  "back": "Electrospray is used for <b>larger molecules with high Mr</b> (e.g. proteins, drugs) because it is gentle and causes <b>little fragmentation</b>. Electron impact is used for <b>elements and substances with low Mr</b>; it fragments large molecules.",
+  "marks": [
+   "electrospray for <b>high Mr / large molecules</b>",
+   "<b>less fragmentation</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.1.2 (AQA ionisation guide)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "explain",
+  "front": "Explain how ions are detected in a TOF mass spectrometer and how abundance is measured.",
+  "back": "Positive ions hit a <b>negatively charged plate</b>, where <b>each ion gains an electron</b>. This flow of electrons produces a <b>current</b>; the <b>abundance is proportional to the size of the current</b>.",
+  "marks": [
+   "ion hits detector / negative plate and <b>gains an electron</b>",
+   "abundance <b>proportional to the current</b>"
+  ],
+  "trap": "ER 2018 and 2023: few said the ion gains an electron; 'the computer works it out' scores nothing. It is a negative plate, not positive.",
+  "source": "MS 7404/1 Jun 2018 Q8.2; Jun 2023 Q07.4; Jun 2016 Q06.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-009",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "explain",
+  "front": "Why must the sample be ionised in a TOF mass spectrometer?",
+  "back": "Only <b>ions</b> can be <b>accelerated by the electric field</b> and <b>detected</b> (they produce a current at the detector).",
+  "marks": [
+   "ions can be <b>accelerated</b> by an electric field",
+   "ions <b>create a current</b> at the detector"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.1.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-010",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "explain",
+  "front": "In a TOF spectrometer, why do ions of different mass reach the detector at different times?",
+  "back": "All ions are given the <b>same kinetic energy</b> (KE = ½mv<sup>2</sup>), so ions of <b>lower mass travel faster</b> and reach the detector first; heavier ions take longer.",
+  "marks": [
+   "<b>same kinetic energy</b>",
+   "<b>lighter ions faster</b> / arrive first"
+  ],
+  "trap": "ER 2019 and 2023: when asked which ion arrives first or last, give an ION with a charge (e.g. CO<sub>2</sub><sup>+</sup>), not a molecule.",
+  "source": "MS 7404/1 Jun 2019 Q02.2; Jun 2023 Q07.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-011",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "calculation",
+  "front": "A <sup>32</sup>S<sup>+</sup> ion is given kinetic energy 2.00 × 10<sup>−16</sup> J and travels 1.20 m. Find its time of flight. (L = 6.022 × 10<sup>23</sup> mol<sup>−1</sup>)",
+  "back": "m = 32 ÷ 1000 ÷ 6.022 × 10<sup>23</sup> = 5.31 × 10<sup>−26</sup> kg<br>v = √(2KE/m) = √(2 × 2.00 × 10<sup>−16</sup> ÷ 5.31 × 10<sup>−26</sup>) = 8.68 × 10<sup>4</sup> m s<sup>−1</sup><br>t = d/v = 1.20 ÷ 8.68 × 10<sup>4</sup> = <b>1.38 × 10<sup>−5</sup> s</b>",
+  "marks": [
+   "mass of one ion in <b>kg</b> (÷1000 and ÷L)",
+   "<b>v = √(2KE/m)</b>",
+   "<b>t = d/v</b> = 1.38 × 10<sup>−5</sup> s"
+  ],
+  "trap": "ER 2022: the usual slip is leaving the mass in grams instead of kilograms.",
+  "source": "MS 7404/1 Jun 2018 Q8.1; Jun 2022 Q05",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-012",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "calculation",
+  "front": "In electrospray TOF, an ion with KE 1.00 × 10<sup>−15</sup> J takes 1.685 × 10<sup>−5</sup> s to travel 1.50 m. Find the Mr of the original molecule.",
+  "back": "v = 1.50 ÷ 1.685 × 10<sup>−5</sup> = 8.90 × 10<sup>4</sup> m s<sup>−1</sup><br>m = 2KE/v<sup>2</sup> = 2.524 × 10<sup>−25</sup> kg per ion<br>× 1000 × 6.022 × 10<sup>23</sup> = 152 g mol<sup>−1</sup> for MH<sup>+</sup><br>Mr = 152 − 1 = <b>151</b>",
+  "marks": [
+   "<b>v = d/t</b>",
+   "<b>m = 2KE/v<sup>2</sup></b> in kg",
+   "× 1000 × L for one mole of ions",
+   "<b>subtract 1</b> for the added H<sup>+</sup>"
+  ],
+  "trap": "ER 2023: only a few subtracted 1. Electrospray adds a proton, so the ion is 1 heavier than the molecule.",
+  "source": "MS 7404/1 Jun 2023 Q07.1; ER 7404/1 2023 Q07.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-013",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "calculation",
+  "front": "<sup>79</sup>Br<sup>+</sup> takes 6.00 × 10<sup>−6</sup> s to reach the detector. How long does <sup>81</sup>Br<sup>+</sup> take in the same spectrometer?",
+  "back": "Same KE and distance, so t ∝ √m:<br>t<sub>81</sub> = 6.00 × 10<sup>−6</sup> × √(81/79) = <b>6.08 × 10<sup>−6</sup> s</b>",
+  "marks": [
+   "<b>same KE</b> so m/t<sup>2</sup> constant",
+   "t<sub>81</sub> = t<sub>79</sub> × <b>√(81/79)</b>",
+   "6.08 × 10<sup>−6</sup> s (heavier ion takes longer)"
+  ],
+  "trap": "ER 2018: some got the same time for both ions. Most quantities cancel; you do not need v.",
+  "source": "MS 7404/1 Jun 2018 Q8.1; ER 7404/1 2018 Q08.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-014",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "calculation",
+  "front": "Calculate the relative atomic mass of an element with isotopes of mass 24 (78.99%), 25 (10.00%) and 26 (11.01%). Give 1 decimal place.",
+  "back": "Ar = (24 × 78.99 + 25 × 10.00 + 26 × 11.01) ÷ 100 = <b>24.3</b>",
+  "marks": [
+   "Σ(<b>mass × abundance</b>) ÷ total abundance",
+   "<b>24.3</b> (to 1 dp as asked)"
+  ],
+  "trap": "MS: answer must be to the stated decimal places (1 dp). ER 2019 Q03.2: give mass NUMBER when asked for a symbol, not Ar.",
+  "source": "MS 7404/1 Jun 2017 Q01.4; Jun 2021 Q01.2; Jun 2020 Q03.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-015",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "calculation",
+  "front": "An element has Ar 87.73 and isotopes <sup>88</sup>X (83.0%), <sup>87</sup>X and <sup>86</sup>X. Find the abundances of <sup>87</sup>X and <sup>86</sup>X.",
+  "back": "Let <sup>87</sup>X = x, so <sup>86</sup>X = 0.17 − x.<br>87.73 = 88(0.83) + 87x + 86(0.17 − x) = 87.66 + x<br>x = 0.07: <b><sup>87</sup>X 7%, <sup>86</sup>X 10%</b>",
+  "marks": [
+   "the two unknown abundances <b>add up to 17%</b>",
+   "set up weighted-mean equation",
+   "<b>7%</b> and <b>10%</b>"
+  ],
+  "trap": "ER 2023 Q02.5: the common error was not realising the two unknowns share the remaining 17%.",
+  "source": "MS 7404/1 Jun 2023 Q02.5",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-016",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "calculation",
+  "front": "An element's mass spectrum shows a missing fourth isotope. Ar = 52.09; isotopes 52 (82.8%), 53 (10.9%), 54 (2.7%). Find the abundance and mass number of the fourth.",
+  "back": "Abundance = 100 − 82.8 − 10.9 − 2.7 = 3.6%<br>(52 × 82.8 + 53 × 10.9 + 54 × 2.7 + 3.6m) ÷ 100 = 52.09<br>3.6m = 179.9, <b>m = 50</b>",
+  "marks": [
+   "<b>3.6%</b> by difference",
+   "weighted mean equation with unknown mass",
+   "mass number <b>50</b> (a whole number)"
+  ],
+  "trap": "Mass numbers must be whole numbers; round 49.97 to 50.",
+  "source": "MS 7404/1 Jun 2019 Q03.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-017",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "data",
+  "front": "Chlorine has isotopes <sup>35</sup>Cl and <sup>37</sup>Cl in a 3 : 1 ratio. Predict the m/z values and relative heights of the Cl<sub>2</sub><sup>+</sup> molecular ion peaks.",
+  "back": "m/z <b>70, 72, 74</b> in the ratio <b>9 : 6 : 1</b><br>(35-35: ¾ × ¾ = 9/16; 35-37 either way: 2 × ¾ × ¼ = 6/16; 37-37: ¼ × ¼ = 1/16)",
+  "marks": [
+   "peaks at <b>70, 72 and 74</b>",
+   "ratio <b>9 : 6 : 1</b>"
+  ],
+  "trap": "ER 2017 Q13: only 26% could work out these probabilities. Remember 35-37 can happen two ways.",
+  "source": "ER 7404/1 2017 Q13; MS Jun 2016 Q06.4 (Br<sub>2</sub> 158/160/162 in 1:2:1)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-018",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "recall",
+  "front": "State three things a TOF mass spectrometer can be used for.",
+  "back": "Finding <b>accurate relative isotopic masses and abundances</b>; <b>identifying elements</b> (e.g. from a space probe sample); <b>finding the Mr</b> of a compound from its molecular ion peak.",
+  "marks": [
+   "isotopic <b>masses and abundances</b>",
+   "<b>identify elements</b>",
+   "determine <b>Mr</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.1.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-p-3112-019",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.2",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "explain",
+  "front": "Why does the molecular ion of a compound measured by electrospray appear at m/z = Mr + 1?",
+  "back": "Electrospray adds an <b>H<sup>+</sup></b> to each molecule, so the detected ion is <b>MH<sup>+</sup></b>, with mass Mr + 1 and charge 1+.",
+  "marks": [
+   "ion is <b>MH<sup>+</sup></b>",
+   "mass <b>increases by 1</b>"
+  ],
+  "trap": "Using the m/z directly as the Mr.",
+  "source": "MS 7404/1 Jun 2023 Q07.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "recall",
+  "front": "Give the full electron configuration of Fe and of Fe<sup>2+</sup>.",
+  "back": "Fe: 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>6</sup> 4s<sup>2</sup><br>Fe<sup>2+</sup>: 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> <b>3d<sup>6</sup></b> (the 4s electrons are lost first)",
+  "marks": [
+   "Fe ...<b>3d<sup>6</sup> 4s<sup>2</sup></b>",
+   "Fe<sup>2+</sup> ...<b>3d<sup>6</sup></b> (4s removed first)"
+  ],
+  "trap": "ER 2017 Q01.1: surprisingly poorly answered. Transition metals lose 4s electrons BEFORE 3d. Using [Ar] when a full configuration is asked costs marks.",
+  "source": "MS 7404/1 Jun 2017 Q01.1; ER 7404/1 2017",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "recall",
+  "front": "Write the electron configurations of chromium and copper atoms. What is unusual about them?",
+  "back": "Cr: 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> <b>3d<sup>5</sup> 4s<sup>1</sup></b><br>Cu: 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> <b>3d<sup>10</sup> 4s<sup>1</sup></b><br>Both have only one 4s electron (half-full or full 3d is more stable).",
+  "marks": [
+   "Cr <b>3d<sup>5</sup> 4s<sup>1</sup></b>",
+   "Cu <b>3d<sup>10</sup> 4s<sup>1</sup></b>"
+  ],
+  "trap": "ER 2019 Q03.1: many did not know a chromium atom has only ONE 4s electron.",
+  "source": "MS 7404/1 Jun 2019 Q03.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "recall",
+  "front": "In what order are sub-shells filled up to Z = 36, and how many electrons does each type hold?",
+  "back": "1s 2s 2p 3s 3p <b>4s 3d</b> 4p.<br>s holds 2, p holds 6, d holds 10 electrons. (4s fills before 3d but also empties before 3d.)",
+  "marks": [
+   "order 1s 2s 2p 3s 3p <b>4s 3d</b> 4p",
+   "s 2, p 6, d 10"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.1.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "recall",
+  "front": "Give the full electron configurations of Al, Cl<sup>−</sup> and Ar.",
+  "back": "Al: 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>1</sup><br>Cl<sup>−</sup>: 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup><br>Ar: 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup>",
+  "marks": [
+   "Al ends <b>3p<sup>1</sup></b>",
+   "Cl<sup>−</sup> and Ar both end <b>3p<sup>6</sup></b>"
+  ],
+  "trap": "ER 2023 Q01.1: some gave a Period 2 element or Na/Cl instead of argon for 'the Period 3 element with the highest first IE'.",
+  "source": "MS 7404/1 Jun 2016 Q01.1; Jun 2023 Q01.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "definition",
+  "front": "Define <b>first ionisation energy</b>.",
+  "back": "The energy needed to <b>remove one electron from each atom in one mole of gaseous atoms</b> to form <b>one mole of gaseous 1+ ions</b>.",
+  "marks": [
+   "<b>one mole</b> of <b>gaseous atoms</b>",
+   "remove <b>one electron</b> from each",
+   "to form one mole of <b>gaseous 1+ ions</b>"
+  ],
+  "trap": "Missing 'gaseous' or 'one mole' loses the mark. Do not say 'energy given out'.",
+  "source": "Spec 3.1.1.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "equation",
+  "front": "Write an equation, with state symbols, for the first ionisation energy of sodium.",
+  "back": "Na(g) → Na<sup>+</sup>(g) + e<sup>−</sup>",
+  "marks": [
+   "correct species and <b>(g)</b> on both atom and ion"
+  ],
+  "trap": "ER 2022 and 2023: missing state symbols was the most common error. Na(g) + e<sup>−</sup> → Na<sup>+</sup>(g) + 2e<sup>−</sup> is also accepted.",
+  "source": "MS 7404/1 Jun 2016 Q02.2; ER 7404/1 2022, 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "equation",
+  "front": "Write an equation for the <b>third</b> ionisation energy of magnesium.",
+  "back": "Mg<sup>2+</sup>(g) → Mg<sup>3+</sup>(g) + e<sup>−</sup>",
+  "marks": [
+   "<b>Mg<sup>2+</sup>(g) → Mg<sup>3+</sup>(g) + e<sup>−</sup></b>"
+  ],
+  "trap": "The third IE starts from the 2+ ion, not from the atom. State symbols needed.",
+  "source": "MS 7404/1 Jun 2022 Q01.2; Jun 2020 Q01.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "explain",
+  "front": "Explain the general trend in first ionisation energy down Group 2 (Be to Ba).",
+  "back": "First IE <b>decreases</b>. The outer electron is in a <b>higher energy level / more shells</b>, so it is further from the nucleus and <b>more shielded</b>. There is a <b>weaker attraction between the nucleus and the outer electron</b>, despite the extra protons.",
+  "marks": [
+   "outer electron in a <b>higher energy level</b> / more shielding / atoms larger",
+   "<b>weaker attraction</b> between nucleus and <b>outer electron</b>"
+  ],
+  "trap": "ER 2022 Q01.1: refer to the OUTER electron, not 'electrons' in general.",
+  "source": "MS 7404/1 Jun 2022 Q01.1; ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-009",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "explain",
+  "front": "Explain the general increase in first ionisation energy across Period 3 (Na to Ar).",
+  "back": "Across the period there are <b>more protons</b> (greater nuclear charge), the outer electrons are in the <b>same energy level</b> with <b>similar shielding</b>, so the <b>attraction between the nucleus and the outer electron increases</b>.",
+  "marks": [
+   "<b>more protons</b> / increasing nuclear charge",
+   "<b>same energy level / shell</b>",
+   "<b>similar shielding</b>",
+   "<b>stronger attraction</b> for outer electron"
+  ],
+  "trap": "Saying 'more electrons' is not a reason. Mention shielding stays about the same.",
+  "source": "MS 7404/1 Jun 2019 Q04 (Period 2 LOR, stage 1)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-010",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "explain",
+  "front": "Why is the first ionisation energy of aluminium lower than that of magnesium?",
+  "back": "Aluminium's outer electron is in a <b>3p sub-shell</b>, which is <b>higher in energy</b> (slightly further from the nucleus) than Mg's 3s electron, so it is <b>easier to remove</b>.",
+  "marks": [
+   "outer electron in <b>(3)p sub-shell / orbital</b>",
+   "<b>higher in energy</b> than 3s (further away), so easier to remove"
+  ],
+  "trap": "MS 2017: 'Not just level or shell' and 'ignore shielding'. Do not argue about pairing here.",
+  "source": "MS 7404/1 Jun 2017 Q01.3; Jun 2020 Q01.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-011",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "explain",
+  "front": "Why is the first ionisation energy of sulfur lower than that of phosphorus?",
+  "back": "In sulfur (3p<sup>4</sup>) two electrons are <b>paired in the same 3p orbital</b>. The <b>paired electrons repel</b>, so one is easier to remove. Phosphorus (3p<sup>3</sup>) has one electron in each 3p orbital.",
+  "marks": [
+   "electrons <b>paired in a (3)p orbital</b> in S",
+   "paired electrons <b>repel</b>"
+  ],
+  "trap": "'Do not allow just p<sup>4</sup> vs p<sup>3</sup>': you must say the electrons pair and repel.",
+  "source": "MS 7404/1 Jun 2016 Q02.3; Jun 2020 Q01.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-012",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "explain",
+  "front": "Explain the two dips in first IE across Period 2: B lower than Be, and O lower than N.",
+  "back": "<b>B < Be</b>: boron's outer electron is in a <b>2p</b> sub-shell, <b>higher in energy than 2s</b>, so easier to remove.<br><b>O < N</b>: oxygen has <b>two electrons paired in a 2p orbital</b>; the <b>pairing causes repulsion</b>, so one is easier to remove.",
+  "marks": [
+   "B: outer electron in <b>2p</b>, <b>higher in energy than 2s</b>",
+   "O: two 2p electrons <b>pair</b>",
+   "<b>repulsion</b> between the paired electrons"
+  ],
+  "trap": "ER 2019 Q04: many used Period 3 elements or 3s/3p labels in a Period 2 question, and left out the deviations.",
+  "source": "MS 7404/1 Jun 2019 Q04; ER 7404/1 2019 Q04",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-013",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "explain",
+  "front": "Why do successive ionisation energies of an element always increase?",
+  "back": "Each electron is removed from an <b>increasingly positive ion</b>: the same number of protons attracts fewer electrons, so there is <b>less repulsion</b> and the remaining electrons are <b>held more strongly / closer to the nucleus</b>.",
+  "marks": [
+   "removing from a <b>more positive ion</b>",
+   "<b>stronger attraction</b> / less electron repulsion"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.1.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-014",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "data",
+  "front": "An element's successive IEs show a large jump between the 6th and 7th. Identify its group and explain the jump.",
+  "back": "<b>Group 6</b> (e.g. sulfur in Period 3). After six electrons are removed, the 7th comes from a <b>lower energy level (the 2nd shell / 2p)</b> that is <b>closer to the nucleus and less shielded</b>, so much more energy is needed.",
+  "marks": [
+   "large jump <b>after the 6th</b> electron → Group 6",
+   "7th removed from a <b>lower energy level / closer to nucleus</b>",
+   "<b>less shielded</b>"
+  ],
+  "trap": "ER 2023 Q01.3: the jump is NOT due to pairing of electrons and not just 'a full shell'.",
+  "source": "MS 7404/1 Jun 2023 Q01.3; Jun 2020 Q01.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-015",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "explain",
+  "front": "Why is the third ionisation energy of magnesium much larger than its second?",
+  "back": "The third electron is removed from the <b>2p sub-shell / second energy level</b>, which is <b>closer to the nucleus</b> and <b>less shielded</b> than the 3s electrons.",
+  "marks": [
+   "electron removed from <b>2p / lower energy level</b> closer to nucleus",
+   "<b>less shielded</b>"
+  ],
+  "trap": "ER 2022 Q01.3: many just said 'removed from a full shell'; discuss the lower energy level and shielding.",
+  "source": "MS 7404/1 Jun 2022 Q01.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-016",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "recall",
+  "front": "Which Period 3 element has the highest first ionisation energy and which the lowest?",
+  "back": "Highest: <b>argon</b>. Lowest: <b>sodium</b>.",
+  "marks": [
+   "<b>Ar</b> highest",
+   "<b>Na</b> lowest"
+  ],
+  "trap": "ER 2018 Q18: many chose sulfur as the highest; sulfur is BELOW phosphorus.",
+  "source": "ER 7404/1 2018 Q18",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-017",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "explain",
+  "front": "How does the trend in first IE across a period give evidence for sub-shells?",
+  "back": "The small drops (Group 2 to 3, Group 5 to 6) show that electrons in the same shell are not all at the same energy: the <b>p electrons are higher in energy than s</b>, and <b>pairing within a p orbital</b> raises energy. This fits s and p sub-shells.",
+  "marks": [
+   "drop at Group 3 → <b>p sub-shell higher energy than s</b>",
+   "drop at Group 6 → <b>electron pairing</b> in p orbital"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.1.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-018",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "explain",
+  "front": "How do successive ionisation energies give evidence for electron shells?",
+  "back": "Plotting successive IEs shows <b>large jumps</b> each time an electron is removed from a <b>new shell closer to the nucleus</b>; the number of electrons between jumps equals the number in each shell (e.g. Na: 1, then 8, then 2).",
+  "marks": [
+   "<b>big jumps</b> when a new (inner) shell is reached",
+   "group from number of electrons before the first jump"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.1.3; MS 7404/1 Jun 2022 Q11",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-019",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "explain",
+  "front": "Na<sup>+</sup> and F<sup>−</sup> have the same electron configuration. Which is smaller and why?",
+  "back": "<b>Na<sup>+</sup> is smaller</b>. Both are isoelectronic (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup>, same shielding), but Na<sup>+</sup> has <b>more protons</b> (11 vs 9), so there is a <b>stronger attraction between the nucleus and the outer electrons</b>.",
+  "marks": [
+   "same electron arrangement / <b>isoelectronic</b>",
+   "Na<sup>+</sup> has <b>more protons</b>",
+   "<b>stronger attraction</b> for (outer) electrons"
+  ],
+  "trap": "ER 2018/2019: answers said 'same size because same electrons', or talked about atomic radius. Any reference to different numbers of electrons in the ions loses the mark.",
+  "source": "MS 7404/1 Jun 2018 Q2.4; Jun 2019 Q01.1; ER 2018, 2019",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-020",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "recall",
+  "front": "Which of these ions has the largest ionic radius: O<sup>2−</sup>, F<sup>−</sup>, Na<sup>+</sup>, Mg<sup>2+</sup>? Explain.",
+  "back": "<b>O<sup>2−</sup></b>. All are isoelectronic (10 electrons); O<sup>2−</sup> has the <b>fewest protons (8)</b>, so the weakest attraction for the electrons.",
+  "marks": [
+   "<b>O<sup>2−</sup></b>",
+   "isoelectronic, <b>fewest protons</b>"
+  ],
+  "trap": "ER 2022 Q17: a common wrong answer was the ion with the smallest radius (Mg<sup>2+</sup>).",
+  "source": "ER 7404/1 2022 Q17; MS Jun 2020 Q15",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-021",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "recall",
+  "front": "Which blocks are s, p, d and f in the Periodic Table, and how are elements assigned to a block?",
+  "back": "An element is in the block of the <b>sub-shell its highest-energy electron occupies</b>: Groups 1 and 2 s-block; Groups 3 to 0 p-block; transition metals d-block; lanthanides/actinides f-block.",
+  "marks": [
+   "block = sub-shell of the <b>highest energy electron</b>"
+  ],
+  "trap": "ER 2022 Q20: samarium is f-block.",
+  "source": "ER 7404/1 2022 Q20",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-p-3113-022",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.1.3",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "recall",
+  "front": "How many unpaired electrons are in a carbon atom, an oxygen atom and a nitrogen atom?",
+  "back": "C (2p<sup>2</sup>): <b>2</b>; O (2p<sup>4</sup>): <b>2</b>; N (2p<sup>3</sup>): <b>3</b>. Electrons occupy p orbitals singly before pairing.",
+  "marks": [
+   "C 2, O 2, N 3"
+  ],
+  "trap": "ER 2022 Q10: only half chose correctly; draw the boxes.",
+  "source": "ER 7404/1 2022 Q10",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-p-3121-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.1",
+  "topic": "Relative masses",
+  "type": "definition",
+  "front": "Define <b>relative atomic mass</b>, A<sub>r</sub>.",
+  "back": "The <b>average mass of an atom of an element</b> compared with <b>1/12 of the mass of an atom of carbon-12</b>.",
+  "marks": [
+   "<b>(weighted) average mass of an atom</b> of an element",
+   "compared to <b>1/12 the mass of an atom of <sup>12</sup>C</b>"
+  ],
+  "trap": "Writing 'mass of an atom compared to carbon-12' (missing 1/12) or 'mass of an element'.",
+  "source": "MS 7404/1 Jun 2020 Q03.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3121-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.1",
+  "topic": "Relative masses",
+  "type": "definition",
+  "front": "Define <b>relative molecular mass</b>, M<sub>r</sub>.",
+  "back": "The <b>average mass of a molecule</b> compared with <b>1/12 of the mass of an atom of carbon-12</b>. (Also: the sum of the relative atomic masses of the atoms in the formula.)",
+  "marks": [
+   "<b>average mass of one molecule</b> (or sum of average masses of atoms in formula)",
+   "compared to <b>1/12 mass of an atom of <sup>12</sup>C</b>"
+  ],
+  "trap": "ER 2018 Q06.1: many gave the Ar definition instead of the Mr one.",
+  "source": "MS 7404/1 Jun 2018 Q6.1; ER 2018",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3121-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.1",
+  "topic": "Relative masses",
+  "type": "recall",
+  "front": "What term is used instead of relative molecular mass for ionic compounds such as NaCl, and why?",
+  "back": "<b>Relative formula mass</b>, because ionic compounds are lattices of ions, not molecules.",
+  "marks": [
+   "<b>relative formula mass</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.2.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-p-3121-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.1",
+  "topic": "Relative masses",
+  "type": "calculation",
+  "front": "Calculate the M<sub>r</sub> of CuSO<sub>4</sub>·5H<sub>2</sub>O. (Cu 63.5, S 32.1, O 16.0, H 1.0)",
+  "back": "63.5 + 32.1 + 4(16.0) + 5(18.0) = <b>249.6</b>",
+  "marks": [
+   "water of crystallisation <b>5 × 18.0</b> included",
+   "<b>249.6</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.2.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3122-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.2",
+  "topic": "The mole and concentration",
+  "type": "definition",
+  "front": "What is the Avogadro constant, and what is one mole?",
+  "back": "The Avogadro constant (L = 6.022 × 10<sup>23</sup> mol<sup>−1</sup>, given in exams) is the <b>number of particles in one mole</b>. One mole is the amount of substance containing that many particles (atoms, molecules, ions or electrons).",
+  "marks": [
+   "<b>number of particles in a mole</b>",
+   "6.022 × 10<sup>23</sup> (given, not recalled)"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.2.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3122-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.2",
+  "topic": "The mole and concentration",
+  "type": "calculation",
+  "front": "How many sodium and sulfate ions in total are in 2.84 g of Na<sub>2</sub>SO<sub>4</sub>? (Mr 142.1, L = 6.022 × 10<sup>23</sup>)",
+  "back": "n = 2.84 ÷ 142.1 = 0.0200 mol<br>Each formula unit has 3 ions: 0.0200 × 3 × 6.022 × 10<sup>23</sup> = <b>3.61 × 10<sup>22</sup> ions</b>",
+  "marks": [
+   "<b>n = m/Mr</b>",
+   "× <b>3 ions</b> per formula",
+   "× L = 3.61 × 10<sup>22</sup>"
+  ],
+  "trap": "ER 2017 Q14: many used the wrong formula NaSO<sub>4</sub>. ER 2018 Q11: the popular wrong answer was double the correct one; read what particle is asked for.",
+  "source": "ER 7404/1 2017 Q14; 2018 Q11",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3122-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.2",
+  "topic": "The mole and concentration",
+  "type": "calculation",
+  "front": "Calculate the concentration of a solution made by dissolving 5.30 g of Na<sub>2</sub>CO<sub>3</sub> (Mr 106.0) to make 250 cm<sup>3</sup> of solution.",
+  "back": "n = 5.30 ÷ 106.0 = 0.0500 mol<br>c = n/V = 0.0500 ÷ 0.250 dm<sup>3</sup> = <b>0.200 mol dm<sup>−3</sup></b>",
+  "marks": [
+   "<b>n = m/Mr</b>",
+   "volume in <b>dm<sup>3</sup></b> (÷1000)",
+   "<b>c = n/V</b> = 0.200 mol dm<sup>−3</sup>"
+  ],
+  "trap": "ER 2022 Q02.2: errors were a wrong Mr or rearranging c = n/V wrongly.",
+  "source": "MS 7404/1 Jun 2022 Q02.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3122-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.2",
+  "topic": "The mole and concentration",
+  "type": "recall",
+  "front": "Give the three key mole relationships used in AS calculations.",
+  "back": "n = <b>mass ÷ M<sub>r</sub></b><br>n = <b>concentration × volume (dm<sup>3</sup>)</b> = c × V(cm<sup>3</sup>)/1000<br>number of particles = <b>n × L</b>",
+  "marks": [
+   "<b>n = m/M<sub>r</sub></b>",
+   "<b>n = cV</b> (V in dm<sup>3</sup>)",
+   "<b>N = nL</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.2.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3122-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.2",
+  "topic": "The mole and concentration",
+  "type": "calculation",
+  "front": "How many atoms are in 0.500 mol of water? (L = 6.022 × 10<sup>23</sup>)",
+  "back": "Each H<sub>2</sub>O has 3 atoms: 0.500 × 3 × 6.022 × 10<sup>23</sup> = <b>9.03 × 10<sup>23</sup> atoms</b>",
+  "marks": [
+   "× <b>3 atoms per molecule</b>",
+   "9.03 × 10<sup>23</sup>"
+  ],
+  "trap": "Answering with the number of molecules (3.01 × 10<sup>23</sup>).",
+  "source": "Spec 3.1.2.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3122-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.2",
+  "topic": "The mole and concentration",
+  "type": "recall",
+  "front": "Convert: 250 cm<sup>3</sup> to dm<sup>3</sup>; 0.0350 dm<sup>3</sup> to m<sup>3</sup>; 1.20 g dm<sup>−3</sup> of NaOH to mol dm<sup>−3</sup>.",
+  "back": "250 cm<sup>3</sup> = <b>0.250 dm<sup>3</sup></b><br>0.0350 dm<sup>3</sup> = <b>3.50 × 10<sup>−5</sup> m<sup>3</sup></b><br>1.20 ÷ 40.0 = <b>0.0300 mol dm<sup>−3</sup></b>",
+  "marks": [
+   "cm<sup>3</sup> ÷ 1000 = dm<sup>3</sup>",
+   "dm<sup>3</sup> ÷ 1000 = m<sup>3</sup>",
+   "g dm<sup>−3</sup> ÷ M<sub>r</sub> = mol dm<sup>−3</sup>"
+  ],
+  "trap": "Every general comment in the ERs (2018 to 2023) says students lose marks on unit conversions.",
+  "source": "ER 7404/1 2018, 2019, 2022, 2023 general comments",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3122-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.2",
+  "topic": "The mole and concentration",
+  "type": "calculation",
+  "front": "Which contains more molecules: 1.00 g of hydrogen gas, or 1.00 dm<sup>3</sup> of hydrogen gas at room temperature and pressure (molar volume about 24 dm<sup>3</sup>)?",
+  "back": "1.00 g H<sub>2</sub> = 1.00 ÷ 2.0 = <b>0.500 mol</b>; 1.00 dm<sup>3</sup> ≈ 1 ÷ 24 = <b>0.042 mol</b>. The <b>1.00 g sample</b> has about 12 times more molecules.",
+  "marks": [
+   "1 g H<sub>2</sub> = <b>0.5 mol</b>",
+   "1 dm<sup>3</sup> gas ≈ <b>0.04 mol</b>"
+  ],
+  "trap": "ER 2019 Q09: only about a third saw that 1 g of H<sub>2</sub> holds far more molecules than 1 dm<sup>3</sup>.",
+  "source": "ER 7404/1 2019 Q09",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-p-3122-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.2",
+  "topic": "The mole and concentration",
+  "type": "calculation",
+  "front": "A toothpaste contains 1.21 × 10<sup>−3</sup> g of NaF in every 1.00 g. Express this as a concentration in ppm.",
+  "back": "ppm = (mass of substance ÷ total mass) × 10<sup>6</sup>. E.g. 1.21 × 10<sup>−3</sup> g of NaF in 1.00 g of toothpaste = 1210 ppm (that is 1210 mg per kg).",
+  "marks": [
+   "ppm = <b>mass per 10<sup>6</sup> of total mass</b>",
+   "equivalently <b>mg per kg</b>"
+  ],
+  "trap": "ER 2018 Q02.1: students got confused by mixed units (g, kg, mg). Write what each step calculates.",
+  "source": "MS 7404/1 Jun 2018 Q2.1; ER 2018",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-p-3123-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.3",
+  "topic": "Ideal gas equation",
+  "type": "recall",
+  "front": "State the ideal gas equation and the SI units of each quantity.",
+  "back": "<b>pV = nRT</b><br>p in <b>Pa</b>, V in <b>m<sup>3</sup></b>, n in mol, R = 8.31 J K<sup>−1</sup> mol<sup>−1</sup> (given), T in <b>K</b>.",
+  "marks": [
+   "<b>pV = nRT</b>",
+   "<b>Pa, m<sup>3</sup>, K</b>"
+  ],
+  "trap": "ER 2023 Q04: incorrect rearrangements and unit conversions were common.",
+  "source": "Spec 3.1.2.3; ER 7404/1 2023 Q04",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3123-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.3",
+  "topic": "Ideal gas equation",
+  "type": "recall",
+  "front": "Give the conversions needed for pV = nRT: kPa, cm<sup>3</sup>, dm<sup>3</sup> and °C.",
+  "back": "kPa × 10<sup>3</sup> = Pa<br>cm<sup>3</sup> × 10<sup>−6</sup> = m<sup>3</sup><br>dm<sup>3</sup> × 10<sup>−3</sup> = m<sup>3</sup><br>°C + 273 = K",
+  "marks": [
+   "<b>×10<sup>3</sup></b> for kPa",
+   "<b>×10<sup>−6</sup></b> for cm<sup>3</sup>",
+   "<b>×10<sup>−3</sup></b> for dm<sup>3</sup>",
+   "<b>+273</b> for K"
+  ],
+  "trap": "MS 2022 P2: using 1250 K instead of 1523 K, or (1250 − 273) K, loses the mark.",
+  "source": "MS 7404/2 Jun 2022 Q04.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3123-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.3",
+  "topic": "Ideal gas equation",
+  "type": "calculation",
+  "front": "0.250 g of a volatile liquid vaporises to give 95.0 cm<sup>3</sup> of gas at 373 K and 101 kPa. Calculate its M<sub>r</sub>. (R = 8.31)",
+  "back": "n = pV/RT = (101 000 × 95.0 × 10<sup>−6</sup>) ÷ (8.31 × 373) = 3.10 × 10<sup>−3</sup> mol<br>M<sub>r</sub> = 0.250 ÷ 3.10 × 10<sup>−3</sup> = <b>80.8</b>",
+  "marks": [
+   "<b>n = pV/RT</b>",
+   "three unit conversions (<b>Pa, m<sup>3</sup>, K</b>)",
+   "<b>M<sub>r</sub> = m/n</b> = 80.8"
+  ],
+  "trap": "ER 2018 Q06.1: many did not convert the units.",
+  "source": "MS 7404/1 Jun 2018 Q6.1; Jun 2020 Q08.1; 7404/2 Jun 2017 Q02.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3123-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.3",
+  "topic": "Ideal gas equation",
+  "type": "explain",
+  "front": "In the volatile-liquid M<sub>r</sub> experiment, some vapour escapes before the volume is read. What happens to the calculated M<sub>r</sub>?",
+  "back": "The recorded <b>volume is too low</b>, so the calculated <b>moles are too small</b>. M<sub>r</sub> = mass ÷ moles, so the <b>M<sub>r</sub> is too high</b>.",
+  "marks": [
+   "<b>lower volume recorded</b> / fewer moles calculated",
+   "<b>M<sub>r</sub> greater</b> than the true value"
+  ],
+  "trap": "ER 2018 Q06.2: most said the M<sub>r</sub> would be LESS. Follow it through pV = nRT.",
+  "source": "MS 7404/1 Jun 2018 Q6.2; Jun 2020 Q08.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3123-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.3",
+  "topic": "Ideal gas equation",
+  "type": "calculation",
+  "front": "0.240 g of magnesium reacts with excess hydrochloric acid. What volume of hydrogen (in cm<sup>3</sup>) forms at 298 K and 100 kPa?",
+  "back": "Mg + 2HCl → MgCl<sub>2</sub> + H<sub>2</sub> so n(H<sub>2</sub>) = n(Mg) = 0.240 ÷ 24.3 = 9.88 × 10<sup>−3</sup> mol<br>V = nRT/p = 9.88 × 10<sup>−3</sup> × 8.31 × 298 ÷ 100 000 = 2.45 × 10<sup>−4</sup> m<sup>3</sup> = <b>245 cm<sup>3</sup></b>",
+  "marks": [
+   "mole ratio <b>1 : 1</b>",
+   "<b>V = nRT/p</b> in m<sup>3</sup>",
+   "× 10<sup>6</sup> → <b>245 cm<sup>3</sup></b>"
+  ],
+  "trap": "ER 2022 P2 Q04.1: some multiplied an answer already in m<sup>3</sup> by 10<sup>3</sup> or 10<sup>6</sup> for no reason.",
+  "source": "Spec 3.1.2.3; ER 7404/2 2022 Q04.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3123-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.3",
+  "topic": "Ideal gas equation",
+  "type": "calculation",
+  "front": "A metal nitrate M(NO<sub>3</sub>)<sub>2</sub> decomposes: 2M(NO<sub>3</sub>)<sub>2</sub> → 2MO + 4NO<sub>2</sub> + O<sub>2</sub>. Outline how to find M from the total gas volume.",
+  "back": "1 Convert p, V, T to Pa, m<sup>3</sup>, K; n(gas) = pV/RT.<br>2 Use the ratio: 2 mol nitrate give 5 mol gas, so n(nitrate) = n(gas) × 2/5.<br>3 M<sub>r</sub> = mass ÷ n; A<sub>r</sub>(M) = M<sub>r</sub> − 124.0 (for 2 NO<sub>3</sub>), then match a Group 2 metal.",
+  "marks": [
+   "<b>n = pV/RT</b> with conversions",
+   "use the <b>equation ratio 2 : 5</b>",
+   "<b>M<sub>r</sub> = m/n</b>, subtract 124.0"
+  ],
+  "trap": "ER 2023 Q04: a good number ignored the stoichiometry of the equation.",
+  "source": "MS 7404/1 Jun 2023 Q04",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3123-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.3",
+  "topic": "Ideal gas equation",
+  "type": "calculation",
+  "front": "What volume, in m<sup>3</sup>, does 0.500 mol of an ideal gas occupy at 298 K and 100 kPa?",
+  "back": "V = nRT/p = 0.500 × 8.31 × 298 ÷ 100 000 = <b>0.0124 m<sup>3</sup></b> (12.4 dm<sup>3</sup>)",
+  "marks": [
+   "<b>V = nRT/p</b>",
+   "p in Pa",
+   "<b>0.0124 m<sup>3</sup></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.2.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3123-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.3",
+  "topic": "Ideal gas equation",
+  "type": "calculation",
+  "front": "20 cm<sup>3</sup> of methane is burned with 50 cm<sup>3</sup> of oxygen; all volumes measured at the same T and p (water as liquid). What is the final gas volume?",
+  "back": "CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O(l)<br>20 cm<sup>3</sup> CH<sub>4</sub> uses 40 cm<sup>3</sup> O<sub>2</sub>, making 20 cm<sup>3</sup> CO<sub>2</sub>; 10 cm<sup>3</sup> O<sub>2</sub> is left.<br>Total = <b>30 cm<sup>3</sup></b>",
+  "marks": [
+   "gas volumes in the <b>mole ratio</b>",
+   "include the <b>unreacted excess</b> gas"
+  ],
+  "trap": "ER 2018 Q13: most forgot the unreacted gas left over.",
+  "source": "ER 7404/1 2018 Q13; 2019 Q21",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3124-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.4",
+  "topic": "Empirical and molecular formulae",
+  "type": "definition",
+  "front": "Define <b>empirical formula</b> and <b>molecular formula</b>.",
+  "back": "Empirical formula: the <b>simplest whole-number ratio of atoms</b> of each element in a compound.<br>Molecular formula: the <b>actual number of atoms</b> of each element in a molecule.",
+  "marks": [
+   "<b>simplest whole number ratio</b> of atoms",
+   "<b>actual number</b> of atoms of each element"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.2.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3124-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.4",
+  "topic": "Empirical and molecular formulae",
+  "type": "calculation",
+  "front": "A compound is 40.0% C, 6.7% H and 53.3% O by mass, and M<sub>r</sub> = 180. Find the empirical and molecular formulae.",
+  "back": "C 40.0/12.0 = 3.33; H 6.7/1.0 = 6.7; O 53.3/16.0 = 3.33<br>÷ 3.33 → 1 : 2 : 1, empirical formula <b>CH<sub>2</sub>O</b> (M<sub>r</sub> 30.0)<br>180 ÷ 30 = 6, molecular formula <b>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></b>",
+  "marks": [
+   "<b>divide % by A<sub>r</sub></b>",
+   "÷ smallest → <b>CH<sub>2</sub>O</b>",
+   "M<sub>r</sub> ÷ empirical mass → <b>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></b>"
+  ],
+  "trap": "Formulae given without working cannot score the working marks.",
+  "source": "MS 7404/2 Jun 2017 Q02.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3124-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.4",
+  "topic": "Empirical and molecular formulae",
+  "type": "calculation",
+  "front": "A hydrocarbon is 83.7% carbon and has M<sub>r</sub> 86. Find its molecular formula.",
+  "back": "C 83.7/12.0 = 6.975; H 16.3/1.0 = 16.3 → ratio 1 : 2.34 → ×3 = 3 : 7, empirical <b>C<sub>3</sub>H<sub>7</sub></b> (43). 86 ÷ 43 = 2 → <b>C<sub>6</sub>H<sub>14</sub></b>",
+  "marks": [
+   "divide by A<sub>r</sub>",
+   "C<sub>3</sub>H<sub>7</sub>",
+   "<b>C<sub>6</sub>H<sub>14</sub></b>"
+  ],
+  "trap": "Rounding 2.34 to 2 instead of multiplying to get a whole-number ratio.",
+  "source": "MS 7404/2 Jun 2017 Q02.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3124-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.4",
+  "topic": "Empirical and molecular formulae",
+  "type": "practical",
+  "front": "How is the empirical formula of magnesium oxide found by experiment?",
+  "back": "Weigh a crucible + lid, add Mg ribbon, reweigh. Heat strongly, <b>lifting the lid now and then</b> to let oxygen in without losing MgO smoke. Heat to <b>constant mass</b>. Mass of O = final − Mg mass; convert both to moles and find the ratio (should be 1 : 1).",
+  "marks": [
+   "weigh Mg and product",
+   "lift lid occasionally; <b>heat to constant mass</b>",
+   "moles of Mg and O → ratio"
+  ],
+  "trap": "Losing white MgO smoke makes the oxygen mass too low.",
+  "source": "Spec 3.1.2.4 (could-do practical)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "definition",
+  "front": "Give the expression for percentage atom economy.",
+  "back": "% atom economy = <b>(M<sub>r</sub> of desired product ÷ sum of M<sub>r</sub> of all reactants) × 100</b>, using the balanced equation coefficients.",
+  "marks": [
+   "<b>M<sub>r</sub> desired product / Σ M<sub>r</sub> all reactants × 100</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.2.5",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "calculation",
+  "front": "Calculate the atom economy for making ethanol by fermentation: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → 2C<sub>2</sub>H<sub>5</sub>OH + 2CO<sub>2</sub>.",
+  "back": "2 × 46.0 ÷ 180.0 × 100 = <b>51.1%</b> (hydration of ethene, C<sub>2</sub>H<sub>4</sub> + H<sub>2</sub>O → C<sub>2</sub>H<sub>5</sub>OH, is 100%).",
+  "marks": [
+   "use <b>2 × 46.0</b> for the product",
+   "<b>51.1%</b>"
+  ],
+  "trap": "Forgetting the coefficient 2 on the product.",
+  "source": "MS 7404/1 Jun 2017 Q06.4; 7404/2 Jun 2020 Q03",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "explain",
+  "front": "Give economic, environmental and ethical reasons why chemists want a high atom economy.",
+  "back": "More of the reactant atoms end up in the <b>desired product</b> and <b>fewer by-products</b> are made: less waste to dispose of (environmental), reactants are not wasted so the process is <b>cheaper</b> (economic), and finite raw materials are used <b>more sustainably</b> (ethical).",
+  "marks": [
+   "<b>maximise</b> the mass of reactants ending up in <b>desired product</b>",
+   "<b>minimise by-products / waste</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2020 Q03 M6; Spec 3.1.2.5",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "calculation",
+  "front": "0.486 g of magnesium is burned and gives 0.720 g of MgO. Calculate the percentage yield.",
+  "back": "n(Mg) = 0.486 ÷ 24.3 = 0.0200 mol → theoretical MgO = 0.0200 × 40.3 = 0.806 g<br>% yield = 0.720 ÷ 0.806 × 100 = <b>89.3%</b>",
+  "marks": [
+   "moles of limiting reactant",
+   "<b>theoretical mass</b> of product",
+   "% yield = actual ÷ theoretical × 100"
+  ],
+  "trap": "ER 2019 Q23 and ER 2023 P2: yield is NOT mass of product ÷ mass of reactant; use moles.",
+  "source": "ER 7404/1 2019 Q23; ER 7404/2 2023 Q07.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "explain",
+  "front": "Why is the percentage yield usually less than 100%?",
+  "back": "The reaction may be <b>reversible / incomplete</b>, there may be <b>side reactions</b>, and product is <b>lost during transfer or purification</b>.",
+  "marks": [
+   "incomplete / reversible reaction",
+   "side reactions",
+   "losses on transfer / separation"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.2.5",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "practical",
+  "front": "RP1: describe how to make up 250 cm<sup>3</sup> of a standard solution from a weighed solid.",
+  "back": "1 Weigh the solid in a weighing boat, tip into a beaker, <b>reweigh the boat</b> (weigh by difference).<br>2 <b>Dissolve</b> in a little distilled water, stirring.<br>3 Pour into a <b>250 cm<sup>3</sup> volumetric flask</b> with a funnel; <b>rinse the beaker, rod and funnel into the flask</b>.<br>4 Add distilled water until the <b>bottom of the meniscus is on the mark</b> (last part dropwise).<br>5 Stopper and <b>invert several times</b> to mix.",
+  "marks": [
+   "<b>weigh by difference</b> (or wash boat into beaker)",
+   "<b>dissolve</b> before making up to volume",
+   "<b>volumetric flask</b> with <b>washings</b>",
+   "<b>bottom of meniscus</b> on graduation mark",
+   "<b>invert / shake</b> to mix"
+  ],
+  "trap": "ER 2019 P2: many didn't know the mass actually dissolved, added 250 cm<sup>3</sup> before dissolving, used no volumetric flask, or did not invert. ER 2023: say where the washings go.",
+  "source": "MS 7404/1 Jun 2016 Q03.4; Jun 2023 Q03.1; ER 7404/2 2019 Q7.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "practical",
+  "front": "How do you weigh an accurate mass of solid 'by difference'?",
+  "back": "Weigh the weighing boat <b>with the solid</b>, tip the solid into the beaker, then <b>reweigh the empty boat</b>; mass added = difference. (Or zero the balance with the beaker on it and add solid directly.)",
+  "marks": [
+   "weigh boat + solid, <b>transfer</b>, then <b>reweigh boat</b>",
+   "subtract to find mass transferred"
+  ],
+  "trap": "ER 2022 Q02.1: just writing 'weigh by difference' without describing it did not score.",
+  "source": "MS 7404/1 Jun 2022 Q02.1; ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "practical",
+  "front": "In a titration, what should each piece of glassware be rinsed with: burette, pipette, conical flask?",
+  "back": "<b>Burette</b>: the solution it will contain. <b>Pipette</b>: the solution it will deliver. <b>Conical flask</b>: <b>distilled water</b> only.<br>Water in the flask doesn't change the moles of reactant; water in the burette or pipette would dilute the solution.",
+  "marks": [
+   "burette rinsed with <b>the solution it holds</b> (not water: dilutes it)",
+   "flask rinsed with <b>distilled water</b> (does not change moles)"
+  ],
+  "trap": "ER 2017 Q16, 2018 Q20, 2023 Q10 and Q11: rinsing the flask with a reagent, or the pipette/burette with water, are common wrong choices.",
+  "source": "MS 7404/1 Jun 2019 Q06.4; Jun 2022 Q02.3; 7404/2 Jun 2018 Q2.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-009",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "definition",
+  "front": "What are concordant titres and how is the mean titre found?",
+  "back": "Concordant titres are <b>within 0.10 cm<sup>3</sup> of each other</b>. The mean titre is the <b>average of the concordant titres only</b> (ignore the rough and any outliers), quoted to 2 dp.",
+  "marks": [
+   "<b>within 0.10 cm<sup>3</sup></b>",
+   "mean of <b>concordant results only</b>"
+  ],
+  "trap": "ER 2019 Q06.1 and ER 2022 Q02.4: students averaged all titres. MS: do not say 'identical results'. Titres must be recorded to 2 dp.",
+  "source": "MS 7404/2 Jun 2017 Q05.3; Jun 2018 Q2.3; ER 7404/1 2019, 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-010",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "calculation",
+  "front": "Titres: rough 25.2, 23.90, 23.70, 24.00 cm<sup>3</sup>. Calculate the mean titre.",
+  "back": "Concordant: 23.90 and 24.00 (within 0.10). Mean = (23.90 + 24.00) ÷ 2 = <b>23.95 cm<sup>3</sup></b>",
+  "marks": [
+   "choose <b>titrations 1 and 3</b> only",
+   "<b>23.95 cm<sup>3</sup></b> (2 dp)"
+  ],
+  "trap": "MS 2018: 23.86 (all three used) and 24.0 (wrong dp) lose marks.",
+  "source": "MS 7404/2 Jun 2018 Q2.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-011",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "calculation",
+  "front": "25.0 cm<sup>3</sup> of 0.100 mol dm<sup>−3</sup> NaOH is neutralised by a mean of 21.85 cm<sup>3</sup> of H<sub>2</sub>SO<sub>4</sub>. Find the acid concentration.",
+  "back": "2NaOH + H<sub>2</sub>SO<sub>4</sub> → Na<sub>2</sub>SO<sub>4</sub> + 2H<sub>2</sub>O<br>n(NaOH) = 0.100 × 0.0250 = 2.50 × 10<sup>−3</sup> mol; n(H<sub>2</sub>SO<sub>4</sub>) = 1.25 × 10<sup>−3</sup> mol<br>c = 1.25 × 10<sup>−3</sup> ÷ 0.02185 = <b>0.0572 mol dm<sup>−3</sup></b>",
+  "marks": [
+   "moles of the known solution",
+   "<b>÷ 2</b> from the equation",
+   "<b>c = n/V</b> = 0.0572 mol dm<sup>−3</sup>"
+  ],
+  "trap": "ER 2019 Q06.1: students mixed up the two volumes and used the wrong scaling factor for a non 1 : 1 reaction.",
+  "source": "MS 7404/1 Jun 2019 Q06.1; Jun 2020 Q02.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-012",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "calculation",
+  "front": "Calculate the percentage uncertainty in a titre of 22.50 cm<sup>3</sup> if each burette reading has an uncertainty of ±0.05 cm<sup>3</sup>.",
+  "back": "A titre uses <b>two readings</b>, so uncertainty = 2 × 0.05 = ±0.10 cm<sup>3</sup>.<br>% uncertainty = 0.10 ÷ 22.50 × 100 = <b>0.44%</b>",
+  "marks": [
+   "<b>two readings → ±0.10 cm<sup>3</sup></b>",
+   "÷ titre × 100 = 0.44%"
+  ],
+  "trap": "Some used the mean titre when the question asked about a single titre (MS 2022: uncertainty ÷ their run 1).",
+  "source": "MS 7404/1 Jun 2022 Q02.5; 7404/2 Jun 2018 Q2.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-013",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "calculation",
+  "front": "Find the % uncertainty in: (a) a 25.0 cm<sup>3</sup> pipette, ±0.06 cm<sup>3</sup>; (b) a 250 cm<sup>3</sup> volumetric flask, ±0.20 cm<sup>3</sup>.",
+  "back": "(a) 0.06 ÷ 25.0 × 100 = <b>0.24%</b><br>(b) 0.20 ÷ 250 × 100 = <b>0.080%</b><br>Do <b>not</b> double these: each is a single measurement.",
+  "marks": [
+   "<b>0.24%</b>",
+   "<b>0.080%</b>",
+   "not doubled (one reading)"
+  ],
+  "trap": "ER 2019 Q06.2 and ER 2023 Q03.2: doubling the uncertainty was the most common error.",
+  "source": "MS 7404/1 Jun 2019 Q06.2; Jun 2023 Q03.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-014",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "practical",
+  "front": "How could the percentage uncertainty in a titre be reduced without changing the apparatus?",
+  "back": "Make the titre <b>larger</b>: use a <b>more dilute solution in the burette</b> (or a more concentrated solution / larger volume in the flask). The fixed ±0.10 cm<sup>3</sup> is then a smaller fraction.",
+  "marks": [
+   "<b>larger titre</b>",
+   "e.g. <b>more dilute</b> solution in the burette"
+  ],
+  "trap": "ER 2018 Q22 and 2023 Q11: many chose 'fill the burette to 0.00' or 'rinse with water'; neither changes the uncertainty.",
+  "source": "MS 7404/1 Jun 2023 Q11; ER 2018 Q22; MS Jun 2016 Q03.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-015",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "practical",
+  "front": "Why is the funnel removed from the burette before taking the initial reading?",
+  "back": "Drops of solution left in the funnel could <b>drip into the burette</b> during the titration, making the measured titre wrong (lower than the true volume delivered).",
+  "marks": [
+   "solution <b>drips from funnel into burette</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2020 Q02.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-016",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "practical",
+  "front": "An air bubble is in the burette jet at the start and disappears during the titration. Explain the effect.",
+  "back": "The <b>solution fills the jet space</b> that the bubble occupied, but that volume never enters the flask. The recorded titre is <b>larger than the volume actually added</b>.",
+  "marks": [
+   "solution <b>replaces the air bubble / fills the jet</b>",
+   "titre recorded too large"
+  ],
+  "trap": "ER 2019 Q06.3: 'the final reading is higher' alone is not enough; explain that solution fills the bubble.",
+  "source": "MS 7404/1 Jun 2019 Q06.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-017",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "practical",
+  "front": "Why are the inside walls of the conical flask rinsed with distilled water near the end point?",
+  "back": "To make sure <b>all the solution from the burette (and the reactant on the walls) is in the reaction mixture</b>. Water does not change the number of moles, so the result is unaffected.",
+  "marks": [
+   "ensures <b>all reactants are in the mixture</b>",
+   "water <b>does not change moles</b>"
+  ],
+  "trap": "MS: 'transfer of all the acid alone is not enough' unless linked to reacting.",
+  "source": "MS 7404/2 Jun 2017 Q05.2; MS 7404/1 Jun 2019 Q06.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-018",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "practical",
+  "front": "Give four points of good titration technique that improve accuracy.",
+  "back": "Use a <b>white tile</b> under the flask; <b>swirl</b> the flask; add <b>dropwise near the end point</b>; read the <b>bottom of the meniscus at eye level</b>; use only <b>a few drops (2 to 3) of indicator</b>; titrate until a <b>permanent</b> colour change.",
+  "marks": [
+   "white tile / swirl",
+   "dropwise near end point",
+   "bottom of meniscus at eye level",
+   "few drops of indicator"
+  ],
+  "trap": "MS 2022 LOR: too much indicator affects the end point; stopping when the colour 'just' changes without swirling means not all acid has reacted.",
+  "source": "MS 7404/1 Jun 2022 Q02.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-019",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "practical",
+  "front": "Why is a conical flask better than a beaker for a titration?",
+  "back": "There is <b>less chance of splashing / losing solution</b> when it is swirled.",
+  "marks": [
+   "<b>less splashing</b> when swirling"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2020 Q02.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-020",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "recall",
+  "front": "Give the colour change at the end point for methyl orange and for phenolphthalein when alkali is added from a burette to acid.",
+  "back": "Methyl orange: <b>red → orange</b> (yellow in excess alkali).<br>Phenolphthalein: <b>colourless → (pale) pink</b>.",
+  "marks": [
+   "methyl orange <b>red to orange</b>",
+   "phenolphthalein <b>colourless to pink</b>"
+  ],
+  "trap": "ER 2018 Q24: most said methyl orange goes red to yellow at the end point; the end point is orange.",
+  "source": "ER 7404/1 2018 Q24",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-021",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "calculation",
+  "front": "A hydrated salt MgSO<sub>4</sub>·xH<sub>2</sub>O (2.46 g) is heated to constant mass, leaving 1.20 g. Find x. (MgSO<sub>4</sub> 120.4, H<sub>2</sub>O 18.0)",
+  "back": "Mass of water = 2.46 − 1.20 = 1.26 g → 1.26 ÷ 18.0 = 0.0700 mol<br>MgSO<sub>4</sub>: 1.20 ÷ 120.4 = 0.00997 mol<br>x = 0.0700 ÷ 0.00997 = <b>7.0</b>",
+  "marks": [
+   "mass of <b>water lost</b> by difference",
+   "moles of water and anhydrous salt",
+   "ratio → <b>x = 7</b>"
+  ],
+  "trap": "ER 2018 Q03.1: many could not find the mass of water lost or put masses the wrong way round; give x to the dp asked.",
+  "source": "MS 7404/1 Jun 2018 Q3.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-022",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "practical",
+  "front": "Why must a hydrated salt be heated to constant mass, and what happens to x if it is not?",
+  "back": "Heating to constant mass ensures <b>all the water of crystallisation has been driven off</b>. If not, the mass of water lost is too small, so <b>x is too low</b>.",
+  "marks": [
+   "ensures <b>all water driven off</b>",
+   "otherwise <b>x too low</b>"
+  ],
+  "trap": "ER 2018 Q03.2: 'heat loss' is irrelevant here; it is about water not being removed.",
+  "source": "MS 7404/1 Jun 2018 Q3.2, Q3.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-023",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "calculation",
+  "front": "Describe how a back titration finds the mass of Mg(OH)<sub>2</sub> in an antacid tablet.",
+  "back": "Add a <b>known excess of HCl</b> to the tablet. Titrate the <b>leftover HCl</b> with NaOH. Acid that reacted = total HCl − excess HCl. Mg(OH)<sub>2</sub> + 2HCl → MgCl<sub>2</sub> + 2H<sub>2</sub>O, so n(Mg(OH)<sub>2</sub>) = n(HCl reacted) ÷ 2; × 58.3 for mass.",
+  "marks": [
+   "n(HCl) added",
+   "n(HCl left) = n(NaOH)",
+   "<b>subtract</b>, then <b>÷ 2</b>, × M<sub>r</sub>"
+  ],
+  "trap": "ER 2023 Q02.6: students ignored the 1 : 2 ratio or did not realise the NaOH only measures the excess acid.",
+  "source": "MS 7404/1 Jun 2023 Q02.6",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-024",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "equation",
+  "front": "Write an ionic equation for the neutralisation of any strong acid by any alkali, and for the reaction of carbonate ions with acid.",
+  "back": "H<sup>+</sup>(aq) + OH<sup>−</sup>(aq) → H<sub>2</sub>O(l)<br>CO<sub>3</sub><sup>2−</sup>(aq) + 2H<sup>+</sup>(aq) → CO<sub>2</sub>(g) + H<sub>2</sub>O(l)",
+  "marks": [
+   "<b>H<sup>+</sup> + OH<sup>−</sup> → H<sub>2</sub>O</b>",
+   "<b>CO<sub>3</sub><sup>2−</sup> + 2H<sup>+</sup> → CO<sub>2</sub> + H<sub>2</sub>O</b>"
+  ],
+  "trap": "Leaving spectator ions (Na<sup>+</sup>, Cl<sup>−</sup>) in an ionic equation.",
+  "source": "Spec 3.1.2.5",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-025",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "calculation",
+  "front": "25.0 cm<sup>3</sup> of diluted vinegar needs 22.40 cm<sup>3</sup> of 0.100 mol dm<sup>−3</sup> NaOH. Find the concentration of ethanoic acid.",
+  "back": "CH<sub>3</sub>COOH + NaOH → CH<sub>3</sub>COONa + H<sub>2</sub>O (1 : 1)<br>n = 0.100 × 0.02240 = 2.24 × 10<sup>−3</sup> mol<br>c = 2.24 × 10<sup>−3</sup> ÷ 0.0250 = <b>0.0896 mol dm<sup>−3</sup></b> (then × dilution factor for the original vinegar)",
+  "marks": [
+   "n(NaOH) = cV",
+   "<b>1 : 1</b> ratio",
+   "<b>0.0896 mol dm<sup>−3</sup></b>"
+  ],
+  "trap": "Forgetting to scale back up by the dilution factor when the original sample was diluted.",
+  "source": "Spec 3.1.2.5; MS 7404/1 Jun 2021 Q08.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3125-026",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.2.5",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "calculation",
+  "front": "In a reaction with two reactants, how do you decide which is limiting and use it?",
+  "back": "Work out the <b>moles of each reactant</b>, divide by its <b>coefficient</b> in the equation; the smaller value is the <b>limiting reagent</b>. Use its moles (with the ratio) for the product or for ΔH per mole.",
+  "marks": [
+   "moles of <b>both</b> reactants",
+   "compare using the <b>equation ratio</b>",
+   "use the <b>limiting</b> reagent"
+  ],
+  "trap": "ER 2017 Q03.1: the correct limiting reagent had to be used for full marks; many used the excess one.",
+  "source": "MS 7404/1 Jun 2017 Q03.1; Jun 2021 Q06",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3131-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.1",
+  "topic": "Ionic bonding",
+  "type": "definition",
+  "front": "Define <b>ionic bonding</b>.",
+  "back": "<b>Electrostatic attraction between oppositely charged ions</b> in a (giant) lattice.",
+  "marks": [
+   "<b>electrostatic attraction</b>",
+   "between <b>oppositely charged ions</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3131-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.1",
+  "topic": "Ionic bonding",
+  "type": "recall",
+  "front": "Give the formulae and charges of the sulfate, hydroxide, nitrate, carbonate and ammonium ions.",
+  "back": "SO<sub>4</sub><sup>2−</sup>, OH<sup>−</sup>, NO<sub>3</sub><sup>−</sup>, CO<sub>3</sub><sup>2−</sup>, NH<sub>4</sub><sup>+</sup>",
+  "marks": [
+   "sulfate <b>SO<sub>4</sub><sup>2−</sup></b>",
+   "hydroxide <b>OH<sup>−</sup></b>",
+   "nitrate <b>NO<sub>3</sub><sup>−</sup></b>",
+   "carbonate <b>CO<sub>3</sub><sup>2−</sup></b>",
+   "ammonium <b>NH<sub>4</sub><sup>+</sup></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3131-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.1",
+  "topic": "Ionic bonding",
+  "type": "recall",
+  "front": "Write the formulae of: sodium sulfate, aluminium sulfate, ammonium carbonate, calcium nitrate, magnesium nitride.",
+  "back": "Na<sub>2</sub>SO<sub>4</sub>, Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>, (NH<sub>4</sub>)<sub>2</sub>CO<sub>3</sub>, Ca(NO<sub>3</sub>)<sub>2</sub>, Mg<sub>3</sub>N<sub>2</sub>",
+  "marks": [
+   "balance the charges so the total is zero"
+  ],
+  "trap": "ER 2017 Q14: the popular wrong answer came from writing NaSO<sub>4</sub>. ER 2018: Be<sub>3</sub>N<sub>2</sub> formula was missed.",
+  "source": "ER 7404/1 2017 Q14; MS 7404/1 Jun 2018 Q1.3; Jun 2016 Q01.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3131-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.1",
+  "topic": "Ionic bonding",
+  "type": "recall",
+  "front": "How can the charge on a simple ion be predicted from the Periodic Table?",
+  "back": "Groups 1, 2, 3 form <b>1+, 2+, 3+</b> ions (lose outer electrons); Groups 5, 6, 7 form <b>3-, 2-, 1-</b> ions (gain electrons to fill the outer shell).",
+  "marks": [
+   "Group 1/2/3 → <b>+1/+2/+3</b>",
+   "Group 5/6/7 → <b>−3/−2/−1</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3131-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.1",
+  "topic": "Ionic bonding",
+  "type": "explain",
+  "front": "Explain why sodium fluoride has a high melting point.",
+  "back": "NaF is a <b>giant ionic lattice</b> with <b>strong electrostatic forces of attraction between oppositely charged Na<sup>+</sup> and F<sup>−</sup> ions</b>. <b>A lot of energy</b> is needed to overcome these forces.",
+  "marks": [
+   "(electrostatic) <b>attraction between oppositely charged ions</b>",
+   "<b>lots of energy</b> needed to <b>overcome</b> the forces"
+  ],
+  "trap": "MS 2019: any mention of intermolecular forces, covalent bonds, molecules or metallic bonding loses both marks.",
+  "source": "MS 7404/1 Jun 2019 Q01.2; Jun 2021 Q02.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3131-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.1",
+  "topic": "Ionic bonding",
+  "type": "explain",
+  "front": "Why does solid sodium chloride not conduct electricity, but molten or aqueous sodium chloride does?",
+  "back": "In the solid the <b>ions are fixed</b> in the lattice and cannot move. When molten or dissolved the <b>ions are free to move</b> and carry charge.",
+  "marks": [
+   "solid: <b>ions cannot move</b>",
+   "molten / aqueous: <b>ions free to move</b>"
+  ],
+  "trap": "Saying 'electrons move' in an ionic compound. ER 2022 Q23: think about which particle carries the charge.",
+  "source": "Spec 3.1.3.4; ER 7404/1 2022 Q23",
+  "freq": 3,
+  "img": "nacl"
+ },
+ {
+  "id": "c-p-3132-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.2",
+  "topic": "Covalent and dative bonding",
+  "type": "definition",
+  "front": "Define a <b>covalent bond</b> and a <b>co-ordinate (dative) bond</b>.",
+  "back": "Covalent bond: a <b>shared pair of electrons</b>.<br>Co-ordinate bond: a <b>shared pair of electrons where both electrons come from the same atom</b>.",
+  "marks": [
+   "covalent: <b>shared pair of electrons</b>",
+   "co-ordinate: shared pair, <b>both electrons from one atom</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3132-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.2",
+  "topic": "Covalent and dative bonding",
+  "type": "explain",
+  "front": "How does a co-ordinate bond form between NH<sub>3</sub> and H<sup>+</sup>? How is it shown?",
+  "back": "The <b>lone pair on the N of NH<sub>3</sub> is donated</b> to the H<sup>+</sup>, which has an empty orbital. Shown as an <b>arrow from N to H</b> (N→H). Once formed, all four N–H bonds in NH<sub>4</sub><sup>+</sup> are identical.",
+  "marks": [
+   "<b>lone pair</b> on N <b>donated</b> to H<sup>+</sup>",
+   "drawn as an <b>arrow</b> from donor to acceptor"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.2",
+  "freq": 2,
+  "img": "nh4"
+ },
+ {
+  "id": "c-p-3132-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.2",
+  "topic": "Covalent and dative bonding",
+  "type": "explain",
+  "front": "In H<sub>2</sub>F<sup>+</sup>, an H<sup>+</sup> ion has bonded to the F of an HF molecule. Name the new bond and explain how it forms.",
+  "back": "A <b>co-ordinate (dative) bond</b>: a <b>lone pair of electrons on F is donated</b> to H<sup>+</sup>, so both electrons in the shared pair come from F.",
+  "marks": [
+   "<b>co-ordinate / dative</b> bond",
+   "<b>lone pair donated from F</b>"
+  ],
+  "trap": "ER 2019 Q01.3: many called it a hydrogen bond. 'Just covalent' does not score the name mark.",
+  "source": "MS 7404/1 Jun 2019 Q01.3; ER 2019",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3132-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.2",
+  "topic": "Covalent and dative bonding",
+  "type": "recall",
+  "front": "Name five species that contain a co-ordinate bond.",
+  "back": "NH<sub>4</sub><sup>+</sup>, H<sub>3</sub>O<sup>+</sup>, Al<sub>2</sub>Cl<sub>6</sub>, NH<sub>3</sub>BF<sub>3</sub> (H<sub>3</sub>N→BF<sub>3</sub>), CO",
+  "marks": [
+   "any of NH<sub>4</sub><sup>+</sup>, H<sub>3</sub>O<sup>+</sup>, Al<sub>2</sub>Cl<sub>6</sub>, NH<sub>3</sub>BF<sub>3</sub>, CO"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.2",
+  "freq": 2,
+  "img": "al2cl6"
+ },
+ {
+  "id": "c-p-3132-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.2",
+  "topic": "Covalent and dative bonding",
+  "type": "explain",
+  "front": "Which molecules can ACCEPT a lone pair to form a co-ordinate bond? Give two examples.",
+  "back": "Molecules whose central atom has an <b>empty orbital / incomplete outer shell</b>, e.g. <b>BF<sub>3</sub></b> and <b>AlCl<sub>3</sub></b> (only 6 electrons around B or Al). Donors need a lone pair (NH<sub>3</sub>, H<sub>2</sub>O, Cl<sup>−</sup>).",
+  "marks": [
+   "acceptor has an <b>empty orbital / electron-deficient</b> atom",
+   "e.g. <b>AlCl<sub>3</sub>, BF<sub>3</sub></b>"
+  ],
+  "trap": "ER 2023 Q14: a common wrong answer was the molecule that DONATES the lone pair.",
+  "source": "MS 7404/1 Jun 2023 Q14; ER 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3132-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.2",
+  "topic": "Covalent and dative bonding",
+  "type": "recall",
+  "front": "What types of bonding are present in solid ammonium chloride, NH<sub>4</sub>Cl?",
+  "back": "<b>Ionic</b> bonding between NH<sub>4</sub><sup>+</sup> and Cl<sup>−</sup>, <b>covalent</b> bonds within NH<sub>4</sub><sup>+</sup>, and one of those N–H bonds is <b>co-ordinate</b>.",
+  "marks": [
+   "<b>ionic</b>",
+   "<b>covalent</b>",
+   "<b>co-ordinate</b>"
+  ],
+  "trap": "ER 2018 Q10: only 12.8% scored; students missed the ionic bond between the ions.",
+  "source": "ER 7404/1 2018 Q10; MS Jun 2020 Q16",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3133-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.3",
+  "topic": "Metallic bonding",
+  "type": "definition",
+  "front": "Describe the structure and bonding in magnesium.",
+  "back": "A <b>giant lattice of Mg<sup>2+</sup> ions</b> surrounded by a 'sea' of <b>delocalised electrons</b>. Metallic bonding is the <b>electrostatic attraction between the positive ions and the delocalised electrons</b>.",
+  "marks": [
+   "(giant) <b>lattice of Mg<sup>2+</sup> / positive ions</b>",
+   "<b>attraction</b> between <b>positive ions and delocalised electrons</b>"
+  ],
+  "trap": "ER 2023 Q02.1: students did not name the particles that attract. Calling it 'Mg molecules' or 'ionic' loses marks.",
+  "source": "MS 7404/1 Jun 2023 Q02.1; Jun 2021 Q02.2",
+  "freq": 3,
+  "img": "magnesium"
+ },
+ {
+  "id": "c-p-3133-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.3",
+  "topic": "Metallic bonding",
+  "type": "explain",
+  "front": "Explain why magnesium has a higher melting point than sodium.",
+  "back": "Mg<sup>2+</sup> has a <b>higher charge</b> than Na<sup>+</sup> and is <b>smaller</b>, and Mg releases <b>more delocalised electrons per atom</b> (2 vs 1). So the <b>attraction between the ions and the delocalised electrons is stronger</b> (stronger metallic bonding).",
+  "marks": [
+   "Mg<sup>2+</sup> <b>higher charge / smaller</b> / more delocalised electrons",
+   "<b>stronger attraction to delocalised electrons</b>"
+  ],
+  "trap": "MS 2020: 'Not attraction for outer electrons'. Talk about delocalised electrons and ions.",
+  "source": "MS 7404/1 Jun 2020 Q05.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3133-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.3",
+  "topic": "Metallic bonding",
+  "type": "explain",
+  "front": "Why are metals good electrical conductors and malleable?",
+  "back": "Conductors: the <b>delocalised electrons can move</b> through the lattice and carry charge.<br>Malleable: layers of ions can <b>slide over each other</b> while the delocalised electrons still hold them together.",
+  "marks": [
+   "<b>delocalised electrons move</b>",
+   "layers <b>slide</b>, bonding not broken"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3134-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.4",
+  "topic": "Bonding and physical properties",
+  "type": "recall",
+  "front": "Name the four types of crystal structure and give the two examples of each that AQA uses.",
+  "back": "<b>Ionic</b>: sodium chloride (also MgO). <b>Metallic</b>: magnesium (also sodium). <b>Macromolecular (giant covalent)</b>: diamond, graphite. <b>Molecular</b>: iodine, ice.",
+  "marks": [
+   "ionic: <b>NaCl</b>",
+   "metallic: <b>Mg</b>",
+   "macromolecular: <b>diamond, graphite</b>",
+   "molecular: <b>iodine, ice</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3134-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.4",
+  "topic": "Bonding and physical properties",
+  "type": "explain",
+  "front": "Explain why diamond has a very high melting point and does not conduct electricity.",
+  "back": "Diamond is <b>macromolecular</b>: each C is <b>covalently bonded to 4 other carbons</b> in a tetrahedral giant lattice. Melting needs <b>many strong covalent bonds</b> to be broken. There are <b>no delocalised electrons</b> (all 4 outer electrons used in bonds), so it does not conduct.",
+  "marks": [
+   "<b>giant covalent / macromolecular</b>, each C bonded to <b>4</b>",
+   "<b>many strong covalent bonds</b> broken on melting",
+   "<b>no free / delocalised electrons</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.4",
+  "freq": 3,
+  "img": "diamond"
+ },
+ {
+  "id": "c-p-3134-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.4",
+  "topic": "Bonding and physical properties",
+  "type": "explain",
+  "front": "Explain why graphite conducts electricity, is soft, and has a very high melting point.",
+  "back": "Each C is covalently bonded to <b>3 others</b> in flat hexagonal layers; the 4th electron is <b>delocalised</b> and moves along the layers, so it conducts. <b>Weak forces between the layers</b> let them slide (soft). Melting breaks <b>many strong covalent bonds</b>, so mp is very high.",
+  "marks": [
+   "each C bonded to <b>3</b>, one electron <b>delocalised</b>",
+   "<b>weak forces between layers</b>",
+   "<b>strong covalent bonds</b> must break to melt"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.4",
+  "freq": 3,
+  "img": "graphite"
+ },
+ {
+  "id": "c-p-3134-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.4",
+  "topic": "Bonding and physical properties",
+  "type": "explain",
+  "front": "Explain why iodine has a low melting point and sublimes when warmed.",
+  "back": "Iodine is <b>simple molecular</b>: I<sub>2</sub> molecules are held in a lattice by <b>weak van der Waals forces between molecules</b>. Little energy is needed to overcome them. The <b>covalent I–I bond is not broken</b>.",
+  "marks": [
+   "<b>simple molecular</b> (I<sub>2</sub> molecules)",
+   "<b>weak van der Waals forces between molecules</b>",
+   "covalent bonds <b>not broken</b>"
+  ],
+  "trap": "Saying the covalent bonds break on melting or boiling loses the mark.",
+  "source": "Spec 3.1.3.4; MS 7404/1 Jun 2016 Q04.1",
+  "freq": 3,
+  "img": "iodine"
+ },
+ {
+  "id": "c-p-3134-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.4",
+  "topic": "Bonding and physical properties",
+  "type": "explain",
+  "front": "Compare the melting points and liquid ranges of magnesium and bromine, using structure and bonding.",
+  "back": "Br<sub>2</sub> is <b>simple molecular</b>: weak van der Waals forces between molecules, low mp. Mg is <b>metallic</b>: positive ions in a sea of <b>delocalised electrons</b>; strong metallic bonding needs <b>much more energy</b> to overcome. Mg has a much larger liquid range because the <b>forces in the liquid metal are still strong</b>.",
+  "marks": [
+   "Br<sub>2</sub> <b>simple molecular</b>",
+   "Mg <b>metallic, delocalised electrons</b>",
+   "Br<sub>2</sub> <b>weak vdW</b> forces between molecules",
+   "<b>more energy</b> to overcome <b>stronger metallic bonds</b>",
+   "liquid range: <b>strong forces in molten metal</b>"
+  ],
+  "trap": "MS: if Br–Br covalent bonds are said to break, lose the strength marks.",
+  "source": "MS 7404/1 Jun 2016 Q04.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3134-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.4",
+  "topic": "Bonding and physical properties",
+  "type": "explain",
+  "front": "Describe the structure of ice and explain why ice is less dense than liquid water.",
+  "back": "In ice each H<sub>2</sub>O is <b>hydrogen bonded to four others</b> in an open <b>tetrahedral lattice</b>. The H bonds hold molecules <b>further apart</b> than in the liquid, so ice is <b>less dense</b>.",
+  "marks": [
+   "<b>hydrogen bonds</b> hold molecules in an <b>open lattice</b>",
+   "molecules <b>further apart</b> than in liquid → less dense"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.7",
+  "freq": 3,
+  "img": "ice"
+ },
+ {
+  "id": "c-p-3134-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.4",
+  "topic": "Bonding and physical properties",
+  "type": "recall",
+  "front": "Which substances conduct electricity and what particle carries the charge in each? (graphite, Mg, molten NaCl, solid NaCl, iodine)",
+  "back": "Graphite: <b>delocalised electrons</b>. Mg: <b>delocalised electrons</b>. Molten NaCl: <b>mobile ions</b>. Solid NaCl: no (ions fixed). Iodine: no (no charged particles free to move).",
+  "marks": [
+   "metals and graphite: <b>delocalised electrons</b>",
+   "molten/aqueous ionic: <b>ions</b>"
+  ],
+  "trap": "ER 2022 Q23: only 43% matched the correct particle to each substance.",
+  "source": "ER 7404/1 2022 Q23; ER 2019 Q11",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3134-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.4",
+  "topic": "Bonding and physical properties",
+  "type": "explain",
+  "front": "What happens to the particles and bonds when water boils?",
+  "back": "Energy is used to <b>overcome the hydrogen bonds (and other intermolecular forces) between molecules</b>; molecules move far apart. The <b>covalent O–H bonds are not broken</b>.",
+  "marks": [
+   "<b>intermolecular forces</b> (H bonds) overcome",
+   "<b>covalent bonds not broken</b>"
+  ],
+  "trap": "ER 2019 Q13 MCQ: about a quarter thought bonds within molecules break.",
+  "source": "ER 7404/1 2019 Q13",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3134-009",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.4",
+  "topic": "Bonding and physical properties",
+  "type": "recall",
+  "front": "Draw a diagram of sodium chloride with a specified number of ions: what must it show?",
+  "back": "A cubic arrangement of <b>alternating Na<sup>+</sup> and Cl<sup>−</sup></b> ions, each ion surrounded by <b>6 of the opposite charge</b> in 3D, with charges labelled.",
+  "marks": [
+   "<b>alternating</b> + and − ions",
+   "each surrounded by <b>6</b> oppositely charged ions"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.4",
+  "freq": 1,
+  "img": "nacl"
+ },
+ {
+  "id": "c-p-3135-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "explain",
+  "front": "State the electron pair repulsion principle used to predict shapes.",
+  "back": "Electron pairs (bonding pairs and lone pairs) around the central atom <b>repel each other</b> and arrange themselves <b>as far apart as possible</b>. <b>Lone pair-lone pair > lone pair-bonding pair > bonding pair-bonding pair</b> repulsion.",
+  "marks": [
+   "<b>electron pairs repel</b> to be <b>as far apart as possible</b>",
+   "<b>LP–LP > LP–BP > BP–BP</b>"
+  ],
+  "trap": "ER 2023 Q05: answers did not refer to electron pair repulsion theory. MS 2020: 'Do not allow atoms repel'.",
+  "source": "MS 7404/1 Jun 2023 Q05; Jun 2020 Q06",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3135-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "shape",
+  "front": "State the shape and bond angle of CH<sub>4</sub> (and NH<sub>4</sub><sup>+</sup>). Explain.",
+  "back": "<b>Tetrahedral, 109.5°</b>. Four bonding pairs and no lone pairs <b>repel equally</b> and get as far apart as possible.",
+  "marks": [
+   "<b>4 bonding pairs, 0 lone pairs</b>",
+   "repel equally / as far apart as possible",
+   "<b>tetrahedral, 109.5°</b>"
+  ],
+  "trap": "ER 2017 Q18: a surprising number thought methane has a 90° bond angle.",
+  "source": "MS 7404/1 Jun 2023 Q05; ER 2017 Q18",
+  "freq": 3,
+  "img": "ch4"
+ },
+ {
+  "id": "c-p-3135-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "shape",
+  "front": "State the shape and bond angle of NH<sub>3</sub>, and explain why the angle is less than 109.5°.",
+  "back": "<b>Pyramidal (trigonal pyramidal), 107°</b>. 3 bonding pairs + 1 lone pair; the <b>lone pair repels more than bonding pairs</b>, pushing the N–H bonds closer.",
+  "marks": [
+   "<b>3 bp + 1 lp</b>",
+   "<b>lone pair repels more</b> than bonding pairs",
+   "<b>pyramidal, 107°</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2016 Q07.1",
+  "freq": 3,
+  "img": "nh3"
+ },
+ {
+  "id": "c-p-3135-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "shape",
+  "front": "State the shape and bond angle of H<sub>2</sub>O.",
+  "back": "<b>Bent (V-shaped), 104.5°</b>. 2 bonding pairs and <b>2 lone pairs</b>; two lone pairs repel more strongly, reducing the angle further than in NH<sub>3</sub>.",
+  "marks": [
+   "<b>2 bp + 2 lp</b>",
+   "<b>bent, 104.5°</b>"
+  ],
+  "trap": "About 2.5° is lost per lone pair (109.5 → 107 → 104.5).",
+  "source": "Spec 3.1.3.5",
+  "freq": 3,
+  "img": "h2o"
+ },
+ {
+  "id": "c-p-3135-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "shape",
+  "front": "Give the shape and bond angle of BF<sub>3</sub> and of BeCl<sub>2</sub>.",
+  "back": "BF<sub>3</sub>: 3 bonding pairs, <b>trigonal planar, 120°</b>.<br>BeCl<sub>2</sub>: 2 bonding pairs, <b>linear, 180°</b>.",
+  "marks": [
+   "BF<sub>3</sub> <b>trigonal planar 120°</b>",
+   "BeCl<sub>2</sub> <b>linear 180°</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2017 Q05.3",
+  "freq": 3,
+  "img": "bf3"
+ },
+ {
+  "id": "c-p-3135-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "shape",
+  "front": "Give the shape and bond angles of PCl<sub>5</sub>.",
+  "back": "<b>Trigonal bipyramidal</b>: 5 bonding pairs, angles <b>120° (equatorial) and 90° (axial to equatorial)</b>.",
+  "marks": [
+   "<b>trigonal bipyramidal</b>",
+   "<b>120° and 90°</b>"
+  ],
+  "trap": "ER 2022 Q03: students added extra lone pairs to AsF<sub>5</sub> (same shape as PCl<sub>5</sub>).",
+  "source": "MS 7404/1 Jun 2022 Q03 (AsF<sub>5</sub>)",
+  "freq": 3,
+  "img": "pcl5"
+ },
+ {
+  "id": "c-p-3135-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "shape",
+  "front": "Give the shape and bond angle of SF<sub>6</sub>.",
+  "back": "<b>Octahedral, 90°</b>: 6 bonding pairs, no lone pairs.",
+  "marks": [
+   "<b>octahedral, 90°</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.5",
+  "freq": 3,
+  "img": "sf6"
+ },
+ {
+  "id": "c-p-3135-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "shape",
+  "front": "Predict and explain the shape and bond angle of XeF<sub>4</sub>.",
+  "back": "Xe has 8 outer electrons + 4 from F bonds → 6 pairs: <b>4 bonding, 2 lone</b>. Lone pairs repel most, so they sit <b>opposite each other (180° apart)</b>. Shape <b>square planar, 90°</b>.",
+  "marks": [
+   "<b>4 bonding pairs and 2 lone pairs</b>",
+   "lone pairs repel more, so <b>opposite each other / 180° apart</b>",
+   "<b>square planar, 90°</b>"
+  ],
+  "trap": "ER 2023 Q05: most could name the CF<sub>4</sub> shape but fewer named XeF<sub>4</sub> correctly.",
+  "source": "MS 7404/1 Jun 2023 Q05; MS Jun 2021 Q14",
+  "freq": 3,
+  "img": "xef4"
+ },
+ {
+  "id": "c-p-3135-009",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "shape",
+  "front": "Predict the shape and bond angle of KrF<sub>2</sub> (or XeF<sub>2</sub>).",
+  "back": "5 electron pairs: <b>2 bonding + 3 lone pairs</b>. The three lone pairs occupy the equatorial positions, so the molecule is <b>linear, 180°</b>.",
+  "marks": [
+   "<b>3 lone pairs</b> shown on Kr",
+   "<b>linear, 180°</b>"
+  ],
+  "trap": "ER 2018 Q09.1 and ER 2022 Q03: many knew there were 3 lone pairs but did not draw it linear, or missed the lone pairs.",
+  "source": "MS 7404/1 Jun 2018 Q9.1; Jun 2022 Q03",
+  "freq": 3,
+  "img": "xef2"
+ },
+ {
+  "id": "c-p-3135-010",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "shape",
+  "front": "Give the shape of SF<sub>4</sub>, ClF<sub>3</sub> and BrF<sub>5</sub>.",
+  "back": "SF<sub>4</sub> (4 bp, 1 lp): <b>seesaw</b>, angles a little less than 120° and 180°.<br>ClF<sub>3</sub> (3 bp, 2 lp): <b>T-shaped</b>, about 87.5°.<br>BrF<sub>5</sub> (5 bp, 1 lp): <b>square pyramidal</b>, about 85° (just under 90°).",
+  "marks": [
+   "SF<sub>4</sub> <b>seesaw</b>",
+   "ClF<sub>3</sub> <b>T-shaped</b>",
+   "BrF<sub>5</sub> <b>square pyramidal</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.5 (up to six pairs)",
+  "freq": 2,
+  "img": "sf4"
+ },
+ {
+  "id": "c-p-3135-011",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "shape",
+  "front": "Give the shape and bond angle of H<sub>3</sub>O<sup>+</sup> and ICl<sub>4</sub><sup>−</sup>.",
+  "back": "H<sub>3</sub>O<sup>+</sup>: 3 bp + 1 lp, <b>pyramidal, 107°</b>.<br>ICl<sub>4</sub><sup>−</sup>: 4 bp + 2 lp, <b>square planar, 90°</b>.",
+  "marks": [
+   "H<sub>3</sub>O<sup>+</sup> <b>pyramidal 107°</b>",
+   "ICl<sub>4</sub><sup>−</sup> <b>square planar 90°</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.5",
+  "freq": 2,
+  "img": "h3o"
+ },
+ {
+  "id": "c-p-3135-012",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "shape",
+  "front": "Give the shape and bond angle of the carbonate ion, CO<sub>3</sub><sup>2−</sup>, and of CO<sub>2</sub>.",
+  "back": "CO<sub>3</sub><sup>2−</sup>: three bonding regions, no lone pairs on C: <b>trigonal planar, 120°</b>.<br>CO<sub>2</sub>: two double bonds, no lone pairs on C: <b>linear, 180°</b>. (A double bond counts as one bonding region.)",
+  "marks": [
+   "CO<sub>3</sub><sup>2−</sup> <b>trigonal planar 120°</b>",
+   "CO<sub>2</sub> <b>linear 180°</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.5",
+  "freq": 2,
+  "img": "co2"
+ },
+ {
+  "id": "c-p-3135-013",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "explain",
+  "front": "How do you work out the number of electron pairs around the central atom of an unfamiliar species, e.g. ClF<sub>4</sub><sup>−</sup>?",
+  "back": "Outer electrons of the central atom (Cl: 7) + <b>1 for each bonded halogen/H</b> (4) + <b>1 per negative charge</b> (1) (or − 1 per positive charge) = 12 electrons = <b>6 pairs</b>. 4 bonding pairs, so 2 lone pairs: <b>square planar</b>.",
+  "marks": [
+   "count central atom outer electrons",
+   "add one per bond and <b>adjust for charge</b>",
+   "÷ 2, then bp vs lp → shape"
+  ],
+  "trap": "Forgetting the ion's charge changes the number of lone pairs.",
+  "source": "Spec 3.1.3.5 (unfamiliar species)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3135-014",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "explain",
+  "front": "Explain why the H–O–C bond angle in methanol is less than 109.5°.",
+  "back": "The O has <b>2 bonding pairs and 2 lone pairs</b>. <b>Lone pairs repel more than bonding pairs</b>, so the H–O–C angle is squeezed below 109.5° (estimate about 104.5°).",
+  "marks": [
+   "<b>lone pairs repel more than bonding pairs</b> (a comparison is required)"
+  ],
+  "trap": "ER 2019 P2 Q5.2: many did not compare lone-pair repulsion with bonding-pair repulsion.",
+  "source": "MS 7404/2 Jun 2019 Q05.2; MS 7404/1 Jun 2018 Q9.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3135-015",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "explain",
+  "front": "AlCl<sub>3</sub> reacts with NH<sub>3</sub> to form H<sub>3</sub>N→AlCl<sub>3</sub>. How does the Cl–Al–Cl angle change, and why?",
+  "back": "In AlCl<sub>3</sub>, Al has 3 bonding pairs: trigonal planar, <b>120°</b>. After NH<sub>3</sub> donates a lone pair, Al has <b>4 bonding pairs</b>: tetrahedral, so the angle <b>decreases to about 109.5°</b>.",
+  "marks": [
+   "Al now has <b>4 electron pairs / tetrahedral</b>",
+   "angle decreases from <b>120° to about 109.5°</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2016 Q07.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3135-016",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "shape",
+  "front": "What shape is NCl<sub>3</sub>? Explain its bond angle.",
+  "back": "<b>Pyramidal, about 107°</b>: 3 bonding pairs and 1 lone pair on N; the lone pair repels more than the bonding pairs.",
+  "marks": [
+   "must <b>show the lone pair</b> on N",
+   "<b>pyramidal</b>, about <b>107°</b>"
+  ],
+  "trap": "Drawings must show 3D (wedges) and the lone pair. ER 2022 Q03: draw shapes with wedges.",
+  "source": "MS 7404/1 Jun 2020 Q06; ER 2022 Q03",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3135-017",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.5",
+  "topic": "Shapes of molecules",
+  "type": "shape",
+  "front": "Which of these is NOT pyramidal: NH<sub>3</sub>, PH<sub>3</sub>, H<sub>3</sub>O<sup>+</sup>, BF<sub>3</sub>?",
+  "back": "<b>BF<sub>3</sub></b>: boron has 3 bonding pairs and <b>no lone pair</b>, so it is trigonal planar. The others have 3 bp + 1 lp.",
+  "marks": [
+   "<b>BF<sub>3</sub></b> (no lone pair)"
+  ],
+  "trap": "",
+  "source": "ER 7404/1 2019 Q12",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3136-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.6",
+  "topic": "Electronegativity and bond polarity",
+  "type": "definition",
+  "front": "Define <b>electronegativity</b>.",
+  "back": "The <b>power of an atom to attract the pair of electrons in a covalent bond</b>.",
+  "marks": [
+   "<b>power of an atom</b> (or nucleus)",
+   "to <b>attract the bonding / shared pair of electrons</b> in a <b>covalent bond</b>"
+  ],
+  "trap": "MS 2017/2022: 'Not lone pair, not element'. ER 2023: answers said attraction for OUTER electrons instead of the bonding pair.",
+  "source": "MS 7404/1 Jun 2017 Q05.1; Jun 2022 Q04.2; 7404/2 Jun 2020 Q01.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3136-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.6",
+  "topic": "Electronegativity and bond polarity",
+  "type": "recall",
+  "front": "Describe the trends in electronegativity across a period and down a group, and name the most electronegative element.",
+  "back": "Increases <b>across a period</b> (more protons, same shielding) and <b>decreases down a group</b> (bonding pair further from nucleus, more shielding). <b>Fluorine</b> is the most electronegative.",
+  "marks": [
+   "<b>increases across</b>",
+   "<b>decreases down</b>",
+   "<b>F</b> highest"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.6",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3136-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.6",
+  "topic": "Electronegativity and bond polarity",
+  "type": "explain",
+  "front": "Explain why electronegativity decreases down Group 7.",
+  "back": "The atoms are <b>larger / have more shells</b>, so the <b>bonding pair is further from the nucleus</b> and more shielded. There is a <b>weaker attraction between the nucleus and the bonding pair of electrons</b>.",
+  "marks": [
+   "<b>larger atoms / more shielding</b> / bonding pair further away",
+   "<b>weaker attraction</b> between nucleus and <b>bonding pair</b>"
+  ],
+  "trap": "ER 2023 Q06.1: only a quarter got both marks; most wrote about attraction for outer electrons.",
+  "source": "MS 7404/1 Jun 2023 Q06.1; ER 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3136-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.6",
+  "topic": "Electronegativity and bond polarity",
+  "type": "explain",
+  "front": "Why is the C–Cl bond polar? Show the partial charges.",
+  "back": "Cl is <b>more electronegative</b> than C, so the bonding pair is <b>not shared equally</b>: C<sup>δ+</sup>-Cl<sup>δ−</sup>.",
+  "marks": [
+   "<b>Cl more electronegative</b> / different electronegativities",
+   "<b>δ+ on C, δ− on Cl</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2023 Q06.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3136-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.6",
+  "topic": "Electronegativity and bond polarity",
+  "type": "explain",
+  "front": "CCl<sub>4</sub> has polar bonds but no overall dipole. Explain.",
+  "back": "The molecule is <b>symmetrical (tetrahedral)</b>, so the <b>dipoles cancel out</b>.",
+  "marks": [
+   "<b>symmetrical</b> / even distribution of electron density",
+   "<b>dipoles cancel</b>"
+  ],
+  "trap": "ER 2022 Q04.4: very few said the DIPOLES cancel; MS 2022 does not allow 'polar bonds cancel' or 'partial charges cancel'.",
+  "source": "MS 7404/1 Jun 2022 Q04.4; 7404/2 Jun 2023 Q06.2",
+  "freq": 3,
+  "img": "ccl4"
+ },
+ {
+  "id": "c-p-3136-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.6",
+  "topic": "Electronegativity and bond polarity",
+  "type": "recall",
+  "front": "Which of these has a permanent dipole: CO<sub>2</sub>, CCl<sub>4</sub>, NCl<sub>3</sub>, BF<sub>3</sub>?",
+  "back": "<b>NCl<sub>3</sub></b> (pyramidal, with a lone pair: dipoles do not cancel). The others are symmetrical.",
+  "marks": [
+   "<b>NCl<sub>3</sub></b>"
+  ],
+  "trap": "ER 2023 Q13: about half could pick the molecule with a permanent dipole.",
+  "source": "MS 7404/1 Jun 2023 Q13",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3136-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.6",
+  "topic": "Electronegativity and bond polarity",
+  "type": "recall",
+  "front": "Using H 2.1, C 2.5, N 3.0, O 3.5, F 4.0, Cl 3.0, which bond is most polar: C–H, N–H, O–H, C–Cl?",
+  "back": "<b>O–H</b> (difference 1.4).",
+  "marks": [
+   "the largest electronegativity difference: <b>O–H</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2022 Q04.3; Jun 2021 Q15",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3137-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.7",
+  "topic": "Intermolecular forces",
+  "type": "explain",
+  "front": "Explain how van der Waals (induced dipole-dipole) forces arise between molecules.",
+  "back": "<b>Random movement of electrons</b> creates an uneven distribution and a <b>temporary dipole</b> in one molecule. This <b>induces a dipole in a neighbouring molecule</b>. The <b>temporary dipoles attract</b> (δ+ to δ−).",
+  "marks": [
+   "random movement of electrons → <b>temporary dipole</b> in one molecule",
+   "<b>induces a dipole</b> in a neighbouring molecule",
+   "<b>attraction</b> between the temporary dipoles"
+  ],
+  "trap": "ER 2018 Q09.3: only 4.9% got full marks on how vdW arise. 'Apply list': naming the wrong force stops the explanation scoring.",
+  "source": "MS 7404/1 Jun 2021 Q05.1; Jun 2018 Q9.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3137-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.7",
+  "topic": "Intermolecular forces",
+  "type": "explain",
+  "front": "What makes van der Waals forces stronger?",
+  "back": "<b>More electrons</b> (larger M<sub>r</sub>, bigger electron cloud) and <b>larger surface area of contact</b> (straight chains rather than branched), so the temporary dipoles are larger / there are more points of contact.",
+  "marks": [
+   "<b>more electrons</b> / larger molecules",
+   "<b>larger surface area</b> of contact"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.7; MS 7404/2 Jun 2018 Q4.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3137-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.7",
+  "topic": "Intermolecular forces",
+  "type": "explain",
+  "front": "Explain how permanent dipole-dipole forces arise.",
+  "back": "Molecules with <b>polar bonds that do not cancel</b> have a <b>permanent dipole</b>. The <b>δ+ of one molecule attracts the δ− of a neighbouring molecule</b>.",
+  "marks": [
+   "polar bonds, <b>dipoles don't cancel</b> → permanent dipole",
+   "<b>δ+ on one molecule attracts δ− on another</b>"
+  ],
+  "trap": "ER 2017 Q05.2: the second mark (attraction between molecules) was rarely scored; a diagram helps.",
+  "source": "MS 7404/1 Jun 2017 Q05.2; ER 2017",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3137-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.7",
+  "topic": "Intermolecular forces",
+  "type": "explain",
+  "front": "What is needed for hydrogen bonding, and describe the hydrogen bond between two water molecules.",
+  "back": "H must be <b>bonded directly to N, O or F</b> (very electronegative, small). The <b>lone pair on O of one molecule</b> attracts the <b>δ+ H</b> on another molecule. Drawn as a <b>dotted line from the lone pair to the H</b>, with O…H–O in a <b>straight line</b>.",
+  "marks": [
+   "H bonded to <b>N, O or F</b>",
+   "<b>lone pair</b> on O attracts <b>δ+ H</b> on another molecule",
+   "<b>dotted line</b>, <b>linear</b> O…H–O"
+  ],
+  "trap": "ER 2019 P2 Q5.1: diagrams showed one lone pair instead of two, linked to an H on carbon, or were not linear. MS: no marks if the H bond is the O–H bond within a molecule.",
+  "source": "MS 7404/2 Jun 2019 Q05.1; Jun 2023 Q06.4",
+  "freq": 3,
+  "img": "icelattice"
+ },
+ {
+  "id": "c-p-3137-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.7",
+  "topic": "Intermolecular forces",
+  "type": "practical",
+  "front": "Draw (describe) a hydrogen bond between an ammonia molecule and an ethanol molecule: what must the diagram show to score all marks?",
+  "back": "1 <b>Lone pairs and partial charges</b> (δ− on N or O, δ+ on H) on the atoms involved.<br>2 A <b>dotted line from a lone pair on N (or O) to the correct δ+ H</b> on the other molecule.<br>3 The three atoms <b>N…H–O (or O…H–N) in a straight line</b>.",
+  "marks": [
+   "<b>lone pair and δ+/δ−</b> shown",
+   "<b>dotted line from lone pair to H</b>",
+   "<b>linear</b> arrangement"
+  ],
+  "trap": "ER 2022 Q04.1: partial charges and lone pairs were often missing.",
+  "source": "MS 7404/1 Jun 2022 Q04.1; ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3137-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.7",
+  "topic": "Intermolecular forces",
+  "type": "explain",
+  "front": "Explain why H<sub>2</sub>O, NH<sub>3</sub> and HF have much higher boiling points than the other hydrides in their groups.",
+  "back": "They form <b>hydrogen bonds</b> between molecules, which are <b>stronger</b> than the van der Waals and dipole-dipole forces in the heavier hydrides, so <b>more energy</b> is needed to separate the molecules. (The other hydrides' bp then rises with M<sub>r</sub> because vdW increase.)",
+  "marks": [
+   "<b>hydrogen bonding</b> between molecules",
+   "H bonds <b>stronger</b> than other IMFs → <b>more energy</b> needed"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.7",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3137-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.7",
+  "topic": "Intermolecular forces",
+  "type": "explain",
+  "front": "Why does water have a higher boiling point than ammonia?",
+  "back": "Each H<sub>2</sub>O has <b>2 lone pairs and 2 δ+ H</b>, so it can form <b>more hydrogen bonds</b> per molecule (on average 2 vs 1). Also O is more electronegative than N, giving stronger H bonds.",
+  "marks": [
+   "<b>more hydrogen bonds</b> per molecule",
+   "O <b>more electronegative</b> than N"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.7",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3137-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.7",
+  "topic": "Intermolecular forces",
+  "type": "explain",
+  "front": "CBr<sub>4</sub> has a higher boiling point than CHBr<sub>3</sub>, even though CHBr<sub>3</sub> is polar. Explain.",
+  "back": "CBr<sub>4</sub> has <b>only van der Waals forces</b> (symmetrical, no dipole). CHBr<sub>3</sub> has <b>van der Waals and dipole-dipole forces</b>. But CBr<sub>4</sub> has <b>more electrons / larger M<sub>r</sub></b>, so its vdW forces are <b>stronger than the combined forces</b> in CHBr<sub>3</sub>.",
+  "marks": [
+   "CBr<sub>4</sub> <b>vdW only</b>",
+   "CHBr<sub>3</sub> <b>vdW and dipole-dipole</b>",
+   "CBr<sub>4</sub> forces <b>stronger</b> because <b>more electrons</b>"
+  ],
+  "trap": "ER 2022 Q04.5: students missed that CBr<sub>4</sub> has no dipole-dipole forces, or wrote about breaking covalent bonds (then M3 cannot score).",
+  "source": "MS 7404/1 Jun 2022 Q04.5; 7404/2 Jun 2023 Q06.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3137-009",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.7",
+  "topic": "Intermolecular forces",
+  "type": "explain",
+  "front": "Name the intermolecular force in SiF<sub>4</sub> and explain why it has no dipole-dipole forces or hydrogen bonding.",
+  "back": "<b>Van der Waals</b> forces only. SiF<sub>4</sub> is <b>symmetrical (tetrahedral), so the dipoles cancel</b>; there is <b>no H bonded to F</b>, so no hydrogen bonding.",
+  "marks": [
+   "<b>van der Waals</b>",
+   "temporary dipole <b>induces a dipole</b> in a neighbour",
+   "<b>symmetrical / dipoles cancel</b> or <b>no H bonded to F</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2018 Q9.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3137-010",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.7",
+  "topic": "Intermolecular forces",
+  "type": "explain",
+  "front": "Why does pentan-2-ol have a much higher boiling point than pent-1-ene (similar M<sub>r</sub>)?",
+  "back": "Pent-1-ene has <b>only van der Waals forces</b>; pentan-2-ol also has <b>hydrogen bonds</b> (O–H group). Hydrogen bonds are <b>stronger</b>, so more energy is needed to separate the molecules.",
+  "marks": [
+   "pentan-2-ol has <b>hydrogen bonds</b>",
+   "pent-1-ene <b>vdW only</b>",
+   "H bonds <b>stronger</b> than vdW"
+  ],
+  "trap": "MS: any idea of breaking covalent bonds is penalised.",
+  "source": "MS 7404/2 Jun 2020 Q04.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3137-011",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.7",
+  "topic": "Intermolecular forces",
+  "type": "recall",
+  "front": "Rank the three intermolecular forces in order of typical strength.",
+  "back": "<b>Hydrogen bonding > permanent dipole-dipole > van der Waals</b> (for molecules of similar size). Large molecules can have vdW stronger than the dipole-dipole of small ones.",
+  "marks": [
+   "H bonds strongest, <b>vdW</b> weakest (similar-sized molecules)"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.7",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3137-012",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.7",
+  "topic": "Intermolecular forces",
+  "type": "explain",
+  "front": "Why does butane have a higher boiling point than methylpropane (both C<sub>4</sub>H<sub>10</sub>)?",
+  "back": "Butane is a <b>straight chain</b>, so molecules have a <b>larger surface area of contact</b> and <b>stronger van der Waals forces</b> than the more compact branched methylpropane.",
+  "marks": [
+   "<b>larger surface area</b> / more contact",
+   "<b>stronger vdW</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.3.7",
+  "freq": 2,
+  "img": "butane"
+ },
+ {
+  "id": "c-p-3137-013",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.3.7",
+  "topic": "Intermolecular forces",
+  "type": "explain",
+  "front": "Describe the hydrogen bonding in propan-1-ol.",
+  "back": "The <b>lone pair on the O</b> of one propan-1-ol molecule attracts the <b>δ+ H of the O–H group on another molecule</b>.",
+  "marks": [
+   "<b>O lone pair</b>",
+   "<b>δ+ H of the OH on another molecule</b>"
+  ],
+  "trap": "ER 2023 P2 Q06.4: students struggled to describe it in words; a diagram often earned more marks.",
+  "source": "MS 7404/2 Jun 2023 Q06.4",
+  "freq": 2,
+  "img": "propan1ol"
+ },
+ {
+  "id": "c-p-3141-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.1",
+  "topic": "Enthalpy change",
+  "type": "definition",
+  "front": "Define <b>enthalpy change</b>, ΔH, and state the standard conditions.",
+  "back": "ΔH is the <b>heat energy change measured at constant pressure</b>. Standard conditions: <b>100 kPa</b> and a stated temperature, usually <b>298 K</b>.",
+  "marks": [
+   "<b>heat energy change at constant pressure</b>",
+   "<b>100 kPa</b> and stated temperature (298 K)"
+  ],
+  "trap": "MS 2020 P2: 1 atmosphere is ignored; use 100 kPa.",
+  "source": "MS 7404/1 Jun 2020 Q04.1; Spec 3.1.4.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3141-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.1",
+  "topic": "Enthalpy change",
+  "type": "definition",
+  "front": "Define <b>standard enthalpy of combustion</b>, Δ<sub>c</sub>H<sup>⦵</sup>.",
+  "back": "The enthalpy change when <b>one mole of a substance is burned completely in oxygen</b>, with <b>all reactants and products in their standard states</b> under standard conditions (100 kPa, 298 K).",
+  "marks": [
+   "enthalpy change when <b>1 mol</b> of a substance <b>burns completely in oxygen</b>",
+   "<b>all substances in standard states</b> (100 kPa, stated T)"
+  ],
+  "trap": "Writing 'energy change' rather than 'enthalpy change / heat energy change'.",
+  "source": "MS 7404/1 Jun 2021 Q07.1",
+  "freq": 3,
+  "img": "ch4burn"
+ },
+ {
+  "id": "c-p-3141-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.1",
+  "topic": "Enthalpy change",
+  "type": "definition",
+  "front": "Define <b>standard enthalpy of formation</b>, Δ<sub>f</sub>H<sup>⦵</sup>.",
+  "back": "The enthalpy change when <b>one mole of a compound is formed from its constituent elements</b>, with <b>all reactants and products in their standard states</b> under standard conditions.",
+  "marks": [
+   "enthalpy change when <b>1 mol</b> of a compound is <b>formed from its elements</b>",
+   "<b>all substances in standard states</b> under standard conditions"
+  ],
+  "trap": "MS 2020 P2: 'energy change is not sufficient'; it must be enthalpy (or heat energy) change.",
+  "source": "MS 7404/2 Jun 2020 Q01.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3141-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.1",
+  "topic": "Enthalpy change",
+  "type": "equation",
+  "front": "Write the equation for the standard enthalpy of formation of Fe<sub>2</sub>O<sub>3</sub>(s).",
+  "back": "2Fe(s) + 3/2 O<sub>2</sub>(g) → Fe<sub>2</sub>O<sub>3</sub>(s)",
+  "marks": [
+   "elements in <b>standard states</b>",
+   "<b>exactly 1 mol</b> of product (fractions allowed)",
+   "<b>state symbols</b>"
+  ],
+  "trap": "MS 2017: this equation ONLY; multiples are not allowed and states must be shown.",
+  "source": "MS 7404/1 Jun 2017 Q02.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3141-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.1",
+  "topic": "Enthalpy change",
+  "type": "recall",
+  "front": "Which equation represents the standard enthalpy of formation of potassium oxide: 4K + O<sub>2</sub> → 2K<sub>2</sub>O, or 2K(s) + ½O<sub>2</sub>(g) → K<sub>2</sub>O(s)?",
+  "back": "<b>2K(s) + ½O<sub>2</sub>(g) → K<sub>2</sub>O(s)</b>: one mole of product, from elements in their standard states.",
+  "marks": [
+   "<b>1 mol</b> of K<sub>2</sub>O",
+   "elements in standard states"
+  ],
+  "trap": "ER 2019 Q14 and 2023 Q15: about a third to 40% picked an equation with 2 mol of product or a non-standard state.",
+  "source": "MS 7404/1 Jun 2023 Q15; ER 2019 Q14",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3141-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.1",
+  "topic": "Enthalpy change",
+  "type": "recall",
+  "front": "What is the standard enthalpy of formation of O<sub>2</sub>(g) or of C(graphite)?",
+  "back": "<b>Zero</b>: an element in its standard state is not formed from anything.",
+  "marks": [
+   "<b>0 kJ mol<sup>−1</sup></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3141-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.1",
+  "topic": "Enthalpy change",
+  "type": "recall",
+  "front": "What do the signs of ΔH mean, and what does a reaction profile look like for an exothermic reaction?",
+  "back": "<b>Exothermic: ΔH negative</b>, heat given out, products lower in enthalpy than reactants.<br><b>Endothermic: ΔH positive</b>, products higher. A profile shows reactants, a hump of height E<sub>a</sub>, then products below (exothermic).",
+  "marks": [
+   "exothermic <b>ΔH < 0</b>",
+   "endothermic <b>ΔH > 0</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3142-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.2",
+  "topic": "Calorimetry",
+  "type": "recall",
+  "front": "State the equation for heat energy change in calorimetry and what each symbol means.",
+  "back": "<b>q = mcΔT</b><br>q = heat energy (J); <b>m = mass of the substance whose temperature changes</b> (usually water or solution, g); c = specific heat capacity (4.18 J g<sup>−1</sup> K<sup>−1</sup>, given); ΔT = temperature change (K or °C, same size).",
+  "marks": [
+   "<b>q = mcΔT</b>",
+   "m = mass of <b>water / solution</b>, not the fuel",
+   "c = 4.18 (given)"
+  ],
+  "trap": "ER 2019 P2 Q3.1: using the mass of fuel instead of water. ER 2019 Q20: do NOT add 273 to ΔT.",
+  "source": "ER 7404/2 2019 Q3.1; ER 7404/1 2019 Q20",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3142-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.2",
+  "topic": "Calorimetry",
+  "type": "calculation",
+  "front": "Burning 0.600 g of ethanol (M<sub>r</sub> 46.0) heats 200 g of water by 16.5 K. Calculate Δ<sub>c</sub>H. (c = 4.18 J g<sup>−1</sup> K<sup>−1</sup>)",
+  "back": "q = 200 × 4.18 × 16.5 = 13 794 J = 13.79 kJ<br>n = 0.600 ÷ 46.0 = 0.01304 mol<br>ΔH = −13.79 ÷ 0.01304 = <b>−1060 kJ mol<sup>−1</sup></b> (3 sf)",
+  "marks": [
+   "<b>q = mcΔT</b> with <b>water</b> mass",
+   "<b>n(fuel)</b>",
+   "ΔH = -q/n in <b>kJ mol<sup>−1</sup></b> and <b>negative</b>"
+  ],
+  "trap": "MS 2021: answer must be negative, at least 2 sf. MS 2023 P2: using 273 + ΔT gives a wrong value.",
+  "source": "MS 7404/1 Jun 2021 Q07.2; 7404/2 Jun 2023 Q05.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3142-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.2",
+  "topic": "Calorimetry",
+  "type": "calculation",
+  "front": "25.0 cm<sup>3</sup> of 2.00 mol dm<sup>−3</sup> HCl is mixed with 25.0 cm<sup>3</sup> of 2.00 mol dm<sup>−3</sup> NaOH. The temperature rises by 13.6 K. Calculate ΔH of neutralisation.",
+  "back": "m = 50.0 g (total solution, density 1.00 g cm<sup>−3</sup>)<br>q = 50.0 × 4.18 × 13.6 = 2842 J<br>n(H<sub>2</sub>O) = 2.00 × 0.0250 = 0.0500 mol<br>ΔH = −2.842 ÷ 0.0500 = <b>−56.8 kJ mol<sup>−1</sup></b>",
+  "marks": [
+   "m = <b>total volume</b> of solution (50.0 g)",
+   "n = <b>0.0500</b> (not 0.100: moles of one reagent)",
+   "<b>−56.8 kJ mol<sup>−1</sup></b>"
+  ],
+  "trap": "MS 2018 P2: adding the moles of both reagents together, or using 25 cm<sup>3</sup> for m, loses marks.",
+  "source": "MS 7404/2 Jun 2018 Q3.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3142-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.2",
+  "topic": "Calorimetry",
+  "type": "calculation",
+  "front": "A reaction with ΔH = −57.1 kJ mol<sup>−1</sup> produces 0.0250 mol of water in 100 g of solution starting at 19.0 °C. Find the final temperature.",
+  "back": "q = 0.0250 × 57.1 = 1.4275 kJ = 1427.5 J<br>ΔT = q ÷ mc = 1427.5 ÷ (100 × 4.18) = 3.4 K<br>Final T = 19.0 + 3.4 = <b>22.4 °C</b>",
+  "marks": [
+   "q = n × ΔH, <b>in J</b>",
+   "<b>ΔT = q/mc</b>",
+   "final T <b>higher</b> than start (exothermic)"
+  ],
+  "trap": "ER 2019 P2: not converting kJ to J; some made the temperature fall for an exothermic reaction.",
+  "source": "MS 7404/1 Jun 2020 Q04.3; 7404/2 Jun 2019 Q03.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3142-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.2",
+  "topic": "Calorimetry",
+  "type": "practical",
+  "front": "RP2: describe how to measure the enthalpy change of a reaction in solution (e.g. Zn + CuSO<sub>4</sub>) accurately.",
+  "back": "1 Measure a known volume of CuSO<sub>4</sub>(aq) with a <b>pipette/burette</b> into an <b>insulated polystyrene cup with a lid</b>.<br>2 <b>Record the temperature every minute for a few minutes before</b> adding the zinc (stable start).<br>3 Add excess zinc powder at a known time, stir, keep <b>recording every minute</b> for about 10 minutes.<br>4 <b>Plot temperature against time</b> and <b>extrapolate the cooling line back to the time of addition</b> to find ΔT.",
+  "marks": [
+   "<b>insulate</b> (polystyrene cup, lid)",
+   "<b>readings before addition</b> for an accurate start temperature",
+   "<b>regular readings after</b>, plot T vs time",
+   "<b>extrapolate</b> cooling back to <b>time of addition</b>"
+  ],
+  "trap": "ER 2017 Q03.3: students described a technique but did not say how it improves the given method and why.",
+  "source": "MS 7404/1 Jun 2017 Q03.3; Jun 2020 Q04.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3142-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.2",
+  "topic": "Calorimetry",
+  "type": "practical",
+  "front": "Why is the cooling curve extrapolated back to the time of mixing in RP2?",
+  "back": "Heat is lost while the reaction is still happening, so the highest recorded temperature is too low. Extrapolating back to the <b>time of addition</b> gives the <b>theoretical maximum temperature</b> (as if there were no heat loss), so ΔT is more accurate.",
+  "marks": [
+   "extrapolate to the <b>point of addition</b>",
+   "to find the (theoretical) <b>maximum temperature</b> / correct for <b>heat loss</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2017 Q03.3; 7404/2 Jun 2018 Q3.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3142-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.2",
+  "topic": "Calorimetry",
+  "type": "explain",
+  "front": "Give reasons why an experimental enthalpy of combustion (spirit burner and copper can) is less exothermic than the data-book value.",
+  "back": "<b>Heat loss</b> to the surroundings (and to the calorimeter), <b>incomplete combustion</b> of the fuel, <b>evaporation</b> of the fuel from the wick, conditions <b>not standard</b>.",
+  "marks": [
+   "<b>heat loss</b>",
+   "<b>incomplete combustion</b>",
+   "<b>evaporation</b> of fuel"
+  ],
+  "trap": "ER 2023 P2 Q05.2: say 'less exothermic', not 'smaller' or 'bigger', which is ambiguous for negative values.",
+  "source": "MS 7404/2 Jun 2019 Q03.2; Jun 2023 Q05.2; MS 7404/1 Jun 2021 Q07.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3142-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.2",
+  "topic": "Calorimetry",
+  "type": "practical",
+  "front": "How could you make the temperature rise in a solution calorimetry experiment larger, to reduce percentage uncertainty?",
+  "back": "<b>Increase the concentrations</b> of the solutions (more moles reacting in the same volume, so a bigger ΔT).",
+  "marks": [
+   "<b>increase the concentration</b>"
+  ],
+  "trap": "Using a larger volume at the same concentration does not raise ΔT.",
+  "source": "MS 7404/1 Jun 2020 Q04.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3142-009",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.2",
+  "topic": "Calorimetry",
+  "type": "calculation",
+  "front": "In a displacement reaction, 50.0 cm<sup>3</sup> of 1.00 mol dm<sup>−3</sup> CuSO<sub>4</sub> reacts with excess Zn. The corrected ΔT is 43.0 K. Calculate ΔH.",
+  "back": "q = 50.0 × 4.18 × 43.0 = 8987 J<br>n(CuSO<sub>4</sub>) = 0.0500 mol (limiting)<br>ΔH = −8.987 ÷ 0.0500 = <b>−180 kJ mol<sup>−1</sup></b>",
+  "marks": [
+   "q = mcΔT",
+   "divide by moles of the <b>limiting reagent</b>",
+   "<b>−180 kJ mol<sup>−1</sup></b>"
+  ],
+  "trap": "ER 2017 Q03.1: dividing by moles of the excess reagent.",
+  "source": "MS 7404/1 Jun 2017 Q03.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3142-010",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.2",
+  "topic": "Calorimetry",
+  "type": "practical",
+  "front": "To how many significant figures should a calorimetry result be given?",
+  "back": "To the precision of the <b>least precise measurement</b> used (often 3 sf). Do not round so far that the answer becomes ambiguous; recurring-dot answers are not accepted.",
+  "marks": [
+   "same sf as the <b>least precise data</b>"
+  ],
+  "trap": "ER 2022 P2: a recurring dot implies infinite precision and is not allowed.",
+  "source": "Spec 3.1.4.2 (MS 1.1); ER 7404/2 2022 Q1.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-p-3142-011",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.2",
+  "topic": "Calorimetry",
+  "type": "practical",
+  "front": "Suggest two improvements to a method where 50 cm<sup>3</sup> of acid is measured with a measuring cylinder into a glass beaker, a solid added, and the highest temperature recorded.",
+  "back": "Use a <b>pipette or burette</b> instead of a measuring cylinder (lower uncertainty); use an <b>insulated (polystyrene) cup with a lid</b> (less heat loss); take readings <b>before and after</b> adding and <b>extrapolate</b>; <b>reweigh the container</b> after adding the solid.",
+  "marks": [
+   "<b>pipette/burette</b>",
+   "<b>insulate</b>",
+   "readings over time + <b>extrapolate</b>",
+   "<b>reweigh</b> the weighing container"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2020 Q04.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3142-012",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.2",
+  "topic": "Calorimetry",
+  "type": "calculation",
+  "front": "Calorimetry of 0.0300 mol of a fuel gives q = 61.9 kJ. Find ΔcH and say which sign to use.",
+  "back": "ΔH = −61.9 ÷ 0.0300 = <b>−2060 kJ mol<sup>−1</sup></b> (negative because heat was released: the water warmed up).",
+  "marks": [
+   "ΔH = <b>-q/n</b>",
+   "<b>−2060 kJ mol<sup>−1</sup></b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2023 Q05.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3143-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.3",
+  "topic": "Hess's law",
+  "type": "definition",
+  "front": "State <b>Hess's law</b>.",
+  "back": "The <b>enthalpy change for a reaction is independent of the route taken</b>, provided the initial and final conditions are the same.",
+  "marks": [
+   "<b>independent of the route</b> (pathway)",
+   "same <b>initial and final</b> states"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3143-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.3",
+  "topic": "Hess's law",
+  "type": "calculation",
+  "front": "Use Δ<sub>f</sub>H values (C<sub>3</sub>H<sub>8</sub> −104, CO<sub>2</sub> −394, H<sub>2</sub>O(l) −286 kJ mol<sup>−1</sup>) to calculate Δ<sub>c</sub>H of propane.",
+  "back": "C<sub>3</sub>H<sub>8</sub> + 5O<sub>2</sub> → 3CO<sub>2</sub> + 4H<sub>2</sub>O<br>ΔH = ΣΔ<sub>f</sub>H(products) − ΣΔ<sub>f</sub>H(reactants)<br>= [3(−394) + 4(−286)] − [−104] = <b>−2222 kJ mol<sup>−1</sup></b>",
+  "marks": [
+   "<b>ΔH = Σ products − Σ reactants</b> (formation)",
+   "correct coefficients, O<sub>2</sub> = 0",
+   "<b>−2222 kJ mol<sup>−1</sup></b>"
+  ],
+  "trap": "Forgetting to multiply by the coefficients, or giving O<sub>2</sub> a non-zero value.",
+  "source": "MS 7404/2 Jun 2020 Q01.2; Spec 3.1.4.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3143-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.3",
+  "topic": "Hess's law",
+  "type": "calculation",
+  "front": "Use Δ<sub>c</sub>H values (C −394, H<sub>2</sub> −286, C<sub>2</sub>H<sub>5</sub>OH −1367 kJ mol<sup>−1</sup>) to find Δ<sub>f</sub>H of ethanol.",
+  "back": "2C + 3H<sub>2</sub> + ½O<sub>2</sub> → C<sub>2</sub>H<sub>5</sub>OH<br>ΔH = ΣΔ<sub>c</sub>H(reactants) − ΣΔ<sub>c</sub>H(products)<br>= [2(−394) + 3(−286)] − [−1367] = <b>−279 kJ mol<sup>−1</sup></b>",
+  "marks": [
+   "<b>ΔH = Σ reactants − Σ products</b> (combustion)",
+   "correct coefficients",
+   "<b>−279 kJ mol<sup>−1</sup></b>"
+  ],
+  "trap": "MS 2019 P2: using products − reactants with combustion data gives the wrong sign (ECF allowed for M3 only).",
+  "source": "MS 7404/2 Jun 2019 Q03.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3143-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.3",
+  "topic": "Hess's law",
+  "type": "recall",
+  "front": "Which way round is 'products minus reactants' used in Hess calculations?",
+  "back": "With <b>enthalpies of formation</b>: ΔH = <b>Σ products − Σ reactants</b>.<br>With <b>enthalpies of combustion</b>: ΔH = <b>Σ reactants − Σ products</b>.<br>(Both come from drawing the cycle.)",
+  "marks": [
+   "formation: <b>products − reactants</b>",
+   "combustion: <b>reactants − products</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3143-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.3",
+  "topic": "Hess's law",
+  "type": "calculation",
+  "front": "Find ΔH for 2NaHCO<sub>3</sub>(s) → Na<sub>2</sub>CO<sub>3</sub>(s) + CO<sub>2</sub>(g) + H<sub>2</sub>O(l). Δ<sub>f</sub>H: NaHCO<sub>3</sub> −951, Na<sub>2</sub>CO<sub>3</sub> −1131, CO<sub>2</sub> −394, H<sub>2</sub>O(l) −286.",
+  "back": "ΔH = [−1131 + (−394) + (−286)] − [2(−951)] = −1811 + 1902 = <b>+91 kJ mol<sup>−1</sup></b> (endothermic)",
+  "marks": [
+   "Σ products − Σ reactants",
+   "<b>2 ×</b> NaHCO<sub>3</sub>",
+   "<b>+91 kJ mol<sup>−1</sup></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.3 (NaHCO<sub>3</sub> context)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3143-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.3",
+  "topic": "Hess's law",
+  "type": "explain",
+  "front": "Why can't the enthalpy change for the thermal decomposition of NaHCO<sub>3</sub> be measured directly, and how is it found?",
+  "back": "It needs <b>continuous heating</b>, so the temperature change of the reaction itself cannot be measured. Instead, react NaHCO<sub>3</sub> and Na<sub>2</sub>CO<sub>3</sub> separately with <b>HCl(aq)</b>, measure each ΔH by calorimetry, and combine them in a <b>Hess cycle</b>.",
+  "marks": [
+   "needs <b>heating</b>: ΔT can't be measured",
+   "measure <b>both reactions with HCl</b>, combine with <b>Hess's law</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3143-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.3",
+  "topic": "Hess's law",
+  "type": "calculation",
+  "front": "Anhydrous CuSO<sub>4</sub> dissolves with ΔH = −66.5 kJ mol<sup>−1</sup>; CuSO<sub>4</sub>·5H<sub>2</sub>O dissolves with ΔH = +11.7 kJ mol<sup>−1</sup>. Find ΔH of hydration, CuSO<sub>4</sub>(s) + 5H<sub>2</sub>O(l) → CuSO<sub>4</sub>·5H<sub>2</sub>O(s).",
+  "back": "Cycle: anhydrous → solution = hydration + (hydrated → solution)<br>ΔH(hydration) = −66.5 − (+11.7) = <b>−78.2 kJ mol<sup>−1</sup></b>",
+  "marks": [
+   "correct Hess cycle (both go to the same solution)",
+   "ΔH = ΔH<sub>1</sub> − ΔH<sub>2</sub> = <b>−78.2 kJ mol<sup>−1</sup></b>"
+  ],
+  "trap": "Hydration can't be measured directly because the solid can't be made to absorb an exact amount of water.",
+  "source": "Spec 3.1.4.3 (MgSO<sub>4</sub>/CuSO<sub>4</sub> context)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3143-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.3",
+  "topic": "Hess's law",
+  "type": "calculation",
+  "front": "For 3CO + Fe<sub>2</sub>O<sub>3</sub> → 2Fe + 3CO<sub>2</sub>, ΔH = −19 kJ mol<sup>−1</sup>. Δ<sub>f</sub>H: Fe<sub>2</sub>O<sub>3</sub> −822, CO −111. Find Δ<sub>f</sub>H of CO<sub>2</sub>.",
+  "back": "−19 = [3Δ<sub>f</sub>H(CO<sub>2</sub>) + 0] − [−822 + 3(−111)]<br>3Δ<sub>f</sub>H(CO<sub>2</sub>) = −19 − 822 − 333 = −1174<br>Δ<sub>f</sub>H(CO<sub>2</sub>) = <b>−391 kJ mol<sup>−1</sup></b>",
+  "marks": [
+   "correct Hess equation / cycle",
+   "3Δ<sub>f</sub>H(CO<sub>2</sub>) = <b>−1174</b>",
+   "<b>−391 kJ mol<sup>−1</sup></b>"
+  ],
+  "trap": "MS 2017: −317 or +391 score only 1 mark; divide by 3 at the end.",
+  "source": "MS 7404/1 Jun 2017 Q02.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3144-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.4",
+  "topic": "Bond enthalpies",
+  "type": "definition",
+  "front": "Define <b>mean bond enthalpy</b>.",
+  "back": "The enthalpy change to <b>break one mole of a given covalent bond in the gaseous state</b>, <b>averaged over a range of different compounds</b>.",
+  "marks": [
+   "<b>break 1 mol</b> of the bond, <b>gaseous</b> state",
+   "<b>averaged over a range of compounds</b>"
+  ],
+  "trap": "ER 2017 Q02.4: the idea that mean values come from a range of DIFFERENT compounds was not understood (not just different NH<sub>3</sub> molecules).",
+  "source": "MS 7404/1 Jun 2017 Q02.4; Spec 3.1.4.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3144-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.4",
+  "topic": "Bond enthalpies",
+  "type": "recall",
+  "front": "What is the formula for ΔH using bond enthalpies? Is bond breaking endothermic or exothermic?",
+  "back": "<b>ΔH = Σ(bonds broken) − Σ(bonds formed)</b>.<br>Breaking bonds is <b>endothermic</b> (energy taken in); making bonds is <b>exothermic</b> (energy released).",
+  "marks": [
+   "<b>ΔH = Σ broken − Σ formed</b>",
+   "breaking <b>endothermic</b>, forming <b>exothermic</b>"
+  ],
+  "trap": "ER 2022 P2 Q7.5: some were unsure whether making or breaking bonds releases energy.",
+  "source": "MS 7404/1 Jun 2019 Q01.5; ER 7404/2 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3144-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.4",
+  "topic": "Bond enthalpies",
+  "type": "calculation",
+  "front": "Use mean bond enthalpies (C–H 413, O=O 498, C=O 805, O–H 463 kJ mol<sup>−1</sup>) to estimate ΔH for CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O(g).",
+  "back": "Broken: 4(413) + 2(498) = 2648<br>Formed: 2(805) + 4(463) = 3462<br>ΔH = 2648 − 3462 = <b>−814 kJ mol<sup>−1</sup></b>",
+  "marks": [
+   "count <b>every bond</b> broken and formed",
+   "<b>Σ broken − Σ formed</b>",
+   "<b>−814 kJ mol<sup>−1</sup></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.4",
+  "freq": 3,
+  "img": "ch4burn"
+ },
+ {
+  "id": "c-p-3144-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.4",
+  "topic": "Bond enthalpies",
+  "type": "explain",
+  "front": "Why is a ΔH from mean bond enthalpies different from the value found using Hess's law with enthalpies of formation/combustion?",
+  "back": "Mean bond enthalpies are <b>averages from a range of compounds</b>, not the exact values for the bonds in these molecules. Also bond enthalpy calculations assume <b>all species are gaseous</b>, whereas standard enthalpies use <b>standard states</b> (e.g. water is liquid).",
+  "marks": [
+   "values are <b>averages over many compounds</b>",
+   "calculation assumes the <b>gaseous state</b> (not standard states)"
+  ],
+  "trap": "MS 2017 P2: heat loss and incomplete combustion are IGNORED here; this is not an experimental error.",
+  "source": "MS 7404/1 Jun 2017 Q02.4; 7404/2 Jun 2017 Q04.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3144-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.4",
+  "topic": "Bond enthalpies",
+  "type": "calculation",
+  "front": "N<sub>2</sub> + 3H<sub>2</sub> → 2NH<sub>3</sub>, ΔH = −93 kJ mol<sup>−1</sup>. N≡N 945, H–H 436. Calculate the mean N–H bond enthalpy.",
+  "back": "−93 = [945 + 3(436)] − 6(N–H)<br>6(N–H) = 945 + 1308 + 93 = 2346<br>N–H = <b>+391 kJ mol<sup>−1</sup></b>",
+  "marks": [
+   "broken − formed = ΔH",
+   "<b>6</b> N–H bonds formed",
+   "<b>391 kJ mol<sup>−1</sup></b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2017 Q02.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3144-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.4",
+  "topic": "Bond enthalpies",
+  "type": "calculation",
+  "front": "Estimate ΔH for C<sub>2</sub>H<sub>5</sub>OH(g) + 3O<sub>2</sub> → 2CO<sub>2</sub> + 3H<sub>2</sub>O(g). Data: C–C 347, C–H 413, C–O 358, O–H 463, O=O 498, C=O 805.",
+  "back": "Broken: C–C 347 + 5 C–H 2065 + C–O 358 + O–H 463 + 3 O=O 1494 = 4727<br>Formed: 4 C=O 3220 + 6 O–H 2778 = 5998<br>ΔH = 4727 − 5998 = <b>−1271 kJ mol<sup>−1</sup></b>",
+  "marks": [
+   "ethanol has <b>1 C–C, 5 C–H, 1 C–O, 1 O–H</b>",
+   "products <b>4 C=O, 6 O–H</b>",
+   "<b>−1271 kJ mol<sup>−1</sup></b>"
+  ],
+  "trap": "ER 2022/2023 P2: miscounting C–C bonds (a C<sub>4</sub> chain has 3) and leaving out bonds. ER 2019: missing the C–C bond.",
+  "source": "MS 7404/2 Jun 2022 Q07.5; Jun 2023 Q05.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3144-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.4",
+  "topic": "Bond enthalpies",
+  "type": "calculation",
+  "front": "Estimate ΔH for H<sub>2</sub> + Cl<sub>2</sub> → 2HCl. (H–H 436, Cl–Cl 243, H–Cl 432)",
+  "back": "ΔH = (436 + 243) − 2(432) = <b>−185 kJ mol<sup>−1</sup></b>",
+  "marks": [
+   "Σ broken − Σ formed",
+   "<b>2</b> H–Cl formed",
+   "<b>−185 kJ mol<sup>−1</sup></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3144-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.4.4",
+  "topic": "Bond enthalpies",
+  "type": "calculation",
+  "front": "Estimate ΔH for ethene + hydrogen → ethane. (C=C 612, H–H 436, C–C 347, C–H 413)",
+  "back": "Only bonds that change: broken C=C + H–H = 1048; formed C–C + 2 C–H = 347 + 826 = 1173<br>ΔH = 1048 − 1173 = <b>−125 kJ mol<sup>−1</sup></b>",
+  "marks": [
+   "can cancel unchanged C–H bonds",
+   "<b>−125 kJ mol<sup>−1</sup></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.4.4",
+  "freq": 1,
+  "img": "ethene"
+ },
+ {
+  "id": "c-p-3151-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.1",
+  "topic": "Collision theory",
+  "type": "definition",
+  "front": "Define <b>activation energy</b>.",
+  "back": "The <b>minimum energy</b> that colliding particles need for a <b>reaction to occur</b> (to break bonds).",
+  "marks": [
+   "<b>minimum energy</b>",
+   "for a <b>reaction to occur</b> / collision to be successful"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3151-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.1",
+  "topic": "Collision theory",
+  "type": "explain",
+  "front": "Why do most collisions between particles not lead to a reaction?",
+  "back": "Most collisions are between particles with <b>energy less than the activation energy</b>, so bonds do not break. (Particles must also collide with the right orientation.)",
+  "marks": [
+   "colliding particles <b>lack the activation energy</b> (E < E<sub>a</sub>)"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.1",
+  "freq": 3,
+  "img": "collide_bad"
+ },
+ {
+  "id": "c-p-3151-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.1",
+  "topic": "Collision theory",
+  "type": "definition",
+  "front": "What is meant by the rate of a reaction?",
+  "back": "The <b>change in concentration (or amount) of a reactant or product per unit time</b>. For a fixed end point, rate ∝ 1/time.",
+  "marks": [
+   "<b>change in concentration per unit time</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3151-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.1",
+  "topic": "Collision theory",
+  "type": "recall",
+  "front": "State the conditions for a successful collision.",
+  "back": "Particles must <b>collide</b> with <b>energy equal to or greater than the activation energy</b> (and in the correct orientation).",
+  "marks": [
+   "<b>E ≥ E<sub>a</sub></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.1",
+  "freq": 2,
+  "img": "collide_good"
+ },
+ {
+  "id": "c-p-3152-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.2",
+  "topic": "Maxwell-Boltzmann distribution",
+  "type": "recall",
+  "front": "What are the axis labels of a Maxwell-Boltzmann distribution, and what does the area under it show?",
+  "back": "y-axis: <b>number (or fraction) of molecules</b> with a given energy. x-axis: <b>energy</b>. The <b>area under the curve = total number of molecules</b>.",
+  "marks": [
+   "x-axis <b>energy</b>",
+   "y-axis <b>number of molecules</b>",
+   "area = <b>total number of molecules</b>"
+  ],
+  "trap": "MS 2017 P2: 'mean energy', 'average energy' or just 'E' are NOT accepted for the x-axis.",
+  "source": "MS 7404/2 Jun 2017 Q01.1; Jun 2023 Q08",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3152-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.2",
+  "topic": "Maxwell-Boltzmann distribution",
+  "type": "recall",
+  "front": "Describe the key features of a Maxwell-Boltzmann curve.",
+  "back": "Starts at the <b>origin</b> (no molecules have zero energy); rises to a peak at the <b>most probable energy</b>; has a long tail that <b>approaches but never touches the energy axis</b> (no maximum energy). The <b>mean energy is to the right of the peak</b>.",
+  "marks": [
+   "starts at <b>origin</b>",
+   "<b>never meets the x-axis</b>",
+   "mean energy <b>greater than</b> most probable energy"
+  ],
+  "trap": "MS 2019 P2 Q11: the mean energy is greater than the most probable energy.",
+  "source": "MS 7404/2 Jun 2019 Q11; Jun 2023 Q08",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3152-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.2",
+  "topic": "Maxwell-Boltzmann distribution",
+  "type": "recall",
+  "front": "How does the Maxwell-Boltzmann curve change at a higher temperature?",
+  "back": "The <b>peak moves to the right and is lower</b>; the curve starts at the origin, <b>crosses the original curve once</b>, and has the <b>same area</b> (same number of molecules). More molecules have E ≥ E<sub>a</sub>.",
+  "marks": [
+   "peak <b>lower and to the right</b>",
+   "<b>same area</b>",
+   "<b>crosses once</b>, starts at origin, does not touch the axis"
+  ],
+  "trap": "ER 2022 P2 Q14: many thought the number of molecules with the most probable energy INCREASES at higher temperature; it decreases (lower peak).",
+  "source": "MS 7404/2 Jun 2017 Q01.2; Jun 2023 Q08; ER 2022 Q14",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3152-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.2",
+  "topic": "Maxwell-Boltzmann distribution",
+  "type": "explain",
+  "front": "On a Maxwell-Boltzmann distribution, where is the activation energy marked and what shows the number of molecules able to react?",
+  "back": "E<sub>a</sub> is a vertical line on the energy axis (to the right of the peak). The <b>area under the curve to the right of E<sub>a</sub></b> is the number of molecules with <b>enough energy to react</b>.",
+  "marks": [
+   "<b>area to the right of E<sub>a</sub></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3152-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.2",
+  "topic": "Maxwell-Boltzmann distribution",
+  "type": "explain",
+  "front": "Why is the Maxwell-Boltzmann distribution not symmetrical?",
+  "back": "There is a <b>lower limit of zero energy</b> but <b>no upper limit</b>: a few molecules have very high energies, giving a long tail to the right.",
+  "marks": [
+   "no molecules at zero energy, <b>no maximum energy</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-p-3153-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.3",
+  "topic": "Effect of temperature on rate",
+  "type": "explain",
+  "front": "Use the Maxwell-Boltzmann distribution to explain why a small temperature increase causes a large increase in rate.",
+  "back": "At a higher temperature the distribution shifts to higher energy, so <b>many more molecules have energy ≥ E<sub>a</sub></b> (the area beyond E<sub>a</sub> grows a lot). So there are <b>more successful collisions per unit time</b>.",
+  "marks": [
+   "<b>many more</b> particles have <b>E ≥ E<sub>a</sub></b>",
+   "<b>more successful collisions per unit time</b> (greater frequency)"
+  ],
+  "trap": "ER 2022 P2 Q1.6: few said MANY more particles have the activation energy. 'More collisions' or 'more energetic collisions' alone is ignored; mention frequency of SUCCESSFUL collisions.",
+  "source": "MS 7404/2 Jun 2022 Q01.6; Jun 2017 Q01.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3153-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.3",
+  "topic": "Effect of temperature on rate",
+  "type": "explain",
+  "front": "Why does increasing temperature increase rate? Give both effects and say which matters most.",
+  "back": "Particles move <b>faster</b>, so they collide <b>more often</b>, but mainly a <b>much larger proportion of collisions have energy ≥ E<sub>a</sub></b>. The second effect is far more important.",
+  "marks": [
+   "more molecules with <b>E ≥ E<sub>a</sub></b> (main reason)",
+   "<b>higher frequency of successful collisions</b>"
+  ],
+  "trap": "Penalised: saying temperature changes the activation energy.",
+  "source": "MS 7404/2 Jun 2017 Q01.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3153-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.3",
+  "topic": "Effect of temperature on rate",
+  "type": "practical",
+  "front": "RP3: describe how the effect of temperature on the rate of Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> + HCl is investigated.",
+  "back": "Warm fixed volumes of sodium thiosulfate in a <b>water bath</b> to a set temperature. Put the flask on a paper with a <b>black cross</b>, add a fixed volume of HCl and start a timer. Stop when the <b>cross disappears</b> (sulfur precipitate). Repeat at several temperatures, same concentrations and volumes. <b>Rate ∝ 1/t</b>.",
+  "marks": [
+   "<b>water bath</b> / measure temperature",
+   "time until <b>cross disappears</b>",
+   "<b>same volumes and concentrations</b>",
+   "rate = <b>1/t</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.3; MS 7404/2 Jun 2020 Q02",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3153-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.3",
+  "topic": "Effect of temperature on rate",
+  "type": "equation",
+  "front": "Write the equation for the reaction of sodium thiosulfate with hydrochloric acid used in RP3.",
+  "back": "Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>(aq) + 2HCl(aq) → 2NaCl(aq) + S(s) + SO<sub>2</sub>(g) + H<sub>2</sub>O(l)",
+  "marks": [
+   "<b>S(s)</b> precipitate makes it cloudy",
+   "<b>SO<sub>2</sub></b> formed"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3153-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.3",
+  "topic": "Effect of temperature on rate",
+  "type": "practical",
+  "front": "In RP3, how should the temperature of each run be found?",
+  "back": "<b>Measure the temperature at the start and at the end</b> of the reaction and <b>take the mean</b> (or measure at regular intervals and average); a water bath keeps it steady.",
+  "marks": [
+   "temperature at <b>start and end</b>, take the <b>mean</b>"
+  ],
+  "trap": "ER 2022 P2 Q1.3: few students knew a way to find the mean temperature.",
+  "source": "MS 7404/2 Jun 2022 Q01.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3153-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.3",
+  "topic": "Effect of temperature on rate",
+  "type": "practical",
+  "front": "Give two limitations of the disappearing-cross method and one safety point.",
+  "back": "It is <b>hard to judge the exact moment the cross disappears</b> (subjective, reaction time); at low temperature the reaction is <b>very slow</b>; temperature falls during the run. Safety: <b>SO<sub>2</sub> is toxic</b>, so use a well-ventilated room / small volumes and dispose of the mixture quickly.",
+  "marks": [
+   "<b>hard to judge the end point</b> (cross disappearing)",
+   "<b>SO<sub>2</sub> toxic</b>"
+  ],
+  "trap": "MS 2020 P2: ignore 'acid rain' or 'pollutant' for the SO<sub>2</sub> hazard; 'toxic' is needed.",
+  "source": "MS 7404/2 Jun 2020 Q02.1, Q02.5, Q02.6",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3153-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.3",
+  "topic": "Effect of temperature on rate",
+  "type": "calculation",
+  "front": "A run takes 9.0 s for the cross to disappear. Calculate the rate as 1000/t and give it correctly.",
+  "back": "1000 ÷ 9.0 = <b>111 s<sup>−1</sup></b> (or 110). Give a finite number of significant figures.",
+  "marks": [
+   "<b>111</b> (or 110)",
+   "no recurring dot"
+  ],
+  "trap": "ER 2022 P2 Q1.1: some used a recurring dot above the last digit; this is not appropriate.",
+  "source": "MS 7404/2 Jun 2022 Q01.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-p-3153-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.3",
+  "topic": "Effect of temperature on rate",
+  "type": "practical",
+  "front": "In RP3, what is the independent variable, and what must be kept constant?",
+  "back": "Independent: <b>temperature</b>. Control: <b>concentrations and volumes</b> of both solutions, the <b>same cross/paper and observer</b>, same flask.",
+  "marks": [
+   "IV <b>temperature</b>",
+   "control <b>concentration and volume</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2022 Q01.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3154-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.4",
+  "topic": "Concentration and pressure",
+  "type": "explain",
+  "front": "Explain why increasing the concentration of a reactant in solution increases the rate.",
+  "back": "There are <b>more particles in the same volume</b>, so <b>successful collisions are more frequent</b> (more collisions with E ≥ E<sub>a</sub> per second).",
+  "marks": [
+   "<b>more particles in the same volume</b>",
+   "<b>more frequent successful collisions</b>"
+  ],
+  "trap": "MS 2018 P2: any reference to changing the activation energy scores zero; 'chance' or 'likelihood' of collision is ignored.",
+  "source": "MS 7404/2 Jun 2018 Q1.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3154-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.4",
+  "topic": "Concentration and pressure",
+  "type": "explain",
+  "front": "Explain why increasing the pressure of a gas increases the rate of a gas-phase reaction.",
+  "back": "The same number of gas molecules are in a <b>smaller volume</b> (higher concentration), so there are <b>more frequent successful collisions</b>.",
+  "marks": [
+   "molecules <b>closer together / more per unit volume</b>",
+   "<b>more frequent successful collisions</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.4",
+  "freq": 2,
+  "img": "pressure"
+ },
+ {
+  "id": "c-p-3154-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.4",
+  "topic": "Concentration and pressure",
+  "type": "data",
+  "front": "H<sub>2</sub>O<sub>2</sub> decomposes and the O<sub>2</sub> volume is recorded against time. Sketch the effect of using half the concentration of H<sub>2</sub>O<sub>2</sub> (same volume).",
+  "back": "The new line is <b>less steep</b> at the start and <b>levels off at half the final volume</b> (half the moles of H<sub>2</sub>O<sub>2</sub>). A catalyst or higher temperature would give a <b>steeper line finishing at the same height</b>.",
+  "marks": [
+   "half concentration: <b>less steep</b>, <b>half the final height</b>",
+   "catalyst: <b>steeper, same final height</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2018 Q1.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3154-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.4",
+  "topic": "Concentration and pressure",
+  "type": "practical",
+  "front": "How can the reaction of CaCO<sub>3</sub> with HCl be monitored continuously at different acid concentrations?",
+  "back": "Measure the <b>volume of CO<sub>2</sub></b> with a gas syringe (or inverted measuring cylinder) at regular time intervals, or the <b>loss of mass</b> on a balance (cotton wool in the neck). Plot against time; the initial gradient gives the rate.",
+  "marks": [
+   "<b>gas syringe volume</b> or <b>mass loss</b> vs time",
+   "<b>gradient</b> = rate"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.4",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-p-3155-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.5",
+  "topic": "Catalysts",
+  "type": "definition",
+  "front": "Define a <b>catalyst</b> and state how it works.",
+  "back": "A substance that <b>increases the rate of a reaction without being changed in chemical composition or amount</b>. It provides an <b>alternative reaction route (pathway) with a lower activation energy</b>.",
+  "marks": [
+   "increases rate, <b>not changed / used up</b>",
+   "<b>alternative route</b> with <b>lower activation energy</b>"
+  ],
+  "trap": "MS 2018 P2: saying a catalyst increases the energy of particles scores zero. Collisions, surface area and active sites are ignored.",
+  "source": "MS 7404/2 Jun 2018 Q1.1; Spec 3.1.5.5",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3155-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.5",
+  "topic": "Catalysts",
+  "type": "explain",
+  "front": "Use the Maxwell-Boltzmann distribution to explain how a catalyst increases rate.",
+  "back": "The curve <b>does not change</b> (same temperature). The catalyst <b>lowers E<sub>a</sub></b>, so the line moves left and <b>more molecules have energy ≥ the new E<sub>a</sub></b> (bigger area beyond it). So there are <b>more successful collisions per unit time</b>.",
+  "marks": [
+   "<b>same curve</b>, E<sub>a</sub> moved <b>to lower energy</b>",
+   "<b>more molecules have E ≥ E<sub>a</sub></b>",
+   "more frequent successful collisions"
+  ],
+  "trap": "Drawing a new curve for a catalyst (that is what temperature does).",
+  "source": "Spec 3.1.5.5",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3155-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.5",
+  "topic": "Catalysts",
+  "type": "recall",
+  "front": "How does a catalyst appear on a reaction profile (enthalpy against progress)?",
+  "back": "A <b>lower hump</b> (lower E<sub>a</sub>) between the same reactant and product levels; <b>ΔH is unchanged</b>.",
+  "marks": [
+   "<b>lower activation energy</b>",
+   "<b>ΔH the same</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.5.5",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3155-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.5.5",
+  "topic": "Catalysts",
+  "type": "explain",
+  "front": "Why are catalysts important economically and environmentally?",
+  "back": "They let reactions run at <b>lower temperatures and pressures</b>, so <b>less energy (fuel) is used</b>, costs and CO<sub>2</sub> emissions are lower, and they are reused because they are not used up.",
+  "marks": [
+   "<b>lower temperature</b> possible → <b>lower energy cost</b>",
+   "not used up"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2021 Q09 (stage 3)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3161-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.1",
+  "topic": "Equilibria and Le Chatelier",
+  "type": "definition",
+  "front": "What are the features of a reversible reaction at (dynamic) equilibrium?",
+  "back": "In a <b>closed system</b>, the <b>forward and reverse reactions proceed at equal rates</b>, and the <b>concentrations of reactants and products remain constant</b>.",
+  "marks": [
+   "<b>rate forward = rate reverse</b>",
+   "concentrations <b>remain constant</b>",
+   "closed system"
+  ],
+  "trap": "MS 2018: 'Not concentrations are the same/equal'. ER 2018: many said equilibrium is reached when two concentrations are equal. MS 2020 Q19: 'concentrations are equal' was the wrong statement.",
+  "source": "MS 7404/1 Jun 2018 Q5.1; Jun 2020 Q19",
+  "freq": 3,
+  "img": "eqbox"
+ },
+ {
+  "id": "c-p-3161-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.1",
+  "topic": "Equilibria and Le Chatelier",
+  "type": "definition",
+  "front": "State <b>Le Chatelier's principle</b>.",
+  "back": "If a factor affecting an equilibrium is changed, the <b>position of equilibrium shifts to oppose the change</b>.",
+  "marks": [
+   "<b>position of equilibrium shifts</b>",
+   "to <b>oppose the change</b>"
+  ],
+  "trap": "ER 2018 and 2023: answers were vague and did not mention a SHIFT in the position of equilibrium.",
+  "source": "Spec 3.1.6.1; ER 7404/1 2018 Q05.3, 2023 Q08.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3161-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.1",
+  "topic": "Equilibria and Le Chatelier",
+  "type": "explain",
+  "front": "For an exothermic forward reaction, explain the effect of increasing temperature on the equilibrium yield.",
+  "back": "The equilibrium <b>shifts to the left (backwards), in the endothermic direction</b>, to <b>oppose the increase in temperature</b> (absorb heat). So the <b>yield decreases</b>.",
+  "marks": [
+   "shifts <b>left / in the endothermic direction</b>",
+   "to <b>oppose the increase in temperature</b>",
+   "<b>yield decreases</b>"
+  ],
+  "trap": "ER 2022 Q07.1: some answered about pressure instead, or quoted data without Le Chatelier. MS 2018: 'Not just to oppose the change': say which change.",
+  "source": "MS 7404/1 Jun 2022 Q07.1; Jun 2018 Q5.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3161-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.1",
+  "topic": "Equilibria and Le Chatelier",
+  "type": "explain",
+  "front": "For an exothermic forward reaction, what happens to the equilibrium when the temperature is decreased?",
+  "back": "The position <b>shifts right, in the exothermic direction</b>, to <b>increase the temperature / oppose the decrease</b>. Yield (and K<sub>c</sub>) increases.",
+  "marks": [
+   "shifts in the <b>exothermic direction</b>",
+   "to <b>oppose the temperature decrease</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2023 Q08.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3161-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.1",
+  "topic": "Equilibria and Le Chatelier",
+  "type": "explain",
+  "front": "For N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g), explain the effect of increasing pressure on the yield.",
+  "back": "Equilibrium shifts <b>right, to the side with fewer moles of gas</b> (2 vs 4), to <b>oppose the increase in pressure</b>. The <b>yield of NH<sub>3</sub> increases</b>.",
+  "marks": [
+   "shifts to the side with <b>fewer moles of gas</b>",
+   "to <b>oppose the increase in pressure</b>",
+   "<b>yield increases</b>"
+  ],
+  "trap": "ER 2022 Q07.2: some argued about temperature in a pressure question. Count gas moles only.",
+  "source": "MS 7404/1 Jun 2022 Q07.2; 7404/2 Jun 2020 Q08.3",
+  "freq": 3,
+  "img": "pressure"
+ },
+ {
+  "id": "c-p-3161-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.1",
+  "topic": "Equilibria and Le Chatelier",
+  "type": "explain",
+  "front": "What is the effect of a catalyst on a reversible reaction at equilibrium?",
+  "back": "It <b>increases the rates of the forward and reverse reactions equally</b>, so equilibrium is reached faster but the <b>position of equilibrium (yield) is unchanged</b>.",
+  "marks": [
+   "<b>increases the rate of forward and reverse reactions equally</b>",
+   "<b>no effect on position / yield</b>"
+  ],
+  "trap": "ER 2022 Q07.3: only a quarter scored; 'increases the rate' or 'doesn't affect position' alone is not enough. ER 2019 P2: some thought a catalyst changes yield.",
+  "source": "MS 7404/1 Jun 2022 Q07.3; 7404/2 Jun 2018 Q8.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3161-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.1",
+  "topic": "Equilibria and Le Chatelier",
+  "type": "explain",
+  "front": "What happens to the equilibrium position when more of a reactant is added?",
+  "back": "The position <b>shifts to the right</b> to <b>use up / reduce the added reactant</b>, so more product forms. (Removing a product also shifts it right.)",
+  "marks": [
+   "shifts <b>right</b>",
+   "to <b>oppose the increase in concentration</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.6.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3161-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.1",
+  "topic": "Equilibria and Le Chatelier",
+  "type": "explain",
+  "front": "Methanol is made by CO(g) + 2H<sub>2</sub>(g) ⇌ CH<sub>3</sub>OH(g), ΔH = −91 kJ mol<sup>−1</sup>. Explain why about 250 °C and 5 to 10 MPa with a catalyst are used.",
+  "back": "<b>Temperature</b>: exothermic, so a low T gives a high yield, but the rate would be <b>too slow</b>; a <b>compromise temperature</b> gives an acceptable yield at a reasonable rate.<br><b>Pressure</b>: 3 mol gas → 1 mol, so high p gives high yield and rate, but high pressure is <b>expensive</b> (energy, strong equipment) and <b>hazardous</b>; a compromise is used.<br><b>Catalyst</b>: speeds up the reaction so a <b>lower temperature</b> can be used; no effect on yield.",
+  "marks": [
+   "low T: <b>high yield but slow</b> → <b>compromise T</b>",
+   "high p: high yield/rate but <b>costly and dangerous</b> → <b>compromise p</b>",
+   "<b>catalyst</b> increases rate, allows lower T, <b>no effect on yield</b>"
+  ],
+  "trap": "ER 2019 P2 Q5.3: the command word was 'describe'; many also thought the catalyst changes the equilibrium yield.",
+  "source": "MS 7404/2 Jun 2019 Q05.3; MS 7404/1 Jun 2021 Q09",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3161-009",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.1",
+  "topic": "Equilibria and Le Chatelier",
+  "type": "explain",
+  "front": "Ethanol is made by C<sub>2</sub>H<sub>4</sub>(g) + H<sub>2</sub>O(g) ⇌ C<sub>2</sub>H<sub>5</sub>OH(g), ΔH = −45 kJ mol<sup>−1</sup>, at 300 °C and 6 to 7 MPa. Why not use a much higher pressure?",
+  "back": "Higher pressure would shift equilibrium right (2 mol gas → 1 mol) and increase yield, but it is <b>very expensive</b> (energy for compressors, thick-walled plant) and would also make ethene <b>polymerise</b>; so a compromise pressure is chosen. Unreacted gases are recycled.",
+  "marks": [
+   "higher p → higher yield (fewer gas moles)",
+   "<b>cost / safety</b> of high pressure",
+   "<b>compromise</b>"
+  ],
+  "trap": "MS 2018 P2 Q12: for this exothermic reaction, a higher temperature gives a LOWER equilibrium yield.",
+  "source": "Spec 3.1.6.1; MS 7404/2 Jun 2018 Q12",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3161-010",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.1",
+  "topic": "Equilibria and Le Chatelier",
+  "type": "explain",
+  "front": "For an endothermic reaction with more moles of gas on the right, explain the conditions that maximise yield and why a compromise is used.",
+  "back": "<b>High temperature</b> shifts equilibrium right (endothermic direction), increasing yield, but is <b>costly</b>. <b>Low pressure</b> shifts it right (more gas moles) and is cheap but lowers rate. A <b>catalyst</b> has no effect on yield but allows a <b>lower temperature</b>, lowering cost.",
+  "marks": [
+   "endothermic → <b>high T increases yield</b>, but costly",
+   "more moles on right → <b>low pressure increases yield</b>",
+   "<b>catalyst</b>: no effect on yield, lower T, lower cost"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2021 Q09",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3161-011",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.1",
+  "topic": "Equilibria and Le Chatelier",
+  "type": "practical",
+  "front": "Concentrated HCl is added to a blue solution of [Cu(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup>. Write the equilibrium and explain the colour changes, including on adding water.",
+  "back": "[Cu(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> + 4Cl<sup>−</sup> ⇌ [CuCl<sub>4</sub>]<sup>2−</sup> + 6H<sub>2</sub>O<br>(blue) ⇌ (yellow-green)<br>Adding Cl<sup>−</sup> shifts the position <b>right</b> (to oppose the increase in [Cl<sup>−</sup>]): solution turns <b>yellow-green</b>. Adding water shifts it <b>left</b>: back to <b>blue</b>.",
+  "marks": [
+   "<b>[CuCl<sub>4</sub>]<sup>2−</sup></b> formed (yellow / green)",
+   "shift right to <b>oppose added Cl<sup>−</sup></b>",
+   "water shifts it <b>back left (blue)</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.6.1 (PS 1.1 context)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3161-012",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.1",
+  "topic": "Equilibria and Le Chatelier",
+  "type": "explain",
+  "front": "2NO<sub>2</sub>(g) (brown) ⇌ N<sub>2</sub>O<sub>4</sub>(g) (colourless), ΔH = −58 kJ mol<sup>−1</sup>. Predict what you see when the sealed tube is heated.",
+  "back": "The mixture gets <b>darker brown</b>: heating shifts equilibrium <b>left, in the endothermic direction</b>, to oppose the temperature rise, so more NO<sub>2</sub> forms.",
+  "marks": [
+   "<b>darker brown</b>",
+   "shift <b>left / endothermic direction</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.6.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3161-013",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.1",
+  "topic": "Equilibria and Le Chatelier",
+  "type": "explain",
+  "front": "Why is a rate argument wrong when explaining a change in equilibrium position?",
+  "back": "Equilibrium position is about the <b>relative amounts at equilibrium</b>, explained by Le Chatelier (shift to oppose the change). How fast equilibrium is reached is a separate rate idea; e.g. a catalyst changes rate but not position.",
+  "marks": [
+   "use <b>Le Chatelier / shift in position</b>, not rate"
+  ],
+  "trap": "ER 2018 Q05.3: students confused rate arguments with equilibrium arguments.",
+  "source": "ER 7404/1 2018 Q05.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3162-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.2",
+  "topic": "Equilibrium constant Kc",
+  "type": "equation",
+  "front": "Write the K<sub>c</sub> expression for 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g) and give its units.",
+  "back": "K_c = [SO<sub>3</sub>]<sup>2</sup> / ([SO<sub>2</sub>]<sup>2</sup>[O<sub>2</sub>])<br>Units: (mol dm<sup>−3</sup>)<sup>2</sup> ÷ (mol dm<sup>−3</sup>)<sup>3</sup> = <b>mol<sup>−1</sup> dm<sup>3</sup></b>",
+  "marks": [
+   "<b>products on top</b>, powers = coefficients, <b>square brackets</b>",
+   "units <b>mol<sup>−1</sup> dm<sup>3</sup></b>"
+  ],
+  "trap": "ER 2019 Q05.2: some wrote it upside down or ADDED concentrations instead of multiplying. MS 2018 P2: must be square brackets.",
+  "source": "MS 7404/1 Jun 2021 Q10.1; ER 2019 Q05.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3162-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.2",
+  "topic": "Equilibrium constant Kc",
+  "type": "equation",
+  "front": "Write K<sub>c</sub> and its units for CO(g) + 2H<sub>2</sub>(g) ⇌ CH<sub>3</sub>OH(g).",
+  "back": "K_c = [CH<sub>3</sub>OH] / ([CO][H<sub>2</sub>]<sup>2</sup>)<br>Units: <b>mol<sup>−2</sup> dm<sup>6</sup></b>",
+  "marks": [
+   "<b>[CH<sub>3</sub>OH] / [CO][H<sub>2</sub>]<sup>2</sup></b>",
+   "<b>mol<sup>−2</sup> dm<sup>6</sup></b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2018 Q8.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3162-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.2",
+  "topic": "Equilibrium constant Kc",
+  "type": "recall",
+  "front": "What is the only factor that changes the value of K<sub>c</sub>?",
+  "back": "<b>Temperature</b>. Changing concentration or pressure, or adding a catalyst, does <b>not</b> change K<sub>c</sub> (the position may shift, but the ratio stays the same).",
+  "marks": [
+   "<b>temperature only</b>",
+   "concentration, pressure and catalyst <b>do not change K<sub>c</sub></b>"
+  ],
+  "trap": "MS 2020 P2 Q08.3: raising pressure shifts the position but has <b>no effect on K<sub>c</sub></b>.",
+  "source": "MS 7404/2 Jun 2020 Q08.3; Spec 3.1.6.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3162-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.2",
+  "topic": "Equilibrium constant Kc",
+  "type": "explain",
+  "front": "How does increasing temperature affect K<sub>c</sub> for an exothermic forward reaction, and for an endothermic one?",
+  "back": "Exothermic forward: equilibrium shifts left, <b>K<sub>c</sub> decreases</b>.<br>Endothermic forward: equilibrium shifts right, <b>K<sub>c</sub> increases</b>.",
+  "marks": [
+   "exothermic: <b>K<sub>c</sub> decreases</b> with rising T",
+   "endothermic: <b>K<sub>c</sub> increases</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2023 Q16; MS 7404/1 Jun 2023 Q08.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3162-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.2",
+  "topic": "Equilibrium constant Kc",
+  "type": "calculation",
+  "front": "1.00 mol of ethanoic acid and 1.00 mol of ethanol reach equilibrium with 0.667 mol of ethyl ethanoate. Calculate K<sub>c</sub>.",
+  "back": "Equilibrium: acid 0.333, ethanol 0.333, ester 0.667, water 0.667 mol<br>K_c = (0.667 × 0.667) ÷ (0.333 × 0.333) = <b>4.0</b> (no units; V cancels)",
+  "marks": [
+   "moles at equilibrium by <b>subtraction</b>",
+   "equal mole totals so <b>volume cancels</b>",
+   "<b>K<sub>c</sub> = 4.0, no units</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.6.2 (esterification context)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3162-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.2",
+  "topic": "Equilibrium constant Kc",
+  "type": "calculation",
+  "front": "In a 2.00 dm<sup>3</sup> flask at equilibrium there are 0.500 mol N<sub>2</sub>, 0.300 mol H<sub>2</sub> and 0.0800 mol NH<sub>3</sub>. Calculate K<sub>c</sub>.",
+  "back": "[N<sub>2</sub>] = 0.250, [H<sub>2</sub>] = 0.150, [NH<sub>3</sub>] = 0.0400 mol dm<sup>−3</sup><br>K_c = 0.0400<sup>2</sup> ÷ (0.250 × 0.150<sup>3</sup>) = <b>1.90 mol<sup>−2</sup> dm<sup>6</sup></b>",
+  "marks": [
+   "<b>divide moles by volume</b>",
+   "correct substitution",
+   "<b>1.90 mol<sup>−2</sup> dm<sup>6</sup></b>"
+  ],
+  "trap": "ER 2019 Q05.3: many did not convert moles to concentrations before substituting.",
+  "source": "MS 7404/1 Jun 2019 Q05.3; Jun 2022 Q07.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3162-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.2",
+  "topic": "Equilibrium constant Kc",
+  "type": "calculation",
+  "front": "For N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>, K<sub>c</sub> = 1.90 mol<sup>−2</sup> dm<sup>6</sup>. What is K<sub>c</sub> for 2NH<sub>3</sub> ⇌ N<sub>2</sub> + 3H<sub>2</sub> at the same temperature?",
+  "back": "The reverse reaction has K<sub>c</sub> = 1 ÷ 1.90 = <b>0.527 mol<sup>2</sup> dm<sup>−6</sup></b>.",
+  "marks": [
+   "<b>1/K<sub>c</sub></b>",
+   "units inverted: <b>mol<sup>2</sup> dm<sup>−6</sup></b>"
+  ],
+  "trap": "ER 2022 Q07.5: students did not realise it is the reverse reaction, so K<sub>c</sub> is the inverse; no need to redo the moles.",
+  "source": "MS 7404/1 Jun 2022 Q07.5; 7404/2 Jun 2018 Q8.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3162-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.2",
+  "topic": "Equilibrium constant Kc",
+  "type": "calculation",
+  "front": "2.00 mol SO<sub>2</sub> and 1.00 mol O<sub>2</sub> are put in a 1.00 dm<sup>3</sup> vessel. At equilibrium there are 1.60 mol SO<sub>3</sub>. Find K<sub>c</sub>.",
+  "back": "SO<sub>2</sub> used = 1.60, O<sub>2</sub> used = 0.80 (2 : 1 : 2)<br>At eq: SO<sub>2</sub> 0.40, O<sub>2</sub> 0.20, SO<sub>3</sub> 1.60 mol (V = 1.00 dm<sup>3</sup>)<br>K_c = 1.60<sup>2</sup> ÷ (0.40<sup>2</sup> × 0.20) = <b>80 mol<sup>−1</sup> dm<sup>3</sup></b>",
+  "marks": [
+   "use the <b>mole ratio</b> to find amounts reacted",
+   "equilibrium amounts by <b>subtraction</b>",
+   "<b>80 mol<sup>−1</sup> dm<sup>3</sup></b>"
+  ],
+  "trap": "ER 2018 Q05.2: students missed that SO<sub>2</sub> and O<sub>2</sub> change in a 2 : 1 ratio. ER 2023 Q08.1: subtract the amount reacted from the initial amount.",
+  "source": "MS 7404/1 Jun 2018 Q5.2; Jun 2023 Q08.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-3162-009",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.2",
+  "topic": "Equilibrium constant Kc",
+  "type": "calculation",
+  "front": "For 2NO(g) + Cl<sub>2</sub>(g) ⇌ 2NOCl(g), K<sub>c</sub> and the equilibrium moles of NO and Cl<sub>2</sub> in V dm<sup>3</sup> are known. Outline the steps to find the moles of NOCl.",
+  "back": "1 Convert moles of NO and Cl<sub>2</sub> to <b>concentrations (÷ V)</b>.<br>2 Rearrange: [NOCl]<sup>2</sup> = K<sub>c</sub> × [NO]<sup>2</sup>[Cl<sub>2</sub>].<br>3 <b>Square root</b> to get [NOCl].<br>4 <b>Multiply by V</b> to get moles.",
+  "marks": [
+   "÷ V for concentrations",
+   "correct <b>rearrangement</b>",
+   "<b>√</b>",
+   "<b>× V</b> to convert back to moles"
+  ],
+  "trap": "ER 2019 Q05.3: students forgot to convert to concentration, could not rearrange, or did not multiply back by the volume.",
+  "source": "MS 7404/1 Jun 2019 Q05.3; Jun 2022 Q07.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3162-010",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.2",
+  "topic": "Equilibrium constant Kc",
+  "type": "calculation",
+  "front": "For A + 2B ⇌ C, K<sub>c</sub> = 7.8 mol<sup>−2</sup> dm<sup>6</sup>, [A] = 0.48 and [C] = 0.62 mol dm<sup>−3</sup>. Find [B] to 2 sf.",
+  "back": "[B]<sup>2</sup> = [C] ÷ ([A] × K<sub>c</sub>) = 0.62 ÷ (0.48 × 7.8) = 0.1656<br>[B] = <b>0.41 mol dm<sup>−3</sup></b>",
+  "marks": [
+   "rearrange for <b>[B]<sup>2</sup></b>",
+   "square root",
+   "<b>0.41</b> (2 sf)"
+  ],
+  "trap": "ER 2023 Q08.4: wrong rearrangements and answers not given to the required sig figs.",
+  "source": "MS 7404/1 Jun 2023 Q08.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3162-011",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.2",
+  "topic": "Equilibrium constant Kc",
+  "type": "calculation",
+  "front": "For H<sub>2</sub> + I<sub>2</sub> ⇌ 2HI, starting with 1.00 mol of each, 1.56 mol HI is present at equilibrium in 2.00 dm<sup>3</sup>. Calculate K<sub>c</sub>.",
+  "back": "H<sub>2</sub> and I<sub>2</sub> used = 0.78 mol each → 0.22 mol each left<br>K_c = (1.56/2)<sup>2</sup> ÷ [(0.22/2)(0.22/2)] = <b>50</b> (no units)",
+  "marks": [
+   "<b>0.22 mol</b> H<sub>2</sub> and I<sub>2</sub> left (1 : 1 : 2)",
+   "<b>K<sub>c</sub> ≈ 50</b>, no units"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.6.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3162-012",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.2",
+  "topic": "Equilibrium constant Kc",
+  "type": "calculation",
+  "front": "For A + B ⇌ 2C with K<sub>c</sub> = 3.6, starting from 1.00 mol dm<sup>−3</sup> of A and B, how can [C] be found without a quadratic?",
+  "back": "Let x react: [A] = [B] = 1 − x, [C] = 2x. K<sub>c</sub> = (2x)<sup>2</sup>/(1 − x)<sup>2</sup>, so <b>take the square root of both sides</b>: √3.6 = 2x/(1 − x) → 1.90 − 1.90x = 2x → x = 0.49, [C] = <b>0.97 mol dm<sup>−3</sup></b>.",
+  "marks": [
+   "set up with <b>x</b>",
+   "<b>square root both sides</b>",
+   "[C] ≈ <b>0.97</b>"
+  ],
+  "trap": "ER 2017 Q04.2: few used the 'elegant' square-root route and ended up with a hard quadratic.",
+  "source": "MS 7404/1 Jun 2017 Q04.2; ER 2017",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-p-3162-013",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.2",
+  "topic": "Equilibrium constant Kc",
+  "type": "explain",
+  "front": "What does a very large or very small value of K<sub>c</sub> tell you?",
+  "back": "Large K<sub>c</sub> (>> 1): equilibrium lies far to the <b>right</b> (mostly products). Small K<sub>c</sub> (<< 1): lies to the <b>left</b> (mostly reactants).",
+  "marks": [
+   "large → <b>products</b> favoured",
+   "small → <b>reactants</b> favoured"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.6.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3162-014",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.2",
+  "topic": "Equilibrium constant Kc",
+  "type": "explain",
+  "front": "If extra reactant is added to a mixture at equilibrium at constant temperature, what happens to K<sub>c</sub> and to the position?",
+  "back": "<b>K<sub>c</sub> stays the same</b>. The position shifts right until the concentration ratio again equals K<sub>c</sub>.",
+  "marks": [
+   "<b>K<sub>c</sub> unchanged</b>",
+   "position shifts <b>right</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.6.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-3162-015",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.6.2",
+  "topic": "Equilibrium constant Kc",
+  "type": "explain",
+  "front": "When does the volume cancel in a K<sub>c</sub> calculation?",
+  "back": "When the <b>total of the powers on top equals the total on the bottom</b> (e.g. esterification, H<sub>2</sub> + I<sub>2</sub> ⇌ 2HI). Then K<sub>c</sub> has <b>no units</b> and moles can be used directly.",
+  "marks": [
+   "<b>equal numbers of moles</b> on each side in the expression",
+   "<b>no units</b>"
+  ],
+  "trap": "MS 2020 P2: using moles instead of concentrations is penalised when the volume does NOT cancel.",
+  "source": "MS 7404/2 Jun 2020 Q08.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "definition",
+  "front": "Define oxidation and reduction in terms of electrons.",
+  "back": "Oxidation is <b>loss of electrons</b>; reduction is <b>gain of electrons</b> (OIL RIG). In terms of oxidation state: oxidation is an increase, reduction a decrease.",
+  "marks": [
+   "oxidation = <b>electron loss</b>",
+   "reduction = <b>electron gain</b>"
+  ],
+  "trap": "ER 2022 Q06.1: definitions were given in terms of oxygen instead of electrons.",
+  "source": "Spec 3.1.7; ER 7404/1 2022 Q06.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "definition",
+  "front": "What is an oxidising agent? What is a reducing agent?",
+  "back": "Oxidising agent: an <b>electron acceptor</b> (it is reduced).<br>Reducing agent: an <b>electron donor</b> (it is oxidised).",
+  "marks": [
+   "oxidising agent = <b>electron acceptor</b>",
+   "reducing agent = <b>electron donor</b>"
+  ],
+  "trap": "MS 2021/2022: 'electron PAIR acceptor' is NOT allowed (that is a Lewis acid idea). 'Oxidise' is not a definition.",
+  "source": "MS 7404/1 Jun 2021 Q03.1; Jun 2022 Q06.1; Jun 2017 Q08.5",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "recall",
+  "front": "Give the main rules for assigning oxidation states.",
+  "back": "Uncombined elements = <b>0</b>; sum in a compound = <b>0</b>; sum in an ion = <b>its charge</b>; F always <b>−1</b>; O usually <b>−2</b> (peroxides −1, in OF<sub>2</sub> +2); H usually <b>+1</b> (metal hydrides −1); Group 1 <b>+1</b>, Group 2 <b>+2</b>; Cl usually −1 (positive with O or F).",
+  "marks": [
+   "element <b>0</b>, compound sums to <b>0</b>, ion sums to <b>charge</b>",
+   "<b>O −2, H +1, F −1</b> with exceptions"
+  ],
+  "trap": "ER 2022 Q19: oxygen is +2 in OF<sub>2</sub>, its highest state at AS.",
+  "source": "Spec 3.1.7; MS 7404/1 Jun 2022 Q19",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "calculation",
+  "front": "Find the oxidation state of: Cr in Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>; Mn in MnO<sub>4</sub><sup>−</sup>; S in SO<sub>4</sub><sup>2−</sup>; N in NO<sub>3</sub><sup>−</sup>.",
+  "back": "Cr: 2x − 14 = −2 → <b>+6</b><br>Mn: x − 8 = −1 → <b>+7</b><br>S: x − 8 = −2 → <b>+6</b><br>N: x − 6 = −1 → <b>+5</b>",
+  "marks": [
+   "<b>+6, +7, +6, +5</b>"
+  ],
+  "trap": "ER 2019 Q03.4: some ignored the overall charge of the ion.",
+  "source": "MS 7404/1 Jun 2019 Q03.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "calculation",
+  "front": "Give the oxidation state of chlorine in HCl, HClO, ClO<sub>3</sub><sup>−</sup> and ClO<sub>4</sub><sup>−</sup>.",
+  "back": "HCl <b>−1</b>; HClO <b>+1</b>; ClO<sub>3</sub><sup>−</sup> <b>+5</b>; ClO<sub>4</sub><sup>−</sup> <b>+7</b> (the highest).",
+  "marks": [
+   "−1, +1, +5, +7"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2018 Q7.1; Jun 2023 Q16",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "recall",
+  "front": "How do you balance a half-equation in acidic solution?",
+  "back": "1 Balance the atom being oxidised/reduced.<br>2 Balance <b>O by adding H<sub>2</sub>O</b>.<br>3 Balance <b>H by adding H<sup>+</sup></b>.<br>4 Balance <b>charge by adding electrons</b> to the more positive side.",
+  "marks": [
+   "O with <b>H<sub>2</sub>O</b>",
+   "H with <b>H<sup>+</sup></b>",
+   "charge with <b>e<sup>−</sup></b>"
+  ],
+  "trap": "ER 2022: equations were often not balanced for both atoms AND charge.",
+  "source": "ER 7404/1 2022 general comments; Q06.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "equation",
+  "front": "Write the half-equation for the reduction of dichromate(VI) to chromium(III) in acid.",
+  "back": "Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 14H<sup>+</sup> + 6e<sup>−</sup> → 2Cr<sup>3+</sup> + 7H<sub>2</sub>O",
+  "marks": [
+   "<b>14H<sup>+</sup>, 6e<sup>−</sup>, 2Cr<sup>3+</sup>, 7H<sub>2</sub>O</b>"
+  ],
+  "trap": "ER 2019 Q03.6: many forgot to balance the chromium atoms (2Cr<sup>3+</sup>).",
+  "source": "MS 7404/1 Jun 2019 Q03.6; Jun 2021 Q03.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "equation",
+  "front": "Write the half-equation for the reduction of manganate(VII) to Mn<sup>2+</sup> in acid.",
+  "back": "MnO<sub>4</sub><sup>−</sup> + 8H<sup>+</sup> + 5e<sup>−</sup> → Mn<sup>2+</sup> + 4H<sub>2</sub>O",
+  "marks": [
+   "<b>8H<sup>+</sup>, 5e<sup>−</sup>, 4H<sub>2</sub>O</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.1.7",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-009",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "equation",
+  "front": "Write the half-equations for the oxidation of iodide ions and of Fe<sup>2+</sup> ions.",
+  "back": "2I<sup>−</sup> → I<sub>2</sub> + 2e<sup>−</sup><br>Fe<sup>2+</sup> → Fe<sup>3+</sup> + e<sup>−</sup>",
+  "marks": [
+   "<b>2I<sup>−</sup> → I<sub>2</sub> + 2e<sup>−</sup></b>",
+   "<b>Fe<sup>2+</sup> → Fe<sup>3+</sup> + e<sup>−</sup></b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/1 Jun 2019 Q03.5; Jun 2017 Q08.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-010",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "equation",
+  "front": "Combine the half-equations for dichromate(VI) reduction and iodide oxidation into an overall equation.",
+  "back": "Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 14H<sup>+</sup> + 6e<sup>−</sup> → 2Cr<sup>3+</sup> + 7H<sub>2</sub>O<br>× 3: 6I<sup>−</sup> → 3I<sub>2</sub> + 6e<sup>−</sup><br><b>Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 14H<sup>+</sup> + 6I<sup>−</sup> → 2Cr<sup>3+</sup> + 7H<sub>2</sub>O + 3I<sub>2</sub></b>",
+  "marks": [
+   "multiply so <b>electrons are equal</b>",
+   "add and <b>cancel electrons</b>"
+  ],
+  "trap": "ER 2023 Q06.3: students did not cancel the electrons in the overall equation.",
+  "source": "MS 7404/1 Jun 2019 Q03.7",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-011",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "equation",
+  "front": "Write the half-equation for the reduction of concentrated H<sub>2</sub>SO<sub>4</sub> to H<sub>2</sub>S, and combine it with iodide oxidation.",
+  "back": "H<sub>2</sub>SO<sub>4</sub> + 8H<sup>+</sup> + 8e<sup>−</sup> → H<sub>2</sub>S + 4H<sub>2</sub>O<br>8I<sup>−</sup> → 4I<sub>2</sub> + 8e<sup>−</sup><br>Overall: <b>H<sub>2</sub>SO<sub>4</sub> + 8H<sup>+</sup> + 8I<sup>−</sup> → H<sub>2</sub>S + 4I<sub>2</sub> + 4H<sub>2</sub>O</b>",
+  "marks": [
+   "<b>8H<sup>+</sup> + 8e<sup>−</sup></b>, H<sub>2</sub>S + 4H<sub>2</sub>O",
+   "× 4 for iodide",
+   "electrons cancelled"
+  ],
+  "trap": "ER 2023 Q06.3: this half-equation was found challenging. S goes from +6 to −2 (8 electrons).",
+  "source": "MS 7404/1 Jun 2023 Q06.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-012",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "equation",
+  "front": "Write the half-equation for the reduction of H<sub>2</sub>SO<sub>4</sub> to sulfur.",
+  "back": "H<sub>2</sub>SO<sub>4</sub> + 6H<sup>+</sup> + 6e<sup>−</sup> → S + 4H<sub>2</sub>O<br>(S: +6 → 0, 6 electrons)",
+  "marks": [
+   "<b>6H<sup>+</sup> + 6e<sup>−</sup></b>, S + 4H<sub>2</sub>O"
+  ],
+  "trap": "ER 2022 Q06.3: many gave an equation forming SO<sub>2</sub> instead of S.",
+  "source": "MS 7404/1 Jun 2020 Q07.2; Jun 2022 Q06.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-013",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "equation",
+  "front": "Write the half-equation for the reduction of iodate(V), IO<sub>3</sub><sup>−</sup>, to iodine in acid.",
+  "back": "2IO<sub>3</sub><sup>−</sup> + 12H<sup>+</sup> + 10e<sup>−</sup> → I<sub>2</sub> + 6H<sub>2</sub>O",
+  "marks": [
+   "<b>2IO<sub>3</sub><sup>−</sup> + 12H<sup>+</sup> + 10e<sup>−</sup></b>"
+  ],
+  "trap": "ER 2022 Q06.2: fewer than 15% got both half-equations; balance the I atoms first (2 IO<sub>3</sub><sup>−</sup>).",
+  "source": "MS 7404/1 Jun 2022 Q06.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-014",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "equation",
+  "front": "Write the two half-equations for chlorine reacting with water (Cl<sub>2</sub> + H<sub>2</sub>O ⇌ HCl + HClO), and name the type of reaction.",
+  "back": "Oxidation: Cl<sub>2</sub> + 2H<sub>2</sub>O → 2HClO + 2H<sup>+</sup> + 2e<sup>−</sup><br>Reduction: Cl<sub>2</sub> + 2e<sup>−</sup> → 2Cl<sup>−</sup><br>Chlorine is <b>both oxidised (0 → +1) and reduced (0 → −1)</b>: a <b>disproportionation</b>.",
+  "marks": [
+   "oxidation half-equation to <b>HClO</b>",
+   "reduction to <b>Cl<sup>−</sup></b>",
+   "<b>disproportionation</b>"
+  ],
+  "trap": "ER 2018 Q07.2: very few could write the oxidation half-equation.",
+  "source": "MS 7404/1 Jun 2018 Q7.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-015",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "explain",
+  "front": "In 2Mg + TiCl<sub>4</sub> → 2MgCl<sub>2</sub> + Ti, identify the reducing agent using oxidation states.",
+  "back": "<b>Mg</b> is the reducing agent: its oxidation state rises <b>0 → +2</b> (it loses electrons), while Ti falls <b>+4 → 0</b> (gains electrons).",
+  "marks": [
+   "<b>Mg 0 → +2</b> (loses electrons)",
+   "<b>Ti +4 → 0</b>"
+  ],
+  "trap": "MS 2019: 'electron donor' is allowed but 'electron pair donor' is not.",
+  "source": "MS 7404/1 Jun 2020 Q05.2; Jun 2019 Q07.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-016",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "recall",
+  "front": "How can you tell whether a reaction is a redox reaction?",
+  "back": "Check oxidation states: if <b>one element's oxidation state increases and another's decreases</b>, it is redox. Acid-base and precipitation reactions (e.g. Ba<sup>2+</sup> + SO<sub>4</sub><sup>2−</sup> → BaSO<sub>4</sub>) are not redox.",
+  "marks": [
+   "<b>oxidation states change</b>"
+  ],
+  "trap": "ER 2019 Q15: just under half could pick out the reaction that was not redox.",
+  "source": "ER 7404/1 2019 Q15; 2023 Q17",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-p-317-017",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "spec": "3.1.7",
+  "topic": "Redox",
+  "type": "calculation",
+  "front": "In a redox titration, 27.4 cm<sup>3</sup> of ClO<sub>3</sub><sup>−</sup> solution reacts with nitrite ions in a 1 : 3 ratio (ClO<sub>3</sub><sup>−</sup> : NO<sub>2</sub><sup>−</sup>). What is the key step most students miss?",
+  "back": "Use the <b>mole ratio from the balanced redox equation</b> (here n(NO<sub>2</sub><sup>−</sup>) = 3 × n(ClO<sub>3</sub><sup>−</sup>)), then c = n/V, and convert to g dm<sup>−3</sup> with M<sub>r</sub> if asked.",
+  "marks": [
+   "moles from <b>cV</b>",
+   "apply the <b>redox mole ratio</b>",
+   "units as asked (e.g. <b>g dm<sup>−3</sup></b>)"
+  ],
+  "trap": "ER 2017 Q08.6: the unfamiliar final unit (g dm<sup>−3</sup>) limited many to 3 marks. ER 2018 Q07.4: wrong reacting ratio.",
+  "source": "MS 7404/1 Jun 2017 Q08.6; ER 2017, 2018",
+  "freq": 1,
+  "img": ""
+ }
+]

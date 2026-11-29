@@ -1,0 +1,2800 @@
+[
+ {
+  "id": "b-g-341-001",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "recall",
+  "front": "Describe the DNA in a prokaryotic cell.",
+  "back": "Short, circular DNA molecules that are not associated with proteins (no histones). Many prokaryotes also have small circular plasmids.",
+  "marks": [
+   "<b>Short</b>",
+   "<b>Circular</b>",
+   "<b>Not associated with proteins/histones</b>"
+  ],
+  "trap": "Prokaryotic DNA is double-stranded, not single-stranded (ER 7401/1 Jun 2023).",
+  "source": "Spec 3.4.1; MS 7401/1 Jun 2023 Q2.2; ER 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-341-002",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "recall",
+  "front": "Describe the DNA in the nucleus of a eukaryotic cell.",
+  "back": "Very long, linear DNA molecules associated with (wound around) histone proteins. Together the DNA and histones form chromosomes.",
+  "marks": [
+   "<b>Long</b>",
+   "<b>Linear</b>",
+   "<b>Associated with histones</b>",
+   "Forms <b>chromosomes</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.1",
+  "freq": 3,
+  "img": "packing"
+ },
+ {
+  "id": "b-g-341-003",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "recall",
+  "front": "Give three differences between DNA in a prokaryote and DNA in the nucleus of a eukaryote.",
+  "back": "Prokaryote: circular, short, not associated with histones, no introns.<br>Eukaryote: linear, long, associated with histones, contains introns (and non-coding repeats).",
+  "marks": [
+   "<b>Circular v linear</b>",
+   "<b>Not associated with histones v associated</b>",
+   "<b>No introns v introns</b>",
+   "Short v long"
+  ],
+  "trap": "Give paired, comparative statements. 'Loop' and 'plasmid' alone are ignored (MS 7401/1 Jun 2023).",
+  "source": "MS 7401/1 Jun 2023 Q2.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-341-004",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "recall",
+  "front": "Describe the DNA found in mitochondria and chloroplasts.",
+  "back": "Like prokaryotic DNA: short, circular and not associated with protein (histones).",
+  "marks": [
+   "<b>Short, circular</b>",
+   "<b>Not associated with protein</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-341-005",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "recall",
+  "front": "Name the protein that DNA is wound around in a eukaryotic chromosome.",
+  "back": "Histone.",
+  "marks": [
+   "<b>Histone</b>"
+  ],
+  "trap": "Centromere, DNA polymerase and ligase were common wrong answers (ER 7401/2 Nov 2020).",
+  "source": "MS 7401/2 Jun 2020 Q2.3; ER 2020",
+  "freq": 2,
+  "img": "packing"
+ },
+ {
+  "id": "b-g-341-006",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "definition",
+  "front": "What is a gene?",
+  "back": "A sequence of DNA bases (at a particular locus) that codes for the amino acid sequence of a polypeptide or for a functional RNA (such as rRNA or tRNA).",
+  "marks": [
+   "<b>Sequence of DNA bases</b>",
+   "Codes for a <b>polypeptide</b> (amino acid sequence) OR a <b>functional RNA</b>"
+  ],
+  "trap": "Only 2% scored this in 2022: 'a section of DNA that codes for a protein' is ignored; say polypeptide or functional RNA (MS and ER 7401/2 Jun 2022).",
+  "source": "MS 7401/2 Jun 2022 Q1.1; ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-341-007",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "definition",
+  "front": "What is a locus?",
+  "back": "The fixed position of a gene on a particular DNA molecule (chromosome).",
+  "marks": [
+   "<b>Locus</b>: <b>fixed position</b> of a gene on a chromosome/DNA"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2021 Q4.3; Spec 3.4 intro",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-341-008",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "definition",
+  "front": "What is a triplet?",
+  "back": "A sequence of three DNA bases that codes for one amino acid.",
+  "marks": [
+   "<b>Three bases</b>",
+   "Code for <b>one amino acid</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-341-009",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "definition",
+  "front": "Explain what is meant by the genetic code being universal, non-overlapping and degenerate.",
+  "back": "Universal: the same triplet (codon) codes for the same amino acid in all organisms.<br>Non-overlapping: each base is part of only one triplet (each triplet is read separately).<br>Degenerate: more than one triplet codes for each (most) amino acid.",
+  "marks": [
+   "<b>Universal</b>: <b>same triplet/codon always codes for the same amino acid</b>",
+   "<b>Non-overlapping</b>: <b>each base is only part of one triplet</b>",
+   "<b>Degenerate</b>: <b>more than one triplet/codon codes for each amino acid</b>"
+  ],
+  "trap": "Talk about triplets/codons, not single bases. 'The code is the same in all organisms' is not enough for universal (ER 7401/1 Jun 2023).",
+  "source": "MS 7401/1 Jun 2023 Q1.2; ER 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-341-010",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "explain",
+  "front": "Why is the universal nature of the genetic code evidence for evolution?",
+  "back": "All organisms use the same triplets for the same amino acids, which is indirect evidence that they share a common ancestor.",
+  "marks": [
+   "Same code in all organisms",
+   "Indirect evidence of a <b>common ancestor</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4 intro",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-341-011",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "explain",
+  "front": "Explain how a gene determines the structure of a polypeptide.",
+  "back": "The sequence of bases in the gene, read in triplets, determines the order (sequence) of amino acids in the polypeptide, i.e. its primary structure, which determines how it folds.",
+  "marks": [
+   "<b>Base/nucleotide sequence</b>",
+   "In <b>triplets</b>",
+   "Determines <b>order of amino acids</b> / primary structure"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2021 Q4.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-341-012",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "definition",
+  "front": "What are exons and introns?",
+  "back": "Exons: sequences of bases within a gene that code for amino acid sequences. Introns: non-coding sequences of bases within a gene, separating the exons; they are removed by splicing.",
+  "marks": [
+   "<b>Exon</b>: base sequence coding for <b>amino acid sequence</b>/polypeptide",
+   "<b>Intron</b>: <b>non-coding</b> sequence within a gene"
+  ],
+  "trap": "Saying 'an exon codes for a protein' was too simple: it is the BASE SEQUENCE that codes for the AMINO ACID SEQUENCE (ER 7401/1 Nov 2020).",
+  "source": "MS 7401/1 Jun 2020 Q6.2; ER 2020",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-341-013",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "recall",
+  "front": "What is non-coding DNA between genes in eukaryotes?",
+  "back": "Much eukaryotic DNA does not code for polypeptides. Between genes there are non-coding multiple repeats: the same short base sequence repeated many times.",
+  "marks": [
+   "<b>Non-coding</b>",
+   "<b>Multiple repeats</b> of base sequences between genes"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-341-014",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "definition",
+  "front": "What is a chromosome?",
+  "back": "A long, linear DNA molecule and its associated histone proteins, coiled and condensed (visible during division). After replication it consists of two identical sister chromatids joined at the centromere.",
+  "marks": [
+   "<b>DNA molecule + histones</b>",
+   "Two <b>chromatids</b> after replication"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.1",
+  "freq": 2,
+  "img": "chromosome"
+ },
+ {
+  "id": "b-g-341-015",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "calculation",
+  "front": "In a double-stranded DNA molecule, 22% of the bases are adenine. Calculate the percentage of guanine.",
+  "back": "A = T, so thymine = 22%.<br>A + T = 44%, so G + C = 56%.<br>G = C, so guanine = <b>28%</b>.",
+  "marks": [
+   "<b>T = 22%</b> (A pairs with T)",
+   "<b>G = 28%</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.1 (3.1.5 base pairing)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-341-016",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "calculation",
+  "front": "A section of double-stranded DNA (exons only) contains 900 bases in total. What is the maximum number of amino acids it can code for?",
+  "back": "One strand is the template: 900 ÷ 2 = 450 bases.<br>3 bases per amino acid: 450 ÷ 3 = <b>150 amino acids</b>.",
+  "marks": [
+   "Halves for <b>one strand</b> (450)",
+   "Divides by <b>3</b> (triplet code) = <b>150</b>"
+  ],
+  "trap": "Many forgot that only one strand codes, or forgot to divide by 3 (ER 7401/2 Nov 2020).",
+  "source": "MS 7401/2 Jun 2020 Q2.2; ER 2020",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-341-017",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "recall",
+  "front": "Give two features of a eukaryotic cell, not seen in a prokaryote, that relate to where its DNA is found.",
+  "back": "DNA is enclosed in a membrane-bound nucleus with a nuclear envelope and nucleolus; DNA is also found in mitochondria (and chloroplasts in plants).",
+  "marks": [
+   "<b>Nucleus</b> / nuclear envelope",
+   "<b>Nucleolus</b>",
+   "DNA in <b>mitochondria/chloroplasts</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2023 Q2.1; ER 2023",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-341-018",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.1",
+  "topic": "DNA, genes and chromosomes",
+  "type": "explain",
+  "front": "Suggest an advantage of DNA being wound around histones in eukaryotic cells.",
+  "back": "It packs the very long DNA molecules compactly (coiled into chromosomes) so they fit in the nucleus and can be condensed for cell division without tangling.",
+  "marks": [
+   "DNA packed <b>compactly</b>",
+   "Fits in the <b>nucleus</b> / condenses for division"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.1",
+  "freq": 1,
+  "img": "packing"
+ },
+ {
+  "id": "b-g-342-019",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "definition",
+  "front": "Define genome and proteome.",
+  "back": "Genome: the complete set of genes in a cell.<br>Proteome: the full range of proteins that a cell is able to produce.",
+  "marks": [
+   "<b>Genome</b>: <b>complete set of genes</b> in a cell",
+   "<b>Proteome</b>: <b>full range of proteins</b> a cell can produce"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-020",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "explain",
+  "front": "A gene from another species is inserted into a plant. Explain how this changes the plant's proteome.",
+  "back": "The new gene is expressed (transcribed and translated), so a new protein is produced that was not made before; the range of proteins (proteome) increases by one.",
+  "marks": [
+   "<b>Expression</b> of a gene from another species",
+   "<b>A new protein</b> added to the range"
+  ],
+  "trap": "Few realised one extra protein would be expressed (ER 7401/1 Nov 2020).",
+  "source": "MS 7401/1 Jun 2020 Q9.1; ER 2020",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-021",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "recall",
+  "front": "Describe the structure of mRNA.",
+  "back": "A single, linear (straight) polynucleotide strand of RNA nucleotides (ribose, phosphate, bases A, U, G, C). Bases are read in groups of three called codons. No hydrogen bonds between bases.",
+  "marks": [
+   "<b>Single-stranded</b>, linear",
+   "<b>Ribose</b>; <b>uracil</b> instead of thymine",
+   "<b>Codons</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-022",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "recall",
+  "front": "Describe the structure of tRNA.",
+  "back": "A single strand of RNA folded into a clover-leaf shape, held by hydrogen bonds between some paired bases. It has an anticodon (three bases) at one end and an amino acid binding site at the other.",
+  "marks": [
+   "<b>Clover-leaf</b> shape (folded)",
+   "<b>Hydrogen bonds</b> between paired bases",
+   "<b>Anticodon</b>",
+   "<b>Amino acid binding site</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.2",
+  "freq": 3,
+  "img": "trna"
+ },
+ {
+  "id": "b-g-342-023",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "recall",
+  "front": "Give two differences between the structure of tRNA and mRNA.",
+  "back": "tRNA is clover-leaf shaped, mRNA is linear; tRNA has hydrogen bonds between paired bases, mRNA does not; tRNA has an amino acid binding site, mRNA does not; tRNA has an anticodon, mRNA has codons. (mRNA is also longer.)",
+  "marks": [
+   "<b>Clover-leaf v linear</b>",
+   "<b>Hydrogen bonds v none</b>",
+   "<b>Amino acid binding site v none</b>",
+   "<b>Anticodon v codon</b>"
+  ],
+  "trap": "tRNA is NOT double-stranded (reject). Each difference must be a comparison (MS 7401/1 Jun 2021).",
+  "source": "MS 7401/1 Jun 2021 Q1.3; MS 7402/1 Jun 2022 Q7.1",
+  "freq": 3,
+  "img": "trna"
+ },
+ {
+  "id": "b-g-342-024",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "recall",
+  "front": "Give four differences between a DNA molecule and an mRNA molecule.",
+  "back": "DNA has deoxyribose, mRNA has ribose. DNA has thymine, mRNA has uracil. DNA is long, mRNA is short. DNA is double-stranded, mRNA is single-stranded. DNA has hydrogen bonds between base pairs, mRNA has none.",
+  "marks": [
+   "<b>Deoxyribose v ribose</b>",
+   "<b>Thymine v uracil</b>",
+   "<b>Long v short</b>",
+   "<b>Double v single stranded</b>",
+   "<b>Hydrogen bonds/base pairing v none</b>"
+  ],
+  "trap": "Write base names in full (thymine, uracil), not T and U, and give paired statements (ER 7401/1 Jun 2022, 7401/2 Jun 2023).",
+  "source": "MS 7401/1 Jun 2022 Q2.2; MS 7401/2 Jun 2023 Q10.1; ER 2022, 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-025",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "recall",
+  "front": "Give the similarities between the structures of DNA and RNA.",
+  "back": "Both are polymers of nucleotides; each nucleotide has a pentose sugar, a nitrogen-containing base and a phosphate group; both contain adenine, cytosine and guanine; both have phosphodiester bonds.",
+  "marks": [
+   "<b>Polymers of nucleotides</b>",
+   "<b>Pentose, base, phosphate</b>",
+   "<b>Adenine, cytosine, guanine</b>",
+   "<b>Phosphodiester bonds</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2023 Q10.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-026",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "explain",
+  "front": "Describe transcription.",
+  "back": "DNA helicase breaks hydrogen bonds between bases, so the DNA unwinds and the strands separate. One strand acts as a template. Free RNA nucleotides line up by complementary base pairing (uracil pairs with adenine). RNA polymerase joins adjacent RNA nucleotides, forming phosphodiester bonds. Pre-mRNA is produced (in eukaryotes) and is then spliced.",
+  "marks": [
+   "<b>Hydrogen bonds broken</b>, DNA unwinds (helicase)",
+   "<b>One strand</b> is the <b>template</b>",
+   "<b>Free RNA nucleotides</b> form <b>complementary base pairs</b> (A-U, G-C)",
+   "<b>RNA polymerase</b> joins nucleotides",
+   "<b>Phosphodiester bonds</b> form",
+   "<b>Pre-mRNA</b> spliced to mRNA"
+  ],
+  "trap": "Do not say DNA polymerase; RNA polymerase joins RNA nucleotides (it does not form hydrogen bonds).",
+  "source": "MS 7401/1 Jun 2020 Q6.1; Spec 3.4.2",
+  "freq": 3,
+  "img": "helix"
+ },
+ {
+  "id": "b-g-342-027",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "explain",
+  "front": "Explain the role of RNA polymerase in transcription.",
+  "back": "RNA polymerase joins adjacent free RNA nucleotides (aligned by complementary base pairing on the template strand) by condensation reactions, forming phosphodiester bonds and so building the (pre-)mRNA strand.",
+  "marks": [
+   "<b>Joins (RNA) nucleotides</b>",
+   "<b>Phosphodiester bonds</b> (condensation)"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2020 Q6.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-028",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "explain",
+  "front": "Explain how mRNA formed in a eukaryotic cell differs from pre-mRNA, and why.",
+  "back": "mRNA is shorter (fewer nucleotides) than pre-mRNA. Pre-mRNA contains introns and exons; during splicing the introns are removed and the exons joined, so mRNA contains only exons.",
+  "marks": [
+   "mRNA has <b>fewer nucleotides</b> OR <b>no introns</b>/only exons",
+   "Because of <b>splicing</b>"
+  ],
+  "trap": "'Introns present in mRNA' loses the mark (MS 7402/1 Jun 2017).",
+  "source": "MS 7401/1 Jun 2021 Q1.4; MS 7402/1 Jun 2017 Q1.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-029",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "explain",
+  "front": "Give two differences between transcription in a prokaryote and in a eukaryote.",
+  "back": "Only eukaryotes produce pre-mRNA; only eukaryotes splice; prokaryotic genes have no introns, so prokaryotic mRNA is produced directly without splicing.",
+  "marks": [
+   "<b>Pre-mRNA only in eukaryotes</b>",
+   "<b>Splicing only in eukaryotes</b>",
+   "<b>Introns removed</b> in eukaryotes / no introns in prokaryotes"
+  ],
+  "trap": "58% scored zero; saying prokaryotic DNA is single-stranded is wrong (ER 7401/2 Jun 2022).",
+  "source": "MS 7401/2 Jun 2022 Q1.2; ER 2022",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-030",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "explain",
+  "front": "Describe how a polypeptide is produced during translation.",
+  "back": "mRNA attaches to a ribosome. A tRNA with a complementary anticodon binds to the first codon (AUG), carrying a specific amino acid. A second tRNA binds to the next codon. A peptide bond forms between the two amino acids (condensation), using energy from ATP. The ribosome moves along to the next codon and the first tRNA is released. This continues until a stop codon, producing a polypeptide with the amino acid sequence coded by the mRNA.",
+  "marks": [
+   "mRNA attaches to <b>ribosome</b>",
+   "<b>Anticodon on tRNA binds to complementary codon on mRNA</b>",
+   "tRNA brings a <b>specific amino acid</b>",
+   "<b>Peptide bond</b> forms between amino acids (condensation)",
+   "<b>ATP</b> provides energy",
+   "Ribosome <b>moves along</b> to the next codon; to a stop codon"
+  ],
+  "trap": "Most missed the anticodon-codon BINDING and that each tRNA carries a SPECIFIC amino acid, not just 'an amino acid' (ER 7401/1 Jun 2023).",
+  "source": "MS 7401/1 Jun 2023 Q4.4; ER 2023; Spec 3.4.2",
+  "freq": 3,
+  "img": "trna"
+ },
+ {
+  "id": "b-g-342-031",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "explain",
+  "front": "Describe the role of tRNA in translation.",
+  "back": "Each tRNA carries a specific amino acid to the ribosome. Its anticodon binds to the complementary codon on the mRNA, so the amino acids are placed in the order coded by the mRNA.",
+  "marks": [
+   "<b>Anticodon binds to (complementary) codon</b>",
+   "<b>Brings/carries a specific amino acid</b> to the ribosome"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2023 Q4.4; ER 2023",
+  "freq": 3,
+  "img": "trna"
+ },
+ {
+  "id": "b-g-342-032",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "explain",
+  "front": "Describe the role of ATP in translation.",
+  "back": "Hydrolysis of ATP releases energy, used to join amino acids to their tRNA molecules and to form peptide bonds between amino acids.",
+  "marks": [
+   "<b>Releases energy</b>",
+   "So <b>peptide bonds form</b> OR <b>amino acid joins to tRNA</b>"
+  ],
+  "trap": "ATP 'produces' or 'makes' energy is rejected: energy is RELEASED (MS and ER 7401/2 Jun 2022).",
+  "source": "MS 7401/2 Jun 2022 Q1.4; ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-033",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "explain",
+  "front": "Describe the roles of a ribosome in translation.",
+  "back": "It is the site of translation: it binds mRNA and holds two codons (two tRNAs) at a time, allows tRNA anticodons to bind, catalyses the condensation reaction forming peptide bonds between amino acids, and moves along the mRNA one codon at a time.",
+  "marks": [
+   "<b>Site of translation</b>; holds mRNA and <b>two codons</b>",
+   "Allows <b>tRNA anticodons to bind</b>",
+   "<b>Catalyses</b> formation of <b>peptide bonds</b> (condensation)",
+   "<b>Moves along</b> mRNA"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2023 Q1.1; MS 7402/1 Jun 2017 Q1.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-034",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "recall",
+  "front": "What are ribosomes made of?",
+  "back": "Ribosomal RNA (rRNA) and protein.",
+  "marks": [
+   "<b>rRNA</b>",
+   "<b>Protein</b>"
+  ],
+  "trap": "Only 18% scored 2: tRNA or mRNA is rejected; 'amino acids' ignored (ER 7401/1 Jun 2022).",
+  "source": "MS 7401/1 Jun 2022 Q2.1; ER 2022",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-035",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "recall",
+  "front": "Apart from proteins, what molecules can a gene code for?",
+  "back": "Functional RNA molecules: rRNA and tRNA (and genes are transcribed into mRNA).",
+  "marks": [
+   "<b>rRNA</b>",
+   "<b>tRNA</b>",
+   "(Pre-)mRNA"
+  ],
+  "trap": "Few students could name molecules other than proteins (ER 7401/2 Jun 2023).",
+  "source": "MS 7401/2 Jun 2023 Q1.2; ER 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-036",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "data",
+  "front": "Using this codon table, give the amino acid sequence coded by the DNA template strand TAC GGA CTT.<br>Codons: AUG = Met; CCU = Pro; GAA = Glu; CUU = Leu; GGA = Gly",
+  "back": "mRNA is complementary to the template (A to U, T to A, G to C, C to G): AUG CCU GAA.<br>Amino acids: <b>Met, Pro, Glu</b>.",
+  "marks": [
+   "mRNA = <b>AUG CCU GAA</b>",
+   "<b>Met Pro Glu</b> (in this order)"
+  ],
+  "trap": "Remember mRNA uses U, not T; do not read the codon table with the DNA sequence.",
+  "source": "Spec 3.4.2 (relate base sequence to amino acids)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-037",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "data",
+  "front": "An mRNA codon is GCA. Give the tRNA anticodon and the DNA template triplet.",
+  "back": "tRNA anticodon: <b>CGU</b> (complementary to the codon).<br>DNA template triplet: <b>CGT</b> (complementary to the codon, with T instead of U).",
+  "marks": [
+   "Anticodon <b>CGU</b>",
+   "Template triplet <b>CGT</b>"
+  ],
+  "trap": "The anticodon has the same base sequence as the template DNA triplet except U replaces T.",
+  "source": "Spec 3.4.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-038",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "calculation",
+  "front": "A pre-mRNA molecule has 3000 nucleotides, of which 1200 are in introns. How many amino acids can the mature mRNA code for (assume every codon codes for an amino acid)?",
+  "back": "mRNA = 3000 − 1200 = 1800 nucleotides.<br>1800 ÷ 3 = <b>600 amino acids</b>.",
+  "marks": [
+   "Removes introns: <b>1800</b>",
+   "÷ 3 = <b>600</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.2 (MS 0.5)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-039",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "data",
+  "front": "A synthetic molecule binds by complementary base pairing to a section of DNA in a gene. Suggest how this stops the protein being made.",
+  "back": "It binds to the DNA (it is complementary), which prevents RNA polymerase binding/moving along, or prevents RNA nucleotides pairing with the template, so transcription (mRNA production) is reduced or stopped.",
+  "marks": [
+   "<b>Complementary</b> to / base pairs with DNA",
+   "<b>Prevents RNA polymerase</b> binding OR prevents RNA nucleotides binding OR <b>stops transcription</b>"
+  ],
+  "trap": "Only 2% scored 2 marks; some wrongly said it blocks helicase (ER 7401/2 Jun 2022).",
+  "source": "MS 7401/2 Jun 2022 Q1.3; ER 2022",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-040",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "data",
+  "front": "An antibiotic binds to bacterial ribosomes. Explain how it can stop bacterial growth.",
+  "back": "It prevents translation (tRNA binding or peptide bond formation), so the bacterium cannot make proteins such as enzymes needed for growth and division.",
+  "marks": [
+   "<b>Prevents translation</b> at ribosomes",
+   "<b>No proteins/enzymes</b> made, so no growth"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.2 (interpret data on nucleic acids)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-041",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "recall",
+  "front": "Where do transcription and translation occur in a eukaryotic cell?",
+  "back": "Transcription in the nucleus; mRNA leaves through nuclear pores; translation on ribosomes in the cytoplasm (free or on rough ER).",
+  "marks": [
+   "Transcription in <b>nucleus</b>",
+   "Translation on <b>ribosomes</b> in cytoplasm/RER"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-042",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "explain",
+  "front": "Explain why the base sequence of mRNA is the same as the coding (non-template) strand of DNA except for one difference.",
+  "back": "mRNA is complementary to the template strand, and so is the coding strand, so they have the same sequence, except that mRNA has uracil where the DNA has thymine.",
+  "marks": [
+   "Both <b>complementary to the template</b>",
+   "<b>Uracil replaces thymine</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-043",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "explain",
+  "front": "Explain why a cell's proteome can differ from that of another cell in the same organism, although both have the same genome.",
+  "back": "Different genes are expressed (transcribed and translated) in different cell types, so they produce different ranges of proteins.",
+  "marks": [
+   "<b>Same genes</b>, but <b>different genes expressed</b>",
+   "Different proteins produced"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-044",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "recall",
+  "front": "Compare transcription and translation.",
+  "back": "Transcription: DNA → mRNA; in the nucleus; RNA polymerase; RNA nucleotides joined by phosphodiester bonds.<br>Translation: mRNA → polypeptide; on ribosomes in cytoplasm; tRNA and ATP; amino acids joined by peptide bonds.",
+  "marks": [
+   "Transcription: <b>DNA to mRNA</b>, <b>nucleus</b>, <b>RNA polymerase</b>",
+   "Translation: <b>mRNA to polypeptide</b>, <b>ribosome</b>, <b>tRNA</b>, <b>peptide bonds</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-045",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "recall",
+  "front": "What are start and stop codons?",
+  "back": "A start codon (AUG) is where translation begins, coding for the first amino acid (methionine). A stop codon does not code for an amino acid; it ends translation, so the polypeptide is released.",
+  "marks": [
+   "<b>Start codon</b>: translation begins",
+   "<b>Stop codon</b>: no amino acid, <b>translation ends</b>"
+  ],
+  "trap": "You do not need to recall which codons code for which amino acids (spec 3.4.2).",
+  "source": "Spec 3.4.2; MS 7402/1 Jun 2018 Q5.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-342-046",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.2",
+  "topic": "DNA and protein synthesis",
+  "type": "explain",
+  "front": "Why are there many different types of tRNA in a cell?",
+  "back": "Each type has a different anticodon and carries a specific amino acid, so there must be tRNAs to match the codons for all 20 amino acids.",
+  "marks": [
+   "Different <b>anticodons</b>",
+   "Each carries a <b>specific amino acid</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.2",
+  "freq": 1,
+  "img": "trna"
+ },
+ {
+  "id": "b-g-343-047",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "definition",
+  "front": "What is a gene mutation, and when do they usually arise?",
+  "back": "A change in the base sequence of DNA (of a gene). They arise spontaneously, mainly during DNA replication.",
+  "marks": [
+   "<b>Change in base sequence</b> of DNA",
+   "Arise <b>spontaneously during DNA replication</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-048",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Explain why a substitution mutation may not change the amino acid sequence of the polypeptide.",
+  "back": "The genetic code is degenerate: more than one triplet codes for the same amino acid, so the new triplet may still code for the same amino acid. (Also the change may be in an intron.)",
+  "marks": [
+   "Code is <b>degenerate</b>",
+   "New triplet codes for the <b>same amino acid</b>",
+   "OR mutation in an <b>intron</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.3; MS 7402/1 Jun 2018 Q5.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-049",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Explain how a deletion of one base can have a greater effect than a substitution.",
+  "back": "A deletion causes a frame shift: every triplet after the mutation is altered, so many amino acids change. A substitution changes only one triplet, so at most one amino acid changes.",
+  "marks": [
+   "Deletion causes a <b>frame shift</b>",
+   "<b>All following triplets/codons change</b>",
+   "Substitution affects <b>one triplet/amino acid only</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2020 Q6.4; Spec 3.4.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-050",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Explain how a gene mutation can lead to a non-functional enzyme.",
+  "back": "Change in base sequence changes a triplet/codon, so the amino acid sequence (primary structure) changes. Hydrogen, ionic bonds and disulfide bridges form in different places, so the tertiary structure changes. The active site changes shape, is no longer complementary to the substrate, and fewer enzyme-substrate complexes form.",
+  "marks": [
+   "Change in <b>base sequence/triplet</b>",
+   "Change in <b>amino acid sequence/primary structure</b>",
+   "Bonds in different places: <b>tertiary structure changes</b>",
+   "<b>Active site shape changes</b>; no longer <b>complementary</b>; fewer <b>E-S complexes</b>"
+  ],
+  "trap": "Write 'enzyme-substrate complexes' in full; 'E-S' alone was not accepted (ER 7401/2 Jun 2023).",
+  "source": "Spec 3.4.3; ER 7401/2 Jun 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-051",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "data",
+  "front": "A DNA triplet CGT is changed to CCT, so glycine is replaced by proline. Is this an addition mutation? Explain.",
+  "back": "No. Only one base has changed (G to C) in one codon, so it is a substitution. An addition would cause a frame shift, changing all following triplets and more than one amino acid.",
+  "marks": [
+   "<b>G to C</b> in one triplet",
+   "<b>Substitution</b> (not addition)",
+   "Addition would cause <b>frame shift</b>, affecting <b>more than one amino acid</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2020 Q6.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-052",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "definition",
+  "front": "What is a mutagenic agent? Give two examples.",
+  "back": "A factor that increases the rate of gene mutation, e.g. ionising radiation (X-rays, gamma), UV light, and chemicals such as benzene or tar in tobacco smoke.",
+  "marks": [
+   "<b>Increases the rate of mutation</b>",
+   "Examples: <b>UV, X-rays, chemicals</b> (benzene, tar)"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2021 Q3.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-053",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "What is non-disjunction and what is its effect?",
+  "back": "A chromosome mutation in meiosis where homologous chromosomes (or sister chromatids) fail to separate, so one gamete gets an extra copy of a chromosome and another gets none. Fertilisation gives a zygote with the wrong chromosome number (e.g. three copies of chromosome 21 in Down syndrome).",
+  "marks": [
+   "<b>Non-disjunction</b>",
+   "In <b>meiosis</b>",
+   "<b>Chromosomes do not separate</b> (all stay in one cell)",
+   "Gametes with <b>extra/missing</b> chromosome"
+  ],
+  "trap": "'Mitosis' is ignored; must be meiosis (MS 7401/2 Jun 2021).",
+  "source": "MS 7401/2 Jun 2021 Q3.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-054",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "A plant has three sets of chromosomes (triploid). Suggest why it cannot produce gametes by meiosis.",
+  "back": "With three copies of each chromosome, homologous chromosomes cannot pair up and separate evenly in meiosis I, so meiosis cannot happen normally and the plant is sterile.",
+  "marks": [
+   "<b>Three copies</b> of chromosomes",
+   "Homologous chromosomes <b>cannot pair</b> / separate evenly",
+   "So <b>no meiosis</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2020 Q6.5; ER 2020",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-055",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "definition",
+  "front": "Define haploid, diploid and homologous chromosomes.",
+  "back": "Haploid (n): one set of chromosomes (one of each pair).<br>Diploid (2n): two sets (pairs) of chromosomes.<br>Homologous chromosomes: a pair, one maternal and one paternal, with the same genes at the same loci (but possibly different alleles).",
+  "marks": [
+   "<b>Haploid</b>: one set",
+   "<b>Diploid</b>: two sets/pairs",
+   "<b>Homologous</b>: <b>same genes at same loci</b>, one from each parent"
+  ],
+  "trap": "59% failed a simple haploid/diploid question in 2017 (ER 7401/1 Jun 2017).",
+  "source": "Spec 3.4.3; ER 7401/1 Jun 2017 Q6.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-056",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Describe the process of meiosis.",
+  "back": "DNA replicates in interphase. In meiosis I, homologous chromosomes pair, crossing over may occur, and homologous chromosomes separate (independent segregation). In meiosis II, sister chromatids separate. Two nuclear divisions produce four haploid cells (genetically different).",
+  "marks": [
+   "<b>DNA replication</b> (interphase)",
+   "<b>Two divisions</b>",
+   "<b>Homologous chromosomes separate</b> in first division",
+   "<b>Sister chromatids separate</b> in second division",
+   "<b>Four haploid</b> cells"
+  ],
+  "trap": "Cells after meiosis I are already haploid, not diploid; few mentioned DNA replication (ER 7401/2 Jun 2022).",
+  "source": "MS 7401/2 Jun 2022 Q4.1; ER 2022",
+  "freq": 3,
+  "img": "anaphase"
+ },
+ {
+  "id": "b-g-343-057",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Explain how meiosis halves the chromosome number.",
+  "back": "In the first division homologous chromosomes pair up, and one chromosome of each pair goes to each daughter cell (to opposite poles).",
+  "marks": [
+   "<b>Homologous chromosomes pair</b>",
+   "<b>One of each pair</b> goes to each daughter cell/pole"
+  ],
+  "trap": "Most think the second division halves the number; it is the FIRST division (ER 7401/1 Jun 2017: only 11% scored 2).",
+  "source": "MS 7401/1 Jun 2017 Q6.2; ER 2017",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-058",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Explain how independent segregation of homologous chromosomes produces genetic variation.",
+  "back": "In meiosis I homologous pairs line up randomly at the equator. Which chromosome of each pair goes to which pole is independent of the other pairs, so each gamete gets a different combination of maternal and paternal chromosomes (and so alleles).",
+  "marks": [
+   "Homologous pairs line up <b>randomly</b>",
+   "<b>Independent</b> of other pairs",
+   "<b>Different combinations of maternal and paternal chromosomes/alleles</b>"
+  ],
+  "trap": "Chromosomes line up in a random arrangement; 'random movement of chromosomes' was not credited (ER 7401/2 Jun 2019).",
+  "source": "MS 7402/1 Jun 2023 Q10.3; ER 7401/2 Jun 2019",
+  "freq": 3,
+  "img": "metaphase"
+ },
+ {
+  "id": "b-g-343-059",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Describe how crossing over produces genetic variation.",
+  "back": "Homologous chromosomes pair to form a bivalent. Chiasmata form where non-sister chromatids cross. Equal lengths of non-sister chromatids (and so alleles) are exchanged, producing new combinations of alleles on the chromatids.",
+  "marks": [
+   "Homologous chromosomes <b>pair</b> / form a <b>bivalent</b>",
+   "<b>Chiasmata</b> form",
+   "<b>Equal lengths of (non-sister) chromatids exchanged</b>",
+   "<b>New combinations of alleles</b>"
+  ],
+  "trap": "'Genes exchanged' and 'new combinations of genes' are rejected (say alleles); sister chromatids do not swap; chiasmata do not 'snap under tension' (MS and ER 7401/1 Jun 2017).",
+  "source": "MS 7401/1 Jun 2017 Q6.4; ER 2017",
+  "freq": 3,
+  "img": "crossover"
+ },
+ {
+  "id": "b-g-343-060",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Explain how random fertilisation increases genetic variation.",
+  "back": "Any male gamete can fuse with any female gamete (random fusion), so offspring get new combinations of alleles (of maternal and paternal chromosomes).",
+  "marks": [
+   "<b>Random fusion of gametes</b>",
+   "<b>New allele combinations</b> OR new maternal/paternal chromosome combinations"
+  ],
+  "trap": "'Random mating' is ignored: it is random FERTILISATION; 'genes' ignored (MS 7401/2 Jun 2021, 7402/1 Jun 2023).",
+  "source": "MS 7401/2 Jun 2021 Q3.5; MS 7402/1 Jun 2023 Q10.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-061",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Explain how meiosis and fertilisation together produce genetic variation in offspring.",
+  "back": "Independent segregation of homologous chromosomes and crossing over between homologous chromosomes in meiosis produce genetically different gametes. Random fertilisation of gametes then gives new combinations of alleles.",
+  "marks": [
+   "<b>Independent segregation</b> of homologous chromosomes",
+   "<b>Crossing over</b> between homologous chromosomes",
+   "<b>Random fertilisation</b> of gametes",
+   "<b>New combinations of alleles</b>"
+  ],
+  "trap": "",
+  "source": "MS 7402/1 Jun 2023 Q10.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-062",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "calculation",
+  "front": "An organism has a diploid number of 10. How many different combinations of chromosomes can its gametes have (no crossing over)? How many combinations are possible in zygotes from random fertilisation?",
+  "back": "n = 5 homologous pairs.<br>Gametes: 2<sup>5</sup> = <b>32</b>.<br>Zygotes: (2<sup>n</sup>)<sup>2</sup> = 32 × 32 = <b>1024</b>.",
+  "marks": [
+   "Uses <b>2<sup>n</sup></b> with n = 5 (pairs, not 10)",
+   "<b>32</b>",
+   "Fertilisation: <b>(2<sup>n</sup>)<sup>2</sup> = 1024</b>"
+  ],
+  "trap": "n is the number of homologous PAIRS (half the diploid number).",
+  "source": "Spec 3.4.3 (MS 0.5)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-063",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "calculation",
+  "front": "An animal has 4 pairs of homologous chromosomes. Out of 480 gametes, how many would you expect to contain only chromosomes inherited from its mother (no crossing over)?",
+  "back": "Combinations = 2<sup>4</sup> = 16, so the probability is 1/16.<br>480 ÷ 16 = <b>30</b> gametes.",
+  "marks": [
+   "<b>16</b> combinations (probability 1/16)",
+   "<b>30</b>"
+  ],
+  "trap": "Many found 16 but did not go on to apply it to the sample (ER 7401/2 Jun 2022).",
+  "source": "MS 7401/2 Jun 2022 Q4.2; ER 2022",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-064",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "calculation",
+  "front": "A cell has a diploid number of 12. How many chromatids are in the cell at the start of meiosis, and how many chromosomes are in each cell after meiosis I and after meiosis II?",
+  "back": "After replication: 12 chromosomes × 2 = <b>24 chromatids</b>.<br>After meiosis I: <b>6 chromosomes</b> (each of 2 chromatids).<br>After meiosis II: <b>6 chromosomes</b> (single chromatids).",
+  "marks": [
+   "<b>24</b> chromatids",
+   "<b>6</b> after meiosis I",
+   "<b>6</b> after meiosis II"
+  ],
+  "trap": "Read the question: it asks for chromatids, not chromosomes (ER 7401/2 Jun 2019: 37% correct).",
+  "source": "MS 7401/2 Jun 2019 Q6.3; ER 2019",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-065",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "data",
+  "front": "The mass of DNA in a cell at the start of interphase is 10 units. Give the DNA mass (a) after replication, (b) in each cell after meiosis I, (c) in each cell after meiosis II, and (d) in each daughter cell after mitosis.",
+  "back": "(a) <b>20</b> (doubled in S phase).<br>(b) <b>10</b>.<br>(c) <b>5</b> (haploid, single chromatids).<br>(d) <b>10</b>.",
+  "marks": [
+   "Doubles to <b>20</b> on replication",
+   "<b>10</b> after meiosis I, <b>5</b> after meiosis II",
+   "<b>10</b> after mitosis"
+  ],
+  "trap": "Very few understood DNA doubling then halving twice; chromosome number and DNA mass are different things (ER 7401/2 Nov 2020).",
+  "source": "MS 7401/2 Jun 2020 Q6.2; ER 2020",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-066",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "recall",
+  "front": "Give four differences between mitosis and meiosis.",
+  "back": "Mitosis: one division; daughter cells genetically identical; two cells; chromosome number kept (diploid to diploid). Meiosis: two divisions; daughter cells genetically different; four cells; chromosome number halved (diploid to haploid). Only meiosis has pairing/separation of homologous chromosomes, crossing over and independent segregation.",
+  "marks": [
+   "<b>One v two divisions</b>",
+   "<b>Genetically identical v different</b>",
+   "<b>Two v four cells</b>",
+   "<b>Same chromosome number v halved</b>",
+   "<b>Homologous separation, crossing over, independent segregation</b> only in meiosis"
+  ],
+  "trap": "Must be comparisons; 'mitosis for asexual, meiosis for sexual' and 'mitosis produces diploid cells' are not true of all life cycles and are ignored (ER 7401/2 Jun 2019).",
+  "source": "MS 7401/2 Jun 2019 Q6.2; ER 2019",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-067",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "data",
+  "front": "In a life cycle diagram, how can you tell which stage involves meiosis and which involves mitosis?",
+  "back": "Meiosis occurs where the chromosome number halves (diploid → haploid, e.g. forming gametes or spores). Mitosis occurs where the chromosome number stays the same (diploid → diploid or haploid → haploid).",
+  "marks": [
+   "<b>Meiosis</b>: 2n → <b>n</b>",
+   "<b>Mitosis</b>: number <b>unchanged</b>"
+  ],
+  "trap": "Many missed that the cells either side of an arrow were both diploid, so it was mitosis (ER 7401/2 Jun 2022).",
+  "source": "MS 7401/2 Jun 2022 Q4.4; MS 7402/1 Jun 2019 Q7.2; ER 2022",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-068",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "recall",
+  "front": "A parent cell has two pairs of homologous chromosomes. Describe the chromosome content of one cell after meiosis I and one cell after meiosis II.",
+  "back": "After meiosis I: two chromosomes, one from each homologous pair, each still made of two chromatids.<br>After meiosis II: two chromosomes, one from each pair, each a single chromatid.",
+  "marks": [
+   "Meiosis I: <b>one of each pair</b>, <b>two chromatids</b> each",
+   "Meiosis II: <b>one of each pair</b>, <b>single chromatids</b>"
+  ],
+  "trap": "Drawing double chromosomes after meiosis II, or a homologous pair in one gamete, are common errors (ER 7401/2 Jun 2022, Jun 2023).",
+  "source": "MS 7401/2 Jun 2023 Q5.1; MS 7401/2 Jun 2022 Q4.3; ER 2022, 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-069",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "data",
+  "front": "A fungus produces spores in a row in a tube after meiosis. Most tubes show one of two spore arrangements in roughly equal numbers; a few tubes show a different arrangement. What does this suggest?",
+  "back": "Homologous chromosomes separated (segregation) and their arrangement was random, so the two common arrangements are about equally frequent. The rare arrangement shows crossing over occurred, which is infrequent.",
+  "marks": [
+   "<b>Separation of homologous chromosomes</b>",
+   "Arrangement <b>random</b> (about <b>equally frequent</b>)",
+   "<b>Crossing over</b> occurred in the rare tubes",
+   "Crossing over is <b>rare</b>"
+  ],
+  "trap": "Describe chromosomes, not spores; link to meiosis rather than just quoting numbers (ER 7401/2 Jun 2019).",
+  "source": "MS 7401/2 Jun 2019 Q6.4; ER 2019",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-070",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Suggest why most gene mutations are harmful or neutral rather than beneficial.",
+  "back": "Most change a protein that already works well, giving a different tertiary structure that functions less well, or have no effect (degenerate code, introns, non-coding DNA). Only rarely does the change improve the protein in a given environment.",
+  "marks": [
+   "Usually alters a <b>working protein</b> (harmful)",
+   "Often <b>no effect</b> (degenerate code/non-coding DNA)"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.4",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-071",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "practical",
+  "front": "When examining meiosis in prepared slides of anther or testis tissue, how could you recognise prophase I and anaphase I?",
+  "back": "Prophase I: chromosomes condensed and visible in homologous pairs (bivalents). Anaphase I: homologous chromosomes (each still two chromatids) being pulled to opposite poles.",
+  "marks": [
+   "Prophase I: <b>bivalents</b> visible",
+   "Anaphase I: <b>homologous chromosomes</b> move to <b>opposite poles</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.3 (AT d)",
+  "freq": 1,
+  "img": "anaphase"
+ },
+ {
+  "id": "b-g-343-072",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Two rice populations both vary genetically, but only one carries a mutation that prevents crossing over. Give the similarities and the difference in the sources of variation.",
+  "back": "Similarities: both have independent segregation of chromosomes, random fertilisation of gametes and new mutations. Difference: crossing over causes variation only in the non-mutant population.",
+  "marks": [
+   "Both: <b>independent segregation</b>",
+   "Both: <b>random fertilisation</b>",
+   "Both: <b>mutations</b>",
+   "<b>Crossing over</b> only in non-mutant"
+  ],
+  "trap": "Organise the answer into similarities then differences (ER 7401/2 Jun 2023).",
+  "source": "MS 7401/2 Jun 2023 Q5.2; ER 2023",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-073",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "A substitution changes one amino acid with a negatively charged R group to one with a positively charged R group. Explain why this may stop an enzyme working.",
+  "back": "The different R group forms different ionic (and hydrogen) bonds, so the tertiary structure changes. If this is in or near the active site, its shape (and charge) changes, so the substrate no longer binds and fewer enzyme-substrate complexes form.",
+  "marks": [
+   "Different <b>R group</b>/charge: <b>different bonds</b>",
+   "<b>Tertiary structure</b> changes",
+   "<b>Active site</b> shape changes; substrate <b>no longer complementary</b>"
+  ],
+  "trap": "A change far from the active site may not change its shape (MS 7402/1 Jun 2018).",
+  "source": "MS 7402/1 Jun 2018 Q5.5",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-074",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Explain why crossing over does not produce new combinations of alleles if the homologous chromosomes carry identical alleles.",
+  "back": "The chromatid sections exchanged carry the same alleles, so the chromatids after exchange have the same allele combinations as before.",
+  "marks": [
+   "Exchanged sections carry <b>the same alleles</b>",
+   "<b>No new combinations</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-343-075",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.3",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Why are the two sister chromatids of a chromosome no longer genetically identical after meiosis I?",
+  "back": "Crossing over exchanged sections between non-sister chromatids of homologous chromosomes, so each chromatid may now carry a different combination of alleles.",
+  "marks": [
+   "<b>Crossing over</b> in meiosis I",
+   "Chromatids carry <b>different allele combinations</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.3",
+  "freq": 1,
+  "img": "crossover"
+ },
+ {
+  "id": "b-g-344-076",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "definition",
+  "front": "What is genetic diversity?",
+  "back": "The number of different alleles of genes in a population.",
+  "marks": [
+   "Number of <b>different alleles</b> of genes",
+   "In a <b>population</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-077",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "explain",
+  "front": "Why is genetic diversity important for a population?",
+  "back": "It is the variation on which natural selection acts. A population with high genetic diversity is more likely to contain individuals with alleles that suit a changed environment, so the population can adapt and survive.",
+  "marks": [
+   "Enables <b>natural selection</b>",
+   "More likely to have alleles to <b>adapt to change</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-078",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "explain",
+  "front": "Explain how natural selection increases the frequency of an advantageous allele in a population.",
+  "back": "A random mutation produces a new allele. In a particular environment the allele gives a selective advantage, so individuals with it are more likely to survive and reproduce. They pass the allele on to their offspring. Over many generations the frequency of the allele in the population increases.",
+  "marks": [
+   "<b>Mutation</b> produces a new <b>allele</b>",
+   "Allele gives a <b>selective advantage</b>",
+   "Individuals <b>more likely to survive and reproduce</b>",
+   "<b>Pass on the allele</b> to offspring",
+   "<b>Allele frequency increases</b> over many generations"
+  ],
+  "trap": "Write 'allele', not 'gene' (penalised); 'number of alleles increases' is ignored (say frequency or proportion); do not just repeat the stem (ER 7401/2 Jun 2023, Jun 2022).",
+  "source": "MS 7401/2 Jun 2023 Q6.3; MS 7401/2 Jun 2021 Q6.3; ER 2022, 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-079",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "explain",
+  "front": "Explain how antibiotic resistance becomes common in a bacterial population.",
+  "back": "Some bacteria already have an allele for resistance (from a random mutation). Exposure to the antibiotic is the selection pressure: non-resistant bacteria die, resistant bacteria survive and reproduce (binary fission), passing on the allele. The frequency of the resistance allele increases. This is directional selection.",
+  "marks": [
+   "(Some bacteria have) <b>alleles for resistance</b> (from mutation)",
+   "Antibiotic is the <b>selection pressure</b>: non-resistant die",
+   "Resistant <b>survive and reproduce</b>",
+   "<b>Frequency of resistance allele increases</b>"
+  ],
+  "trap": "Antibiotics do NOT cause the resistance mutation; 'immunity' of bacteria is rejected (MS 7402/1 Jun 2022).",
+  "source": "MS 7402/1 Jun 2022 Q2.1; Spec 3.4.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-080",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "definition",
+  "front": "What is directional selection? Give an example.",
+  "back": "Selection where individuals with one extreme of a characteristic are favoured (more likely to survive and reproduce), so the mean shifts in that direction over generations. Example: antibiotic resistance in bacteria.",
+  "marks": [
+   "<b>One extreme</b> favoured/selected",
+   "<b>Mean shifts</b> towards that extreme",
+   "e.g. <b>antibiotic resistance</b>"
+  ],
+  "trap": "Name a type of selection from the spec; 'artificial', 'planned', 'continuous' etc. were not credited (ER 7401/2 Jun 2019).",
+  "source": "MS 7401/2 Jun 2019 Q7.1; ER 2019",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-081",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "definition",
+  "front": "What is stabilising selection? Give an example.",
+  "back": "Selection where individuals with the average (modal) characteristic are favoured and both extremes are selected against, so the mean stays the same but the range/standard deviation decreases. Example: human birth weight.",
+  "marks": [
+   "<b>Average/mean</b> phenotype favoured",
+   "<b>Extremes</b> selected against",
+   "<b>Range/SD reduced</b>",
+   "e.g. <b>human birth weight</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-082",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "explain",
+  "front": "Explain how stabilising selection acts on human birth weight.",
+  "back": "Babies of very low birth weight (e.g. less developed, lose heat quickly) and very high birth weight (difficult birth) have higher mortality. Babies of medium weight are more likely to survive and reproduce, so alleles for medium birth weight stay common and variation decreases.",
+  "marks": [
+   "Very low and very high birth weights have <b>higher mortality</b>",
+   "<b>Medium weight</b> more likely to survive",
+   "Mean maintained, <b>variation reduced</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.4; MS 7401/1 Jun 2020 Q8.3 (data)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-083",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "data",
+  "front": "Fish in a tank are harvested each generation by removing all the largest fish. After several generations the mean mass falls. What type of selection is this, and why?",
+  "back": "Directional selection, because one extreme (the large fish) is removed and small fish are allowed to breed, so the mean mass shifts downward.",
+  "marks": [
+   "<b>Directional</b>",
+   "<b>One extreme</b> removed/favoured (large removed, small breed)"
+  ],
+  "trap": "Give a reason such as 'one extreme favoured', not a consequence like 'to get fish of the required size' (ER 7401/2 Jun 2019).",
+  "source": "MS 7401/2 Jun 2019 Q7.1; ER 2019",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-084",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "data",
+  "front": "In that fish experiment, one tank had no fish removed. Why was this needed?",
+  "back": "It is a control (baseline) to show what happens with no selection, so the effect of removing fish in the other tanks can be compared.",
+  "marks": [
+   "<b>Control/baseline</b>",
+   "Shows effect of <b>no selection</b> / to <b>compare</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2019 Q7.2; ER 2019",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-085",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "explain",
+  "front": "Fish with more spots are more visible to predators in a stream with dull stones. Explain the change expected in spot number over generations.",
+  "back": "Directional selection. Fish with more spots are more likely to be eaten (predated), so alleles for more spots are less likely to be passed on, and the frequency of alleles for more spots decreases.",
+  "marks": [
+   "<b>Directional</b>",
+   "More spotted fish <b>more likely to be predated</b>",
+   "Alleles for more spots <b>not passed on</b>",
+   "<b>Frequency</b> of these alleles <b>decreases</b>"
+  ],
+  "trap": "Vague 'favourable alleles passed on' without saying which allele scored little; bottlenecks and founder effect are off-spec (ER 7401/2 Jun 2022).",
+  "source": "MS 7401/2 Jun 2022 Q8.3; ER 2022",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-086",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "data",
+  "front": "A mutation allows a species to digest a new food source. Explain how it could spread through the population.",
+  "back": "The mutation produces a new allele. Individuals with the allele can digest the food, so they are more likely to survive and reproduce. This is directional selection; the allele frequency increases in the population over generations.",
+  "marks": [
+   "Mutation gives a <b>new allele</b>",
+   "Those with it can <b>digest the food</b>",
+   "<b>More likely to survive and reproduce</b>",
+   "<b>Directional selection</b>",
+   "<b>Allele frequency increases</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2023 Q6.3; ER 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-087",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "recall",
+  "front": "Name the three types of adaptation, with an example of each.",
+  "back": "Anatomical (structural), e.g. thick fur or a streamlined shape. Physiological (biochemical processes), e.g. enzymes that work at low temperature, or haemoglobin with high oxygen affinity. Behavioural, e.g. courtship displays or migration.",
+  "marks": [
+   "<b>Anatomical</b>",
+   "<b>Physiological</b>",
+   "<b>Behavioural</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-088",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "explain",
+  "front": "Explain why selection leads to species that are better adapted to their environment.",
+  "back": "Individuals with advantageous anatomical, physiological or behavioural characteristics survive and reproduce more, so over many generations the alleles for these characteristics become more frequent, and the population as a whole becomes better adapted.",
+  "marks": [
+   "Advantageous characteristics: <b>more survive and reproduce</b>",
+   "<b>Allele frequency</b> increases over generations"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.4",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-089",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "data",
+  "front": "Bacterial numbers are plotted on a log<sub>10</sub> scale. The count rises from 3 to 6 on the axis. By how many times has the population increased?",
+  "back": "Each unit on a log<sub>10</sub> scale is a 10-fold increase. 10<sup>6</sup> ÷ 10<sup>3</sup> = <b>1000 times</b>.",
+  "marks": [
+   "Log scale: each unit = <b>× 10</b>",
+   "<b>1000</b> times"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.4 (MS 2.5)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-090",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "practical",
+  "front": "RP6: outline a method to investigate the effect of an antimicrobial substance on bacterial growth.",
+  "back": "Using aseptic technique, spread a known volume of bacterial culture evenly over an agar plate. Place paper discs soaked in different concentrations of the antimicrobial (and a control disc in sterile water) on the agar. Tape the lid (not fully sealed) and incubate at about 25 °C for 24 to 48 hours. Measure the diameter of each clear zone (inhibition zone) and calculate its area.",
+  "marks": [
+   "<b>Aseptic</b> spreading of bacteria on agar",
+   "<b>Discs</b> with different antimicrobial concentrations + <b>control disc</b>",
+   "<b>Incubate</b> (about 25 °C)",
+   "Measure <b>clear zone</b> diameter/area"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.4 RP6 (AT i)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-091",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "practical",
+  "front": "RP6: describe aseptic techniques used when transferring bacteria to an agar plate, and explain each.",
+  "back": "Wash hands and disinfect the bench to kill microbes; work next to a lit Bunsen burner so the upward air current carries microbes away; flame the inoculating loop/spreader until red hot (or dip spreader in alcohol and flame) to sterilise it; lift the Petri dish lid only slightly to stop microbes entering.",
+  "marks": [
+   "<b>Wash hands</b>/gloves to remove/kill microbes",
+   "Bunsen: <b>upward current of air</b>",
+   "<b>Disinfect bench</b> to kill microbes",
+   "<b>Flame instrument</b> to sterilise",
+   "<b>Lift lid slightly</b> to prevent entry of microbes"
+  ],
+  "trap": "Each technique must have its explanation; 'upward air current kills bacteria' is wrong; say HOW the loop or spreader is sterilised (ER 7401/2 Jun 2019).",
+  "source": "MS 7401/2 Jun 2019 Q6.1; ER 2019",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-092",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "practical",
+  "front": "RP6: why are plates incubated at about 25 °C rather than 37 °C, and why is the lid taped but not fully sealed?",
+  "back": "25 °C reduces the chance of growing human pathogens (which grow best at body temperature). Fully sealing would create anaerobic conditions that favour harmful anaerobic bacteria; taping stops the lid coming off.",
+  "marks": [
+   "25 °C: <b>reduces growth of human pathogens</b>",
+   "Not sealed: <b>avoids anaerobic conditions</b>/anaerobic pathogens"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.4 RP6",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-093",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "calculation",
+  "front": "RP6: a clear zone around an antimicrobial disc has a diameter of 14 mm. Calculate its area.",
+  "back": "r = 7 mm.<br>Area = πr<sup>2</sup> = π × 7<sup>2</sup> = <b>154 mm<sup>2</sup></b>",
+  "marks": [
+   "Uses <b>radius 7 mm</b>",
+   "<b>154 mm<sup>2</sup></b>"
+  ],
+  "trap": "Halve the diameter first.",
+  "source": "Spec 3.4.4 RP6",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-094",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "practical",
+  "front": "RP6: suggest how contamination of a plate could affect the results.",
+  "back": "Other (unknown) microorganisms would be introduced. They could compete with the test bacteria for nutrients or space, or produce toxins, changing growth and the size of clear zones.",
+  "marks": [
+   "<b>Unknown microorganisms</b> introduced",
+   "<b>Compete for nutrients/space</b> OR produce <b>toxins</b>"
+  ],
+  "trap": "Say what is competed for; 'chemical contamination' is ignored (ER 7401/1 Jun 2022).",
+  "source": "MS 7401/1 Jun 2022 Q8.1; ER 2022",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-095",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "practical",
+  "front": "RP6: why should the same volume of bacterial culture be spread on each plate?",
+  "back": "So that the same number of bacteria is transferred to every plate, allowing a fair comparison of the effect of each antimicrobial.",
+  "marks": [
+   "<b>Same number of bacteria</b>",
+   "To allow <b>comparison</b>"
+  ],
+  "trap": "Generic 'fair test' or 'control variables' was not credited (ER 7401/1 Jun 2017).",
+  "source": "MS 7401/1 Jun 2017 Q2.1; ER 2017",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-096",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "practical",
+  "front": "RP6: why must there be a control disc, and what should it contain?",
+  "back": "A disc soaked in sterile water (or the solvent used) only. It shows that any clear zone is caused by the antimicrobial substance, not by the disc or solvent.",
+  "marks": [
+   "Disc with <b>sterile water/solvent only</b>",
+   "Shows effect is due to the <b>antimicrobial</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.4 RP6",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-097",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "practical",
+  "front": "RP6: a larger clear zone does not always mean a more effective antimicrobial. Why?",
+  "back": "Zone size also depends on how fast the substance diffuses through the agar (e.g. molecule size, solubility) and on its concentration on the disc, not only on how well it kills or inhibits bacteria.",
+  "marks": [
+   "Depends on <b>diffusion rate</b> through agar",
+   "And <b>concentration</b> on disc"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.4 RP6",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-098",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "explain",
+  "front": "Explain why genetic diversity is often low in small or endangered populations.",
+  "back": "Few individuals carry few different alleles, and some alleles are lost by chance when few individuals breed, so the number of different alleles in the population is low and its ability to adapt is reduced.",
+  "marks": [
+   "<b>Fewer different alleles</b>",
+   "Less able to <b>adapt</b> by natural selection"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.4",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-099",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "data",
+  "front": "Describe how a frequency distribution of a characteristic changes under directional selection and under stabilising selection.",
+  "back": "Directional: the whole curve shifts towards the favoured extreme; the mean changes. Stabilising: the curve becomes narrower and taller around the same mean; the standard deviation decreases.",
+  "marks": [
+   "Directional: <b>mean shifts</b>",
+   "Stabilising: <b>same mean</b>, <b>narrower</b> (smaller SD)"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.4 (interpret data on selection)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-344-100",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.4",
+  "topic": "Genetic diversity and adaptation",
+  "type": "data",
+  "front": "After a pesticide was introduced, the frequency of a resistance allele in an insect population rose from 0.02 to 0.60 over 20 generations. Explain this.",
+  "back": "The pesticide is the selection pressure. Insects with the resistance allele were more likely to survive and reproduce, passing on the allele, so its frequency increased over generations (directional selection).",
+  "marks": [
+   "Pesticide = <b>selection pressure</b>",
+   "Resistant insects <b>survive and reproduce</b>",
+   "<b>Pass on allele</b>; <b>frequency increases</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.4 (unfamiliar context)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-101",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "definition",
+  "front": "What is a species?",
+  "back": "A group of similar organisms that can interbreed to produce fertile offspring.",
+  "marks": [
+   "Organisms that can <b>produce fertile offspring</b>"
+  ],
+  "trap": "'Can produce offspring' without 'fertile' was a common error (ER 7401/1 Jun 2017).",
+  "source": "MS 7401/1 Jun 2017 Q9.1; ER 2017",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-102",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "explain",
+  "front": "Explain the importance of courtship behaviour.",
+  "back": "It allows recognition of members of the same species (and of the opposite sex), shows that a mate is sexually mature and receptive, forms a pair bond and synchronises mating, so the chance of successful mating and producing fertile offspring increases.",
+  "marks": [
+   "<b>Species recognition</b> (same species)",
+   "Recognise <b>opposite sex</b> / <b>sexually mature</b>",
+   "<b>Pair bonding</b> / synchronise mating",
+   "Increases chance of <b>fertile offspring</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.5",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-103",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "explain",
+  "front": "Why is courtship behaviour species-specific, and why does this matter?",
+  "back": "Each species has its own courtship ritual, so only members of the same species respond. This prevents mating between different species, which would produce no offspring or infertile offspring, wasting energy.",
+  "marks": [
+   "<b>Only same species</b> respond",
+   "Avoids mating with other species (<b>infertile/no</b> offspring)"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.5",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-104",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "data",
+  "front": "Male fish are seen displaying to females over brightly coloured stones. Suggest what type of behaviour this is and how you could test whether the stones affect it.",
+  "back": "Courtship (mating) behaviour. Repeat the observation without stones (or with uniformly coloured stones) and compare; if the behaviour is unchanged, the stone colour has no effect.",
+  "marks": [
+   "<b>Courtship/mating</b> behaviour",
+   "Repeat <b>without stones</b> / with <b>uniformly coloured</b> stones",
+   "Compare to see if <b>behaviour changes</b>"
+  ],
+  "trap": "'Breeding' or 'reproduction' alone is ignored (MS 7401/2 Jun 2022).",
+  "source": "MS 7401/2 Jun 2022 Q8.1, Q8.2; ER 2022",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-105",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "definition",
+  "front": "What is phylogenetic classification?",
+  "back": "Arranging species into a hierarchy of groups within larger groups, with no overlap, based on their evolutionary origins and relationships (common ancestry).",
+  "marks": [
+   "<b>Hierarchy</b>: smaller groups within larger groups, <b>no overlap</b>",
+   "Based on <b>evolutionary relationships</b>/origins"
+  ],
+  "trap": "Most forgot 'no overlap' (ER 7401/2 Jun 2022: only 5% scored 2).",
+  "source": "MS 7401/2 Jun 2022 Q5.1; ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-106",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "definition",
+  "front": "What is a taxon?",
+  "back": "Each group in a classification hierarchy (e.g. a family or genus). Plural: taxa.",
+  "marks": [
+   "A <b>group</b> in the hierarchy"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.5",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-107",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "recall",
+  "front": "List the taxonomic hierarchy from largest to smallest.",
+  "back": "Domain, kingdom, phylum, class, order, family, genus, species.",
+  "marks": [
+   "<b>Domain, kingdom, phylum, class, order, family, genus, species</b> (in order)"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.5",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-108",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "recall",
+  "front": "What is the binomial system of naming? Use Homo sapiens as an example.",
+  "back": "Each species has a two-part Latin name: the genus (capital letter, e.g. <i>Homo</i>) followed by the species (lower case, e.g. <i>sapiens</i>). Written in italics, or underlined when handwritten.",
+  "marks": [
+   "<b>Binomial</b>",
+   "First word = <b>genus</b>, second = <b>species</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2021 Q3.1; MS 7401/2 Jun 2020 Q1.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-109",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "explain",
+  "front": "Why do scientists use binomial names rather than common names?",
+  "back": "Binomial names are universal: the same in every language and country, and each refers to only one species, avoiding confusion caused by different or shared common names.",
+  "marks": [
+   "<b>Universal</b> / same in all languages",
+   "<b>One name per species</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.5",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-110",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "data",
+  "front": "Two species in the same genus, and a third species in a different genus of the same family. Which two are most closely related, and why?",
+  "back": "The two in the same genus are more closely related, because they share a more recent common ancestor than either does with the species in the other genus.",
+  "marks": [
+   "Same genus: <b>more closely related</b>",
+   "<b>More recent common ancestor</b>"
+  ],
+  "trap": "Do not say the third species is 'not related' or has no common ancestor (MS 7402/1 Jun 2018).",
+  "source": "MS 7402/1 Jun 2018 Q3.5",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-111",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "data",
+  "front": "Two fish are in the same kingdom, phylum and class but different orders. What does this tell you about their relationship compared with two fish in the same family?",
+  "back": "They share a common ancestor but less recently; fish in the same family are more closely related because the more taxonomic levels two species share, the more recent their common ancestor.",
+  "marks": [
+   "Shared levels show <b>common ancestry</b>",
+   "More shared levels = <b>more closely related</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2023 Q9.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-112",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "explain",
+  "front": "Explain how immunology can be used to find how closely related two species are.",
+  "back": "Antibodies are made against a protein (e.g. albumin) from species A. These antibodies are mixed with the same protein from species B. The more antibody that binds (more precipitate), the more similar the protein's structure, so the more closely related the species.",
+  "marks": [
+   "<b>Antibodies</b> against a protein from one species",
+   "Mixed with the <b>same protein</b> from another species",
+   "<b>More binding/precipitate</b> = more similar = <b>more closely related</b>"
+  ],
+  "trap": "'Immunological differences' alone is too vague; refer to the amount of antibody bound (ER 7401/2 Jun 2019).",
+  "source": "Spec 3.4.5; MS 7401/2 Jun 2019 Q8.1; ER 2019",
+  "freq": 2,
+  "img": "antibody"
+ },
+ {
+  "id": "b-g-345-113",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "explain",
+  "front": "Explain how genome sequencing helps clarify evolutionary relationships.",
+  "back": "The DNA base sequences of species are compared. The fewer differences in base sequence, the more closely related the species are (more recent common ancestor), which can confirm or correct classifications based on observable features.",
+  "marks": [
+   "Compare <b>DNA base sequences</b>",
+   "<b>Fewer differences</b> = <b>more closely related</b>",
+   "Can <b>revise classification</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.5",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-114",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "data",
+  "front": "Percentage differences in a gene's base sequence between an Indian rhinoceros and other rhino species are: Javan 4%, Sumatran 9%, white 14%, black 14%, and 2% between two Indian rhinos. What can and cannot be concluded?",
+  "back": "Indian rhinos are most closely related to Javan rhinos and least to white/black rhinos. The 2% difference shows genetic variation within the Indian species. But only one Indian rhino was the reference and sample sizes are unknown, so nothing can be concluded about relationships among the other species themselves.",
+  "marks": [
+   "<b>Variation</b> exists <b>within</b> Indian rhinos (2%)",
+   "<b>Most related to Javan</b>",
+   "<b>Least related to white/black</b>",
+   "Comparison with <b>one reference only</b> / unknown sample size"
+  ],
+  "trap": "Many claimed white and black rhinos are closely related to each other, which these data cannot show (ER 7401/2 Jun 2022).",
+  "source": "MS 7401/2 Jun 2022 Q5.4; ER 2022",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-115",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "data",
+  "front": "Why might classification based only on observable features be misleading?",
+  "back": "Unrelated species can look similar because they evolved similar features for similar environments (convergent evolution), and related species can look different; features are also affected by the environment.",
+  "marks": [
+   "Similar features from <b>similar environments</b>, not common ancestry",
+   "<b>Environment</b> affects phenotype"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.5, 3.4.7",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-116",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "explain",
+  "front": "A horse and a donkey can mate to produce a mule, but mules are infertile. Explain why horses and donkeys are different species.",
+  "back": "A species is defined by the ability to produce fertile offspring. Their offspring (mules) are infertile, so horses and donkeys are separate species.",
+  "marks": [
+   "Species = can produce <b>fertile offspring</b>",
+   "Mule is <b>infertile</b>, so different species"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.5",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-345-117",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.5",
+  "topic": "Species and taxonomy",
+  "type": "data",
+  "front": "How do you use a phylogenetic tree to decide which two species are most closely related?",
+  "back": "Find the two species whose branches join at the most recent branch point (nearest the tips): they share the most recent common ancestor and so are most closely related.",
+  "marks": [
+   "Branches joining at the <b>most recent</b> point",
+   "<b>Most recent common ancestor</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.5",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-346-118",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.6",
+  "topic": "Biodiversity within a community",
+  "type": "definition",
+  "front": "What is biodiversity, and at what scales can it be studied?",
+  "back": "The variety of living organisms (species, genetic and habitat diversity). It can be studied from a small local habitat to the whole Earth.",
+  "marks": [
+   "<b>Variety of living organisms</b>",
+   "From <b>local habitat to the whole Earth</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.6",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-346-119",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.6",
+  "topic": "Biodiversity within a community",
+  "type": "definition",
+  "front": "Define species richness.",
+  "back": "The number of different species in a community.",
+  "marks": [
+   "<b>Number of different species</b>",
+   "In a <b>community</b> (habitat/area)"
+  ],
+  "trap": "'In a population' is rejected; 'types' unqualified is ignored (MS 7401/1 Jun 2017, Jun 2023).",
+  "source": "MS 7401/1 Jun 2017 Q9.1; MS 7401/1 Jun 2023 Q7.1; ER 2017, 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-346-120",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.6",
+  "topic": "Biodiversity within a community",
+  "type": "definition",
+  "front": "What does an index of diversity describe? Give the formula and define its terms.",
+  "back": "It describes the relationship between the number of species in a community and the number of individuals in each species.<br><b>d = N(N − 1) ÷ Σn(n − 1)</b><br>N = total number of organisms of all species; n = number of organisms of each species.",
+  "marks": [
+   "<b>Relationship between number of species and number of individuals in each species</b>",
+   "<b>d = N(N − 1)/Σn(n − 1)</b> with N and n correctly explained"
+  ],
+  "trap": "Index of diversity is less well defined than species richness; state the formula with N and n explained (ER 7401/1 Jun 2023).",
+  "source": "MS 7401/1 Jun 2023 Q7.1; Spec 3.4.6",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-346-121",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.6",
+  "topic": "Biodiversity within a community",
+  "type": "calculation",
+  "front": "A sample contains species A: 10, B: 6, C: 3, D: 1. Calculate the index of diversity.",
+  "back": "N = 20, so N(N − 1) = 20 × 19 = 380<br>Σn(n − 1) = 10×9 + 6×5 + 3×2 + 1×0 = 90 + 30 + 6 + 0 = 126<br>d = 380 ÷ 126 = <b>3.0</b>",
+  "marks": [
+   "<b>N(N − 1) = 380</b>",
+   "<b>Σn(n − 1) = 126</b>",
+   "<b>d = 3.0</b>"
+  ],
+  "trap": "A species with only 1 individual adds 0 to the bottom line; do not leave it out of N.",
+  "source": "MS 7401/1 Jun 2021 Q7.1 (method)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-346-122",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.6",
+  "topic": "Biodiversity within a community",
+  "type": "calculation",
+  "front": "Two fields each have 4 species and 60 individuals. Field 1: 15, 15, 15, 15. Field 2: 54, 2, 2, 2. Calculate the index of diversity for each and explain the difference.",
+  "back": "N(N − 1) = 60 × 59 = 3540 for both.<br>Field 1: Σn(n − 1) = 4 × (15 × 14) = 840; d = 3540 ÷ 840 = <b>4.2</b><br>Field 2: Σn(n − 1) = 54 × 53 + 3 × (2 × 1) = 2868; d = 3540 ÷ 2868 = <b>1.2</b><br>Same species richness, but field 2 is dominated by one species, so its diversity is lower.",
+  "marks": [
+   "Field 1 <b>d = 4.2</b>",
+   "Field 2 <b>d = 1.2</b>",
+   "<b>Same species richness</b> but numbers of individuals <b>less even</b> in field 2"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2021 Q7.1, Q7.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-346-123",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.6",
+  "topic": "Biodiversity within a community",
+  "type": "explain",
+  "front": "Why is an index of diversity more useful than species richness for comparing communities?",
+  "back": "Species richness counts only the number of species. The index of diversity also takes into account the number of individuals of each species, so a community dominated by one species gets a lower value.",
+  "marks": [
+   "Takes into account the <b>number of individuals of each species</b>",
+   "Species richness only counts <b>number of species</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.6; MS 7401/1 Jun 2017 Q9.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-346-124",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.6",
+  "topic": "Biodiversity within a community",
+  "type": "data",
+  "front": "Two plots have the same species richness but different indices of diversity. What does this tell you?",
+  "back": "Both have the same number of different species, but the number of individuals in each species differs (one plot is more even).",
+  "marks": [
+   "<b>Same number of species</b> in both",
+   "<b>Different numbers of individuals</b> per species"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2021 Q7.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-346-125",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.6",
+  "topic": "Biodiversity within a community",
+  "type": "data",
+  "front": "Sample A contains 68% of all the fish caught but has a low species richness. Why can't you conclude it has the highest diversity?",
+  "back": "The number of individuals of each species is not known; almost all of sample A could be one species. Other samples have more species and may have more even numbers of each species.",
+  "marks": [
+   "<b>Number of individuals of each species not known</b>",
+   "Most could be <b>one species</b>",
+   "Other samples have <b>higher species richness</b>"
+  ],
+  "trap": "Only 0.2% scored full marks; generic 'not a fair test' or 'no repeats' answers scored nothing (ER 7401/1 Jun 2017).",
+  "source": "MS 7401/1 Jun 2017 Q9.3; ER 2017",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-346-126",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.6",
+  "topic": "Biodiversity within a community",
+  "type": "explain",
+  "front": "Explain why a community with a high index of diversity is often more stable.",
+  "back": "It has many species with more even numbers, so there are more food webs and interactions; if one species declines, others can take its place, so the community is less affected by change.",
+  "marks": [
+   "<b>More species/interactions</b> (complex food webs)",
+   "<b>Less affected</b> by loss of one species"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.6",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-346-127",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.6",
+  "topic": "Biodiversity within a community",
+  "type": "recall",
+  "front": "Give ways in which farming reduces biodiversity.",
+  "back": "Removing hedgerows; growing monocultures; using pesticides and herbicides; filling in ponds and draining wetlands; overgrazing; adding fertilisers that let a few species outcompete others.",
+  "marks": [
+   "<b>Hedgerow removal</b>",
+   "<b>Monoculture</b>",
+   "<b>Pesticides/herbicides</b>",
+   "Draining <b>wetlands/ponds</b>",
+   "<b>Overgrazing</b>/fertilisers"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.6; MS 7402/1 Jun 2022 Q1.5",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-346-128",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.6",
+  "topic": "Biodiversity within a community",
+  "type": "recall",
+  "front": "Give ways farmers can conserve biodiversity while still farming.",
+  "back": "Keep or plant hedgerows and field margins; leave set-aside land; rotate crops instead of monoculture; reduce pesticide and herbicide use (e.g. biological control); keep ponds and wetlands; join agri-environment schemes.",
+  "marks": [
+   "<b>Hedgerows/field margins</b>",
+   "<b>Crop rotation</b>",
+   "<b>Reduce pesticides</b>",
+   "Keep <b>ponds/wetlands</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.6",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-346-129",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.6",
+  "topic": "Biodiversity within a community",
+  "type": "explain",
+  "front": "Give an advantage and a disadvantage to a farmer of increasing biodiversity on the farm.",
+  "back": "Advantage: more predators of pests (less pesticide needed, higher yield) or more pollinators (higher yield); possible subsidies or tourism income.<br>Disadvantage: less land for crops (less income); more pest species or competition (less yield); harder to farm with large machinery.",
+  "marks": [
+   "Advantage: <b>more pest predators/pollinators</b>, so more yield/income",
+   "Disadvantage: <b>less land</b> for crops OR <b>more pests</b>, so less yield/income"
+  ],
+  "trap": "",
+  "source": "MS 7402/1 Jun 2019 Q3.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-346-130",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.6",
+  "topic": "Biodiversity within a community",
+  "type": "data",
+  "front": "Farming method 2 has a higher species richness, more soil microbial biomass and more stored carbon than method 1, but a lower wheat yield. Evaluate which balances conservation and farming better.",
+  "back": "Method 2 is better for conservation: higher species richness and microbial biomass give more organisms for food webs, and more stored carbon means less CO<sub>2</sub> in the atmosphere. But its lower yield means less food and less profit, so a balance is needed.",
+  "marks": [
+   "Method 2: <b>better conservation</b> (species richness, biomass, carbon)",
+   "More carbon stored: <b>less CO<sub>2</sub></b> in atmosphere",
+   "<b>Lower yield</b>: <b>less food/profit</b>"
+  ],
+  "trap": "Students failed to link lower yield to less food or profit, and did not use all three conservation measures (ER 7401/1 Jun 2023).",
+  "source": "MS 7401/1 Jun 2023 Q7.3; ER 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-346-131",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.6",
+  "topic": "Biodiversity within a community",
+  "type": "calculation",
+  "front": "In an index of diversity calculation, a student gets d = 0.38. Why should this make them check their working?",
+  "back": "The index of diversity is always 1 or more (d = 1 when every individual is the same species). A value below 1 means the numerator and denominator have been mixed up or the wrong values were used.",
+  "marks": [
+   "<b>d ≥ 1</b> always",
+   "Value below 1 shows an <b>error</b> (e.g. wrong values from the chart)"
+  ],
+  "trap": "Using cumulative bar heights instead of individual species counts gave 0.37 to 0.38, which earned only a method mark (MS 7401/1 Jun 2021).",
+  "source": "MS 7401/1 Jun 2021 Q7.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-346-132",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.6",
+  "topic": "Biodiversity within a community",
+  "type": "explain",
+  "front": "Explain why replacing a meadow with a wheat monoculture reduces the index of diversity.",
+  "back": "Almost all individuals belong to one species (wheat), and other plants are removed by herbicides, so the number of species falls and individuals are very unevenly spread between species; fewer habitats and food sources also reduce animal species.",
+  "marks": [
+   "<b>Fewer species</b>",
+   "Most individuals are <b>one species</b>",
+   "<b>Fewer habitats/food sources</b> for other organisms"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.6",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-133",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "recall",
+  "front": "Give four ways of comparing genetic diversity within or between species.",
+  "back": "Comparing the frequency of measurable or observable characteristics; comparing DNA base sequences; comparing mRNA base sequences; comparing the amino acid sequences of the proteins they code for.",
+  "marks": [
+   "Comparing <b>observable/measurable characteristics</b>",
+   "Comparing <b>DNA base sequences</b>",
+   "Comparing <b>mRNA base sequences</b>",
+   "Comparing <b>amino acid sequences</b> (primary structure)"
+  ],
+  "trap": "Each answer must state a comparison; 'amino acids' without 'sequence' scored nothing; courtship and species richness are ignored (ER 7401/2 Jun 2019).",
+  "source": "MS 7401/2 Jun 2019 Q8.1; ER 2019",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-134",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "explain",
+  "front": "Why has DNA sequencing largely replaced comparing observable characteristics to study genetic diversity?",
+  "back": "Observable characteristics can be affected by the environment and may be coded by many genes, so they are indirect. DNA (genome) sequencing compares base sequences directly, is more precise, and can identify and analyse many more species (e.g. prokaryotes that look alike).",
+  "marks": [
+   "<b>DNA/genome sequencing</b> now used",
+   "Can analyse <b>more species</b> (e.g. prokaryotes)",
+   "Rather than <b>observable characteristics</b> (affected by environment)"
+  ],
+  "trap": "'Better technology' or 'better microscopes' scored nothing; name sequencing (ER 7401/1 Jun 2023).",
+  "source": "MS 7401/1 Jun 2023 Q7.2; ER 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-135",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "calculation",
+  "front": "Two DNA sequences, each 40 bases long, differ at 6 positions. Calculate the percentage difference.",
+  "back": "6 ÷ 40 × 100 = <b>15%</b>",
+  "marks": [
+   "<b>15%</b>"
+  ],
+  "trap": "Many calculated percentage similarity instead of difference, or miscounted (ER 7401/2 Jun 2019).",
+  "source": "MS 7401/2 Jun 2019 Q8.2; ER 2019",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-136",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "explain",
+  "front": "Why might two species show fewer differences in the amino acid sequence of a protein than in the base sequence of its gene?",
+  "back": "The genetic code is degenerate, so some base changes do not change the amino acid; also introns are not translated.",
+  "marks": [
+   "Code is <b>degenerate</b>",
+   "<b>Introns</b> not translated"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.7",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-137",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "data",
+  "front": "How do you interpret differences in DNA base sequences or amino acid sequences between species?",
+  "back": "The fewer the differences, the more closely related the species, because they share a more recent common ancestor.",
+  "marks": [
+   "<b>Fewer differences</b> = <b>more closely related</b>",
+   "<b>More recent common ancestor</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.7",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-138",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "data",
+  "front": "Histograms show base-sequence differences in a gene for pairs of organisms in the same species, same genus and same family. Which has the highest mean and widest spread, and why?",
+  "back": "The family comparison has the highest mean and widest spread of differences, then genus, then species (lowest), because organisms in larger taxa share a common ancestor less recently and so have accumulated more mutations.",
+  "marks": [
+   "<b>Family</b> highest mean and spread",
+   "<b>Species</b> lowest",
+   "Less recent common ancestor: more differences"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2019 Q8.3; ER 2019",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-139",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "practical",
+  "front": "How should a sample be collected so that it is representative of a population?",
+  "back": "Collect a large sample (e.g. more than 10, ideally many more) and select individuals at random (e.g. using a random number generator with grid coordinates), to avoid bias.",
+  "marks": [
+   "<b>Random</b> sampling (method described)",
+   "<b>Large sample</b> (10 or more)"
+  ],
+  "trap": "Only 10% scored both marks; selecting sites at random is not the same as selecting individuals at random; 'several' is ignored (ER 7401/2 Jun 2023, Nov 2020).",
+  "source": "MS 7401/2 Jun 2023 Q9.1; MS 7401/2 Jun 2020 Q1.1; ER 2020, 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-140",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "practical",
+  "front": "Describe how to take random samples of leaves from different positions on a tree (e.g. sunny side v shaded side).",
+  "back": "Divide each side into a grid (or number the branches), use a random number generator to choose leaves, collect a large number (e.g. 30) from each position, and measure the same feature (e.g. leaf area or length) in the same way. Calculate the mean and standard deviation for each.",
+  "marks": [
+   "<b>Random number generator</b>/coordinates",
+   "<b>Large sample</b> from each position",
+   "Calculate <b>mean and SD</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.7 (AT k)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-141",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "explain",
+  "front": "Why does random sampling give results that are more reliable?",
+  "back": "It avoids bias in choosing individuals, so the sample is more likely to be representative of the population and results are repeatable.",
+  "marks": [
+   "<b>Avoids bias</b>",
+   "<b>Representative</b>/repeatable"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2021 Q6.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-142",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "definition",
+  "front": "What does the standard deviation (SD) of a mean show?",
+  "back": "How spread out the data are around the mean. A large SD means a wide spread (more variation); a small SD means values are close to the mean.",
+  "marks": [
+   "<b>Spread of data around the mean</b>",
+   "Larger SD = <b>more variation</b>"
+  ],
+  "trap": "SD is not a statistical test (ER 7401/1 Jun 2023). You will not be asked to calculate an SD in the written papers.",
+  "source": "Spec 3.4.7 (MS 1.10)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-143",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "data",
+  "front": "Two means are shown with error bars of ± 2 SD. How do you decide whether the difference between them is significant?",
+  "back": "If the ± 2 SD bars overlap, the difference is probably not significant (likely due to chance). If they do not overlap, the difference is probably significant (not due to chance).",
+  "marks": [
+   "<b>Overlap</b>: <b>no significant difference</b> / due to chance",
+   "<b>No overlap</b>: <b>significant difference</b> / not due to chance"
+  ],
+  "trap": "Say the DIFFERENCE is (not) significant, not 'the results are significant'; students still confuse which way round overlap works (ER 7401/1 Jun 2023).",
+  "source": "MS 7401/1 Jun 2023 Q7.1; MS 7401/2 Jun 2019 Q1.2; ER 2019, 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-144",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "recall",
+  "front": "Which statistical test is used for each: (a) comparing two means, (b) comparing observed and expected frequencies, (c) testing a relationship between two variables?",
+  "back": "(a) Student's t-test.<br>(b) Chi-squared test.<br>(c) Correlation coefficient (e.g. Spearman's rank).",
+  "marks": [
+   "(a) <b>Student's t-test</b> (comparing two means)",
+   "(b) <b>Chi-squared</b>",
+   "(c) <b>Correlation coefficient</b>"
+  ],
+  "trap": "The sign test is not in the AQA specification; SD is not a test (ER 7401/1 Jun 2017, Jun 2023).",
+  "source": "MS 7401/1 Jun 2017 Q5.4; MS 7401/2 Jun 2019 Q8.4; ER 2017, 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-145",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "definition",
+  "front": "Write a suitable null hypothesis for comparing the mean shell height of snails from two beaches.",
+  "back": "There is no (significant) difference between the mean shell height of snails on beach A and beach B.",
+  "marks": [
+   "<b>No (significant) difference</b> between the <b>means</b>"
+  ],
+  "trap": "Students need to practise this format, using the context of the question (ER 7401/1 Jun 2023).",
+  "source": "MS 7401/2 Jun 2020 Q1.4; MS 7401/1 Jun 2023 Q8.3; ER 2020, 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-146",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "data",
+  "front": "A t-test comparing two means gives P = 0.04. What does this mean?",
+  "back": "P < 0.05, so the probability that the difference is due to chance is less than 5%. Reject the null hypothesis: the difference between the means is significant.",
+  "marks": [
+   "P is <b>less than 0.05</b>",
+   "Difference is <b>significant</b> / <b>not due to chance</b>"
+  ],
+  "trap": "P = 0.04 is a probability, not the size of the difference; 'P is less than 0.04' and 'the result is significant' are rejected (MS and ER 7401/1 Jun 2017).",
+  "source": "MS 7401/1 Jun 2017 Q5.4; ER 2017",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-147",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "explain",
+  "front": "Why should both the mean and the standard deviation be calculated when comparing samples?",
+  "back": "The mean summarises the typical value; the SD shows the spread, and is needed to judge whether a difference between means is likely to be real (significant) or due to chance.",
+  "marks": [
+   "<b>Mean</b> = average",
+   "<b>SD</b> shows <b>spread</b> / whether difference is significant"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2020 Q1.2; Spec 3.4.7",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-148",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "data",
+  "front": "Mean number of stomata did not differ significantly between two varieties of flower (SDs overlap), but mean transpiration rate and shelf life did (SDs do not overlap). What can you conclude?",
+  "back": "Shelf life is significantly different between varieties. Number of stomata is not significantly different, so it is unlikely to explain the difference in shelf life. Transpiration rate is significantly different, so it is likely to be linked with shelf life.",
+  "marks": [
+   "Use <b>SD overlap/no overlap</b>",
+   "<b>Shelf life significantly different</b>",
+   "<b>Stomata number not significant</b>, so not linked",
+   "<b>Transpiration significantly different</b>, so likely linked"
+  ],
+  "trap": "Use the data given; vague references to temperature or daylight scored nothing (ER 7401/2 Jun 2022).",
+  "source": "MS 7401/2 Jun 2022 Q7.2; ER 2022",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-149",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "practical",
+  "front": "A scientist samples 41 beetles in a 1 m<sup>2</sup> quadrat in a 40 m × 25 m meadow. How could the total beetle population be estimated, and what is the estimate?",
+  "back": "Find the area of the meadow (40 × 25 = 1000 m<sup>2</sup>), divide by the area of the quadrat (1000 ÷ 1 = 1000), and multiply by the number in the quadrat: 1000 × 41 = <b>41 000 beetles</b>. (Better: use the mean of many random quadrats.)",
+  "marks": [
+   "Area of plot and of <b>whole meadow</b>",
+   "<b>Meadow area ÷ plot area</b>",
+   "<b>× number per plot</b> = 41 000"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2021 Q7.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-g-347-150",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "spec": "3.4.7",
+  "topic": "Investigating diversity",
+  "type": "explain",
+  "front": "Why does a larger sample size make a mean more reliable?",
+  "back": "Anomalous values have less effect on the mean, and the sample is more likely to be representative of the whole population.",
+  "marks": [
+   "<b>Anomalies</b> have less effect",
+   "More <b>representative</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.4.7; MS 7401/2 Jun 2023 Q9.1",
+  "freq": 2,
+  "img": ""
+ }
+]

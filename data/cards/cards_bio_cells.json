@@ -1,0 +1,3221 @@
+[
+ {
+  "id": "b-c-3211-001",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Describe the structure and function of the nucleus.",
+  "back": "Nuclear envelope (double membrane) with nuclear pores; nucleoplasm containing chromosomes of protein-bound (histone), linear DNA; one or more nucleoli. It holds the genetic information that controls the cell's activities and is the site of DNA replication and transcription.",
+  "marks": [
+   "<b>nuclear envelope</b> (double membrane) with <b>pores</b>",
+   "<b>chromosomes</b>: <b>linear DNA bound to histones</b>",
+   "<b>nucleolus</b>",
+   "contains <b>genetic information</b> / controls cell"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-002",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "What is the function of the nucleolus?",
+  "back": "It makes ribosomal RNA and assembles ribosomes.",
+  "marks": [
+   "makes <b>rRNA / ribosomes</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-003",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Describe the structure and function of a mitochondrion.",
+  "back": "Double membrane; the inner membrane is folded into cristae; the fluid matrix contains enzymes, 70S ribosomes and circular DNA. Site of aerobic respiration, producing ATP.",
+  "marks": [
+   "<b>double membrane</b>, inner folded into <b>cristae</b>",
+   "<b>matrix</b> (with DNA, ribosomes, enzymes)",
+   "site of <b>aerobic respiration</b> / ATP made"
+  ],
+  "trap": "'Energy is produced' is rejected: ATP is made, energy is released.",
+  "source": "Spec 3.2.1.1; MS 7401/1 Jun 2017 Q07.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-004",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "explain",
+  "front": "Explain why cells of the ileum epithelium and muscle cells contain many mitochondria.",
+  "back": "They need a lot of ATP: muscle cells for contraction, ileum epithelial cells for active transport (and co-transport) of absorbed substances. Mitochondria carry out aerobic respiration, releasing energy to make ATP.",
+  "marks": [
+   "<b>aerobic respiration</b> in mitochondria",
+   "<b>more ATP</b>",
+   "for <b>active transport</b> / <b>muscle contraction</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2022 Q03.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-005",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Describe the structure and function of a chloroplast.",
+  "back": "Double membrane (envelope); thylakoid membranes stacked into grana, linked by lamellae; fluid stroma containing starch grains, 70S ribosomes and circular DNA. Site of photosynthesis.",
+  "marks": [
+   "<b>double membrane</b>",
+   "<b>thylakoids / grana</b>",
+   "<b>stroma</b> (starch grains, DNA, ribosomes)",
+   "site of <b>photosynthesis</b>"
+  ],
+  "trap": "Confusing grana with cristae.",
+  "source": "Spec 3.2.1.1; MS 7401/1 Jun 2019 Q05.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-006",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Describe the structure and functions of the Golgi apparatus.",
+  "back": "A stack of flattened membrane-bound sacs (cisternae) with vesicles. It modifies proteins (e.g. adds carbohydrate to make glycoproteins) and lipids, packages them into Golgi vesicles, and forms lysosomes.",
+  "marks": [
+   "stack of <b>flattened sacs</b> / cisternae",
+   "<b>modifies</b> proteins (adds carbohydrate / glycoproteins)",
+   "<b>packages</b> into <b>vesicles</b>",
+   "<b>forms lysosomes</b>"
+  ],
+  "trap": "Writing 'processes and packages' unqualified: ignored (MS 2017 Q03.3).",
+  "source": "Spec 3.2.1.1; MS 7401/1 Jun 2017 Q03.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-007",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "What is the function of Golgi vesicles?",
+  "back": "They store and transport modified proteins and lipids from the Golgi apparatus to the cell-surface membrane, where they fuse with it and release their contents (exocytosis).",
+  "marks": [
+   "<b>transport</b> proteins / lipids",
+   "<b>fuse with cell-surface membrane</b> / exocytosis"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-008",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Describe the structure and functions of lysosomes.",
+  "back": "A type of Golgi vesicle containing hydrolytic enzymes (lysozymes). They release enzymes to digest pathogens engulfed by phagocytes, break down worn-out organelles, and can release enzymes outside the cell or digest the whole cell (autolysis).",
+  "marks": [
+   "Golgi <b>vesicle</b> with <b>hydrolytic enzymes / lysozymes</b>",
+   "digest <b>pathogens</b> / worn-out organelles",
+   "release enzymes (exocytosis) / autolysis"
+  ],
+  "trap": "Confusing lysosome (organelle) with lysozyme (enzyme).",
+  "source": "Spec 3.2.1.1; MS 7401/1 Jun 2021 Q03.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-009",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Describe the structure and function of ribosomes.",
+  "back": "Made of rRNA and protein, with a large and a small subunit; not membrane-bound. 80S in the eukaryotic cytoplasm (free or on rough ER); 70S in prokaryotes, mitochondria and chloroplasts. Site of protein synthesis (translation).",
+  "marks": [
+   "<b>rRNA and protein</b>, two subunits",
+   "<b>80S</b> (eukaryote) / <b>70S</b> (prokaryote)",
+   "site of <b>protein synthesis / translation</b>"
+  ],
+  "trap": "Saying ribosomes are made of tRNA or mRNA.",
+  "source": "Spec 3.2.1.1; MS 7401/2 Jun 2023 Q01.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-010",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "explain",
+  "front": "Compare the structure and function of rough and smooth endoplasmic reticulum.",
+  "back": "Both are systems of membranes enclosing flattened sacs (cisternae). Rough ER has ribosomes on its surface and synthesises and transports proteins. Smooth ER has no ribosomes and synthesises, stores and transports lipids (and carbohydrates).",
+  "marks": [
+   "<b>rough ER has ribosomes</b>, smooth does not",
+   "rough: <b>production / transport of proteins</b>",
+   "smooth: <b>production / transport of lipids</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2023 Q01.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-011",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "data",
+  "front": "Rough ER membranes contain a lower percentage of phospholipid and more protein than smooth ER. Suggest why.",
+  "back": "Rough ER has ribosomes attached (made of protein and rRNA) and its role is making and transporting proteins, whereas smooth ER makes lipids.",
+  "marks": [
+   "<b>ribosomes</b> present on rough ER",
+   "rough: <b>proteins</b>; smooth: <b>lipids</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2023 Q01.3; ER 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-012",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Which organisms have cell walls, and what are they made of?",
+  "back": "Plants and algae: cellulose. Fungi: chitin. (Prokaryotes: murein.) Walls give strength and support and prevent the cell bursting.",
+  "marks": [
+   "plants / algae: <b>cellulose</b>",
+   "fungi: <b>chitin</b>",
+   "prevents <b>bursting</b> / support"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-013",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Describe the structure and function of the cell vacuole in plants.",
+  "back": "A fluid-filled sac surrounded by a single membrane (tonoplast), containing cell sap. It keeps the cell turgid (support) and stores substances such as sugars, ions and pigments.",
+  "marks": [
+   "<b>tonoplast</b> membrane, <b>cell sap</b>",
+   "maintains <b>turgor</b> / support",
+   "<b>storage</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-014",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "explain",
+  "front": "Describe the role of organelles in producing and secreting an extracellular protein (e.g. an enzyme).",
+  "back": "DNA in the nucleus carries the code for the protein. Ribosomes on rough ER make the protein, which is transported through the rough ER in vesicles to the Golgi apparatus. The Golgi modifies it (e.g. adds carbohydrate) and packages it into vesicles. Vesicles move to and fuse with the cell-surface membrane (exocytosis). Mitochondria provide ATP.",
+  "marks": [
+   "<b>nucleus / DNA</b> codes for protein",
+   "<b>ribosomes / rough ER</b> make protein",
+   "<b>Golgi</b> modifies / packages",
+   "<b>vesicles</b> transport",
+   "vesicles <b>fuse with cell-surface membrane</b> / exocytosis",
+   "<b>mitochondria</b> provide ATP"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2020 Q04.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-015",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "What is the function of the cell-surface membrane?",
+  "back": "Controls the movement of substances into and out of the cell (partially permeable); has receptors and glycoproteins for cell recognition and signalling.",
+  "marks": [
+   "<b>controls entry and exit</b> / partially permeable",
+   "<b>recognition</b> / receptors"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-016",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "definition",
+  "front": "Define tissue, organ and organ system.",
+  "back": "Tissue: a group of similar cells working together to perform a specific function. Organ: a group of different tissues working together to perform a particular function. Organ system: organs working together for a major function.",
+  "marks": [
+   "tissue: <b>similar cells</b>, specific function",
+   "organ: <b>several tissues</b>",
+   "system: <b>organs</b> working together"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-017",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "explain",
+  "front": "Give the similarities and differences between the structure of a mitochondrion and a chloroplast.",
+  "back": "Similarities: both have a double membrane, circular DNA and 70S ribosomes. Differences: chloroplast has thylakoids / grana, mitochondrion has cristae; chloroplast has stroma, mitochondrion has matrix; chloroplast has chlorophyll (pigments) and starch grains, mitochondrion does not.",
+  "marks": [
+   "both: <b>double membrane</b>, <b>DNA</b>, <b>ribosomes</b>",
+   "<b>thylakoids / grana v cristae</b>",
+   "<b>stroma v matrix</b>",
+   "<b>pigments / starch grains v none</b>"
+  ],
+  "trap": "Writing about function, location or size (mitochondria are usually smaller) when structure was asked (ER 7401/2 2023 Q10.2).",
+  "source": "MS 7401/2 Jun 2023 Q10.2; MS 7401/1 Jun 2017 Q07.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-018",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Name an organelle from this description: double membrane, inner membrane highly folded, fluid matrix.",
+  "back": "Mitochondrion.",
+  "marks": [
+   "<b>mitochondrion</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-019",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Name an organelle from this description: stack of flattened sacs with small vesicles budding from the edges.",
+  "back": "Golgi apparatus.",
+  "marks": [
+   "<b>Golgi apparatus</b> (Golgi body accepted)"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-020",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Name an organelle from this description: flattened membrane sacs covered in small granules.",
+  "back": "Rough endoplasmic reticulum (the granules are ribosomes).",
+  "marks": [
+   "<b>rough endoplasmic reticulum</b> (write it in full)"
+  ],
+  "trap": "Writing 'rER' was rejected in MS 2021 Q09.1.",
+  "source": "Spec 3.2.1.1; MS 7401/1 Jun 2021 Q09.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-021",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Which eukaryotic organelles are surrounded by a double membrane?",
+  "back": "Nucleus (nuclear envelope), mitochondria and chloroplasts.",
+  "marks": [
+   "<b>nucleus</b>",
+   "<b>mitochondria</b>",
+   "<b>chloroplasts</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-022",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Name three structures found in a plant cell but not an animal cell.",
+  "back": "Cellulose cell wall, chloroplasts, large permanent vacuole (with tonoplast).",
+  "marks": [
+   "<b>cell wall</b>",
+   "<b>chloroplasts</b>",
+   "<b>vacuole</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.1",
+  "freq": 3,
+  "img": "plant"
+ },
+ {
+  "id": "b-c-3211-023",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Apart from the nucleus, which eukaryotic organelles contain DNA?",
+  "back": "Mitochondria and chloroplasts (circular DNA, not associated with histones).",
+  "marks": [
+   "<b>mitochondria</b>",
+   "<b>chloroplasts</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2023 Q02.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-024",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "explain",
+  "front": "Explain why root hair cells have no chloroplasts but palisade cells have many.",
+  "back": "Roots are underground with no light, so photosynthesis cannot occur; palisade cells receive the most light, so many chloroplasts maximise photosynthesis.",
+  "marks": [
+   "no <b>light</b> in roots, no photosynthesis",
+   "palisade: many chloroplasts for <b>more photosynthesis</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-025",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "explain",
+  "front": "Cells absorbing lipid in the ileum have a lot of Golgi apparatus. Suggest why.",
+  "back": "The Golgi modifies the triglycerides, combining them with proteins to form lipoproteins (chylomicrons), and packages them into vesicles for release by exocytosis.",
+  "marks": [
+   "<b>modifies / processes</b> triglycerides",
+   "<b>combines with proteins</b> / lipoproteins",
+   "packaged into <b>vesicles</b> for <b>exocytosis</b>"
+  ],
+  "trap": "'Golgi synthesises triglycerides': rejected.",
+  "source": "MS 7401/1 Jun 2017 Q03.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3211-026",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.1",
+  "topic": "Eukaryotic cell structure",
+  "type": "explain",
+  "front": "Explain how a specialised cell such as a sperm cell is adapted to its function.",
+  "back": "Many mitochondria provide ATP for the flagellum to swim; acrosome (a modified lysosome) has hydrolytic enzymes to digest a path into the egg; haploid nucleus carries genetic information.",
+  "marks": [
+   "<b>many mitochondria</b> for ATP / movement",
+   "<b>lysosome-like acrosome</b> with hydrolytic enzymes"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-3212-027",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.2",
+  "topic": "Prokaryotes and viruses",
+  "type": "recall",
+  "front": "Describe the features of a prokaryotic cell.",
+  "back": "Much smaller than eukaryotic cells; cytoplasm without membrane-bound organelles; no nucleus; one circular DNA molecule free in the cytoplasm, not associated with proteins; smaller (70S) ribosomes; murein (peptidoglycan) cell wall. Many have plasmids, a capsule and flagella.",
+  "marks": [
+   "<b>no membrane-bound organelles / no nucleus</b>",
+   "<b>circular DNA</b> free in cytoplasm, <b>not bound to proteins</b>",
+   "<b>70S</b> (smaller) ribosomes",
+   "<b>murein</b> cell wall",
+   "<b>plasmids, capsule, flagella</b> in some"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.2",
+  "freq": 3,
+  "img": "bacterium"
+ },
+ {
+  "id": "b-c-3212-028",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.2",
+  "topic": "Prokaryotes and viruses",
+  "type": "recall",
+  "front": "Name structures found in ALL bacteria but not in eukaryotic cells.",
+  "back": "Circular DNA free in the cytoplasm, a murein (peptidoglycan) cell wall, and small 70S ribosomes in the cytoplasm.",
+  "marks": [
+   "<b>circular DNA</b> (in cytoplasm)",
+   "<b>murein / peptidoglycan cell wall</b>",
+   "<b>70S ribosomes</b>"
+  ],
+  "trap": "Writing plasmids, flagella or DNA unqualified: not in all bacteria / not unique (ER 7401/1 2022 Q03.5).",
+  "source": "MS 7401/1 Jun 2022 Q03.5; ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3212-029",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.2",
+  "topic": "Prokaryotes and viruses",
+  "type": "explain",
+  "front": "Give differences between the DNA of a prokaryote and the nuclear DNA of a eukaryote.",
+  "back": "Prokaryotic DNA is circular, not linear; not associated with histone proteins; has no introns; is shorter; is free in the cytoplasm, not in a nucleus.",
+  "marks": [
+   "<b>circular v linear</b>",
+   "<b>not associated with histones</b>",
+   "<b>no introns</b>",
+   "shorter / free in cytoplasm"
+  ],
+  "trap": "Claiming prokaryotic DNA is single-stranded (ER 7401/1 2023 Q02.2; ER 7401/2 2022 Q01.2).",
+  "source": "MS 7401/1 Jun 2023 Q02.2; MS 7401/1 Jun 2019 Q01.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3212-030",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.2",
+  "topic": "Prokaryotes and viruses",
+  "type": "explain",
+  "front": "Give differences between chloroplast DNA and nuclear DNA.",
+  "back": "Chloroplast DNA is shorter, has fewer genes, is circular not linear, is not associated with histones, and has no introns, unlike nuclear DNA.",
+  "marks": [
+   "<b>shorter / fewer genes</b>",
+   "<b>circular not linear</b>",
+   "<b>not associated with histones</b>",
+   "<b>no introns</b>"
+  ],
+  "trap": "Writing about single v double stranded: ignored.",
+  "source": "MS 7401/1 Jun 2019 Q01.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3212-031",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.2",
+  "topic": "Prokaryotes and viruses",
+  "type": "recall",
+  "front": "What is the function of a bacterial capsule?",
+  "back": "A slime layer that protects the bacterium from desiccation and from phagocytosis, and helps it stick to surfaces.",
+  "marks": [
+   "protects against <b>phagocytosis</b>",
+   "prevents <b>drying out</b> / sticking to surfaces"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3212-032",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.2",
+  "topic": "Prokaryotes and viruses",
+  "type": "data",
+  "front": "Some bacteria develop a thicker capsule. Phagocytes bind to murein in the cell wall. Suggest why the thicker capsule helps the bacteria survive.",
+  "back": "Phagocytes are less likely to bind to (or be stimulated by) the murein, so phagocytosis is reduced and the bacteria keep dividing by binary fission.",
+  "marks": [
+   "phagocytes <b>less likely to bind to murein</b>",
+   "<b>reduced phagocytosis</b> so bacteria <b>divide / binary fission</b>"
+  ],
+  "trap": "Saying the bacteria 'undergo mitosis': rejected.",
+  "source": "MS 7401/1 Jun 2023 Q02.4; ER 2023",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-3212-033",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.2",
+  "topic": "Prokaryotes and viruses",
+  "type": "recall",
+  "front": "Describe the structure of a virus.",
+  "back": "Acellular: genetic material (DNA or RNA) inside a protein coat (capsid), with attachment proteins on the surface. Some have a lipid envelope; retroviruses such as HIV also contain reverse transcriptase.",
+  "marks": [
+   "<b>genetic material</b> (DNA or RNA)",
+   "<b>capsid</b> (protein coat)",
+   "<b>attachment proteins</b>"
+  ],
+  "trap": "Saying all viruses have reverse transcriptase (only retroviruses), or giving viruses a capsule or cell-surface membrane (ER 7401/1 2023 Q06.1).",
+  "source": "Spec 3.2.1.2; MS 7401/1 Jun 2023 Q06.1",
+  "freq": 3,
+  "img": "virus"
+ },
+ {
+  "id": "b-c-3212-034",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.2",
+  "topic": "Prokaryotes and viruses",
+  "type": "explain",
+  "front": "Why are viruses described as acellular and non-living?",
+  "back": "They are not made of cells: no cytoplasm, ribosomes or cell membrane, and no metabolism. They can only replicate inside a host cell, using the host's ribosomes, enzymes and ATP.",
+  "marks": [
+   "<b>not cells</b> (no cytoplasm / ribosomes / membrane)",
+   "<b>no metabolism</b>",
+   "only replicate <b>inside host cells</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3212-035",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.2",
+  "topic": "Prokaryotes and viruses",
+  "type": "recall",
+  "front": "How do viruses replicate?",
+  "back": "They do not undergo cell division. The virus attaches to a host cell via attachment proteins and injects its nucleic acid; the host cell's machinery then makes new viral nucleic acid and proteins, which are assembled into new virus particles.",
+  "marks": [
+   "<b>no cell division</b>",
+   "nucleic acid <b>injected</b> into host",
+   "<b>host cell</b> replicates virus particles"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3212-036",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.2",
+  "topic": "Prokaryotes and viruses",
+  "type": "recall",
+  "front": "Name the cell wall material of bacteria, plants and fungi.",
+  "back": "Bacteria: murein (peptidoglycan, a glycoprotein). Plants: cellulose. Fungi: chitin.",
+  "marks": [
+   "bacteria: <b>murein</b>",
+   "plants: <b>cellulose</b>",
+   "fungi: <b>chitin</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3212-037",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.2",
+  "topic": "Prokaryotes and viruses",
+  "type": "recall",
+  "front": "Give two structures found in some bacteria but not all.",
+  "back": "Plasmids, capsule, flagella.",
+  "marks": [
+   "<b>plasmids</b>",
+   "<b>capsule</b>",
+   "<b>flagella</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3212-038",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.2",
+  "topic": "Prokaryotes and viruses",
+  "type": "recall",
+  "front": "What are plasmids?",
+  "back": "Small loops of DNA separate from the main circular DNA in some bacteria; they often carry genes such as antibiotic resistance and are copied a variable number of times.",
+  "marks": [
+   "small <b>circular DNA</b> separate from main DNA",
+   "e.g. <b>antibiotic resistance</b> genes"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.2, 3.2.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-039",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "definition",
+  "front": "Define magnification and resolution.",
+  "back": "Magnification: how many times larger the image is than the real object.<br>Resolution: the minimum distance apart two points can be and still be seen as separate points.",
+  "marks": [
+   "magnification: <b>image size ÷ actual size</b> / times larger",
+   "resolution: <b>minimum distance</b> between two points seen as <b>separate</b>"
+  ],
+  "trap": "Saying higher magnification means more detail: detail depends on resolution.",
+  "source": "Spec 3.2.1.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-040",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "equation",
+  "front": "Give the equation linking magnification, image size and actual size.",
+  "back": "Magnification = size of image ÷ size of real object (actual size = image size ÷ magnification). Use the same units for both sizes.",
+  "marks": [
+   "<b>magnification = image ÷ actual</b>",
+   "convert to <b>same units</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-041",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "calculation",
+  "front": "A cell 5 μm long has an image length of 25 mm. Calculate the magnification.",
+  "back": "25 mm = 25 000 μm. Magnification = 25 000 ÷ 5 = × 5000.",
+  "marks": [
+   "convert: <b>25 000 μm</b>",
+   "<b>× 5000</b>"
+  ],
+  "trap": "Not converting mm to μm (× 1000).",
+  "source": "Spec 3.2.1.3 (MS 1.8)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-042",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "calculation",
+  "front": "An image of a cell is 40 mm long at × 8000. Calculate its actual length in μm.",
+  "back": "40 mm = 40 000 μm. Actual = 40 000 ÷ 8000 = 5 μm.",
+  "marks": [
+   "<b>40 000 μm</b>",
+   "÷ 8000 = <b>5 μm</b>"
+  ],
+  "trap": "Multiplying by the magnification instead of dividing.",
+  "source": "Spec 3.2.1.3; MS 7401/1 Jun 2021 Q03.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-043",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "calculation",
+  "front": "A mitochondrion is 2 μm long. How long is its image at × 12 000, in mm?",
+  "back": "Image = actual × magnification = 2 × 12 000 = 24 000 μm = 24 mm.",
+  "marks": [
+   "image = actual × magnification",
+   "<b>24 mm</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-044",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "recall",
+  "front": "Give the conversions between mm, μm and nm.",
+  "back": "1 mm = 1000 μm; 1 μm = 1000 nm; so 1 mm = 1 000 000 nm. Example: 0.45 mm = 450 μm = 450 000 nm.",
+  "marks": [
+   "<b>× 1000</b> mm to μm",
+   "<b>× 1000</b> μm to nm"
+  ],
+  "trap": "Unit conversion errors were the main loss of marks in ER 7401/1 2023 Q04.1 and Q08.4.",
+  "source": "ER 7401/1 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-045",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "practical",
+  "front": "You have a photograph with a scale bar, a ruler and a calculator. Describe how to find the actual length of a structure.",
+  "back": "Measure the structure's length and the scale bar's length on the photo (same units). Divide the structure length by the scale bar length, then multiply by the actual length the scale bar represents. (Or: measure, divide by the magnification and convert units.)",
+  "marks": [
+   "measure structure and <b>divide by image length of scale bar</b>",
+   "<b>multiply by actual length of scale bar</b>",
+   "OR measure, <b>divide by magnification</b>, convert (× 1000 from mm to μm)"
+  ],
+  "trap": "The scale-bar method was rarely seen; only 13% scored full marks (ER 7401/1 2022 Q03.4).",
+  "source": "MS 7401/1 Jun 2022 Q03.4; ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-046",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "calculation",
+  "front": "A 5 μm scale bar measures 20 mm on a micrograph. A cell measures 64 mm. Calculate its actual length.",
+  "back": "64 ÷ 20 = 3.2 scale bars; 3.2 × 5 μm = 16 μm.",
+  "marks": [
+   "64 ÷ 20 × 5",
+   "<b>16 μm</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2022 Q03.4 (style)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-047",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "practical",
+  "front": "How is an eyepiece graticule calibrated?",
+  "back": "Place a stage micrometer (scale of known length) on the stage. Line up the graticule with it and count how many eyepiece units match a known stage length; calculate the length of one eyepiece unit. Recalibrate at each objective lens (magnification).",
+  "marks": [
+   "use a <b>stage micrometer</b>",
+   "line up and find <b>length of one eyepiece unit</b>",
+   "<b>recalibrate</b> for each objective"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-048",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "calculation",
+  "front": "40 eyepiece units line up with 100 μm on a stage micrometer. A cell is 18 eyepiece units wide. How wide is it?",
+  "back": "1 eyepiece unit = 100 ÷ 40 = 2.5 μm. Cell = 18 × 2.5 = 45 μm.",
+  "marks": [
+   "1 epu = <b>2.5 μm</b>",
+   "<b>45 μm</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-049",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "recall",
+  "front": "Give the principles and limitations of the optical (light) microscope.",
+  "back": "Light passes through the specimen and is focused by glass lenses. Can view living cells, in colour. Limitation: long wavelength of light gives low resolution (about 0.2 μm), so small organelles such as ribosomes cannot be seen.",
+  "marks": [
+   "uses <b>light</b> / lenses",
+   "<b>living</b> specimens, colour",
+   "<b>low resolution</b> because <b>long wavelength</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-050",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "recall",
+  "front": "Give the principles and limitations of the transmission electron microscope (TEM).",
+  "back": "A beam of electrons, focused by electromagnets, passes through a very thin specimen; denser parts absorb more and look darker. High resolution (about 0.1 nm). Limitations: vacuum so specimens are dead; thin sections; complex staining can cause artefacts; black and white 2D image.",
+  "marks": [
+   "<b>electrons pass through</b> thin specimen",
+   "<b>very high resolution</b>",
+   "<b>vacuum</b> so <b>dead</b> specimens",
+   "<b>thin</b> sections, <b>artefacts</b>, 2D"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-051",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "recall",
+  "front": "Give the principles and limitations of the scanning electron microscope (SEM).",
+  "back": "Electrons are directed onto the surface of the specimen and bounce off (are deflected), giving a 3D image of the surface. Lower resolution than TEM; specimen in a vacuum so dead; cannot show internal structures.",
+  "marks": [
+   "electrons <b>scattered / bounce off surface</b>",
+   "<b>3D</b> image",
+   "<b>lower resolution than TEM</b>, vacuum"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-052",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "explain",
+  "front": "Describe one difference between images from an SEM and a TEM, and explain it.",
+  "back": "SEM gives a 3D image of the surface only; TEM gives a 2D image showing internal structures. Because in SEM electrons are deflected (bounce off) the surface, while in TEM electrons pass through the specimen.",
+  "marks": [
+   "<b>3D with SEM, but 2D with TEM</b> (or surface v internal)",
+   "electrons <b>bounce off (SEM)</b> / <b>pass through (TEM)</b>"
+  ],
+  "trap": "Saying only 'SEM is 3D' without 'TEM is 2D': both sides needed. Only 13% got both marks (ER 2022).",
+  "source": "MS 7401/1 Jun 2022 Q03.2; ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-053",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "explain",
+  "front": "Explain why an electron microscope has a higher resolution than an optical microscope.",
+  "back": "Electrons have a shorter wavelength than light, so points closer together can be distinguished.",
+  "marks": [
+   "<b>electrons have a shorter wavelength</b> (than light)",
+   "so <b>higher resolution</b>"
+  ],
+  "trap": "Writing 'the electron microscope has a shorter wavelength': rejected; the wavelength belongs to electrons, not the microscope. Do not mention magnification.",
+  "source": "MS 7401/1 Jun 2022 Q03.3; MS 7401/1 Jun 2019 Q05.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-054",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "explain",
+  "front": "Explain why ribosomes cannot be seen with an optical microscope.",
+  "back": "The resolution is too low because the wavelength of light is too long.",
+  "marks": [
+   "<b>resolution too low</b>",
+   "<b>wavelength of light too long</b>"
+  ],
+  "trap": "Saying the magnification is too low.",
+  "source": "MS 7401/1 Jun 2021 Q03.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-055",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "data",
+  "front": "How can you tell a micrograph was taken with an electron microscope?",
+  "back": "Structures visible that are below the resolution of a light microscope, e.g. the nuclear envelope, ribosomes, lysosomes, or internal membranes; electron microscopes have greater resolution.",
+  "marks": [
+   "<b>nuclear membrane / ribosomes / lysosomes / vesicles</b> visible",
+   "<b>EM has greater resolution</b>"
+  ],
+  "trap": "Naming a nucleus or mitochondrion (visible with light microscopes too), or 'it is black and white' (ER 7401/1 2023 Q04.2).",
+  "source": "MS 7401/1 Jun 2023 Q04.2; ER 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-056",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "definition",
+  "front": "What is an artefact in microscopy, and why did it cause problems historically?",
+  "back": "A feature in an image that is not part of the specimen but results from preparation (e.g. staining, sectioning, dehydration). Early electron microscopists found it hard to tell artefacts from real organelles until methods improved and results were repeated.",
+  "marks": [
+   "<b>caused by preparation</b>, not in living cell",
+   "hard to distinguish from <b>organelles</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-057",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "practical",
+  "front": "Describe how cell fractionation and ultracentrifugation separate organelles.",
+  "back": "Homogenise (blend) tissue in a cold, buffered, isotonic solution. Filter to remove debris. Centrifuge at low speed: the heaviest organelles (nuclei) form a pellet. Spin the supernatant at increasing speeds to separate lighter organelles in turn (mitochondria, then ER, then ribosomes).",
+  "marks": [
+   "<b>homogenise</b> / break open cells",
+   "<b>filter</b>",
+   "<b>centrifuge</b>; <b>pellet</b> of heaviest first",
+   "<b>supernatant</b> respun at <b>increasing speeds</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.3; MS 7401/1 Jun 2017 Q07.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-058",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "explain",
+  "front": "In cell fractionation, explain why the solution is ice-cold, buffered and isotonic.",
+  "back": "Cold: reduces enzyme activity, so organelles are not digested. Buffered: keeps pH constant, so enzymes and proteins are not denatured. Isotonic (same water potential): prevents osmosis, so organelles do not burst or shrink.",
+  "marks": [
+   "<b>cold</b> to <b>reduce enzyme activity</b>",
+   "<b>buffer</b> to prevent <b>denaturing</b> / pH change",
+   "<b>same water potential</b> to prevent organelles <b>bursting / lysis</b>"
+  ],
+  "trap": "Writing about cells rather than organelles, or using turgor, plasmolysis or crenation: rejected.",
+  "source": "MS 7401/1 Jun 2019 Q05.6",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-059",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "recall",
+  "front": "In what order do organelles separate during ultracentrifugation of liver cells?",
+  "back": "Nuclei first (heaviest), then mitochondria, then lysosomes, then endoplasmic reticulum, then ribosomes (lightest). In plant tissue, chloroplasts come out after nuclei.",
+  "marks": [
+   "<b>nuclei</b> first",
+   "then <b>mitochondria</b>",
+   "<b>ribosomes</b> last"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-060",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "practical",
+  "front": "Why is the homogenate filtered before centrifuging?",
+  "back": "To remove large debris such as whole (unbroken) cells and connective tissue.",
+  "marks": [
+   "remove <b>whole cells / debris</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-061",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "practical",
+  "front": "Describe how you would obtain a sample of chloroplasts from leaves.",
+  "back": "Homogenise the leaves in cold, buffered, isotonic solution; filter; centrifuge; spin the supernatant at increasing speeds until the chloroplast fraction is the pellet (after nuclei).",
+  "marks": [
+   "<b>homogenise / macerate</b>",
+   "<b>centrifuge</b>",
+   "<b>increasing speeds</b> until chloroplast fraction obtained"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2017 Q07.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-062",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "practical",
+  "front": "Why are specimens stained for optical microscopy, and which stain shows starch grains in plant cells?",
+  "back": "Many structures are transparent, so stains add contrast and make structures such as the nucleus (DNA) visible. Iodine in potassium iodide solution stains starch grains blue-black.",
+  "marks": [
+   "stain makes <b>structures visible</b> / contrast",
+   "<b>iodine (in KI)</b> for <b>starch grains</b>"
+  ],
+  "trap": "Using iodine to stain animal tissue: animal cells do not contain starch.",
+  "source": "Spec 3.2.1.3; MS 7401/1 Jun 2020 Q05.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-063",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "data",
+  "front": "In a thin section of tissue under a microscope, some cells appear to have no nucleus. Suggest why.",
+  "back": "The section is a thin slice, so in those cells the nucleus lies in a part of the cell not in the slice (or the nucleus has not taken up stain).",
+  "marks": [
+   "<b>section / slice</b>; nucleus in another plane",
+   "OR nucleus <b>not stained</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2020 Q04.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-064",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "calculation",
+  "front": "A spherical cell has a diameter of 6.0 μm. Calculate its volume (V = 4/3 π r<sup>3</sup>).",
+  "back": "r = 3.0 μm. V = 4/3 × π × 3.0<sup>3</sup> = 113 μm<sup>3</sup> (3 s.f.).",
+  "marks": [
+   "<b>radius = half the diameter</b>",
+   "<b>113 μm<sup>3</sup></b>"
+  ],
+  "trap": "Using the diameter as the radius (ER 7401/1 2023 Q04.1).",
+  "source": "MS 7401/1 Jun 2023 Q04.1; ER 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-3213-065",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.1.3",
+  "topic": "Microscopy and cell fractionation",
+  "type": "explain",
+  "front": "Why must TEM specimens be very thin?",
+  "back": "So that electrons can pass through them; thick specimens absorb or scatter too many electrons.",
+  "marks": [
+   "electrons must <b>pass through</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.1.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-066",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "recall",
+  "front": "Describe the stages of the cell cycle.",
+  "back": "Interphase (G1: cell grows, organelles and proteins made; S: DNA replication; G2: further growth, check DNA), then mitosis (division of the nucleus), then cytokinesis (division of the cytoplasm).",
+  "marks": [
+   "<b>interphase</b> with <b>DNA replication</b> (S)",
+   "<b>mitosis</b>: nuclear division",
+   "<b>cytokinesis</b>: cytoplasm divides"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-067",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "recall",
+  "front": "What happens during interphase?",
+  "back": "DNA replicates (so each chromosome becomes two sister chromatids), organelles are replicated, protein synthesis occurs and the cell grows; ATP is made.",
+  "marks": [
+   "<b>DNA replication</b>",
+   "organelles replicate / cell grows / protein synthesis"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2; MS 7401/2 Jun 2022 Q04.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-068",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "recall",
+  "front": "Describe what happens in prophase.",
+  "back": "Chromosomes condense (shorten and thicken) and become visible, each as two sister chromatids joined at the centromere; the nuclear envelope breaks down; spindle fibres start to form.",
+  "marks": [
+   "chromosomes <b>condense</b> / become visible",
+   "<b>nuclear envelope</b> disappears",
+   "<b>spindle</b> forms"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-069",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "recall",
+  "front": "Describe what happens in metaphase.",
+  "back": "Chromosomes line up on the equator of the cell, attached to spindle fibres by their centromeres.",
+  "marks": [
+   "chromosomes <b>line up on the equator</b>",
+   "<b>attached to spindle</b> by centromeres"
+  ],
+  "trap": "Mentioning homologous pairs: that is meiosis (ER 7401/2 2023 Q07.3).",
+  "source": "MS 7401/2 Jun 2023 Q07.3",
+  "freq": 3,
+  "img": "metaphase"
+ },
+ {
+  "id": "b-c-322-070",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "recall",
+  "front": "Describe what happens in anaphase.",
+  "back": "Centromeres divide; spindle fibres shorten and pull the sister chromatids to opposite poles of the cell (they appear V-shaped).",
+  "marks": [
+   "<b>centromeres divide</b>",
+   "<b>spindle fibres</b> shorten / contract",
+   "<b>chromatids</b> pulled to <b>opposite poles</b>"
+  ],
+  "trap": "Saying chromosomes split.",
+  "source": "Spec 3.2.2",
+  "freq": 3,
+  "img": "anaphase"
+ },
+ {
+  "id": "b-c-322-071",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "recall",
+  "front": "Describe what happens in telophase and cytokinesis.",
+  "back": "Telophase: chromatids (now chromosomes) reach the poles, uncoil and become long and thin; nuclear envelopes re-form. Cytokinesis: the cytoplasm divides to give two genetically identical daughter cells.",
+  "marks": [
+   "chromosomes at <b>poles</b>, <b>uncoil</b>",
+   "<b>nuclear envelopes re-form</b>",
+   "<b>cytokinesis</b>: cytoplasm divides"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-072",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "recall",
+  "front": "Name the mitosis stage: chromosomes visible and condensed but arranged at random, with no spindle attached.",
+  "back": "Prophase.",
+  "marks": [
+   "<b>prophase</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2021 Q04.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-073",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "explain",
+  "front": "A cell is in prophase. Use the appearance of its chromosomes to explain how you know.",
+  "back": "Chromosomes are becoming visible because they are still condensing; and they are not lined up (random) because they are not yet attached to spindle fibres.",
+  "marks": [
+   "chromosomes <b>becoming visible</b> because <b>condensing</b>",
+   "<b>not lined up</b> because <b>no spindle attached</b>"
+  ],
+  "trap": "Giving a feature without the reason: marks are in linked pairs.",
+  "source": "MS 7401/1 Jun 2021 Q04.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-074",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "definition",
+  "front": "Define chromosome, chromatid and centromere.",
+  "back": "Chromosome: a long molecule of DNA with associated proteins (histones). Chromatid: one of the two identical copies of a replicated chromosome. Centromere: the region where the two sister chromatids are joined and the spindle fibres attach.",
+  "marks": [
+   "<b>chromatid</b>: one of two <b>identical copies</b>",
+   "<b>centromere</b>: joins chromatids / spindle attachment"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2",
+  "freq": 2,
+  "img": "chromosome"
+ },
+ {
+  "id": "b-c-322-075",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "recall",
+  "front": "Why is mitosis important?",
+  "back": "It produces two genetically identical daughter cells for growth, repair and replacement of tissues, and asexual reproduction.",
+  "marks": [
+   "<b>genetically identical</b> daughter cells",
+   "<b>growth, repair</b>, asexual reproduction"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-076",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "explain",
+  "front": "Give differences between mitosis and meiosis.",
+  "back": "Mitosis: one division, two cells, genetically identical, chromosome number maintained (diploid to diploid). Meiosis: two divisions, usually four cells, genetically different, chromosome number halved; only meiosis has separation of homologous chromosomes, crossing over and independent segregation.",
+  "marks": [
+   "<b>one v two divisions</b>",
+   "<b>identical v genetically different</b>",
+   "<b>2 v 4 cells</b>",
+   "<b>same number v halved</b> (diploid to haploid)"
+  ],
+  "trap": "Writing about uses (growth, sexual reproduction): ignored.",
+  "source": "MS 7401/2 Jun 2019 Q06.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-077",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "recall",
+  "front": "Can all cells in a multicellular organism divide? Give an example.",
+  "back": "No. Some specialised cells, e.g. mature nerve cells or red blood cells, cannot divide; new cells come from stem cells that can.",
+  "marks": [
+   "<b>not all cells divide</b>",
+   "e.g. <b>neurones / red blood cells</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-078",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "data",
+  "front": "A graph shows the number of cells with each mass of DNA (relative units 1 to 2). Interpret the peaks.",
+  "back": "Mass 1: cells in G1 (early interphase), before replication. Between 1 and 2: S phase, DNA partly replicated. Mass 2: G2 or mitosis, each chromosome has two chromatids. Most cells have mass 1 because most of the cycle is interphase.",
+  "marks": [
+   "<b>1 = G1 / interphase</b>",
+   "<b>between 1 and 2 = S phase</b> (replicating)",
+   "<b>2 = G2 / mitosis</b>, two chromatids"
+  ],
+  "trap": "Talking about DNA mass rising and falling, rather than numbers of cells (ER 7401/2 2023 Q07.1).",
+  "source": "MS 7401/2 Jun 2023 Q07.1; ER 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-079",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "definition",
+  "front": "What is a tumour?",
+  "back": "A mass (lump) of abnormal cells resulting from uncontrolled mitosis (cell division).",
+  "marks": [
+   "<b>mass / lump of (abnormal) cells</b>",
+   "<b>uncontrolled mitosis / cell division</b>"
+  ],
+  "trap": "Giving only uncontrolled division without 'mass of cells' (ER 7401/1 2022 Q07.1).",
+  "source": "MS 7401/1 Jun 2022 Q07.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-080",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "explain",
+  "front": "What is the key difference in cell division in cancer cells?",
+  "back": "Cell division (the cell cycle) is uncontrolled.",
+  "marks": [
+   "<b>uncontrolled</b> cell cycle / division / mitosis"
+  ],
+  "trap": "Writing that cancer cells divide 'faster' instead of uncontrolled; also writing 'growth' is ignored (ER 7401/1 2023 Q06.3).",
+  "source": "MS 7401/1 Jun 2023 Q06.3; MS 7401/2 Jun 2023 Q07.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-081",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "explain",
+  "front": "A drug prevents spindle fibres forming. Explain how this stops mitosis.",
+  "back": "Chromosomes cannot attach to spindle fibres or line up, so metaphase cannot occur; chromatids cannot be pulled apart, so anaphase cannot occur. Cells cannot divide, so the tumour does not grow.",
+  "marks": [
+   "chromosomes <b>cannot attach / line up</b>, so <b>no metaphase</b>",
+   "chromatids <b>cannot separate</b>, so <b>no anaphase</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2019 Q09.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-082",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "explain",
+  "front": "Explain why drugs that target cell division affect cancer cells more than healthy cells, and give a disadvantage.",
+  "back": "Cancer cells divide more often (uncontrolled), so they are more affected. Disadvantage: healthy cells that divide (e.g. hair follicles, gut lining, bone marrow) are also damaged, causing side effects.",
+  "marks": [
+   "cancer cells <b>divide more</b> / uncontrollably",
+   "<b>healthy dividing cells</b> also damaged / <b>side effects</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2019 Q09.2, Q09.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-083",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "recall",
+  "front": "Describe binary fission in bacteria.",
+  "back": "Replication of the circular DNA; replication of plasmids (a variable number of copies); division of the cytoplasm to produce two daughter cells, each with one copy of the circular DNA.",
+  "marks": [
+   "<b>replication of circular DNA</b>",
+   "<b>replication of plasmids</b>",
+   "<b>division of cytoplasm</b>"
+  ],
+  "trap": "Calling it mitosis or mentioning chromosomes: rejected.",
+  "source": "MS 7401/1 Jun 2020 Q07.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-084",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "calculation",
+  "front": "A bacterium divides every 20 minutes. Starting with 100 bacteria, how many are there after 3 hours (unlimited resources)?",
+  "back": "3 h = 180 min = 9 generations. 100 × 2<sup>9</sup> = 51 200 = 5.12 × 10<sup>4</sup>.",
+  "marks": [
+   "<b>9</b> divisions",
+   "100 × 2<sup>9</sup> = <b>51 200</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2 (MS 0.5)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-085",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "practical",
+  "front": "Required practical 2: describe how to prepare a root tip squash to observe mitosis.",
+  "back": "Cut about 5 mm from the tip of a growing root (garlic or onion). Put it in hydrochloric acid (about 1 mol dm<sup>−3</sup>, 60 °C) for a few minutes, then rinse. Place on a slide, add stain (e.g. toluidine blue or acetic orcein), break up the tissue, add a cover slip and squash firmly. View at low then high power.",
+  "marks": [
+   "use the <b>root tip</b> (meristem)",
+   "<b>hydrochloric acid</b> (heated), then rinse",
+   "<b>stain</b> (toluidine blue / orcein)",
+   "<b>squash</b> under cover slip",
+   "observe with <b>optical microscope</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2 (RP2)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-086",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "practical",
+  "front": "In RP2, why are the root tips placed in hydrochloric acid?",
+  "back": "To break down the links between cells (middle lamella), separating the cells so they can be squashed into a single layer and the stain can enter; it also stops mitosis.",
+  "marks": [
+   "<b>separate cells</b> / break down links between cell walls",
+   "lets <b>stain</b> in / cells easily <b>squashed</b>",
+   "<b>stops mitosis</b>"
+  ],
+  "trap": "Writing 'to kill bacteria', 'increase mitosis' or 'neutralise': only a third scored (ER 7401/1 2023 Q08.1).",
+  "source": "MS 7401/1 Jun 2023 Q08.1; ER 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-087",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "practical",
+  "front": "In RP2, why use the root tip and why squash it?",
+  "back": "The root tip (meristem) is where cells are actively dividing by mitosis. Squashing spreads the cells into a single layer so light passes through and individual cells and chromosomes can be seen.",
+  "marks": [
+   "root tip: <b>cells dividing</b>",
+   "squash: <b>single layer of cells</b> so light passes through"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2 (RP2)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-088",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "calculation",
+  "front": "In a field of view, 18 of 120 cells are in mitosis. Calculate the mitotic index.",
+  "back": "Mitotic index = number of cells in mitosis ÷ total number of cells = 18 ÷ 120 = 0.15.",
+  "marks": [
+   "MI = cells in mitosis ÷ total cells",
+   "<b>0.15</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2 (RP2, MS 0.3)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-089",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "practical",
+  "front": "Describe how you would determine a reliable mitotic index for a tissue.",
+  "back": "Count the cells in mitosis in a field of view and divide by the total number of cells in that field of view. Repeat for many (at least 5) fields of view selected at random, and calculate a mean.",
+  "marks": [
+   "count <b>cells in mitosis</b> in a <b>field of view</b>",
+   "<b>divide by total</b> cells in field of view",
+   "<b>repeat many / at least 5</b> fields, <b>at random</b>"
+  ],
+  "trap": "Not using the term 'field of view' (max 1), and saying 'repeat' without how many.",
+  "source": "MS 7401/1 Jun 2022 Q07.2; ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-090",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "calculation",
+  "front": "12 of 200 cells are in metaphase. The cell cycle lasts 20 hours. Estimate how long metaphase lasts, in minutes.",
+  "back": "Proportion = 12 ÷ 200 = 0.06. 0.06 × 20 h = 1.2 h = 72 minutes.",
+  "marks": [
+   "proportion × cycle length",
+   "<b>72 minutes</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2 (MS 0.3)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-091",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "practical",
+  "front": "Give safety precautions for the root tip squash practical.",
+  "back": "Wear eye protection (goggles) and gloves when handling hydrochloric acid; add water to (dilute) acid spills immediately; do not pour acid down the sink; take care with the hot water bath and with the scalpel.",
+  "marks": [
+   "<b>eye protection</b>",
+   "<b>gloves</b>",
+   "<b>add water to spills</b> immediately",
+   "do not pour down sink"
+  ],
+  "trap": "Writing 'clear up the spill' or 'use more dilute acid' (ER 7401/1 2023 Q08.2).",
+  "source": "MS 7401/1 Jun 2023 Q08.2; ER 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-092",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "practical",
+  "front": "Mean mitotic index is compared at two distances from the root tip. Give a null hypothesis and a suitable statistical test.",
+  "back": "Null hypothesis: there is no difference between the mean mitotic index at the two distances. Test: Student's t-test (comparing two means).",
+  "marks": [
+   "<b>no difference</b> between the means",
+   "<b>t-test</b>"
+  ],
+  "trap": "Choosing chi-squared or correlation, or calling standard deviation a test.",
+  "source": "MS 7401/1 Jun 2023 Q08.3; ER 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-093",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "practical",
+  "front": "Name control variables when comparing mitotic index in root tips of two species.",
+  "back": "Roots of the same age; same growing conditions; same distance from the root tip; same time in, temperature and concentration of acid; same squash pressure; several fields of view for each.",
+  "marks": [
+   "same <b>age</b> / growing conditions",
+   "same <b>distance from tip</b>",
+   "same <b>acid time / temperature / concentration</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2023 Q08.5",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-322-094",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.2",
+  "topic": "Cell cycle and mitosis",
+  "type": "recall",
+  "front": "During which stage of the cell cycle is DNA replicated, and why must it happen before mitosis?",
+  "back": "In interphase (S phase). So each chromosome consists of two identical sister chromatids, and each daughter cell receives a full, identical copy of the DNA.",
+  "marks": [
+   "<b>interphase</b> (S phase)",
+   "each daughter cell gets <b>identical copy</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-095",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "recall",
+  "front": "Describe the fluid-mosaic model of membrane structure.",
+  "back": "A phospholipid bilayer with proteins scattered through it (intrinsic proteins spanning the bilayer, extrinsic on the surface), plus glycoproteins, glycolipids and cholesterol. 'Fluid' because phospholipids and proteins can move; 'mosaic' because proteins are scattered like tiles.",
+  "marks": [
+   "<b>phospholipid bilayer</b>",
+   "<b>proteins</b> (channel / carrier), <b>glycoproteins</b>, <b>glycolipids</b>",
+   "<b>cholesterol</b>",
+   "<b>fluid</b>: molecules move; <b>mosaic</b>: proteins scattered"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-096",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "recall",
+  "front": "What is the role of cholesterol in membranes?",
+  "back": "It binds to the fatty acid tails of phospholipids, restricting their movement; this makes the membrane less fluid and more rigid, and reduces permeability to water and ions.",
+  "marks": [
+   "<b>restricts movement</b> of other molecules",
+   "affects <b>fluidity / rigidity / permeability</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3; MS 7401/2 Jun 2019 Q09.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-097",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "recall",
+  "front": "What are the roles of glycoproteins and glycolipids in the membrane?",
+  "back": "They act as receptors and antigens, allowing cell recognition and cell signalling (e.g. hormone binding); they help cells attach to each other.",
+  "marks": [
+   "<b>cell recognition</b> / antigens",
+   "<b>receptors</b> for signalling"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-098",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "definition",
+  "front": "Define simple diffusion.",
+  "back": "The net movement of molecules or ions from a region of higher concentration to a region of lower concentration (down a concentration gradient). Passive: no ATP needed.",
+  "marks": [
+   "<b>net movement</b>",
+   "<b>high to low concentration</b> / down a gradient",
+   "<b>passive</b>"
+  ],
+  "trap": "Writing 'along' a gradient: rejected; write 'down'.",
+  "source": "Spec 3.2.3; MS 7401/1 Jun 2022 Q04.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-099",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "Which substances can diffuse directly across the phospholipid bilayer, and which cannot? Explain.",
+  "back": "Small, non-polar or lipid-soluble molecules (O<sub>2</sub>, CO<sub>2</sub>, steroids) pass through the hydrophobic core. Polar, charged or large molecules (ions, glucose) cannot; they need channel or carrier proteins.",
+  "marks": [
+   "bilayer allows <b>non-polar / lipid-soluble</b> (O<sub>2</sub>, CO<sub>2</sub>)",
+   "bilayer prevents <b>polar / charged</b> substances",
+   "<b>proteins</b> let polar / charged substances cross"
+  ],
+  "trap": "",
+  "source": "MS 7401/2 Jun 2019 Q09.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-100",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "definition",
+  "front": "Define facilitated diffusion.",
+  "back": "Passive movement of molecules or ions down a concentration gradient through channel or carrier proteins in the membrane. No ATP used.",
+  "marks": [
+   "<b>down a concentration gradient</b>",
+   "through <b>channel or carrier proteins</b>",
+   "<b>passive</b> / no ATP"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-101",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "Compare channel proteins and carrier proteins.",
+  "back": "Channel proteins form water-filled pores that let specific ions or polar molecules through; their shape and charge determine which. Carrier proteins bind a specific molecule and change shape to move it across; carriers are used in facilitated diffusion and active transport.",
+  "marks": [
+   "channel: <b>pore</b>, specific by <b>shape / charge</b>",
+   "carrier: <b>binds</b> molecule and <b>changes shape</b>",
+   "carriers also for <b>active transport</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3; MS 7401/2 Jun 2019 Q09.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-102",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "definition",
+  "front": "Define osmosis.",
+  "back": "The net movement of water molecules from a region of higher water potential to a region of lower water potential across a partially permeable membrane.",
+  "marks": [
+   "<b>water</b> molecules",
+   "<b>higher to lower water potential</b>",
+   "across a <b>partially permeable membrane</b>"
+  ],
+  "trap": "Writing 'semi-permeable' or describing it in terms of concentration of water only.",
+  "source": "Spec 3.2.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-103",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "definition",
+  "front": "What is water potential and what is the water potential of pure water?",
+  "back": "Water potential (Ψ) is the tendency of water to move out of a solution (pressure of water molecules), measured in kPa. Pure water has the highest value, 0 kPa; adding solute makes it more negative.",
+  "marks": [
+   "<b>pure water = 0 kPa</b> (highest)",
+   "solutes make Ψ <b>more negative</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-104",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "data",
+  "front": "A cell has Ψ = −400 kPa and is placed in a solution with Ψ = −700 kPa. In which direction does water move?",
+  "back": "Out of the cell into the solution by osmosis, from higher (less negative) to lower (more negative) water potential.",
+  "marks": [
+   "water moves <b>out of the cell</b>",
+   "<b>from higher to lower</b> (less to more negative) Ψ"
+  ],
+  "trap": "Treating −700 as higher than −400.",
+  "source": "Spec 3.2.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-105",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "Describe and explain what happens to animal and plant cells in a solution with a higher water potential than the cell.",
+  "back": "Water enters by osmosis. Animal cells (no cell wall) swell and may burst (lyse). Plant cells swell and become turgid; the cellulose cell wall stops them bursting.",
+  "marks": [
+   "water enters by <b>osmosis</b>",
+   "animal cell <b>bursts / lysis</b>",
+   "plant cell <b>turgid</b>, wall prevents bursting"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-106",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "Potato tissue loses mass in 0.8 mol dm<sup>−3</sup> sucrose. Explain why.",
+  "back": "The sucrose solution has a lower (more negative) water potential than the potato cytoplasm, so water moves out of the potato cells into the solution by osmosis.",
+  "marks": [
+   "solution has <b>lower / more negative water potential</b> than potato",
+   "water <b>moves out</b> by <b>osmosis</b>"
+  ],
+  "trap": "Saying sucrose moves into the potato.",
+  "source": "MS 7401/1 Jun 2017 Q08.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-107",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "definition",
+  "front": "Define active transport.",
+  "back": "Movement of molecules or ions into or out of a cell from a region of lower concentration to a region of higher concentration (against a gradient), using ATP and carrier proteins.",
+  "marks": [
+   "<b>against a concentration gradient</b> (low to high)",
+   "uses <b>ATP</b> (hydrolysis)",
+   "<b>carrier proteins</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-108",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "Give differences between active transport and facilitated diffusion.",
+  "back": "Active transport moves substances against a concentration gradient; facilitated diffusion moves them down it. Active transport needs ATP (hydrolysis); facilitated diffusion is passive. Active transport uses only carrier proteins; facilitated diffusion uses channel or carrier proteins.",
+  "marks": [
+   "<b>against v down</b> a gradient",
+   "<b>ATP v no ATP</b>",
+   "<b>carriers only v channels or carriers</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-109",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "Describe the co-transport of glucose (or amino acids) into the blood from the ileum.",
+  "back": "Sodium ions are actively transported out of the epithelial cell into the blood, creating a sodium ion concentration gradient. Na<sup>+</sup> moves into the cell from the lumen down this gradient through a co-transporter protein, carrying glucose with it (against its gradient). Glucose then moves into the blood by facilitated diffusion.",
+  "marks": [
+   "Na<sup>+</sup> <b>actively transported</b> out of cell into <b>blood</b>",
+   "creates <b>Na<sup>+</sup> concentration / diffusion gradient</b>",
+   "<b>co-transport</b> of Na<sup>+</sup> with glucose",
+   "glucose into blood by <b>facilitated diffusion</b>"
+  ],
+  "trap": "Describing digestion, or saying the amino acids or glucose are actively transported without explaining the role of sodium ions (ER 7401/1 2022 Q01.2).",
+  "source": "MS 7401/1 Jun 2022 Q01.2; ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-110",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "Explain how microvilli and mitochondria help epithelial cells of the ileum absorb substances.",
+  "back": "Microvilli (folds of the cell-surface membrane) increase the surface area for more channel and carrier proteins, so faster diffusion, facilitated diffusion and co-transport. Many mitochondria release ATP for active transport.",
+  "marks": [
+   "microvilli <b>increase surface area</b> for diffusion / <b>more carrier / channel proteins</b>",
+   "<b>mitochondria</b> release <b>ATP</b> for <b>active transport</b>"
+  ],
+  "trap": "Confusing microvilli with villi: microvilli are not 'thin-walled' or 'one cell thick' (ER 7401/2 2022 Q03.1).",
+  "source": "MS 7401/2 Jun 2022 Q03.1; ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-111",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "Explain how surface area, number of proteins and gradient affect the rate of movement across membranes.",
+  "back": "Larger surface area: more space for diffusion and more proteins. More channel / carrier proteins: more facilitated diffusion or active transport. Steeper concentration (or water potential) gradient: faster diffusion (or osmosis).",
+  "marks": [
+   "<b>larger surface area</b>, faster",
+   "<b>more channel / carrier proteins</b>, faster",
+   "<b>steeper gradient</b>, faster"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-112",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "data",
+  "front": "Rate of facilitated diffusion rises with concentration gradient, then levels off. Explain the plateau.",
+  "back": "All the channel / carrier proteins are in use (saturated), so the number of proteins is the limiting factor.",
+  "marks": [
+   "<b>all carrier / channel proteins in use</b>",
+   "number of proteins <b>limiting</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-113",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "practical",
+  "front": "Required practical 3: describe how to find the water potential of potato tissue.",
+  "back": "Make a dilution series of sucrose solutions. Cut equal-sized potato cylinders, blot and weigh each. Place in each solution at the same temperature for the same time (e.g. 24 h). Blot dry and reweigh. Calculate percentage change in mass and plot against concentration. Where the line crosses zero change, the solution has the same water potential as the tissue; convert this concentration to water potential.",
+  "marks": [
+   "<b>dilution series</b> of sucrose",
+   "<b>blot and weigh</b> before and after",
+   "calculate <b>% change in mass</b>",
+   "plot and read <b>concentration at zero change</b> (intercept)",
+   "convert to <b>water potential</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3 (RP3)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-114",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "practical",
+  "front": "In RP3, why are the potato cylinders blotted before weighing?",
+  "back": "To remove surface solution, so only the mass of the tissue (water inside cells) is measured consistently.",
+  "marks": [
+   "remove <b>surface water / solution</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3 (RP3)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-115",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "practical",
+  "front": "Why is percentage change in mass used rather than change in mass?",
+  "back": "The cylinders may have different starting masses, so percentage change allows a fair comparison.",
+  "marks": [
+   "<b>different initial masses</b>",
+   "allows <b>comparison</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3 (RP3)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-116",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "calculation",
+  "front": "A potato cylinder had a mass of 2.50 g before and 2.20 g after. Calculate the percentage change in mass.",
+  "back": "(2.20 − 2.50) ÷ 2.50 × 100 = −12.0%.",
+  "marks": [
+   "(final − initial) ÷ initial × 100",
+   "<b>−12.0%</b> (negative sign)"
+  ],
+  "trap": "Dividing by the final mass, or dropping the negative sign.",
+  "source": "Spec 3.2.3 (RP3)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-117",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "practical",
+  "front": "Describe how to use your RP3 graph to find the water potential of the tissue.",
+  "back": "Read off (interpolate) the sucrose concentration where the line crosses 0% change in mass (or a mass ratio of 1). At this concentration there is no net osmosis, so the water potential of the tissue equals that of the solution. Convert the concentration to water potential using a table or graph.",
+  "marks": [
+   "<b>interpolate</b> at <b>zero change</b> / ratio of 1",
+   "<b>convert concentration to water potential</b>"
+  ],
+  "trap": "Writing 'plot a graph' unqualified.",
+  "source": "MS 7401/1 Jun 2021 Q08.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-118",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "calculation",
+  "front": "Describe how to make 30 cm<sup>3</sup> of 0.25 mol dm<sup>−3</sup> sucrose from 1.0 mol dm<sup>−3</sup> stock.",
+  "back": "Volume of stock = 0.25 ÷ 1.0 × 30 = 7.5 cm<sup>3</sup>; add 22.5 cm<sup>3</sup> distilled water.",
+  "marks": [
+   "<b>7.5 cm<sup>3</sup></b> stock",
+   "<b>22.5 cm<sup>3</sup></b> water"
+  ],
+  "trap": "Dilution calculations were poorly answered (ER 7401/2 2023 Q08.1).",
+  "source": "Spec 3.2.3 (RP3); ER 7401/2 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-119",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "practical",
+  "front": "Required practical 4: describe how to investigate the effect of temperature on membrane permeability using beetroot.",
+  "back": "Cut beetroot into equal-sized cubes and wash to remove pigment from damaged cells. Place one cube in the same volume of water at each temperature (water baths) for the same time. Remove the cube and measure the absorbance of the solution with a colorimeter (blue/green filter). Higher absorbance means more pigment leaked, so a more permeable membrane.",
+  "marks": [
+   "<b>equal-sized</b> beetroot pieces, <b>washed</b>",
+   "<b>range of temperatures</b>, same volume and time",
+   "measure <b>absorbance</b> with a <b>colorimeter</b>",
+   "more pigment = <b>more permeable</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3 (RP4)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-120",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "Explain why beetroot membranes become more permeable at high temperature.",
+  "back": "Phospholipids gain kinetic energy and move more, so the bilayer becomes more fluid and gaps appear. Above about 40 °C, membrane proteins denature (channel and carrier proteins lose their tertiary structure), leaving holes, so pigment leaks out.",
+  "marks": [
+   "phospholipids <b>more fluid</b> / more movement",
+   "<b>proteins denature</b>",
+   "<b>pigment leaks</b> out"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3 (RP4)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-121",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "Explain why ethanol increases the permeability of cell membranes.",
+  "back": "Ethanol is a solvent that dissolves (disrupts) the lipids in the membrane, so the bilayer loses its structure and substances leak out.",
+  "marks": [
+   "<b>dissolves / disrupts phospholipids</b>",
+   "membrane loses structure, <b>more permeable</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3 (RP4)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-122",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "practical",
+  "front": "In RP4, why are beetroot pieces washed before the experiment, and which variables are controlled?",
+  "back": "Washing removes pigment released from cells cut open during preparation, so only pigment leaking through membranes is measured. Control: size / surface area of pieces, volume of water, time, beetroot source, colorimeter filter.",
+  "marks": [
+   "wash to remove pigment from <b>cut / damaged cells</b>",
+   "control <b>size / surface area</b>, <b>volume</b>, <b>time</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3 (RP4)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-123",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "Explain why osmosis is faster at 30 °C than at 15 °C.",
+  "back": "Water molecules have more kinetic energy at higher temperature, so they move faster and more osmosis occurs in the time available.",
+  "marks": [
+   "more <b>kinetic energy</b>",
+   "<b>faster / more osmosis</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2021 Q08.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-124",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "data",
+  "front": "A de-shelled egg increased in mass in vinegar. What does this show about water potential?",
+  "back": "Water moved into the egg by osmosis, so the egg's water potential was lower than that of the vinegar (vinegar's was higher).",
+  "marks": [
+   "water moved <b>in by osmosis</b>",
+   "egg <b>Ψ lower</b> than vinegar"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2021 Q08.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-125",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "recall",
+  "front": "Do the membranes around organelles have a different structure from the cell-surface membrane?",
+  "back": "No: all membranes (cell-surface and organelle membranes) have the same basic structure, a phospholipid bilayer with proteins (fluid mosaic).",
+  "marks": [
+   "<b>same basic structure</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-126",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "Explain why the increased surface area of a cell's membrane would speed up transport.",
+  "back": "More surface area provides more room for diffusion and for more channel and carrier proteins, so more molecules cross per unit time.",
+  "marks": [
+   "<b>more surface area</b> for diffusion",
+   "<b>more channel / carrier proteins</b>"
+  ],
+  "trap": "Writing about the 'thin membrane' without linking to diffusion distance.",
+  "source": "Spec 3.2.3; MS 7401/2 Jun 2019 Q09.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-127",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "Why does a protein spanning a membrane need a specific tertiary structure?",
+  "back": "Its tertiary structure positions hydrophobic R groups within the bilayer and hydrophilic ones facing the water, and gives the channel or binding site a specific shape so only certain substances pass.",
+  "marks": [
+   "<b>tertiary structure</b> lets it <b>span the bilayer</b>",
+   "specific <b>shape / charge</b> of channel"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2023 Q09.4; MS 7401/2 Jun 2023 Q02.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-323-128",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.3",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "In muscle cells during exercise, more glucose enters cells. Explain how this happens.",
+  "back": "Increased respiration uses glucose, keeping its concentration low inside the cell and maintaining a concentration gradient; more glucose transporter (channel / carrier) proteins are inserted into the membrane; glucose enters by facilitated diffusion. More ATP for muscle contraction.",
+  "marks": [
+   "more <b>respiration</b>, more <b>ATP</b> for contraction",
+   "<b>concentration gradient</b> maintained",
+   "<b>more transporter proteins</b>",
+   "<b>facilitated diffusion</b>"
+  ],
+  "trap": "Only describing transporter proteins moving, not their increased number (ER 7401/1 2023 Q09.3).",
+  "source": "MS 7401/1 Jun 2023 Q09.3; ER 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-129",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "definition",
+  "front": "What is an antigen?",
+  "back": "A foreign protein (or other molecule) that stimulates an immune response leading to the production of antibodies.",
+  "marks": [
+   "<b>foreign</b> protein / molecule",
+   "<b>stimulates an immune response</b> / antibody production"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-130",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "recall",
+  "front": "What do proteins on cell surfaces allow the immune system to identify?",
+  "back": "Pathogens; cells from other organisms of the same species (e.g. transplants); abnormal body cells (e.g. cancer cells); toxins.",
+  "marks": [
+   "<b>pathogens</b>",
+   "<b>cells from other individuals</b> (same species)",
+   "<b>abnormal body cells</b>",
+   "<b>toxins</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-131",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "recall",
+  "front": "Give examples of non-pathogen cells that T cells respond to.",
+  "back": "Cells from other organisms (transplants), abnormal or cancer cells, and cells infected by viruses (which display viral antigens).",
+  "marks": [
+   "<b>transplanted</b> cells",
+   "<b>cancer / abnormal</b> cells",
+   "<b>virus-infected</b> cells"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2020 Q03.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-132",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Explain how antigen variability affects disease and its prevention.",
+  "back": "Mutations change the antigen (e.g. in flu virus). Memory cells and antibodies from earlier infection or vaccination are no longer complementary, so there is no secondary response, people can be reinfected, and new vaccines are needed.",
+  "marks": [
+   "<b>mutation</b> changes antigen shape",
+   "existing <b>memory cells / antibodies not complementary</b>",
+   "reinfection; <b>new vaccines</b> needed"
+  ],
+  "trap": "Writing 'the disease mutated': it is the virus or pathogen that mutates (ER 7401/1 2022 Q09.4).",
+  "source": "Spec 3.2.4; ER 7401/1 2022 Q09.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-133",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Describe phagocytosis of a pathogen.",
+  "back": "The phagocyte recognises the pathogen's antigens and engulfs it, forming a phagosome (vesicle). A lysosome fuses with the phagosome and releases lysozymes (hydrolytic enzymes), which hydrolyse the pathogen. The antigens are then presented on the phagocyte's surface.",
+  "marks": [
+   "<b>engulfs</b> pathogen",
+   "forms <b>phagosome / vesicle</b> which <b>fuses with lysosome</b>",
+   "<b>lysozymes / hydrolytic enzymes</b> digest / hydrolyse"
+  ],
+  "trap": "Writing 'taken in' instead of engulfed: ignored.",
+  "source": "MS 7401/1 Jun 2020 Q03.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-134",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Describe the role of lysosomes in destroying a pathogen inside a phagocyte.",
+  "back": "Lysosomes fuse with the vesicle (phagosome) containing the pathogen and release hydrolytic enzymes (lysozymes) that digest it. Lysosomes are formed by the Golgi apparatus.",
+  "marks": [
+   "<b>lysosomes</b>",
+   "<b>fuse with vesicle / phagosome</b>",
+   "release <b>hydrolytic enzymes</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2021 Q03.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-135",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "definition",
+  "front": "What is an antigen-presenting cell?",
+  "back": "A cell that displays foreign antigens on its surface, e.g. a phagocyte after engulfing a pathogen, a virus-infected cell, or a B cell, so that T cells with complementary receptors can bind.",
+  "marks": [
+   "<b>displays foreign antigens</b> on its surface",
+   "e.g. <b>phagocyte</b>, infected cell, B cell"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-136",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Describe the cellular response involving T lymphocytes.",
+  "back": "Phagocytes (antigen-presenting cells) display the antigen. A helper T cell with a complementary receptor binds to it and is activated; it divides by mitosis to form a clone. Helper T cells stimulate cytotoxic T cells (to kill infected cells), B cells (to divide and secrete antibodies) and phagocytes (to engulf pathogens).",
+  "marks": [
+   "<b>antigen-presenting cell</b>",
+   "<b>helper T cell</b> with <b>complementary receptor</b> binds",
+   "<b>clones by mitosis</b>",
+   "stimulates <b>cytotoxic T cells, B cells, phagocytes</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-137",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "recall",
+  "front": "Give one role of a helper T cell.",
+  "back": "Stimulating cytotoxic T cells; or stimulating B cells to divide (clonal selection) and become plasma cells; or stimulating phagocytes.",
+  "marks": [
+   "stimulates <b>cytotoxic T cells</b> / <b>B cells</b> / <b>phagocytes</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2023 Q04.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-138",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "recall",
+  "front": "What is the role of cytotoxic T cells?",
+  "back": "They kill abnormal or virus-infected body cells that display foreign antigens (e.g. by releasing perforin, which makes holes in the cell-surface membrane).",
+  "marks": [
+   "<b>kill infected / abnormal cells</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-139",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Describe the humoral response.",
+  "back": "A B cell with a complementary antibody on its surface binds the antigen, takes it in and presents it. A helper T cell binds and stimulates the B cell to divide by mitosis (clonal selection). The clones become plasma cells, which secrete monoclonal antibodies specific to the antigen, and memory cells.",
+  "marks": [
+   "B cell with <b>complementary</b> antibody binds antigen",
+   "<b>helper T cell</b> stimulates B cell",
+   "<b>clonal selection</b>, divides by <b>mitosis</b>",
+   "<b>plasma cells</b> secrete antibodies; <b>memory cells</b> formed"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4; MS 7401/1 Jun 2021 Q09.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-140",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "definition",
+  "front": "What is clonal selection?",
+  "back": "The selection of the specific B (or T) lymphocyte whose receptor is complementary to the antigen, which then divides by mitosis to produce many identical cells (a clone).",
+  "marks": [
+   "B cell with <b>complementary</b> receptor <b>selected</b>",
+   "divides by <b>mitosis</b> into a <b>clone</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-141",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "recall",
+  "front": "Compare the roles of plasma cells and memory cells.",
+  "back": "Plasma cells secrete large amounts of antibody quickly (primary response) and are short-lived. Memory cells stay in the blood for a long time and divide rapidly into plasma cells on re-exposure (secondary response).",
+  "marks": [
+   "plasma cells: <b>secrete antibodies</b>",
+   "memory cells: <b>remain</b>, divide rapidly on <b>re-infection</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-142",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Explain the differences between the primary and secondary immune responses.",
+  "back": "Primary response is slow, with a lag while the few specific B and T cells undergo clonal selection; symptoms may occur. Secondary response is faster and produces more antibody, because many memory cells are already present and divide rapidly into plasma cells; the pathogen is destroyed before symptoms.",
+  "marks": [
+   "primary: <b>slower</b>, fewer antibodies",
+   "secondary: <b>faster</b>, <b>higher concentration of antibodies</b>",
+   "due to <b>memory cells</b>",
+   "no <b>symptoms</b> in secondary"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4; MS 7401/2 Jun 2019 Q04.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-143",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "definition",
+  "front": "What is an antibody?",
+  "back": "A protein (immunoglobulin) produced by plasma cells that binds specifically to a complementary antigen to form an antigen-antibody complex.",
+  "marks": [
+   "<b>protein</b>",
+   "<b>binds specifically</b> to <b>complementary antigen</b>",
+   "forms <b>antigen-antibody complex</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-144",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "recall",
+  "front": "Describe the structure of an antibody.",
+  "back": "Quaternary protein of four polypeptide chains (two heavy, two light) held by disulfide bridges, Y-shaped. Each tip has a variable region forming an antigen-binding site; the rest is the constant region; there is a hinge region.",
+  "marks": [
+   "<b>four polypeptides</b> (2 heavy, 2 light)",
+   "<b>disulfide bridges</b>",
+   "<b>variable region</b> / <b>antigen-binding site</b>",
+   "<b>constant region</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 3,
+  "img": "antibody"
+ },
+ {
+  "id": "b-c-324-145",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "recall",
+  "front": "Where are the antigen-binding sites on an antibody?",
+  "back": "At the tips of the two arms of the Y (the variable regions).",
+  "marks": [
+   "at the <b>ends of the Y</b> arms (variable regions)"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2020 Q03.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-146",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Explain why each antibody binds only one antigen.",
+  "back": "The variable region has a specific amino acid sequence (primary structure), giving a specific tertiary structure, so the antigen-binding site is complementary to only one antigen.",
+  "marks": [
+   "<b>variable region</b> has specific <b>amino acid sequence</b>",
+   "specific <b>tertiary structure</b> / binding site",
+   "<b>complementary</b> to one antigen"
+  ],
+  "trap": "Writing 'active site' for antibodies: rejected (ER 7401/2 2022 Q03.3).",
+  "source": "Spec 3.2.4; ER 7401/2 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-147",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "recall",
+  "front": "What is the function of the disulfide bridges in an antibody?",
+  "back": "They join (hold together) the polypeptide chains, preventing them separating.",
+  "marks": [
+   "<b>join polypeptides</b> together"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2020 Q03.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-148",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Describe how antibodies lead to the destruction of bacteria.",
+  "back": "Antibodies bind to antigens, forming antigen-antibody complexes. Each antibody has two binding sites, so it binds several bacteria, causing agglutination (clumping). Antibodies act as markers attracting phagocytes, which engulf the clumped bacteria.",
+  "marks": [
+   "<b>bind to antigens</b> / act as <b>markers</b>",
+   "<b>agglutination / clumping</b>",
+   "<b>attract phagocytes</b> / phagocytosis"
+  ],
+  "trap": "Writing 'clotting' instead of agglutination: rejected.",
+  "source": "MS 7401/2 Jun 2019 Q04.1",
+  "freq": 3,
+  "img": "agglut"
+ },
+ {
+  "id": "b-c-324-149",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "definition",
+  "front": "What is a vaccine and how does it give protection?",
+  "back": "A preparation containing antigens (dead, attenuated or inactive pathogens, or isolated antigens). It stimulates a primary immune response, producing memory cells. On later infection, memory cells give a rapid secondary response, so antibodies destroy the pathogen before symptoms develop.",
+  "marks": [
+   "contains <b>antigens</b> (dead / weakened pathogen)",
+   "produces <b>memory cells</b>",
+   "<b>secondary response</b>: faster, more antibodies, <b>no symptoms</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-150",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "definition",
+  "front": "What is herd immunity?",
+  "back": "When a large enough proportion of the population is vaccinated, the pathogen cannot spread easily, so non-vaccinated individuals are also protected (spread of disease is reduced).",
+  "marks": [
+   "<b>large proportion vaccinated</b>",
+   "<b>reduces spread</b>, protects <b>unvaccinated</b>"
+  ],
+  "trap": "Mentioning herd immunity without saying it reduces spread (ER 7401/1 2022 Q09.3).",
+  "source": "MS 7401/1 Jun 2022 Q09.3; ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-151",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Why does a tetanus vaccine protect individuals but give no herd immunity?",
+  "back": "Tetanus is not passed from person to person (it enters through wounds from the soil), so vaccination protects only the vaccinated individual; it cannot reduce spread in the population.",
+  "marks": [
+   "<b>not transmitted between people</b>",
+   "<b>only protects the individual</b>"
+  ],
+  "trap": "Claiming herd immunity for tetanus.",
+  "source": "MS 7401/1 Jun 2022 Q09.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-152",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Explain why several doses of a vaccine are given.",
+  "back": "Each dose produces more memory cells, so on infection there is a higher concentration of antibodies and more rapid antibody production.",
+  "marks": [
+   "<b>more memory cells</b>",
+   "<b>higher concentration</b> / <b>more rapid production</b> of antibodies"
+  ],
+  "trap": "Writing 'stronger' or 'faster immune response' without memory cells and antibodies.",
+  "source": "MS 7401/1 Jun 2022 Q09.5; ER 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-153",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Compare active and passive immunity.",
+  "back": "Active: the body's own lymphocytes make antibodies after exposure to an antigen (natural infection or vaccination); memory cells form, so long-term, but slow to develop. Passive: antibodies come from another source (placenta, breast milk, injection); no memory cells, so immediate but short-term.",
+  "marks": [
+   "active: <b>own antibodies</b>, <b>memory cells</b>, <b>long-term</b>, slow",
+   "passive: antibodies <b>introduced</b>, <b>no memory cells</b>, <b>short-term</b>, immediate"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-154",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Explain how antibodies crossing the placenta protect a fetus.",
+  "back": "Antibodies from the mother are complementary to and bind specifically to pathogens or antigens that cross the placenta, giving the fetus passive immunity: immediate protection without the fetus's own response.",
+  "marks": [
+   "antibodies <b>bind specifically / complementary</b>",
+   "to <b>antigens crossing the placenta</b>",
+   "<b>passive immunity</b> / immediate protection"
+  ],
+  "trap": "Not realising the antigens must also cross the placenta (ER 2022).",
+  "source": "MS 7401/1 Jun 2022 Q09.2; ER 2022",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-155",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Why is passive immunity short-lived?",
+  "back": "The antibodies are not replaced: they are broken down, and no memory cells or plasma cells are made because the person's immune system was not stimulated.",
+  "marks": [
+   "antibodies <b>broken down</b>, not replaced",
+   "<b>no memory cells</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-156",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Discuss ethical issues in the use of vaccines.",
+  "back": "Testing on animals; trials on humans (who, informed consent, side effects); whether vaccination should be compulsory; risk of side effects for individuals versus benefit to the population; fair access in poorer countries.",
+  "marks": [
+   "<b>animal testing</b>",
+   "<b>side effects</b> / human trials",
+   "<b>compulsory</b> or not / access"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-157",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "data",
+  "front": "An HPV vaccine is offered to girls at 10 to 12. Give arguments for also vaccinating boys at this age.",
+  "back": "For: boys can be infected and transmit HPV, so vaccinating them reduces transmission to girls and gives herd immunity (above about 50% vaccinated); boys can also get HPV-related cancers; it must be given before exposure (before sexual activity). Against: boys are at lower risk of cancer from HPV (cervical cancer only affects females); possible side effects.",
+  "marks": [
+   "given <b>before exposure</b>",
+   "<b>reduces transmission</b> / <b>herd immunity</b>",
+   "boys <b>can be infected</b> / get cancer",
+   "against: <b>lower risk</b> in boys / <b>side effects</b>"
+  ],
+  "trap": "Giving only one side: an evaluation needs both (ER 7401/1 2023 Q06.4).",
+  "source": "MS 7401/1 Jun 2023 Q06.4; ER 2023",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-158",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "recall",
+  "front": "Describe the structure of HIV.",
+  "back": "RNA genome and the enzyme reverse transcriptase inside a protein capsid, surrounded by a lipid envelope (from host cell membrane) with attachment proteins (e.g. gp120) embedded.",
+  "marks": [
+   "<b>RNA</b> genome",
+   "<b>reverse transcriptase</b>",
+   "<b>capsid</b>",
+   "<b>lipid envelope</b> with <b>attachment proteins</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4; MS 7401/1 Jun 2022 Q03.6",
+  "freq": 3,
+  "img": "hiv"
+ },
+ {
+  "id": "b-c-324-159",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Describe how HIV replicates.",
+  "back": "Attachment proteins bind to receptors (CD4) on helper T cells. The RNA (and enzymes) enter the cell. Reverse transcriptase converts the viral RNA to DNA, which is inserted into the host DNA. The host cell makes viral proteins (capsid, enzymes) and RNA; new virus particles are assembled and released from the cell.",
+  "marks": [
+   "attachment proteins bind <b>receptors on helper T cells</b>",
+   "<b>RNA enters</b> cell",
+   "<b>reverse transcriptase</b> converts <b>RNA to DNA</b>",
+   "<b>viral proteins</b> made",
+   "virus particles <b>assembled and released</b>"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2021 Q02.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-160",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Explain how HIV causes the symptoms of AIDS.",
+  "back": "HIV infects and destroys helper T cells. With few helper T cells, B cells and cytotoxic T cells are not stimulated, so few antibodies are made and the immune system fails. The person develops opportunistic infections (e.g. pneumonia, TB) and cancers, which cause the symptoms and death.",
+  "marks": [
+   "<b>kills helper T cells</b>",
+   "<b>B cells / cytotoxic T cells not stimulated</b>",
+   "<b>opportunistic infections</b>"
+  ],
+  "trap": "Saying HIV itself causes the symptoms directly.",
+  "source": "Spec 3.2.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-161",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Explain why antibiotics are ineffective against viruses.",
+  "back": "Many antibiotics work by inhibiting enzymes that make the murein cell wall (causing osmotic lysis) or by targeting bacterial ribosomes and metabolism. Viruses have no cell wall, no ribosomes and no metabolism of their own, and they replicate inside host cells.",
+  "marks": [
+   "antibiotics target <b>murein cell wall</b> / bacterial enzymes / ribosomes",
+   "viruses have <b>no cell wall / no metabolism</b>",
+   "viruses are <b>inside host cells</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-162",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "AZT inhibits reverse transcriptase. Explain how it slows the progression of HIV infection to AIDS.",
+  "back": "Without reverse transcriptase, viral RNA cannot be converted to DNA, so new HIV particles cannot form new HIV DNA in newly infected cells. Replication slows, fewer helper T cells are destroyed, and the immune system keeps working, delaying AIDS.",
+  "marks": [
+   "<b>inhibits reverse transcriptase</b>",
+   "stops <b>RNA to DNA</b> / slows <b>replication</b>",
+   "fewer <b>helper T cells destroyed</b>"
+  ],
+  "trap": "Saying AZT prevents DNA replication: rejected.",
+  "source": "MS 7401/1 Jun 2017 Q10.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-163",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "definition",
+  "front": "What is a monoclonal antibody?",
+  "back": "Antibodies with the same tertiary structure, produced by a clone of identical plasma cells (from a single B cell), so they bind only one specific antigen.",
+  "marks": [
+   "produced by a <b>single clone of plasma / B cells</b>",
+   "<b>same tertiary structure</b> / identical"
+  ],
+  "trap": "Writing 'genetically identical antibodies': rejected.",
+  "source": "MS 7401/1 Jun 2019 Q02.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-164",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Explain how monoclonal antibodies can target drugs to specific cells.",
+  "back": "A drug is attached to monoclonal antibodies complementary to an antigen found only on the target cells (e.g. cancer cells). The antibodies bind to these cells, delivering the drug only there, so fewer healthy cells are harmed.",
+  "marks": [
+   "drug <b>attached</b> to antibody",
+   "antibody <b>complementary to antigen / receptor on target cell</b>",
+   "<b>binds</b> only to target cells"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2019 Q02.2; Spec 3.2.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-165",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "recall",
+  "front": "Give an example of monoclonal antibodies in medical diagnosis.",
+  "back": "Pregnancy tests (antibodies bind hCG in urine), tests for prostate cancer (PSA), ELISA to detect HIV antibodies or other antigens.",
+  "marks": [
+   "<b>pregnancy test</b> (hCG)",
+   "<b>ELISA</b> / cancer markers"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-166",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "practical",
+  "front": "Describe the indirect ELISA test to detect antibodies in a patient's blood.",
+  "back": "Antigen is attached to the bottom of a well. Patient's serum is added; if specific antibodies are present they bind (complementary) to the antigen. Wash. A second antibody with an enzyme attached is added; it binds to the first antibody. Wash. Add substrate: the enzyme converts it to a coloured product, so a colour change is a positive result.",
+  "marks": [
+   "<b>antigen</b> fixed to well; <b>(first) antibody binds / complementary</b>",
+   "<b>second antibody with enzyme attached</b> added, binds to first",
+   "<b>washing</b> between steps",
+   "<b>substrate</b> added, <b>colour change</b> (only if enzyme present)"
+  ],
+  "trap": "",
+  "source": "MS 7401/1 Jun 2019 Q02.3; MS 7401/1 Jun 2021 Q09.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-167",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "practical",
+  "front": "Why is the well washed between steps in ELISA?",
+  "back": "To remove unbound antibodies (especially enzyme-linked ones); otherwise the enzyme could cause a colour change even with no antigen, giving a false positive.",
+  "marks": [
+   "remove <b>unbound antibodies</b>",
+   "prevent <b>false positive</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-168",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "practical",
+  "front": "Suggest a control for an ELISA test and explain its purpose.",
+  "back": "A well with no antigen (or no patient sample) treated in the same way. It shows the enzyme-linked antibody does not bind non-specifically, so any colour is due to the antigen-antibody binding.",
+  "marks": [
+   "well <b>without antigen / sample</b>",
+   "shows colour change only due to <b>specific binding</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-169",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Discuss ethical issues in the use of monoclonal antibodies.",
+  "back": "Mice are used to produce them (animal welfare); trials of new monoclonal antibody drugs have caused serious side effects in volunteers; cost and fair access to treatment.",
+  "marks": [
+   "use of <b>animals / mice</b> (welfare)",
+   "<b>trials</b> / side effects",
+   "cost / access"
+  ],
+  "trap": "Writing 'use of animals' unqualified: must be about ethics or welfare.",
+  "source": "MS 7401/1 Jun 2021 Q09.5",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-170",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "recall",
+  "front": "What is the difference between a lysosome and a lysozyme?",
+  "back": "A lysosome is an organelle (a vesicle). A lysozyme is a hydrolytic enzyme contained in it that breaks down bacterial cell walls.",
+  "marks": [
+   "lysosome: <b>organelle / vesicle</b>",
+   "lysozyme: <b>hydrolytic enzyme</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-171",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "practical",
+  "front": "A fluorescent dye is attached to an antibody against a membrane protein. Explain how this shows where the protein is.",
+  "back": "The antibody is complementary to the protein and binds to it, forming an antigen-antibody complex. The dye attached to the antibody shows the location of the protein under a microscope.",
+  "marks": [
+   "antibody <b>complementary</b> to protein",
+   "<b>binds</b> / antigen-antibody complex",
+   "<b>dye / fluorescent marker attached</b> to antibody"
+  ],
+  "trap": "Saying 'active site' on the antibody, or 'marker' alone.",
+  "source": "MS 7401/2 Jun 2022 Q03.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-172",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "data",
+  "front": "In a vaccination trial, mice received three injections. How would you show that memory cells had been produced?",
+  "back": "Inject the antigen again (booster or challenge) and show a faster, higher antibody response than after the first injection, or that symptoms do not develop.",
+  "marks": [
+   "<b>inject antigen</b> again",
+   "<b>faster / higher antibody concentration</b> than first response"
+  ],
+  "trap": "Saying 'inject the disease': must refer to antigen or pathogen.",
+  "source": "MS 7401/2 Jun 2019 Q04.4",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "b-c-324-173",
+  "subject": "Biology",
+  "area": "Cells",
+  "spec": "3.2.4",
+  "topic": "Immune system",
+  "type": "recall",
+  "front": "Why is phagocytosis described as non-specific?",
+  "back": "Phagocytes engulf any pathogen or foreign particle they recognise as non-self; the response is the same for all and does not depend on a particular antigen, unlike lymphocytes.",
+  "marks": [
+   "<b>same response</b> to all pathogens",
+   "not a <b>specific antigen</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.2.4",
+  "freq": 2,
+  "img": ""
+ }
+]

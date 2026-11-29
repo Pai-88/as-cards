@@ -1,0 +1,3690 @@
+[
+ {
+  "id": "c-o-3311-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "definition",
+  "front": "Define the term <i>empirical formula</i>.",
+  "back": "The simplest whole-number ratio of atoms of each element in a compound.",
+  "marks": [
+   "<b>simplest whole-number ratio</b> of <b>atoms</b> of each element (in a compound)"
+  ],
+  "trap": "Writing 'simplest ratio of elements' without 'atoms', or forgetting 'whole-number'.",
+  "source": "Spec 3.3.1.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "definition",
+  "front": "Define the term <i>molecular formula</i>.",
+  "back": "The actual number of atoms of each element in one molecule of the compound.",
+  "marks": [
+   "<b>actual number</b> of <b>atoms</b> of each element in a <b>molecule</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.1.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "definition",
+  "front": "What is a <i>general formula</i>? Give the general formulae of alkanes, alkenes (and cycloalkanes) and alcohols.",
+  "back": "An algebraic formula that fits every member of a homologous series.<br>Alkanes C<sub>n</sub>H<sub>2n+2</sub>; alkenes and cycloalkanes C<sub>n</sub>H<sub>2n</sub>; alcohols C<sub>n</sub>H<sub>2n+1</sub>OH.",
+  "marks": [
+   "<b>algebraic formula</b> for a whole <b>homologous series</b>",
+   "alkanes <b>C<sub>n</sub>H<sub>2n+2</sub></b>",
+   "alkenes <b>C<sub>n</sub>H<sub>2n</sub></b>"
+  ],
+  "trap": "Cycloalkanes have the same general formula as alkenes (C<sub>n</sub>H<sub>2n</sub>), which is why they can be functional group isomers.",
+  "source": "Spec 3.3.1.1; MS 7404/2 Jun 2018 Q4.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "definition",
+  "front": "Distinguish between a <i>structural</i>, a <i>displayed</i> and a <i>skeletal</i> formula, using propan-1-ol.",
+  "back": "Structural: minimal detail showing the arrangement of atoms, CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH.<br>Displayed: every atom and every bond drawn.<br>Skeletal: zig-zag of C-C bonds, C and H on carbons omitted, functional group drawn in full (the O-H is shown).",
+  "marks": [
+   "structural: <b>arrangement of atoms</b> without all bonds, e.g. CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH",
+   "displayed: <b>all atoms and all bonds</b> shown",
+   "skeletal: C atoms at <b>angles/line ends</b>, functional group atoms shown"
+  ],
+  "trap": "In a skeletal formula you must still show the H of an OH group, and never draw the C atoms as letters (MS Nov 2020 Q07.1).",
+  "source": "Spec 3.3.1.1; MS 7404/2 Jun 2019 general instructions 3.12",
+  "freq": 3,
+  "img": "propan1ol"
+ },
+ {
+  "id": "c-o-3311-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "definition",
+  "front": "Define the term <i>homologous series</i>.",
+  "back": "A series of compounds with the same functional group and the same general formula; each member differs from the next by CH<sub>2</sub>.",
+  "marks": [
+   "<b>same functional group</b>",
+   "<b>same general formula</b> / successive members differ by <b>CH<sub>2</sub></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.1.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "definition",
+  "front": "What is a <i>functional group</i>?",
+  "back": "An atom or group of atoms in a molecule that is responsible for its characteristic chemical reactions.",
+  "marks": [
+   "group of atoms responsible for the <b>characteristic reactions</b> of the compound"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.1.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "recall",
+  "front": "Give the suffix or prefix used in IUPAC names for: alkene, alcohol, aldehyde, ketone, carboxylic acid, nitrile, halogenoalkane.",
+  "back": "alkene: -ene; alcohol: -ol; aldehyde: -al; ketone: -one; carboxylic acid: -oic acid; nitrile: -nitrile (C of CN counted in the chain); halogenoalkane: prefix fluoro-/chloro-/bromo-/iodo-.",
+  "marks": [
+   "<b>-ene</b>, <b>-ol</b>, <b>-al</b>, <b>-one</b>, <b>-oic acid</b>, <b>-nitrile</b>, <b>halo-</b> prefix"
+  ],
+  "trap": "Nitriles: CH<sub>3</sub>CH<sub>2</sub>CN is propanenitrile (3 C including the CN carbon), not ethanenitrile and not 'propanitrile'.",
+  "source": "MS 7404/2 Jun 2019 Q02.2; ER 7404/2 Jun 2019",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-008",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "recall",
+  "front": "Name CH<sub>3</sub>CH(CH<sub>3</sub>)CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>.",
+  "back": "2-methylpentane (longest chain 5 C, methyl on C2, number from the end nearer the branch).",
+  "marks": [
+   "<b>2-methylpentane</b>"
+  ],
+  "trap": "Not 4-methylpentane: number from the end that gives the lowest locant.",
+  "source": "Spec 3.3.1.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-009",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "recall",
+  "front": "Name CH<sub>3</sub>CH(OH)CH(CH<sub>3</sub>)CH<sub>3</sub>.",
+  "back": "3-methylbutan-2-ol. The OH group (the suffix) gets the lowest number, so number from the OH end.",
+  "marks": [
+   "<b>3-methylbutan-2-ol</b>"
+  ],
+  "trap": "'2-methylbutan-3-ol' is listed in the AQA mark scheme as not credited: the functional group takes priority for the lowest number.",
+  "source": "MS 7404/2 Jun 2019 general instructions 3.13; MS Jun 2019 Q18, Jun 2022 Q15",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-010",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "recall",
+  "front": "Name CH<sub>3</sub>CHBrCH(CH<sub>3</sub>)CH<sub>3</sub>.",
+  "back": "2-bromo-3-methylbutane. Substituents are listed alphabetically (bromo before methyl); the numbering is a tie (2,3 either way), so the first-cited group (bromo) gets the lower number.",
+  "marks": [
+   "<b>2-bromo-3-methylbutane</b>"
+  ],
+  "trap": "Not '3-bromo-2-methylbutane' or '2-methyl-3-bromobutane' (both on the AQA not-credited list).",
+  "source": "MS 7404/2 Jun 2019 general instructions 3.13",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-011",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "recall",
+  "front": "Name CH<sub>2</sub>=CHCH(CH<sub>3</sub>)CH<sub>3</sub>.",
+  "back": "3-methylbut-1-ene. The C=C gets the lowest number (1), so the methyl is on C3.",
+  "marks": [
+   "<b>3-methylbut-1-ene</b>"
+  ],
+  "trap": "'2-methylbut-3-ene' is not credited: number so the double bond has the lowest locant.",
+  "source": "MS 7404/2 Jun 2019 general instructions 3.13",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-012",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "recall",
+  "front": "Draw the structure of 3-methylbutanal.",
+  "back": "(CH<sub>3</sub>)<sub>2</sub>CHCH<sub>2</sub>CHO. The aldehyde C is carbon 1, so the methyl is on the third carbon counting from the CHO.",
+  "marks": [
+   "<b>(CH<sub>3</sub>)<sub>2</sub>CHCH<sub>2</sub>CHO</b> (methyl on C3, CHO is C1)"
+  ],
+  "trap": "Examiners: many drew 2-methylbutanal because they did not count the CHO carbon as C1.",
+  "source": "ER 7404/2 Jun 2017 Q08.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-013",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "recall",
+  "front": "Name (CH<sub>3</sub>)<sub>2</sub>CHCH(Cl)CH(CH<sub>3</sub>)<sub>2</sub>.",
+  "back": "3-chloro-2,4-dimethylpentane (5 C chain; Cl on C3; methyls on C2 and C4; 'chloro' before 'dimethyl' because c before m).",
+  "marks": [
+   "<b>3-chloro-2,4-dimethylpentane</b>"
+  ],
+  "trap": "Ignore the multiplying prefix 'di' when ordering alphabetically; commas between numbers, hyphens between numbers and letters.",
+  "source": "MS 7404/2 Jun 2018 Q6.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-014",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "recall",
+  "front": "Name CCl<sub>2</sub>F<sub>2</sub> and CCl<sub>3</sub>F.",
+  "back": "CCl<sub>2</sub>F<sub>2</sub>: dichlorodifluoromethane. CCl<sub>3</sub>F: trichlorofluoromethane.",
+  "marks": [
+   "<b>dichlorodifluoromethane</b>",
+   "<b>trichlorofluoromethane</b>"
+  ],
+  "trap": "Alphabetical order uses chloro before fluoro; 'difluorodichloromethane' is not credited.",
+  "source": "MS 7404/2 Jun 2019 general instructions 3.13; MS Nov 2021 Q04.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-015",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "recall",
+  "front": "Name the alkene (CH<sub>3</sub>)<sub>2</sub>C=CH<sub>2</sub>.",
+  "back": "Methylpropene (2-methylpropene is also accepted).",
+  "marks": [
+   "<b>methylpropene</b> (allow 2-methylpropene)"
+  ],
+  "trap": "No other position numbers are accepted (e.g. 2-methylprop-1-ene is not on the allowed list); 'isobutene' scores nothing.",
+  "source": "MS 7404/2 Jun 2017 Q06.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-016",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "recall",
+  "front": "Name (CH<sub>3</sub>)<sub>2</sub>CHCOOH.",
+  "back": "Methylpropanoic acid (2-methylpropanoic acid). The COOH carbon is C1.",
+  "marks": [
+   "<b>methylpropanoic acid</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2023 Q21",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-017",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "calculation",
+  "front": "Give the molecular formula of 2,2,3-trimethylhexane.",
+  "back": "Hexane chain (6 C) + 3 methyl groups = 9 C. It is an alkane, so C<sub>n</sub>H<sub>2n+2</sub>: C<sub>9</sub>H<sub>20</sub>.",
+  "marks": [
+   "<b>C<sub>9</sub>H<sub>20</sub></b> (count chain C + branch C, then use C<sub>n</sub>H<sub>2n+2</sub>)"
+  ],
+  "trap": "Examiners (2023) found many students could not get the molecular formula from a name; count every branch carbon.",
+  "source": "ER 7404/2 Jun 2023 Q02.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-018",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "recall",
+  "front": "How do you work out the number of H atoms on each carbon in a skeletal formula?",
+  "back": "Each line end or angle is a C with 4 bonds. H on that C = 4 minus the number of bonds drawn to it (a double bond counts as 2).",
+  "marks": [
+   "each vertex/line end = <b>C</b>",
+   "number of <b>H = 4 − bonds shown</b>"
+  ],
+  "trap": "Examiners (2017 Q9.2, 2019 Q13): many miscounted H atoms in skeletal structures.",
+  "source": "ER 7404/2 Jun 2017; ER Jun 2019",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3311-019",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "recall",
+  "front": "Why is C<sub>3</sub>H<sub>7</sub>Br not accepted when an exam asks for the structure of 1-bromopropane?",
+  "back": "It is a molecular formula and is ambiguous: it also represents 2-bromopropane. A structure must show which C the Br is on, e.g. CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>Br.",
+  "marks": [
+   "molecular formula is <b>ambiguous</b>",
+   "must show <b>CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>Br</b>"
+  ],
+  "trap": "Also not credited: CH<sub>3</sub>COH for ethanal, C<sub>2</sub>H<sub>6</sub>O or OHCH<sub>2</sub>CH<sub>3</sub> for ethanol, CH<sub>2</sub>CH<sub>2</sub> for ethene.",
+  "source": "MS 7404/2 Jun 2019 general instructions 3.12",
+  "freq": 2,
+  "img": "bromo1propane"
+ },
+ {
+  "id": "c-o-3312-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.2",
+  "topic": "Reaction mechanisms",
+  "type": "definition",
+  "front": "What is a <i>free radical</i>?",
+  "back": "A species with an unpaired electron (shown by a dot, e.g. Cl•).",
+  "marks": [
+   "species with an <b>unpaired electron</b>"
+  ],
+  "trap": "Missing radical dots lose marks (penalised once per part).",
+  "source": "Spec 3.3.1.2; MS Jun 2019 Q09",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3312-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.2",
+  "topic": "Reaction mechanisms",
+  "type": "definition",
+  "front": "What does a curly arrow represent in a mechanism?",
+  "back": "The movement of a pair of electrons.",
+  "marks": [
+   "movement of a <b>pair of electrons</b>"
+  ],
+  "trap": "Half-headed arrows show one electron; in polar mechanisms using them loses a mark.",
+  "source": "Spec 3.3.1.2; MS 7404/2 Jun 2019 Q06.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3312-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.2",
+  "topic": "Reaction mechanisms",
+  "type": "definition",
+  "front": "Define <i>nucleophile</i> and <i>electrophile</i>.",
+  "back": "Nucleophile: an electron pair donor (has a lone pair), e.g. OH<sup>−</sup>, CN<sup>−</sup>, NH<sub>3</sub>.<br>Electrophile: an electron pair acceptor, e.g. H<sup>+</sup>, the δ+ H of HBr, δ+ Br in Br<sub>2</sub>.",
+  "marks": [
+   "nucleophile: <b>electron pair donor</b>",
+   "electrophile: <b>electron pair acceptor</b>"
+  ],
+  "trap": "NH<sub>4</sub><sup>+</sup> is not a nucleophile (no lone pair); students confused it with NH<sub>3</sub> (ER 2018 Q18). Only species with a lone pair can be nucleophiles (ER 2019 Q19).",
+  "source": "ER 7404/2 Jun 2018 Q18; ER Jun 2019 Q19",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3312-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.2",
+  "topic": "Reaction mechanisms",
+  "type": "recall",
+  "front": "Where must a curly arrow start and finish?",
+  "back": "It must start from a lone pair or from the middle of a covalent bond. To form a bond it points to the atom receiving the pair; to break a bond it starts at the bond and points to the atom that takes both electrons.",
+  "marks": [
+   "starts at a <b>lone pair</b> or a <b>bond</b>",
+   "bond breaking: arrow from <b>bond to atom</b>"
+  ],
+  "trap": "Arrows starting from a negative charge sign or from an atom (not its lone pair) score zero.",
+  "source": "MS 7404/2 Jun 2019 general instructions 3.14",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3312-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.2",
+  "topic": "Reaction mechanisms",
+  "type": "recall",
+  "front": "Do you need curly arrows for a free-radical substitution mechanism?",
+  "back": "No. Write balanced equations for initiation, propagation and termination with radical dots; curly arrows are not required.",
+  "marks": [
+   "<b>no curly arrows</b> needed",
+   "equations with <b>radical dots</b>"
+  ],
+  "trap": "Double-headed arrows drawn in a free-radical mechanism are penalised (once).",
+  "source": "Spec 3.3.1.2; MS Jun 2019 general instructions 3.14",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3312-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.2",
+  "topic": "Reaction mechanisms",
+  "type": "explain",
+  "front": "Distinguish between homolytic and heterolytic bond fission.",
+  "back": "Homolytic: each atom takes one electron of the shared pair, giving two free radicals (Cl-Cl → 2Cl•).<br>Heterolytic: one atom takes both electrons, giving ions (C-Br breaking to give Br<sup>−</sup>).",
+  "marks": [
+   "homolytic: <b>one electron each</b>, gives <b>radicals</b>",
+   "heterolytic: <b>both electrons to one atom</b>, gives <b>ions</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.1.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3312-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.2",
+  "topic": "Reaction mechanisms",
+  "type": "recall",
+  "front": "When drawing a mechanism with skeletal formulae (e.g. an elimination), what must you add?",
+  "back": "Any H atom that takes part in a step (e.g. the H removed to form the C=C) must be drawn, with its C-H bond.",
+  "marks": [
+   "show <b>H atoms essential to the mechanism</b>"
+  ],
+  "trap": "Examiners (2017 Q07.1, 2023 Q07.2): skeletal mechanisms were done badly; draw the C-H bond your arrow starts from.",
+  "source": "MS 7404/2 Jun 2019 general instructions 3.14; ER Jun 2017",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3313-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "definition",
+  "front": "Define <i>structural isomers</i>.",
+  "back": "Compounds with the same molecular formula but a different structural formula.",
+  "marks": [
+   "<b>same molecular formula</b>",
+   "<b>different structural formula</b>"
+  ],
+  "trap": "Not 'same formula, different structure': say molecular and structural.",
+  "source": "MS 7404/2 Nov 2020 Q05",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3313-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "definition",
+  "front": "Define <i>stereoisomers</i>.",
+  "back": "Compounds with the same structural formula but a different arrangement of the atoms in space.",
+  "marks": [
+   "<b>same structural formula</b>",
+   "<b>different arrangement of atoms in space</b>"
+  ],
+  "trap": "Examiners (2017): stereoisomers were often confused with structural isomers.",
+  "source": "MS 7404/2 Nov 2020 Q05; MS Jun 2017 Q03; ER Jun 2017",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3313-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "recall",
+  "front": "Give an example of a pair of <b>chain</b> isomers with formula C<sub>4</sub>H<sub>10</sub>.",
+  "back": "Butane CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> and methylpropane CH<sub>3</sub>CH(CH<sub>3</sub>)CH<sub>3</sub>: same functional group, different carbon skeleton.",
+  "marks": [
+   "<b>butane</b> and <b>methylpropane</b> (different carbon chain)"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.1.3",
+  "freq": 2,
+  "img": "methylpropane"
+ },
+ {
+  "id": "c-o-3313-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "recall",
+  "front": "What are <b>position</b> isomers? Give an example.",
+  "back": "Same carbon skeleton and same functional group, but the group is on a different carbon, e.g. 1-bromopropane and 2-bromopropane; but-1-ene and but-2-ene.",
+  "marks": [
+   "same functional group on a <b>different carbon/position</b>",
+   "e.g. <b>1-bromopropane / 2-bromopropane</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.1.3; MS Jun 2022 Q03.1",
+  "freq": 2,
+  "img": "bromo2propane"
+ },
+ {
+  "id": "c-o-3313-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "recall",
+  "front": "What are <b>functional group</b> isomers? Give two examples.",
+  "back": "Same molecular formula but different functional groups: propanal and propanone (C<sub>3</sub>H<sub>6</sub>O); cyclohexane and hex-1-ene (C<sub>6</sub>H<sub>12</sub>).",
+  "marks": [
+   "<b>different functional group</b>, same molecular formula",
+   "e.g. <b>propanal / propanone</b> or <b>cycloalkane / alkene</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.1.3; MS Nov 2020 Q05",
+  "freq": 2,
+  "img": "propanone"
+ },
+ {
+  "id": "c-o-3313-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "explain",
+  "front": "Explain how E-Z isomerism arises in alkenes.",
+  "back": "Rotation about the C=C bond is restricted (the double bond is planar and cannot rotate). If each C of the C=C has two different groups attached, the groups can be fixed on the same side or opposite sides, giving E and Z isomers.",
+  "marks": [
+   "<b>restricted rotation</b> / C=C <b>cannot rotate</b>",
+   "<b>each C</b> of C=C has <b>two different groups</b>"
+  ],
+  "trap": "Wrong: 'alkenes without stereoisomers have free rotation about the C=C' (ER 2017). Rotation is always restricted; the condition is two different groups on each C.",
+  "source": "MS 7404/2 Jun 2017 Q03; MS Nov 2020 Q05; ER Jun 2017",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3313-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "explain",
+  "front": "Why does but-2-ene show E-Z isomerism but but-1-ene and methylpropene do not?",
+  "back": "But-2-ene: each C of C=C has H and CH<sub>3</sub> (two different groups). But-1-ene: C1 has two H atoms. Methylpropene: C2 has two CH<sub>3</sub> groups. Two identical groups on one C means no E-Z isomers.",
+  "marks": [
+   "but-2-ene: <b>each C has two different groups</b> (H and CH<sub>3</sub>)",
+   "but-1-ene: <b>two H on C1</b>; methylpropene: <b>two CH<sub>3</sub> on C2</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2017 Q03; MS Nov 2020 Q05",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3313-008",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "recall",
+  "front": "State the Cahn-Ingold-Prelog (CIP) priority rule used to name E and Z isomers.",
+  "back": "On each C of the C=C, the attached atom with the higher atomic number has higher priority. If the atoms are the same, move outwards and compare at the first point of difference.<br>Z: both higher-priority groups on the same side. E: on opposite sides.",
+  "marks": [
+   "higher <b>atomic number</b> = higher priority",
+   "<b>Z = same side</b>, <b>E = opposite sides</b>"
+  ],
+  "trap": "Z is from 'zusammen' (together); remember 'Z = Ze Zame Zide'.",
+  "source": "Spec 3.3.1.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3313-009",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "shape",
+  "front": "Name the isomer of but-2-ene in which the two CH<sub>3</sub> groups are on the same side of the C=C.",
+  "back": "Z-but-2-ene (CH<sub>3</sub> outranks H on each carbon and both CH<sub>3</sub> are on the same side).",
+  "marks": [
+   "<b>Z-but-2-ene</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Nov 2020 Q05",
+  "freq": 3,
+  "img": "zbut2ene"
+ },
+ {
+  "id": "c-o-3313-010",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "explain",
+  "front": "Use CIP rules to decide whether CH<sub>3</sub>CH<sub>2</sub>C(CH<sub>3</sub>)=CHCl is E or Z when the ethyl group and the Cl are on opposite sides.",
+  "back": "Left C: ethyl (C,H,H at the second atom) beats methyl (H,H,H) at the first point of difference. Right C: Cl beats H. The two priority groups (ethyl, Cl) are on opposite sides, so it is the E isomer.",
+  "marks": [
+   "<b>CH<sub>2</sub>CH<sub>3</sub> > CH<sub>3</sub></b> (first point of difference)",
+   "<b>Cl > H</b>",
+   "opposite sides so <b>E</b>"
+  ],
+  "trap": "Do not just compare the size of groups; compare atomic numbers atom by atom.",
+  "source": "Spec 3.3.1.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3313-011",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "explain",
+  "front": "In 3-fluorohex-3-ene, CH<sub>3</sub>CH<sub>2</sub>CF=CHCH<sub>2</sub>CH<sub>3</sub>, the two ethyl groups are on the same side of the C=C. Is this E or Z?",
+  "back": "Left C: F (atomic number 9) beats CH<sub>2</sub>CH<sub>3</sub> (first atom C, 6). Right C: CH<sub>2</sub>CH<sub>3</sub> beats H. F and the right-hand ethyl are on opposite sides (because the two ethyls are on the same side), so it is <b>E</b>-3-fluorohex-3-ene.",
+  "marks": [
+   "left C priority = <b>F</b>; right C priority = <b>CH<sub>2</sub>CH<sub>3</sub></b>",
+   "priority groups on <b>opposite sides</b>: <b>E</b>"
+  ],
+  "trap": "Examiners (2023 Q18): most answered Z because the two ethyl groups were on the same side; apply CIP on each carbon separately.",
+  "source": "MS 7404/2 Jun 2023 Q18; ER Jun 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3313-012",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "recall",
+  "front": "Are E-but-2-ene and Z-but-2-ene structural isomers?",
+  "back": "No. They have the same structural formula (CH<sub>3</sub>CH=CHCH<sub>3</sub>); they are stereoisomers (E-Z isomers).",
+  "marks": [
+   "<b>stereoisomers</b>, not structural isomers"
+  ],
+  "trap": "Examiners (2017 Q14): many thought E-but-2-ene is a structural isomer of Z-but-2-ene.",
+  "source": "ER 7404/2 Jun 2017 Q14",
+  "freq": 2,
+  "img": "ebut2ene"
+ },
+ {
+  "id": "c-o-3313-013",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "recall",
+  "front": "How many structural isomers have the formula C<sub>4</sub>H<sub>9</sub>Br? Name them.",
+  "back": "Four: 1-bromobutane, 2-bromobutane, 1-bromo-2-methylpropane, 2-bromo-2-methylpropane.",
+  "marks": [
+   "<b>4</b>: 1-bromobutane, 2-bromobutane, 1-bromo-2-methylpropane, 2-bromo-2-methylpropane"
+  ],
+  "trap": "Examiners (2017 Q18, 2018 Q15, 2019 Q14): students miss isomers; work systematically (each chain, then each position).",
+  "source": "ER 7404/2 Jun 2017, Jun 2018, Jun 2019",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3313-014",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "recall",
+  "front": "How many structural isomers of C<sub>5</sub>H<sub>12</sub> are there? Name them.",
+  "back": "Three: pentane, 2-methylbutane, 2,2-dimethylpropane.",
+  "marks": [
+   "<b>3</b>: pentane, 2-methylbutane, 2,2-dimethylpropane"
+  ],
+  "trap": "3-methylbutane is the same as 2-methylbutane (renumber from the other end).",
+  "source": "Spec 3.3.1.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3313-015",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "recall",
+  "front": "Name the alcohols that are structural isomers of formula C<sub>4</sub>H<sub>9</sub>OH.",
+  "back": "Butan-1-ol, butan-2-ol, 2-methylpropan-1-ol, 2-methylpropan-2-ol (four).",
+  "marks": [
+   "<b>butan-1-ol, butan-2-ol, 2-methylpropan-1-ol, 2-methylpropan-2-ol</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2018 Q7.1",
+  "freq": 2,
+  "img": "mepropan2ol"
+ },
+ {
+  "id": "c-o-3313-016",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "recall",
+  "front": "Name the five alkenes (structural isomers) of formula C<sub>5</sub>H<sub>10</sub>, and say which has E-Z isomers.",
+  "back": "Pent-1-ene, pent-2-ene, 2-methylbut-1-ene, 3-methylbut-1-ene, 2-methylbut-2-ene. Only pent-2-ene has E and Z isomers. (Cyclopentane is a non-alkene isomer.)",
+  "marks": [
+   "the <b>five</b> names",
+   "<b>pent-2-ene</b> has E-Z isomers"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2017 Q03",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3321-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.1",
+  "topic": "Fractional distillation of crude oil",
+  "type": "definition",
+  "front": "What is meant by the terms <i>saturated</i> and <i>hydrocarbon</i> in 'alkanes are saturated hydrocarbons'?",
+  "back": "Saturated: contains only single C-C bonds (no C=C). Hydrocarbon: a compound of hydrogen and carbon only.",
+  "marks": [
+   "saturated: <b>single bonds only</b>",
+   "hydrocarbon: <b>hydrogen and carbon only</b>"
+  ],
+  "trap": "Saying 'contains hydrogen and carbon' is not enough: it must be ONLY H and C.",
+  "source": "Spec 3.3.2.1",
+  "freq": 2,
+  "img": "butane"
+ },
+ {
+  "id": "c-o-3321-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.1",
+  "topic": "Fractional distillation of crude oil",
+  "type": "recall",
+  "front": "What is petroleum (crude oil)?",
+  "back": "A mixture consisting mainly of alkane hydrocarbons, separated into fractions by fractional distillation.",
+  "marks": [
+   "<b>mixture</b> of mainly <b>alkanes</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.2.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3321-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.1",
+  "topic": "Fractional distillation of crude oil",
+  "type": "definition",
+  "front": "Define the term <i>fraction</i> in the context of fractional distillation of crude oil.",
+  "back": "A mixture of compounds (hydrocarbons) with similar boiling points.",
+  "marks": [
+   "<b>mixture</b> of compounds with <b>similar boiling points</b>"
+  ],
+  "trap": "'Same boiling point' is ignored by the mark scheme, and each fraction is still a mixture (MS 2018 Q14, 2022 Q9). Examiners (2023) said students struggled to define it.",
+  "source": "MS 7404/2 Jun 2023 Q02.1; ER Jun 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3321-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.1",
+  "topic": "Fractional distillation of crude oil",
+  "type": "explain",
+  "front": "Describe how crude oil is separated by fractional distillation.",
+  "back": "Crude oil is heated until it is vaporised and passed into a column that is hot at the bottom and cooler at the top (temperature gradient). Vapours rise and condense at the level where the temperature falls below their boiling point; fractions are drawn off at different heights. Short-chain, low-boiling fractions leave near the top; the residue stays at the bottom.",
+  "marks": [
+   "crude oil <b>heated / vaporised</b>",
+   "column has a <b>temperature gradient</b> (hot bottom, cool top)",
+   "fractions <b>condense at different heights</b> according to <b>boiling point</b>"
+  ],
+  "trap": "The residue (bottom) is the most viscous; examiners (2022 Q9) found students thought fuel oil was more viscous than the residue.",
+  "source": "MS 7404/2 Nov 2021 Q05.1; ER Jun 2022 Q9",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3321-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.1",
+  "topic": "Fractional distillation of crude oil",
+  "type": "explain",
+  "front": "Explain why the boiling points of alkanes increase as chain length increases.",
+  "back": "Longer chains have more electrons and a larger surface area of contact, so the van der Waals forces between molecules are stronger and need more energy to overcome. No covalent bonds are broken on boiling.",
+  "marks": [
+   "more <b>electrons</b> / larger <b>surface area</b>",
+   "stronger <b>van der Waals forces between molecules</b>",
+   "more <b>energy</b> to overcome"
+  ],
+  "trap": "Any reference to breaking covalent bonds when alkanes boil scores zero (CE = 0). In 2018, 62% of students scored nothing on this.",
+  "source": "MS 7404/2 Jun 2018 Q4.2; ER Jun 2018; ER Jun 2017",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3321-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.1",
+  "topic": "Fractional distillation of crude oil",
+  "type": "explain",
+  "front": "Nonane boils at a higher temperature than its branched isomer 2,2,4-trimethylhexane. Explain why.",
+  "back": "The straight-chain molecules can pack closer together with more surface contact, so the van der Waals forces between molecules are stronger and more energy is needed to separate them.",
+  "marks": [
+   "nonane molecules <b>pack closer</b> / <b>more surface contact</b>",
+   "<b>stronger van der Waals forces between molecules</b>"
+  ],
+  "trap": "Surface area alone is ignored; you need the packing/contact idea. Never mention breaking bonds.",
+  "source": "MS 7404/2 Jun 2018 Q4.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3322-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.2",
+  "topic": "Cracking",
+  "type": "definition",
+  "front": "What is cracking?",
+  "back": "Breaking C-C bonds in long-chain alkane molecules to make shorter, more useful molecules (shorter alkanes and alkenes).",
+  "marks": [
+   "breaking <b>C-C bonds</b>",
+   "long chains into <b>shorter alkanes and alkenes</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.2.2; MS Nov 2020 Q9",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3322-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.2",
+  "topic": "Cracking",
+  "type": "recall",
+  "front": "Give the conditions and main products of <b>thermal</b> cracking.",
+  "back": "High temperature (about 400 to 900 °C) and high pressure (up to about 7000 kPa). Main product: a high proportion of alkenes.",
+  "marks": [
+   "<b>high temperature</b> and <b>high pressure</b>",
+   "mainly <b>alkenes</b>"
+  ],
+  "trap": "Examiners (2017, 2018): thermal cracking is the one used to make alkenes.",
+  "source": "Spec 3.3.2.2; MS Jun 2018 Q4.5",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3322-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.2",
+  "topic": "Cracking",
+  "type": "recall",
+  "front": "Give the conditions and main products of <b>catalytic</b> cracking.",
+  "back": "Slight (moderate) pressure, high temperature (about 450 °C), a zeolite catalyst. Mainly motor fuels: branched alkanes, cycloalkanes and aromatic hydrocarbons.",
+  "marks": [
+   "<b>slight pressure</b>, <b>high temperature</b>",
+   "<b>zeolite</b> catalyst",
+   "<b>motor fuels / aromatic hydrocarbons</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.2.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3322-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.2",
+  "topic": "Cracking",
+  "type": "recall",
+  "front": "What is the catalyst in catalytic cracking?",
+  "back": "A zeolite (an aluminosilicate).",
+  "marks": [
+   "<b>zeolite</b> / <b>aluminosilicate</b>"
+  ],
+  "trap": "'Aluminium oxide' is ignored by the mark scheme.",
+  "source": "MS 7404/2 Jun 2023 Q02.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3322-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.2",
+  "topic": "Cracking",
+  "type": "explain",
+  "front": "Explain the economic reasons for cracking.",
+  "back": "Demand for short-chain fractions (e.g. petrol) is greater than the supply from fractional distillation, while long-chain fractions are in surplus. Cracking converts low-value long chains into higher-value shorter alkanes (fuels) and alkenes (feedstock for polymers).",
+  "marks": [
+   "<b>demand</b> for shorter chains <b>exceeds supply</b>",
+   "shorter chains / alkenes are <b>more valuable</b> (alkenes make <b>polymers</b>)"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.2.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3322-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.2",
+  "topic": "Cracking",
+  "type": "equation",
+  "front": "Write an equation for the thermal cracking of C<sub>14</sub>H<sub>30</sub> into octane and ethene only.",
+  "back": "C<sub>14</sub>H<sub>30</sub> → C<sub>8</sub>H<sub>18</sub> + 3C<sub>2</sub>H<sub>4</sub>",
+  "marks": [
+   "<b>C<sub>14</sub>H<sub>30</sub> → C<sub>8</sub>H<sub>18</sub> + 3C<sub>2</sub>H<sub>4</sub></b> (check C and H totals)"
+  ],
+  "trap": "Cracking gives at least one alkene, since there are not enough H atoms for all products to be alkanes.",
+  "source": "Spec 3.3.2.2; MS Jun 2022 Q8",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3322-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.2",
+  "topic": "Cracking",
+  "type": "recall",
+  "front": "Is the mechanism of cracking required at AS?",
+  "back": "No. You need the conditions, products and economic reasons, not a mechanism.",
+  "marks": [
+   "mechanism <b>not required</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.2.2",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3323-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.3",
+  "topic": "Combustion of alkanes",
+  "type": "equation",
+  "front": "Write the equation for the complete combustion of octane.",
+  "back": "C<sub>8</sub>H<sub>18</sub> + 12½O<sub>2</sub> → 8CO<sub>2</sub> + 9H<sub>2</sub>O (or 2C<sub>8</sub>H<sub>18</sub> + 25O<sub>2</sub> → 16CO<sub>2</sub> + 18H<sub>2</sub>O)",
+  "marks": [
+   "<b>C<sub>8</sub>H<sub>18</sub> + 12½O<sub>2</sub> → 8CO<sub>2</sub> + 9H<sub>2</sub>O</b> (multiples allowed)"
+  ],
+  "trap": "State symbols are ignored; balance O last.",
+  "source": "MS 7404/2 Jun 2019 Q04.1; Jun 2018 Q4.3; Jun 2017 Q04.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3323-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.3",
+  "topic": "Combustion of alkanes",
+  "type": "equation",
+  "front": "Write equations for the incomplete combustion of octane forming (a) carbon monoxide and (b) carbon.",
+  "back": "(a) C<sub>8</sub>H<sub>18</sub> + 8½O<sub>2</sub> → 8CO + 9H<sub>2</sub>O<br>(b) C<sub>8</sub>H<sub>18</sub> + 4½O<sub>2</sub> → 8C + 9H<sub>2</sub>O",
+  "marks": [
+   "<b>C<sub>8</sub>H<sub>18</sub> + 8½O<sub>2</sub> → 8CO + 9H<sub>2</sub>O</b>",
+   "<b>C<sub>8</sub>H<sub>18</sub> + 4½O<sub>2</sub> → 8C + 9H<sub>2</sub>O</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.2.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3323-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.3",
+  "topic": "Combustion of alkanes",
+  "type": "explain",
+  "front": "Why is carbon monoxide from incomplete combustion dangerous, and why are carbon particulates a problem?",
+  "back": "CO is toxic: it binds to haemoglobin and reduces oxygen transport in the blood. Carbon (soot) particulates cause breathing problems and global dimming.",
+  "marks": [
+   "CO <b>toxic</b>: binds to <b>haemoglobin</b>",
+   "carbon particulates: <b>respiratory problems</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.2.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3323-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.3",
+  "topic": "Combustion of alkanes",
+  "type": "explain",
+  "front": "Explain how nitrogen monoxide, NO, is formed in a petrol engine.",
+  "back": "Nitrogen and oxygen from the air react at the high temperature inside the engine: N<sub>2</sub> + O<sub>2</sub> → 2NO.",
+  "marks": [
+   "<b>nitrogen and oxygen from air</b> react",
+   "at <b>high temperature</b>"
+  ],
+  "trap": "The nitrogen does not come from the fuel. 'Heat', 'hot', 'pressure' and 'incomplete combustion' are ignored (MS 2018).",
+  "source": "MS 7404/2 Jun 2018 Q4.4; ER Jun 2018",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3323-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.3",
+  "topic": "Combustion of alkanes",
+  "type": "recall",
+  "front": "Give one environmental problem caused by NO from car engines and how it is removed from exhaust gases.",
+  "back": "Problem: acid rain (or photochemical smog / respiratory problems). Removed in a catalytic converter.",
+  "marks": [
+   "<b>acid rain</b> / <b>smog</b> / respiratory problems",
+   "<b>catalytic converter</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2023 Q02.6; MS Nov 2021 Q22",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3323-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.3",
+  "topic": "Combustion of alkanes",
+  "type": "equation",
+  "front": "Write an equation for the removal of NO and CO in a catalytic converter.",
+  "back": "2NO + 2CO → N<sub>2</sub> + 2CO<sub>2</sub>",
+  "marks": [
+   "<b>2NO + 2CO → N<sub>2</sub> + 2CO<sub>2</sub></b>"
+  ],
+  "trap": "Examiners (2019 Q4.2): this equation was not well known. Alternatives credited: 25NO + C<sub>8</sub>H<sub>18</sub> → 12½N<sub>2</sub> + 9H<sub>2</sub>O + 8CO<sub>2</sub>, or 2NO → N<sub>2</sub> + O<sub>2</sub>.",
+  "source": "MS 7404/2 Jun 2019 Q04.2; ER Jun 2019",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3323-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.3",
+  "topic": "Combustion of alkanes",
+  "type": "recall",
+  "front": "Name the pollutants from internal combustion engines and the device that removes them.",
+  "back": "Nitrogen oxides (NO<sub>x</sub>), carbon monoxide, carbon (soot) and unburned hydrocarbons; a catalytic converter (Pt/Rh on a ceramic honeycomb) removes NO<sub>x</sub>, CO and unburned hydrocarbons.",
+  "marks": [
+   "<b>NO<sub>x</sub>, CO, carbon, unburned hydrocarbons</b>",
+   "<b>catalytic converter</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.2.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3323-008",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.3",
+  "topic": "Combustion of alkanes",
+  "type": "explain",
+  "front": "Explain why sulfur dioxide can be removed from flue gases using calcium oxide or calcium carbonate.",
+  "back": "SO<sub>2</sub> is an acidic oxide; CaO and CaCO<sub>3</sub> are bases, so they neutralise it (as a slurry):<br>CaO + SO<sub>2</sub> → CaSO<sub>3</sub><br>CaCO<sub>3</sub> + SO<sub>2</sub> → CaSO<sub>3</sub> + CO<sub>2</sub>",
+  "marks": [
+   "SO<sub>2</sub> is <b>acidic</b>, CaO / CaCO<sub>3</sub> are <b>basic</b>: <b>neutralisation</b>",
+   "<b>CaO + SO<sub>2</sub> → CaSO<sub>3</sub></b>"
+  ],
+  "trap": "SO<sub>2</sub> comes from sulfur impurities in fuels and causes acid rain.",
+  "source": "Spec 3.3.2.3; MS Jun 2019 Q04.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3323-009",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.3",
+  "topic": "Combustion of alkanes",
+  "type": "calculation",
+  "front": "A power station burns 1.00 tonne of coal containing 2.0% sulfur by mass. Calculate the mass of CaCO<sub>3</sub> needed to remove all the SO<sub>2</sub> formed (S + O<sub>2</sub> → SO<sub>2</sub>; CaCO<sub>3</sub> + SO<sub>2</sub> → CaSO<sub>3</sub> + CO<sub>2</sub>). A<sub>r</sub>: S 32.1, Ca 40.1, C 12.0, O 16.0.",
+  "back": "Mass S = 0.020 × 1.00 × 10<sup>6</sup> g = 2.0 × 10<sup>4</sup> g<br>n(SO<sub>2</sub>) = n(S) = 2.0 × 10<sup>4</sup> / 32.1 = 623 mol<br>n(CaCO<sub>3</sub>) = 623 mol; M<sub>r</sub> = 100.1<br>Mass = 623 × 100.1 = 6.24 × 10<sup>4</sup> g = 62 kg",
+  "marks": [
+   "moles S = mass / <b>32.1</b> (= 623)",
+   "1:1 ratio, mass CaCO<sub>3</sub> = 623 × <b>100.1</b> = <b>62 kg</b> (2 s.f.)"
+  ],
+  "trap": "Examiners (2019 Q4.3): most errors were in converting tonnes to grams and grams to kilograms; give standard form if asked.",
+  "source": "ER 7404/2 Jun 2019 Q4.3 (own numbers)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3323-010",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.3",
+  "topic": "Combustion of alkanes",
+  "type": "calculation",
+  "front": "Calculate the mass of CO<sub>2</sub> produced when 1.00 kg of octane (M<sub>r</sub> 114.0) burns completely.",
+  "back": "n(C<sub>8</sub>H<sub>18</sub>) = 1000 / 114.0 = 8.77 mol<br>n(CO<sub>2</sub>) = 8 × 8.77 = 70.2 mol<br>mass = 70.2 × 44.0 = 3090 g = 3.09 kg",
+  "marks": [
+   "moles octane = <b>8.77</b>",
+   "× 8 × 44.0 = <b>3.09 kg</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.2.3 (own numbers)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3324-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.4",
+  "topic": "Chlorination of alkanes",
+  "type": "mechanism",
+  "front": "Outline the free-radical substitution of methane by chlorine: give the condition and the initiation step.",
+  "back": "Condition: ultraviolet (UV) light.<br>Initiation: Cl<sub>2</sub> → 2Cl•<br>UV provides the energy to break the Cl-Cl bond homolytically.",
+  "marks": [
+   "<b>UV light</b>",
+   "<b>Cl<sub>2</sub> → 2Cl•</b>"
+  ],
+  "trap": "Examiners (2018 Q23): a propagation step from ozone decomposition was mistaken for initiation; initiation only makes radicals from a non-radical.",
+  "source": "MS 7404/2 Nov 2020 Q01.3; ER Jun 2018 Q23",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3324-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.4",
+  "topic": "Chlorination of alkanes",
+  "type": "mechanism",
+  "front": "Write the two propagation steps for the formation of chloromethane from methane and chlorine.",
+  "back": "CH<sub>4</sub> + Cl• → •CH<sub>3</sub> + HCl<br>•CH<sub>3</sub> + Cl<sub>2</sub> → CH<sub>3</sub>Cl + Cl•",
+  "marks": [
+   "<b>CH<sub>4</sub> + Cl• → •CH<sub>3</sub> + HCl</b>",
+   "<b>•CH<sub>3</sub> + Cl<sub>2</sub> → CH<sub>3</sub>Cl + Cl•</b>"
+  ],
+  "trap": "The first step makes HCl and •CH<sub>3</sub>, not H• and CH<sub>3</sub>Cl. The radical used in step 1 is regenerated in step 2 (examiners 2022).",
+  "source": "MS 7404/2 Jun 2019 Q15; MS Nov 2021 Q12; MS Jun 2023 Q10; ER Jun 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3324-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.4",
+  "topic": "Chlorination of alkanes",
+  "type": "mechanism",
+  "front": "Write three possible termination steps in the chlorination of methane.",
+  "back": "2Cl• → Cl<sub>2</sub><br>•CH<sub>3</sub> + Cl• → CH<sub>3</sub>Cl<br>2•CH<sub>3</sub> → C<sub>2</sub>H<sub>6</sub> (CH<sub>3</sub>CH<sub>3</sub>)",
+  "marks": [
+   "two radicals combine: <b>2Cl• → Cl<sub>2</sub></b>",
+   "<b>•CH<sub>3</sub> + Cl• → CH<sub>3</sub>Cl</b>",
+   "<b>2•CH<sub>3</sub> → CH<sub>3</sub>CH<sub>3</sub></b>"
+  ],
+  "trap": "If asked for a structural formula of the product, write CH<sub>3</sub>CH<sub>3</sub> not C<sub>2</sub>H<sub>6</sub> (examiners 2022 Q6.3).",
+  "source": "MS 7404/2 Jun 2022 Q06.3; ER Jun 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3324-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.4",
+  "topic": "Chlorination of alkanes",
+  "type": "mechanism",
+  "front": "Write the propagation steps for the formation of 1-chloropropane from propane and chlorine.",
+  "back": "CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub> + Cl• → •CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> + HCl<br>•CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> + Cl<sub>2</sub> → ClCH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> + Cl•",
+  "marks": [
+   "<b>CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub> + Cl• → •CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> + HCl</b>",
+   "<b>•CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> + Cl<sub>2</sub> → ClCH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> + Cl•</b>"
+  ],
+  "trap": "The radical dot must be on the end carbon to give the 1-isomer; •C<sub>3</sub>H<sub>7</sub> is penalised.",
+  "source": "MS 7404/2 Nov 2020 Q01.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3324-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.4",
+  "topic": "Chlorination of alkanes",
+  "type": "explain",
+  "front": "Why does chlorination of methane give a mixture of products, and how can chloromethane be favoured?",
+  "back": "Cl• can also attack CH<sub>3</sub>Cl, CH<sub>2</sub>Cl<sub>2</sub> etc., giving further substitution (up to CCl<sub>4</sub>), plus termination products such as ethane. Using excess methane favours CH<sub>3</sub>Cl.",
+  "marks": [
+   "<b>further substitution</b> (CH<sub>2</sub>Cl<sub>2</sub>, CHCl<sub>3</sub>, CCl<sub>4</sub>)",
+   "<b>excess methane</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.2.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3324-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.4",
+  "topic": "Chlorination of alkanes",
+  "type": "equation",
+  "front": "Write the overall equation for the complete substitution of methane to tetrachloromethane.",
+  "back": "CH<sub>4</sub> + 4Cl<sub>2</sub> → CCl<sub>4</sub> + 4HCl",
+  "marks": [
+   "<b>CH<sub>4</sub> + 4Cl<sub>2</sub> → CCl<sub>4</sub> + 4HCl</b>"
+  ],
+  "trap": "Each substitution makes HCl; H<sub>2</sub> is never a product (examiners 2023 Q11).",
+  "source": "MS 7404/2 Jun 2023 Q11; ER Jun 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3324-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.2.4",
+  "topic": "Chlorination of alkanes",
+  "type": "explain",
+  "front": "Explain why the propagation steps are described as a chain reaction.",
+  "back": "The radical used up in the first propagation step is regenerated in the second, so each initiation can lead to many cycles of propagation before termination.",
+  "marks": [
+   "radical <b>regenerated</b> in the second step",
+   "so <b>many cycles</b> per initiation"
+  ],
+  "trap": "",
+  "source": "ER 7404/2 Jun 2022 Q6.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3331-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "explain",
+  "front": "Why is the carbon atom of a C-Br bond attacked by nucleophiles?",
+  "back": "Br is more electronegative than C, so the C-Br bond is polar: C is δ+ and Br is δ−. The electron-deficient δ+ C attracts the lone pair of a nucleophile.",
+  "marks": [
+   "Br <b>more electronegative</b> so C-Br is <b>polar</b>",
+   "<b>δ+ C</b> attracts the <b>lone pair</b> of the nucleophile"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.3.1",
+  "freq": 2,
+  "img": "bromoethane"
+ },
+ {
+  "id": "c-o-3331-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "recall",
+  "front": "Give the reagent, conditions and organic product when 1-bromopropane reacts with hydroxide ions.",
+  "back": "Aqueous sodium (or potassium) hydroxide, warm / heat under reflux. Product: propan-1-ol (nucleophilic substitution).",
+  "marks": [
+   "<b>NaOH(aq)</b> / KOH(aq)",
+   "<b>warm / reflux</b>",
+   "<b>propan-1-ol</b>"
+  ],
+  "trap": "Name the full reagent (sodium hydroxide), not 'OH<sup>−</sup>' or 'hydroxide ions' (MS general instructions 3.11).",
+  "source": "Spec 3.3.3.1; MS 7404/2 Jun 2019 general instructions 3.11",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3331-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "mechanism",
+  "front": "Name and outline the mechanism for the reaction of bromoethane with aqueous hydroxide ions.",
+  "back": "Nucleophilic substitution.<br>M2: curly arrow from a lone pair on the O of OH<sup>−</sup> to the δ+ C of C-Br.<br>M3: curly arrow from the C-Br bond to the Br.<br>Products CH<sub>3</sub>CH<sub>2</sub>OH + Br<sup>−</sup>.",
+  "marks": [
+   "M1 <b>nucleophilic substitution</b>",
+   "M2 arrow from <b>lone pair on O of OH<sup>−</sup></b> to the <b>C of C-Br</b>",
+   "M3 arrow from the <b>C-Br bond to the Br</b>"
+  ],
+  "trap": "Lost marks: formal charges or wrong δ+/δ− on C-Br; extra arrows on NaOH; arrows that look like an elimination. An SN1 version (C-Br breaks first, then OH<sup>−</sup> attacks the carbocation) is also credited.",
+  "source": "MS 7404/2 Jun 2017 Q06.1; MS Jun 2023 Q03.1; MS Jun 2018 Q6.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3331-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "recall",
+  "front": "Give the reagent and conditions to convert 1-bromopropane into butanenitrile. Why is this reaction useful?",
+  "back": "Potassium cyanide (KCN) dissolved in ethanol and water (aqueous ethanol), heat under reflux. Product CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CN, butanenitrile. It adds one carbon to the chain.",
+  "marks": [
+   "<b>KCN</b> in <b>aqueous ethanol</b>",
+   "<b>reflux</b>",
+   "<b>butanenitrile</b>; chain <b>extended by one C</b>"
+  ],
+  "trap": "'Cyanide ion' or 'CN<sup>−</sup>' is not a reagent; KCN is (MS general instructions 3.11). Name the nitrile counting the CN carbon.",
+  "source": "MS 7404/2 Jun 2019 Q02; MS Nov 2021 Q14",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3331-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "mechanism",
+  "front": "Outline the mechanism for the reaction of bromoethane with cyanide ions.",
+  "back": "Nucleophilic substitution.<br>M1: arrow from the lone pair on the <b>C</b> of :C≡N<sup>−</sup> to the δ+ C of C-Br.<br>M2: arrow from the C-Br bond to the Br.<br>Product CH<sub>3</sub>CH<sub>2</sub>CN (propanenitrile) + Br<sup>−</sup>.",
+  "marks": [
+   "M1 arrow from <b>lone pair on C of CN<sup>−</sup></b> to the <b>C of the CH<sub>2</sub> group</b>",
+   "M2 arrow from <b>C-Br bond to Br</b>"
+  ],
+  "trap": "Most common error (examiners 2019): leaving the negative charge off the cyanide ion. Students also struggled to name propanenitrile.",
+  "source": "MS 7404/2 Jun 2019 Q02.1, Q02.2; ER Jun 2019",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3331-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "recall",
+  "front": "Give the reagent and conditions for making ethylamine from bromoethane, and explain why the ammonia is in excess.",
+  "back": "Excess ammonia dissolved in ethanol, heated in a sealed tube (under pressure). Excess NH<sub>3</sub> makes the primary amine the main product (reduces further substitution) and the second NH<sub>3</sub> removes H<sup>+</sup> from the intermediate.",
+  "marks": [
+   "<b>excess ammonia</b> in <b>ethanol</b>",
+   "<b>heat</b> in a <b>sealed tube / pressure</b>",
+   "excess limits <b>further substitution</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.3.1; MS Nov 2020 Q01.5",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3331-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "mechanism",
+  "front": "Outline the mechanism for the reaction of 1-iodopropane with ammonia to form propylamine (5 marks).",
+  "back": "M1: nucleophilic substitution.<br>M2: arrow from lone pair on N of NH<sub>3</sub> to the δ+ C of C-I.<br>M3: arrow from the C-I bond to the I.<br>M4: intermediate CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>+</sup> (+ on N).<br>M5: a second NH<sub>3</sub> removes H<sup>+</sup>: arrow from an N-H bond to the N. Products CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub> + NH<sub>4</sub>I.",
+  "marks": [
+   "M1 <b>nucleophilic substitution</b>",
+   "M2 <b>lone pair on N of NH<sub>3</sub></b> to <b>C of C-I</b>",
+   "M3 <b>C-I bond to I</b>",
+   "M4 <b>alkylammonium ion</b> with + on N",
+   "M5 arrow from <b>N-H bond to N</b>"
+  ],
+  "trap": "Examiners (2022): a common error was drawing ammonia with a negative charge. NH<sub>3</sub> is neutral.",
+  "source": "MS 7404/2 Jun 2022 Q05.1; MS Nov 2020 Q01.5; ER Jun 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3331-008",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "explain",
+  "front": "Explain why iodoalkanes are hydrolysed faster than chloroalkanes.",
+  "back": "The C-I bond is weaker (lower bond enthalpy, 228 kJ mol<sup>−1</sup>) than the C-Cl bond (346 kJ mol<sup>−1</sup>), so C-I breaks more easily and the reaction is faster.",
+  "marks": [
+   "<b>C-I is weaker</b> / has <b>lower bond enthalpy</b> than C-Cl",
+   "so <b>breaks more easily</b>"
+  ],
+  "trap": "Must compare the two C-X bonds. Polarity, electronegativity, bond length and atom size are ignored; 'iodine is more reactive than chlorine' is penalised.",
+  "source": "MS 7404/2 Jun 2018 Q6.6; MS Jun 2023 Q03.2; MS Nov 2021 Q16; ER Jun 2018",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3331-009",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "explain",
+  "front": "C-F is the most polar C-X bond. Why are fluoroalkanes the slowest to undergo nucleophilic substitution?",
+  "back": "Rate is controlled by bond enthalpy, not polarity. C-F has the highest bond enthalpy (about 467 kJ mol<sup>−1</sup>), so it is the hardest to break.",
+  "marks": [
+   "rate depends on <b>bond enthalpy</b> (not polarity)",
+   "<b>C-F strongest</b>"
+  ],
+  "trap": "Examiners (2017 Q16): many believed the fluoroalkane would react fastest.",
+  "source": "ER 7404/2 Jun 2017 Q16",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3331-010",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "practical",
+  "front": "Describe how to compare the rates of hydrolysis of 1-chlorobutane, 1-bromobutane and 1-iodobutane.",
+  "back": "Put the same volume of each halogenoalkane in separate tubes with ethanol (solvent). Warm tubes of aqueous silver nitrate and the samples in a water bath at the same temperature (about 50 °C). Add the same volume of AgNO<sub>3</sub>(aq) to each at the same time and time how long a precipitate takes to appear.",
+  "marks": [
+   "<b>same amounts</b>, <b>ethanol</b> as solvent",
+   "<b>water bath</b>, same temperature",
+   "add <b>AgNO<sub>3</sub>(aq)</b>, time until <b>precipitate</b> forms"
+  ],
+  "trap": "Ethanol is used because halogenoalkanes do not mix with water; water acts as the nucleophile.",
+  "source": "Spec 3.3.3.1 (practical opportunity)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3331-011",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "test",
+  "front": "Give the colour of the precipitate formed in the hydrolysis practical with AgNO<sub>3</sub> for chloro-, bromo- and iodoalkanes, and the order of appearance.",
+  "back": "AgCl white; AgBr cream; AgI yellow. The yellow AgI appears first, then cream AgBr, then white AgCl (iodo fastest).",
+  "marks": [
+   "<b>white</b> AgCl, <b>cream</b> AgBr, <b>yellow</b> AgI",
+   "iodoalkane <b>fastest</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.3.1; MS Jun 2023 Q03.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3331-012",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "data",
+  "front": "A graph shows [I<sup>−</sup>] and [Br<sup>−</sup>] against time when an iodoalkane and a bromoalkane are hydrolysed. How does the graph show which reacts faster, and why?",
+  "back": "The iodide graph has the steeper gradient (I<sup>−</sup> is produced more rapidly). This is because C-I is weaker than C-Br.",
+  "marks": [
+   "iodide produced <b>more rapidly</b> / <b>steeper gradient</b>",
+   "<b>C-I weaker</b> than C-Br"
+  ],
+  "trap": "Examiners (2023): fewer than one fifth scored both marks; describe the graph AND explain with bond enthalpy.",
+  "source": "MS 7404/2 Jun 2023 Q03.2; ER Jun 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3331-013",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "recall",
+  "front": "Which of these can act as a nucleophile: H<sub>2</sub>O, OH<sup>−</sup>, NH<sub>3</sub>, NH<sub>4</sub><sup>+</sup>, CN<sup>−</sup>, H<sup>+</sup>?",
+  "back": "H<sub>2</sub>O, OH<sup>−</sup>, NH<sub>3</sub>, CN<sup>−</sup> (each has a lone pair it can donate). NH<sub>4</sub><sup>+</sup> and H<sup>+</sup> have no lone pair.",
+  "marks": [
+   "species with a <b>lone pair</b>: <b>H<sub>2</sub>O, OH<sup>−</sup>, NH<sub>3</sub>, CN<sup>−</sup></b>"
+  ],
+  "trap": "Examiners (2018 Q18): NH<sub>4</sub><sup>+</sup> was often chosen wrongly.",
+  "source": "ER 7404/2 Jun 2018 Q18; ER Jun 2019 Q19",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3331-014",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "recall",
+  "front": "Give three uses of halogenoalkanes and why CFC use is now restricted.",
+  "back": "Refrigerants, solvents, pharmaceuticals (and anaesthetics, fire retardants). CFCs are restricted because they deplete the ozone layer.",
+  "marks": [
+   "<b>refrigerants, solvents, pharmaceuticals</b>",
+   "CFCs <b>deplete ozone</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3332-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.2",
+  "topic": "Elimination from halogenoalkanes",
+  "type": "recall",
+  "front": "Give the reagent and conditions for elimination of HBr from 2-bromopropane, and name the organic product.",
+  "back": "Potassium hydroxide dissolved in ethanol (ethanolic KOH), heat (reflux). Product: propene.",
+  "marks": [
+   "<b>KOH in ethanol</b>",
+   "<b>heat / reflux</b>",
+   "<b>propene</b>"
+  ],
+  "trap": "Aqueous, warm conditions favour substitution (alcohol); ethanolic, hot conditions favour elimination (alkene).",
+  "source": "Spec 3.3.3.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3332-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.2",
+  "topic": "Elimination from halogenoalkanes",
+  "type": "explain",
+  "front": "What is the role of the hydroxide ion in (a) substitution and (b) elimination reactions of halogenoalkanes?",
+  "back": "(a) Nucleophile: donates a lone pair to the δ+ C.<br>(b) Base: accepts a proton (H<sup>+</sup>) from the C next to the C-X.",
+  "marks": [
+   "substitution: <b>nucleophile</b> (lone pair donor)",
+   "elimination: <b>base</b> / <b>proton acceptor</b>"
+  ],
+  "trap": "Examiners (2018, 2022): many did not know the role of OH<sup>−</sup> in elimination. Only 'base' or 'proton acceptor' scores.",
+  "source": "MS 7404/2 Jun 2018 Q6.4; MS Jun 2022 Q22; ER Jun 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3332-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.2",
+  "topic": "Elimination from halogenoalkanes",
+  "type": "mechanism",
+  "front": "Outline the elimination mechanism for 2-bromopropane with KOH in ethanol.",
+  "back": "M1: arrow from a lone pair on O of OH<sup>−</sup> to an H on a C adjacent to the C-Br.<br>M2: arrow from that C-H bond to the C-C bond (forming C=C).<br>M3: arrow from the C-Br bond to the Br.<br>Products CH<sub>2</sub>=CHCH<sub>3</sub> + H<sub>2</sub>O + Br<sup>−</sup>.",
+  "marks": [
+   "arrow from <b>lone pair on O of OH<sup>−</sup></b> to <b>H on adjacent C</b>",
+   "arrow from <b>C-H bond to C-C bond</b>",
+   "arrow from <b>C-Br bond to Br</b>",
+   "<b>propene</b> structure"
+  ],
+  "trap": "The C-H to C-C arrow only scores if OH<sup>−</sup> is shown attacking that H. In 2023 just under a quarter got full marks on an elimination mechanism.",
+  "source": "MS 7404/2 Jun 2018 Q6.4; ER Jun 2018; ER Jun 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3332-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.2",
+  "topic": "Elimination from halogenoalkanes",
+  "type": "explain",
+  "front": "2-bromopropane reacts with KOH to give two different organic products. Name them and the type of reaction forming each.",
+  "back": "Propan-2-ol by nucleophilic substitution (OH<sup>−</sup> acting as nucleophile) and propene by elimination (OH<sup>−</sup> acting as base). Both happen at the same time (concurrently).",
+  "marks": [
+   "<b>propan-2-ol</b>: <b>nucleophilic substitution</b>",
+   "<b>propene</b>: <b>elimination</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.3.2",
+  "freq": 3,
+  "img": "bromo2propane"
+ },
+ {
+  "id": "c-o-3332-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.2",
+  "topic": "Elimination from halogenoalkanes",
+  "type": "recall",
+  "front": "Name all the organic products of elimination when 2-bromobutane is heated with ethanolic KOH.",
+  "back": "But-1-ene, E-but-2-ene and Z-but-2-ene (H can be removed from C1 or C3).",
+  "marks": [
+   "<b>but-1-ene</b>",
+   "<b>E- and Z-but-2-ene</b>"
+  ],
+  "trap": "Examiners (2022 Q21): students found it hard to deduce which products form by substitution and/or elimination; the substitution product is butan-2-ol.",
+  "source": "ER 7404/2 Jun 2022 Q21",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3332-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.2",
+  "topic": "Elimination from halogenoalkanes",
+  "type": "recall",
+  "front": "Name the type of reaction and the organic product when 2-bromo-2-methylpropane is heated with ethanolic KOH.",
+  "back": "Elimination; product methylpropene, (CH<sub>3</sub>)<sub>2</sub>C=CH<sub>2</sub>.",
+  "marks": [
+   "<b>elimination</b> (allow base elimination)",
+   "<b>methylpropene</b>"
+  ],
+  "trap": "Examiners (2017): most knew it was elimination but few named methylpropene correctly.",
+  "source": "MS 7404/2 Jun 2017 Q06.3; ER Jun 2017",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3332-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.2",
+  "topic": "Elimination from halogenoalkanes",
+  "type": "explain",
+  "front": "How do conditions decide whether a halogenoalkane mainly undergoes substitution or elimination with hydroxide?",
+  "back": "Substitution is favoured by aqueous solution and lower (warm) temperature. Elimination is favoured by ethanol as solvent and higher (hot) temperature.",
+  "marks": [
+   "<b>aqueous, warm</b>: substitution",
+   "<b>ethanolic, hot</b>: elimination"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.3.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3333-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.3",
+  "topic": "Ozone depletion",
+  "type": "equation",
+  "front": "Write an equation to show how ultraviolet light produces chlorine radicals from CF<sub>2</sub>Cl<sub>2</sub> in the upper atmosphere.",
+  "back": "CF<sub>2</sub>Cl<sub>2</sub> → •CF<sub>2</sub>Cl + Cl• (UV breaks the weakest bond, C-Cl, homolytically).",
+  "marks": [
+   "<b>CF<sub>2</sub>Cl<sub>2</sub> → •CF<sub>2</sub>Cl + Cl•</b> (dot on both radicals)"
+  ],
+  "trap": "Examiners (2019 Q9.1): many missed a radical dot on one or both products. C-Cl breaks, not C-F, because C-Cl is weaker.",
+  "source": "MS 7404/2 Jun 2019 Q09.1; MS Nov 2021 Q04.2; ER Jun 2019",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3333-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.3",
+  "topic": "Ozone depletion",
+  "type": "equation",
+  "front": "Write two equations to show how chlorine radicals catalyse the decomposition of ozone.",
+  "back": "Cl• + O<sub>3</sub> → ClO• + O<sub>2</sub><br>ClO• + O<sub>3</sub> → 2O<sub>2</sub> + Cl•<br>Overall 2O<sub>3</sub> → 3O<sub>2</sub>",
+  "marks": [
+   "<b>Cl• + O<sub>3</sub> → ClO• + O<sub>2</sub></b>",
+   "<b>ClO• + O<sub>3</sub> → 2O<sub>2</sub> + Cl•</b>"
+  ],
+  "trap": "These equations are in the spec, yet many did not score both marks (examiners 2019). Penalise missing dots once.",
+  "source": "MS 7404/2 Jun 2019 Q09.2; ER Jun 2019",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3333-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.3",
+  "topic": "Ozone depletion",
+  "type": "explain",
+  "front": "Explain why chlorine atoms act as a catalyst in ozone depletion.",
+  "back": "The Cl• used in the first step is regenerated in the second step, so it is not used up and one Cl• can destroy a very large number of O<sub>3</sub> molecules.",
+  "marks": [
+   "Cl• is <b>regenerated</b>",
+   "<b>one Cl•</b> destroys <b>many O<sub>3</sub></b>"
+  ],
+  "trap": "It is chlorine atoms (radicals), not chlorine molecules, that catalyse the decomposition (MCQ distractor, Nov 2020 Q10).",
+  "source": "MS 7404/2 Nov 2020 Q10; MS Nov 2021 Q04.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3333-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.3",
+  "topic": "Ozone depletion",
+  "type": "recall",
+  "front": "Why is the ozone layer beneficial?",
+  "back": "Ozone absorbs harmful ultraviolet radiation, protecting living things from it (e.g. skin cancer).",
+  "marks": [
+   "<b>absorbs (harmful) UV</b>"
+  ],
+  "trap": "Other wavelengths/types of light are ignored.",
+  "source": "MS 7404/2 Nov 2021 Q04.4; MS Jun 2023 Q12",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3333-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.3",
+  "topic": "Ozone depletion",
+  "type": "recall",
+  "front": "How did research on ozone depletion lead to action, and what replaced CFCs?",
+  "back": "Results from different research groups gave evidence that CFCs deplete ozone, which led to legislation (Montreal Protocol) banning CFCs as solvents and refrigerants. Chemists developed chlorine-free alternatives such as HFCs.",
+  "marks": [
+   "research evidence led to <b>legislation banning CFCs</b>",
+   "<b>chlorine-free</b> alternatives (e.g. <b>HFCs</b>)"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.3.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3333-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.3",
+  "topic": "Ozone depletion",
+  "type": "explain",
+  "front": "Suggest one reason why there was a delay between scientists' warnings about CFCs and the ban on their use.",
+  "back": "Any one: lack of evidence that ozone was being depleted; no alternatives to CFCs; commercial interest in continuing to use CFCs; hard to get international agreement.",
+  "marks": [
+   "<b>lack of evidence</b> / <b>no alternatives</b> / <b>commercial interest</b> / <b>international agreement</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Nov 2021 Q04.5",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3341-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.1",
+  "topic": "Structure of alkenes",
+  "type": "definition",
+  "front": "What is an alkene? Give the general formula.",
+  "back": "An unsaturated hydrocarbon containing at least one C=C double bond; general formula C<sub>n</sub>H<sub>2n</sub> (one C=C, no rings).",
+  "marks": [
+   "<b>unsaturated hydrocarbon</b> with a <b>C=C</b>",
+   "<b>C<sub>n</sub>H<sub>2n</sub></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.4.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3341-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.1",
+  "topic": "Structure of alkenes",
+  "type": "explain",
+  "front": "Why are alkenes attacked by electrophiles?",
+  "back": "The C=C double bond (a σ bond plus a π bond above and below the plane) is a region of high electron density, which attracts electrophiles (electron pair acceptors).",
+  "marks": [
+   "C=C is a region of <b>high electron density</b> (electron rich)",
+   "attracts <b>electrophiles</b>"
+  ],
+  "trap": "Do not say the C=C is 'negative' or 'highly electronegative' (ignored by MS Nov 2021).",
+  "source": "Spec 3.3.4.1; MS Nov 2021 Q02.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3341-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.1",
+  "topic": "Structure of alkenes",
+  "type": "shape",
+  "front": "Describe the shape around each carbon of the C=C in ethene and give the bond angle.",
+  "back": "Trigonal planar around each C, all six atoms in one plane, H-C-H and H-C=C angles about 120°.",
+  "marks": [
+   "<b>trigonal planar</b>",
+   "<b>120°</b>"
+  ],
+  "trap": "Examiners (2022 Q16): students struggled to decide whether the shape changes in a reaction; C goes from trigonal planar (120°) to tetrahedral (109.5°) on addition.",
+  "source": "Spec 3.3.4.1; ER Jun 2022 Q16",
+  "freq": 2,
+  "img": "ethene"
+ },
+ {
+  "id": "c-o-3342-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.2",
+  "topic": "Addition reactions of alkenes",
+  "type": "mechanism",
+  "front": "Name and outline the mechanism for the reaction of ethene with hydrogen bromide.",
+  "back": "Electrophilic addition.<br>M2: arrow from the C=C to the H of H-Br (H is δ+).<br>M3: arrow from the H-Br bond to the Br.<br>M4: carbocation CH<sub>3</sub>CH<sub>2</sub><sup>+</sup>.<br>M5: arrow from a lone pair on Br<sup>−</sup> to the C<sup>+</sup>.<br>Product bromoethane.",
+  "marks": [
+   "M1 <b>electrophilic addition</b>",
+   "M2 arrow from <b>double bond to H</b> of HBr",
+   "M3 <b>breaking of H-Br bond</b> (arrow to Br)",
+   "M4 correct <b>carbocation</b>",
+   "M5 arrow from <b>lone pair on Br<sup>−</sup></b> to <b>C<sup>+</sup></b>"
+  ],
+  "trap": "Penalised: half-headed arrows, formal charges on H-Br, a bond drawn to the + of the carbocation.",
+  "source": "MS 7404/2 Jun 2023 Q04.1; MS Nov 2021 Q02.1",
+  "freq": 3,
+  "img": "bromoethane"
+ },
+ {
+  "id": "c-o-3342-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.2",
+  "topic": "Addition reactions of alkenes",
+  "type": "mechanism",
+  "front": "Outline the mechanism for the reaction of propene with concentrated sulfuric acid.",
+  "back": "Electrophilic addition.<br>M2: arrow from C=C to an H of H<sub>2</sub>SO<sub>4</sub>.<br>M3: arrow from the H-O bond to the O.<br>M4: secondary carbocation CH<sub>3</sub>C<sup>+</sup>HCH<sub>3</sub>.<br>M5: arrow from a lone pair on the negatively charged O of HSO<sub>4</sub><sup>−</sup> to the C<sup>+</sup>.<br>Product CH<sub>3</sub>CH(OSO<sub>3</sub>H)CH<sub>3</sub>.",
+  "marks": [
+   "M1 <b>electrophilic addition</b>",
+   "M2 <b>C=C to H</b> of H<sub>2</sub>SO<sub>4</sub>",
+   "M3 <b>H-O bond breaks</b>",
+   "M4 <b>carbocation</b>",
+   "M5 <b>lone pair on O<sup>−</sup> of HSO<sub>4</sub><sup>−</sup></b> to C<sup>+</sup>"
+  ],
+  "trap": "Most common error (examiners 2019 and 2022): leaving the negative charge off the hydrogensulfate ion.",
+  "source": "MS 7404/2 Jun 2019 Q06.1; MS Jun 2022 Q07.6; ER Jun 2019, Jun 2022",
+  "freq": 3,
+  "img": "cation2"
+ },
+ {
+  "id": "c-o-3342-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.2",
+  "topic": "Addition reactions of alkenes",
+  "type": "recall",
+  "front": "How is ethanol made from ethene in the lab using sulfuric acid?",
+  "back": "React ethene with cold concentrated H<sub>2</sub>SO<sub>4</sub> to form ethyl hydrogensulfate, CH<sub>3</sub>CH<sub>2</sub>OSO<sub>3</sub>H; then warm with water to hydrolyse it to ethanol, regenerating H<sub>2</sub>SO<sub>4</sub> (acid acts as a catalyst overall).",
+  "marks": [
+   "<b>conc H<sub>2</sub>SO<sub>4</sub></b> gives <b>ethyl hydrogensulfate</b>",
+   "add <b>water</b> (warm) to give <b>ethanol</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.4.2; MS Nov 2020 Q15",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3342-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.2",
+  "topic": "Addition reactions of alkenes",
+  "type": "mechanism",
+  "front": "Outline the mechanism for the reaction of ethene with bromine.",
+  "back": "Electrophilic addition.<br>M2: arrow from the C=C to a Br of Br<sub>2</sub> (the Br nearest the C=C becomes δ+).<br>M3: arrow from the Br-Br bond to the other Br.<br>M4: carbocation CH<sub>2</sub>BrCH<sub>2</sub><sup>+</sup>.<br>M5: arrow from a lone pair on Br<sup>−</sup> to the C<sup>+</sup>.<br>Product 1,2-dibromoethane.",
+  "marks": [
+   "M1 <b>electrophilic addition</b>",
+   "M2 arrow from <b>C=C to a Br</b> of Br-Br",
+   "M3 <b>Br-Br bond breaks</b>",
+   "M4 <b>carbocation</b>",
+   "M5 <b>lone pair on Br<sup>−</sup></b> to C<sup>+</sup>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Nov 2021 Q02.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3342-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.2",
+  "topic": "Addition reactions of alkenes",
+  "type": "explain",
+  "front": "Bromine is non-polar. Explain how it is attacked by the C=C of an alkene.",
+  "back": "The C=C is electron rich (high electron density). As Br<sub>2</sub> approaches, its electrons are repelled, so Br-Br becomes polarised (induced dipole). The δ+ Br is attracted to the C=C and accepts a pair of electrons.",
+  "marks": [
+   "C=C is <b>electron rich</b> / <b>high electron density</b>",
+   "<b>Br-Br becomes polarised</b>",
+   "<b>δ+ Br attracted to C=C</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Nov 2021 Q02.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3342-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.2",
+  "topic": "Addition reactions of alkenes",
+  "type": "test",
+  "front": "Describe the test for a C=C bond and the result.",
+  "back": "Add bromine water and shake. Alkene: orange (yellow/brown) to colourless (decolourised). Alkane: stays orange (no visible change).",
+  "marks": [
+   "<b>bromine water</b>",
+   "<b>orange to colourless</b>",
+   "alkane: <b>stays orange / no change</b>"
+  ],
+  "trap": "'Clear' is ignored: clear is not a colour. 'Nothing happens' / 'no observation' is not an observation.",
+  "source": "MS 7404/2 Jun 2023 Q01.2; ER Jun 2023 (three quarters scored full marks)",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3342-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.2",
+  "topic": "Addition reactions of alkenes",
+  "type": "recall",
+  "front": "Give the order of stability of carbocations and explain it.",
+  "back": "Tertiary > secondary > primary. Alkyl groups are electron releasing (positive inductive effect); more alkyl groups on the C<sup>+</sup> push more electron density towards it, spreading (stabilising) the positive charge.",
+  "marks": [
+   "<b>tertiary > secondary > primary</b>",
+   "alkyl groups <b>electron releasing</b> / <b>inductive effect</b>"
+  ],
+  "trap": "Examiners (2023): many did not mention the inductive effect when explaining stability.",
+  "source": "MS 7404/2 Jun 2023 Q04.2; ER Jun 2023",
+  "freq": 3,
+  "img": "cation1"
+ },
+ {
+  "id": "c-o-3342-008",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.2",
+  "topic": "Addition reactions of alkenes",
+  "type": "explain",
+  "front": "Propene reacts with HBr to give 2-bromopropane as the major product and 1-bromopropane as the minor product. Explain why.",
+  "back": "2-bromopropane is formed via the more stable carbocation. Its intermediate is a secondary carbocation (CH<sub>3</sub>C<sup>+</sup>HCH<sub>3</sub>), which is more stable than the primary carbocation (CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub><sup>+</sup>) that leads to 1-bromopropane, because it has more electron-releasing alkyl groups (inductive effect).",
+  "marks": [
+   "major product formed <b>via the more stable carbocation</b>",
+   "<b>secondary carbocation more stable than primary</b>",
+   "more alkyl groups: <b>inductive effect</b>"
+  ],
+  "trap": "Talk about the stability of the CARBOCATION INTERMEDIATES, not the products; the products are not carbocations (examiners 2019, 2022, 2023).",
+  "source": "MS 7404/2 Jun 2019 Q06.3; MS Jun 2022 Q07.7; MS Jun 2023 Q04.2; ER Jun 2019, 2022, 2023",
+  "freq": 3,
+  "img": "bromo2propane"
+ },
+ {
+  "id": "c-o-3342-009",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.2",
+  "topic": "Addition reactions of alkenes",
+  "type": "recall",
+  "front": "Name the major product when 2-methylpropene reacts with HBr, and the carbocation it forms through.",
+  "back": "2-bromo-2-methylpropane, via the tertiary carbocation (CH<sub>3</sub>)<sub>3</sub>C<sup>+</sup> (more stable than the primary carbocation that would give 1-bromo-2-methylpropane).",
+  "marks": [
+   "<b>2-bromo-2-methylpropane</b>",
+   "via <b>tertiary carbocation</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2023 Q04.2 (analogous)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3342-010",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.2",
+  "topic": "Addition reactions of alkenes",
+  "type": "recall",
+  "front": "Why does but-2-ene give only one product with HBr but but-1-ene gives two?",
+  "back": "But-2-ene is symmetrical: H adding to either C of the C=C gives the same secondary carbocation and only 2-bromobutane. But-1-ene is unsymmetrical: it gives 2-bromobutane (major, via secondary carbocation) and 1-bromobutane (minor, via primary carbocation).",
+  "marks": [
+   "but-2-ene <b>symmetrical</b>: one product (<b>2-bromobutane</b>)",
+   "but-1-ene: <b>major 2-bromobutane</b>, <b>minor 1-bromobutane</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.4.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3342-011",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.2",
+  "topic": "Addition reactions of alkenes",
+  "type": "explain",
+  "front": "Iodine monochloride, ICl, adds to propene. Predict the major product.",
+  "back": "Cl is more electronegative, so I is δ+ and acts as the electrophile. I bonds to C1 so that the more stable secondary carbocation forms on C2; Cl<sup>−</sup> then attacks C2. Major product: 2-chloro-1-iodopropane, CH<sub>2</sub>ICHClCH<sub>3</sub>.",
+  "marks": [
+   "<b>Iδ+</b> is the electrophile",
+   "via <b>secondary carbocation</b>: <b>CH<sub>2</sub>ICHClCH<sub>3</sub></b>"
+  ],
+  "trap": "Examiners (2018 Q11): the most common wrong answer put I and Cl the wrong way round; use the polarity of I-Cl.",
+  "source": "ER 7404/2 Jun 2018 Q11",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3342-012",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.2",
+  "topic": "Addition reactions of alkenes",
+  "type": "shape",
+  "front": "What is the shape of a carbocation around the positive carbon?",
+  "back": "Trigonal planar, bond angles 120° (three bonding pairs, no lone pair).",
+  "marks": [
+   "<b>trigonal planar</b>, <b>120°</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.4.2",
+  "freq": 1,
+  "img": "cation2"
+ },
+ {
+  "id": "c-o-3343-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.3",
+  "topic": "Addition polymers",
+  "type": "definition",
+  "front": "What is addition polymerisation?",
+  "back": "Many small unsaturated molecules (monomers containing C=C) join together to form a long saturated chain; no other product is formed.",
+  "marks": [
+   "<b>monomers with C=C</b> join",
+   "<b>long chain</b>, <b>no other product</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.4.3; MS Nov 2021 Q05.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3343-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.3",
+  "topic": "Addition polymers",
+  "type": "shape",
+  "front": "Draw the repeating unit of poly(propene).",
+  "back": "-[CH<sub>2</sub>-CH(CH<sub>3</sub>)]-: two carbons in the main chain, with the CH<sub>3</sub> as a branch on one of them.",
+  "marks": [
+   "two-carbon repeat <b>-CH<sub>2</sub>-CH(CH<sub>3</sub>)-</b> with CH<sub>3</sub> as a <b>side group</b>"
+  ],
+  "trap": "Only 30.9% drew it correctly in 2018: the CH<sub>3</sub> is not part of the chain (three C in a row in the chain is wrong).",
+  "source": "MS 7404/2 Jun 2018 Q4.6; ER Jun 2018",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3343-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.3",
+  "topic": "Addition polymers",
+  "type": "equation",
+  "front": "Write an equation for the formation of poly(chloroethene) (PVC) from its monomer.",
+  "back": "n CH<sub>2</sub>=CHCl → -[CH<sub>2</sub>-CHCl]<sub>n</sub>-",
+  "marks": [
+   "monomer <b>CH<sub>2</sub>=CHCl</b>",
+   "repeating unit <b>-CH<sub>2</sub>-CHCl-</b>",
+   "<b>n</b> on both sides"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Nov 2020 Q06.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3343-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.3",
+  "topic": "Addition polymers",
+  "type": "recall",
+  "front": "A section of polymer is -CH<sub>2</sub>-CH(CN)-CH<sub>2</sub>-CH(CN)-. Identify the monomer and name the polymer.",
+  "back": "Monomer CH<sub>2</sub>=CHCN, propenenitrile; polymer poly(propenenitrile). The repeating unit is two main-chain C atoms.",
+  "marks": [
+   "monomer <b>CH<sub>2</sub>=CHCN</b> (propenenitrile)",
+   "<b>poly(propenenitrile)</b>"
+  ],
+  "trap": "The monomer is propENEnitrile (has C=C), not propanenitrile; the polymer is saturated (examiners 2022 Q11).",
+  "source": "MS 7404/2 Jun 2022 Q11; ER Jun 2022",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3343-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.3",
+  "topic": "Addition polymers",
+  "type": "explain",
+  "front": "Explain why poly(alkenes) are chemically unreactive.",
+  "back": "They are saturated (no C=C) and contain only strong, non-polar C-C and C-H bonds, so there is nothing to attract electrophiles or nucleophiles.",
+  "marks": [
+   "<b>saturated</b> / no C=C",
+   "<b>non-polar</b> (strong) C-C and C-H bonds"
+  ],
+  "trap": "MS Nov 2021: credit 'no polar bonds (in chain)'; do not accept mentioning only C-H.",
+  "source": "MS 7404/2 Nov 2021 Q05.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3343-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.3",
+  "topic": "Addition polymers",
+  "type": "test",
+  "front": "What is seen when bromine water is shaken with PVC, and why?",
+  "back": "No reaction: the mixture stays orange (yellow-orange). PVC is saturated; it has no C=C double bonds.",
+  "marks": [
+   "<b>no reaction</b> / stays <b>orange</b>",
+   "polymer is <b>saturated</b> / no C=C"
+  ],
+  "trap": "Examiners (2018 Q19): many wrongly thought the polymer contains C=C and decolourises bromine water.",
+  "source": "MS 7404/2 Nov 2020 Q06.2; ER Jun 2018 Q19",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3343-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.3",
+  "topic": "Addition polymers",
+  "type": "explain",
+  "front": "Explain why poly(chloroethene) has a much higher melting point than chloroethene.",
+  "back": "PVC molecules are much longer, with more electrons (larger M<sub>r</sub> and surface area), so the intermolecular forces (van der Waals and dipole-dipole) between the chains are much stronger. Melting does not break covalent bonds.",
+  "marks": [
+   "PVC <b>bigger / more electrons / greater M<sub>r</sub></b>",
+   "<b>stronger forces between molecules</b>"
+  ],
+  "trap": "CE = 0 for any mention of hydrogen bonds or breaking covalent bonds on melting (examiners 2017: many lost this).",
+  "source": "MS 7404/2 Jun 2017 Q09.1; ER Jun 2017; MS Jun 2022 Q10",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3343-008",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.3",
+  "topic": "Addition polymers",
+  "type": "explain",
+  "front": "Why is a plasticiser added to PVC, and how does it work?",
+  "back": "To make PVC flexible (less brittle), e.g. for cable insulation. Plasticiser molecules get between the polymer chains, pushing them apart and weakening the forces between them, so the chains can slide over each other.",
+  "marks": [
+   "makes PVC <b>flexible / less brittle</b>",
+   "molecules <b>between chains</b>, <b>weaken intermolecular forces</b>, chains <b>slide</b>"
+  ],
+  "trap": "Examiners (2017): very few knew why plasticisers are added. 'More elastic' is ignored; unplasticised PVC (rigid) is used for window frames.",
+  "source": "MS 7404/2 Jun 2017 Q09.3; MS Nov 2020 Q06.3; MS Jun 2018 Q19; ER Jun 2017",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3343-009",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.3",
+  "topic": "Addition polymers",
+  "type": "recall",
+  "front": "Why is it useful to develop biodegradable polymers to replace poly(alkenes)?",
+  "back": "Poly(alkenes) are not biodegradable, so waste builds up in landfill; biodegradable polymers can be broken down by natural processes.",
+  "marks": [
+   "prevents <b>build-up of waste</b> in landfill",
+   "<b>broken down by natural processes</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Nov 2021 Q05.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3351-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.1",
+  "topic": "Alcohol production",
+  "type": "recall",
+  "front": "Give the equation and conditions for the industrial hydration of ethene.",
+  "back": "CH<sub>2</sub>=CH<sub>2</sub>(g) + H<sub>2</sub>O(g) ⇌ CH<sub>3</sub>CH<sub>2</sub>OH(g)<br>Steam, phosphoric acid (H<sub>3</sub>PO<sub>4</sub>) catalyst, about 300 °C and 6 to 7 MPa (60 to 70 atm).",
+  "marks": [
+   "<b>steam</b>",
+   "<b>H<sub>3</sub>PO<sub>4</sub></b> (acid) <b>catalyst</b>",
+   "<b>high temperature and pressure</b> (about 300 °C, 6 to 7 MPa)"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3351-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.1",
+  "topic": "Alcohol production",
+  "type": "mechanism",
+  "front": "Outline the mechanism for the acid-catalysed hydration of ethene to ethanol.",
+  "back": "1: arrow from the C=C to H<sup>+</sup> (from H<sub>3</sub>O<sup>+</sup> or the acid) gives the carbocation CH<sub>3</sub>CH<sub>2</sub><sup>+</sup>.<br>2: arrow from a lone pair on the O of H<sub>2</sub>O to the C<sup>+</sup>, giving CH<sub>3</sub>CH<sub>2</sub>OH<sub>2</sub><sup>+</sup>.<br>3: arrow from an O-H bond to the O; H<sup>+</sup> is lost and the catalyst is regenerated.",
+  "marks": [
+   "arrow from <b>C=C to H<sup>+</sup></b>",
+   "<b>carbocation</b>",
+   "<b>lone pair on O of H<sub>2</sub>O</b> to C<sup>+</sup>",
+   "<b>loss of H<sup>+</sup></b> (O-H bond to O)"
+  ],
+  "trap": "Same pattern as electrophilic addition of H<sub>2</sub>SO<sub>4</sub>; the acid is regenerated so it is a catalyst.",
+  "source": "Spec 3.3.5.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3351-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.1",
+  "topic": "Alcohol production",
+  "type": "recall",
+  "front": "Give the equation and conditions for making ethanol by fermentation.",
+  "back": "C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>(aq) → 2C<sub>2</sub>H<sub>5</sub>OH(aq) + 2CO<sub>2</sub>(g)<br>Yeast (enzymes), aqueous, 30 to 40 °C (about 35 °C), anaerobic (absence of air/oxygen).",
+  "marks": [
+   "<b>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → 2C<sub>2</sub>H<sub>5</sub>OH + 2CO<sub>2</sub></b>",
+   "<b>yeast</b>, <b>30 to 40 °C</b>",
+   "<b>anaerobic</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.1; MS Jun 2022 Q07.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3351-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.1",
+  "topic": "Alcohol production",
+  "type": "explain",
+  "front": "Justify the conditions used for fermentation.",
+  "back": "Temperature about 35 °C is a compromise: high enough for a reasonable rate, but not so high that the yeast enzymes are denatured. Air is excluded so the yeast respires anaerobically to give ethanol, and the ethanol is not oxidised to ethanoic acid.",
+  "marks": [
+   "<b>compromise</b>: fast enough but <b>enzymes not denatured</b>",
+   "<b>anaerobic</b>: stops ethanol being <b>oxidised</b> (to ethanoic acid)"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3351-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.1",
+  "topic": "Alcohol production",
+  "type": "recall",
+  "front": "How is ethanol separated from the fermentation mixture?",
+  "back": "Fractional distillation.",
+  "marks": [
+   "<b>fractional distillation</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.1; MS Nov 2020 Q18",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3351-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.1",
+  "topic": "Alcohol production",
+  "type": "definition",
+  "front": "What is a biofuel? Give an example.",
+  "back": "A fuel produced from biomass (plant material, a renewable source), e.g. bioethanol made by fermenting sugar from crops.",
+  "marks": [
+   "fuel made from <b>biomass / plants</b> (renewable)",
+   "e.g. <b>bioethanol</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3351-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.1",
+  "topic": "Alcohol production",
+  "type": "definition",
+  "front": "Define the term <i>carbon-neutral</i>.",
+  "back": "An activity that has no net (overall) emissions of carbon dioxide to the atmosphere.",
+  "marks": [
+   "<b>no net emissions</b> of <b>carbon dioxide</b> to the <b>atmosphere</b>"
+  ],
+  "trap": "Examiners (2023): many wrote 'carbon' instead of carbon dioxide and few mentioned the atmosphere.",
+  "source": "MS 7404/2 Jun 2023 Q02.7; ER Jun 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3351-008",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.1",
+  "topic": "Alcohol production",
+  "type": "equation",
+  "front": "Use equations to show why bioethanol is described as carbon-neutral.",
+  "back": "Photosynthesis: 6CO<sub>2</sub> + 6H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub><br>Fermentation: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → 2C<sub>2</sub>H<sub>5</sub>OH + 2CO<sub>2</sub><br>Combustion: 2C<sub>2</sub>H<sub>5</sub>OH + 6O<sub>2</sub> → 4CO<sub>2</sub> + 6H<sub>2</sub>O<br>6 CO<sub>2</sub> taken in = 2 + 4 = 6 CO<sub>2</sub> given out.",
+  "marks": [
+   "<b>photosynthesis</b> equation",
+   "<b>fermentation</b> equation",
+   "<b>combustion</b> equation",
+   "<b>6 CO<sub>2</sub> absorbed = 6 CO<sub>2</sub> released</b>"
+  ],
+  "trap": "Examiners (2022 Q7.1): few could give all three equations; the question was not answered well.",
+  "source": "MS 7404/2 Jun 2022 Q07.1; ER Jun 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3351-009",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.1",
+  "topic": "Alcohol production",
+  "type": "explain",
+  "front": "Give reasons why bioethanol is not truly carbon-neutral.",
+  "back": "Fossil fuels are burned (releasing CO<sub>2</sub>) to power farm machinery, make fertilisers, transport the crops and ethanol, and supply energy for fractional distillation.",
+  "marks": [
+   "CO<sub>2</sub> from <b>transport</b> / <b>farm machinery</b>",
+   "<b>fertiliser</b> manufacture / <b>distillation</b> energy"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2022 Q07.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3351-010",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.1",
+  "topic": "Alcohol production",
+  "type": "explain",
+  "front": "Give environmental and ethical issues of using crops to make biofuels.",
+  "back": "Land used for fuel crops instead of food crops (food shortages, higher food prices); deforestation and loss of habitats to clear land; fertiliser run-off.",
+  "marks": [
+   "<b>land for fuel instead of food</b>",
+   "<b>deforestation</b> / habitat loss"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3351-011",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.1",
+  "topic": "Alcohol production",
+  "type": "explain",
+  "front": "Compare hydration of ethene with fermentation as ways of making ethanol.",
+  "back": "Hydration: fast, continuous, pure product, 100% atom economy, but uses non-renewable ethene from crude oil and high energy (temperature, pressure).<br>Fermentation: renewable sugar, low temperature, but slow, batch process, impure product needing fractional distillation, atom economy 51.1%.",
+  "marks": [
+   "hydration: <b>fast, pure, continuous</b> but <b>non-renewable</b>",
+   "fermentation: <b>renewable</b> but <b>slow, batch, impure</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3351-012",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.1",
+  "topic": "Alcohol production",
+  "type": "calculation",
+  "front": "Calculate the percentage atom economy for making ethanol by fermentation of glucose (M<sub>r</sub> glucose 180.0, ethanol 46.0).",
+  "back": "C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → 2C<sub>2</sub>H<sub>5</sub>OH + 2CO<sub>2</sub><br>Atom economy = (2 × 46.0) / 180.0 × 100 = 51.1%",
+  "marks": [
+   "<b>2 × 46.0</b> / <b>180.0</b> × 100",
+   "<b>51.1%</b>"
+  ],
+  "trap": "Use the mass of the desired product from the balanced equation (2 mol ethanol), not 1 mol.",
+  "source": "Spec 3.3.5.1 (own numbers)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3352-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.2",
+  "topic": "Oxidation of alcohols",
+  "type": "definition",
+  "front": "How are alcohols classified as primary, secondary or tertiary? Give an example of each.",
+  "back": "By the number of carbon atoms bonded to the C carrying the OH: primary 1 (propan-1-ol), secondary 2 (propan-2-ol), tertiary 3 (2-methylpropan-2-ol).",
+  "marks": [
+   "number of <b>C atoms attached to the C-OH carbon</b>",
+   "examples of <b>1°, 2°, 3°</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.2",
+  "freq": 3,
+  "img": "propan2ol"
+ },
+ {
+  "id": "c-o-3352-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.2",
+  "topic": "Oxidation of alcohols",
+  "type": "recall",
+  "front": "Name the oxidising agent used to oxidise alcohols and its colour change.",
+  "back": "Acidified potassium dichromate(VI), K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> with H<sub>2</sub>SO<sub>4</sub>. Orange (Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>) to green (Cr<sup>3+</sup>).",
+  "marks": [
+   "<b>acidified potassium dichromate(VI)</b>",
+   "<b>orange to green</b>"
+  ],
+  "trap": "Penalised: 'dichromate' alone, 'dichromate(IV)', wrong formula, no acid. 'Yellow' or 'red' for dichromate are ignored.",
+  "source": "MS 7404/2 Jun 2019 Q01.2; MS Nov 2020 Q07.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3352-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.2",
+  "topic": "Oxidation of alcohols",
+  "type": "explain",
+  "front": "How do the conditions decide whether a primary alcohol is oxidised to an aldehyde or to a carboxylic acid?",
+  "back": "Aldehyde: heat with acidified dichromate and distil off the aldehyde as soon as it forms (use excess alcohol), so it is not oxidised further.<br>Carboxylic acid: heat under reflux with excess acidified dichromate so the aldehyde stays in the flask and is fully oxidised.",
+  "marks": [
+   "aldehyde: <b>distil</b> off <b>as it forms</b>",
+   "acid: <b>reflux</b> with <b>excess oxidising agent</b>"
+  ],
+  "trap": "The aldehyde can be distilled off because it has the lowest boiling point (no hydrogen bonding between its molecules).",
+  "source": "MS 7404/2 Nov 2020 Q07.2; Spec 3.3.5.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3352-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.2",
+  "topic": "Oxidation of alcohols",
+  "type": "equation",
+  "front": "Write equations using [O] for the oxidation of ethanol to (a) ethanal and (b) ethanoic acid.",
+  "back": "(a) CH<sub>3</sub>CH<sub>2</sub>OH + [O] → CH<sub>3</sub>CHO + H<sub>2</sub>O<br>(b) CH<sub>3</sub>CH<sub>2</sub>OH + 2[O] → CH<sub>3</sub>COOH + H<sub>2</sub>O",
+  "marks": [
+   "<b>CH<sub>3</sub>CH<sub>2</sub>OH + [O] → CH<sub>3</sub>CHO + H<sub>2</sub>O</b>",
+   "<b>CH<sub>3</sub>CH<sub>2</sub>OH + 2[O] → CH<sub>3</sub>COOH + H<sub>2</sub>O</b>"
+  ],
+  "trap": "Ethanal is CH<sub>3</sub>CHO, not CH<sub>3</sub>COH (not credited).",
+  "source": "Spec 3.3.5.2; MS Jun 2019 general instructions 3.12",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3352-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.2",
+  "topic": "Oxidation of alcohols",
+  "type": "equation",
+  "front": "Write an equation using [O] for the oxidation of propan-2-ol and name the product.",
+  "back": "CH<sub>3</sub>CH(OH)CH<sub>3</sub> + [O] → CH<sub>3</sub>COCH<sub>3</sub> + H<sub>2</sub>O; product propanone (a ketone).",
+  "marks": [
+   "<b>CH<sub>3</sub>CH(OH)CH<sub>3</sub> + [O] → CH<sub>3</sub>COCH<sub>3</sub> + H<sub>2</sub>O</b>",
+   "<b>propanone</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.2; MS Jun 2023 Q22",
+  "freq": 3,
+  "img": "propanone"
+ },
+ {
+  "id": "c-o-3352-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.2",
+  "topic": "Oxidation of alcohols",
+  "type": "explain",
+  "front": "Why are tertiary alcohols not oxidised by acidified potassium dichromate(VI)?",
+  "back": "The C bearing the OH has no H atom attached, so a C=O cannot form without breaking a C-C bond. The dichromate stays orange.",
+  "marks": [
+   "<b>no H on the C bonded to OH</b>",
+   "stays <b>orange</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.2",
+  "freq": 3,
+  "img": "mepropan2ol"
+ },
+ {
+  "id": "c-o-3352-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.2",
+  "topic": "Oxidation of alcohols",
+  "type": "recall",
+  "front": "Which alcohol is oxidised to butanone?",
+  "back": "Butan-2-ol, CH<sub>3</sub>CH(OH)CH<sub>2</sub>CH<sub>3</sub> (a secondary alcohol with the OH on C2).",
+  "marks": [
+   "<b>butan-2-ol</b>"
+  ],
+  "trap": "Examiners (2022 Q15, 2019 Q18): students struggled to match ketones to alcohols; draw the structures.",
+  "source": "ER 7404/2 Jun 2022 Q15; ER Jun 2019 Q18",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3352-008",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.2",
+  "topic": "Oxidation of alcohols",
+  "type": "test",
+  "front": "Describe how Tollens' reagent distinguishes an aldehyde from a ketone.",
+  "back": "Warm each with Tollens' reagent (ammoniacal silver nitrate) in a water bath. Aldehyde: silver mirror (or black precipitate). Ketone: no visible change (stays colourless).",
+  "marks": [
+   "<b>Tollens'</b> (ammoniacal silver nitrate), <b>warm</b>",
+   "aldehyde: <b>silver mirror</b>",
+   "ketone: <b>no visible change</b>"
+  ],
+  "trap": "As a reagent, AgNO<sub>3</sub> alone, [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> alone or 'the silver mirror test' are not credited (but later marks can score). 'Tolling's' is not credited.",
+  "source": "MS 7404/2 Jun 2019 Q01.2; MS Jun 2023 Q01.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3352-009",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.2",
+  "topic": "Oxidation of alcohols",
+  "type": "test",
+  "front": "Describe how Fehling's solution distinguishes an aldehyde from a ketone.",
+  "back": "Warm with Fehling's solution. Aldehyde: blue solution gives a red (brick-red/orange) precipitate. Ketone: no visible change, stays blue.",
+  "marks": [
+   "<b>Fehling's</b>, <b>warm</b>",
+   "aldehyde: <b>red precipitate</b>",
+   "ketone: <b>stays blue</b>"
+  ],
+  "trap": "Examiners (2019): many described only a colour change and missed the word precipitate.",
+  "source": "MS 7404/2 Jun 2019 Q01.2; ER Jun 2019",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3352-010",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.2",
+  "topic": "Oxidation of alcohols",
+  "type": "test",
+  "front": "Why can acidified potassium dichromate(VI) NOT be used to tell an aldehyde from a secondary alcohol?",
+  "back": "Both are oxidised, so both turn the dichromate from orange to green. Use Tollens' or Fehling's instead: only the aldehyde reacts.",
+  "marks": [
+   "<b>both</b> turn <b>orange to green</b>",
+   "use <b>Tollens' / Fehling's</b>"
+  ],
+  "trap": "Common incorrect answer in 2023 Q01.1 and 2018/2022 planning questions.",
+  "source": "ER 7404/2 Jun 2023 Q01.1; ER Jun 2022 Q2; ER Jun 2018 Q7.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3352-011",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.2",
+  "topic": "Oxidation of alcohols",
+  "type": "definition",
+  "front": "What is meant by heating under reflux, and why is it used?",
+  "back": "Heating with a vertical condenser so vapours condense and drip back into the flask. The mixture can be boiled for a long time without losing volatile reactants or products, so the reaction goes to completion.",
+  "marks": [
+   "<b>vertical condenser</b>: vapour <b>condenses and returns</b> to the flask",
+   "no loss of <b>volatile</b> substances; reaction <b>goes to completion</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.2; MS Nov 2020 Q07.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3352-012",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.2",
+  "topic": "Oxidation of alcohols",
+  "type": "calculation",
+  "front": "3CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 8H<sup>+</sup> → 3CH<sub>3</sub>CH<sub>2</sub>CHO + 2Cr<sup>3+</sup> + 7H<sub>2</sub>O. Calculate the volume of 0.50 mol dm<sup>−3</sup> K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> needed to oxidise 4.5 g of propan-1-ol (M<sub>r</sub> 60.0).",
+  "back": "n(propan-1-ol) = 4.5 / 60.0 = 0.075 mol<br>n(Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>) = 0.075 / 3 = 0.025 mol<br>V = 0.025 / 0.50 = 0.050 dm<sup>3</sup> = 50 cm<sup>3</sup>",
+  "marks": [
+   "moles alcohol = <b>0.075</b>",
+   "÷ 3 = <b>0.025</b> mol dichromate",
+   "<b>50 cm<sup>3</sup></b>"
+  ],
+  "trap": "Use the 3:1 ratio from the equation; give the volume in the units asked (examiners 2019: watch rounding such as 66.666... to 67).",
+  "source": "MS 7404/2 Jun 2019 Q08.1 (own numbers)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "recall",
+  "front": "Give the reagent and conditions for the dehydration of an alcohol to an alkene.",
+  "back": "Concentrated sulfuric acid or concentrated phosphoric acid, hot (about 150 to 200 °C). (Alternatively pass the vapour over hot Al<sub>2</sub>O<sub>3</sub>.)",
+  "marks": [
+   "<b>conc H<sub>2</sub>SO<sub>4</sub></b> or <b>conc H<sub>3</sub>PO<sub>4</sub></b>",
+   "<b>hot</b> (150 to 200 °C)"
+  ],
+  "trap": "The name or formula of the acid must be correct; 'conc' can be given with the condition.",
+  "source": "MS 7404/2 Nov 2020 Q04.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "mechanism",
+  "front": "Name and outline the mechanism for the acid-catalysed dehydration of propan-2-ol to propene.",
+  "back": "Elimination.<br>M2: arrow from a lone pair on the O of OH to H<sup>+</sup>, giving the protonated intermediate with -OH<sub>2</sub><sup>+</sup>.<br>M3: arrow from the C-O bond to the O (loss of H<sub>2</sub>O), giving a carbocation.<br>M4: arrow from a C-H bond on an adjacent carbon to the C-C bond (loss of H<sup>+</sup>), forming C=C.",
+  "marks": [
+   "M1 <b>elimination</b>",
+   "M2 <b>lone pair on O to H<sup>+</sup></b>, intermediate with <b>+ on OH<sub>2</sub></b>",
+   "M3 arrow from <b>C-O bond to O</b>",
+   "M4 arrow from <b>adjacent C-H bond to C-C</b>"
+  ],
+  "trap": "'Dehydration' alone is ignored as the mechanism name (MS 2023); M3 and M4 may be shown as one step. In 2023, under a quarter scored full marks.",
+  "source": "MS 7404/2 Jun 2023 Q07.2; MS Nov 2021 Q07.2; MS Nov 2020 Q04.2; MS Jun 2017 Q07.1; ER Jun 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "explain",
+  "front": "Why can 2,2-dimethylpropan-1-ol, (CH<sub>3</sub>)<sub>3</sub>CCH<sub>2</sub>OH, be oxidised but not dehydrated?",
+  "back": "It is a primary alcohol (H atoms on the C-OH carbon), so it can be oxidised. Dehydration needs an H on a carbon next to the C-OH, but the adjacent C has no H atoms.",
+  "marks": [
+   "oxidation: <b>H on the C-OH carbon</b>",
+   "dehydration needs <b>H on an adjacent C</b>; here there is <b>none</b>"
+  ],
+  "trap": "Examiners (2017 Q17): students missed the need for an H on the carbon next to the C-OH.",
+  "source": "ER 7404/2 Jun 2017 Q17",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "recall",
+  "front": "Name the alkenes formed when butan-2-ol is dehydrated.",
+  "back": "But-1-ene, E-but-2-ene and Z-but-2-ene.",
+  "marks": [
+   "<b>but-1-ene</b>",
+   "<b>E-</b> and <b>Z-but-2-ene</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "explain",
+  "front": "Why is the dehydration of ethanol important for making polymers?",
+  "back": "Ethanol from fermentation (renewable) can be dehydrated to ethene, which is polymerised to poly(ethene). This makes polymers without using monomers from crude oil.",
+  "marks": [
+   "ethene from <b>ethanol</b> (fermentation)",
+   "polymers <b>without crude oil</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "explain",
+  "front": "In an acid-catalysed dehydration, more product forms via a tertiary carbocation than via a secondary carbocation. Explain why.",
+  "back": "The tertiary carbocation is more stable than the secondary one because it has more alkyl groups releasing electrons towards the C<sup>+</sup> (inductive effect).",
+  "marks": [
+   "<b>more stable</b> carbocation",
+   "<b>secondary to tertiary</b> / more <b>alkyl groups</b> (inductive effect)"
+  ],
+  "trap": "Penalised: saying the product is more stable. Examiners (2017): answers were often unclear about which carbocation was meant.",
+  "source": "MS 7404/2 Jun 2017 Q07.3; ER Jun 2017",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "practical",
+  "front": "RP5: Describe the set-up for distilling a product (e.g. cyclohexene) out of a reaction mixture.",
+  "back": "Round-bottomed flask with anti-bumping granules, heated (electric heater/water bath); still head with thermometer, bulb level with the side arm; condenser sloping downwards with water in at the lower end and out at the top; receiver (cooled) at the end, open to the air.",
+  "marks": [
+   "flask + <b>still head</b> with <b>condenser attached to the side</b>",
+   "<b>water in at the bottom</b> of the condenser",
+   "thermometer bulb at the <b>side arm</b>; system <b>sealed at joints but open at the collection end</b>"
+  ],
+  "trap": "Examiners (2019): many drew reflux instead (a vertical condenser scores 0 for the apparatus). Draw in cross-section: no lines across the condenser tube or at joints.",
+  "source": "MS 7404/2 Jun 2019 Q08.2; ER Jun 2019",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-008",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "practical",
+  "front": "RP5: Why should water enter the condenser at the bottom?",
+  "back": "So the condenser jacket fills completely with water; the condenser stays cooler and more vapour condenses.",
+  "marks": [
+   "condenser <b>fills with water</b>",
+   "stays <b>cooler</b> / <b>more vapour condenses</b>"
+  ],
+  "trap": "Examiners (2023 Q7.1): many were confused about what a condenser does.",
+  "source": "MS 7404/2 Jun 2023 Q07.1; MS Nov 2021 Q03.1; ER Jun 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-009",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "practical",
+  "front": "RP5: Why are anti-bumping granules added to the distillation flask?",
+  "back": "They make smaller bubbles so the mixture boils smoothly; this stops large bubbles and the mixture bumping or jumping into the condenser.",
+  "marks": [
+   "<b>smaller bubbles</b> / smooth boiling",
+   "prevents <b>large bubbles</b> / mixture <b>jumping into the condenser</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Nov 2021 Q03.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-010",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "practical",
+  "front": "RP5: Why should the top of the still head be closed with a thermometer rather than left open?",
+  "back": "A closed system stops vapour escaping. The thermometer measures the vapour temperature so only the product is collected, in the right boiling range, and other components are not distilled over.",
+  "marks": [
+   "closed to <b>stop gases/vapour escaping</b>",
+   "thermometer to collect <b>only the product</b> at its <b>boiling range</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Nov 2021 Q03.1",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-011",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "practical",
+  "front": "RP5: How is a distillate (e.g. impure cyclohexene) purified in a separating funnel?",
+  "back": "Shake with sodium carbonate (or hydrogencarbonate) solution to remove acid, releasing the pressure (CO<sub>2</sub>) often; let the layers separate and run off the aqueous layer; wash with water. Transfer the organic layer, dry with anhydrous CaCl<sub>2</sub> or MgSO<sub>4</sub> until clear, then decant/filter and redistil, collecting at the boiling point.",
+  "marks": [
+   "wash with <b>Na<sub>2</sub>CO<sub>3</sub>/NaHCO<sub>3</sub>(aq)</b> to <b>remove acid</b>, <b>release pressure</b>",
+   "<b>separate layers</b>, keep organic layer",
+   "<b>dry</b> (anhydrous CaCl<sub>2</sub>/MgSO<sub>4</sub>) and <b>redistil</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.3 (RP5)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-012",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "practical",
+  "front": "RP5: The organic product looks cloudy after separation. What does this show and what should be done?",
+  "back": "It contains water. Add an anhydrous drying agent (e.g. anhydrous calcium chloride or magnesium sulfate), swirl until the liquid is clear, then decant or filter.",
+  "marks": [
+   "cloudy = <b>water present</b>",
+   "add <b>anhydrous drying agent</b> until <b>clear</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.3 (RP5)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-013",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "practical",
+  "front": "Why should an electric heater or water bath be used rather than a Bunsen burner when distilling organic liquids?",
+  "back": "Organic liquids and vapours are flammable; a naked flame could ignite them. Electric heating is also easier to control.",
+  "marks": [
+   "organic vapours are <b>flammable</b>",
+   "<b>no naked flame</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.3 (RP5)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-014",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "explain",
+  "front": "Cyclohexene (b.p. 83 °C) is distilled from a mixture with cyclohexanol (b.p. 161 °C) and phosphoric acid. Explain why it distils first.",
+  "back": "Cyclohexene has only van der Waals forces between its molecules. Cyclohexanol and phosphoric acid both have hydrogen bonds between molecules, which are stronger. Cyclohexene has the weakest intermolecular forces, so the lowest boiling point, and boils off first.",
+  "marks": [
+   "cyclohexene: <b>van der Waals only</b>",
+   "cyclohexanol / H<sub>3</sub>PO<sub>4</sub>: <b>hydrogen bonds between molecules</b>",
+   "weakest forces so <b>lowest b.p.</b>, <b>distils first</b>"
+  ],
+  "trap": "Covalent bonds are not broken on boiling; forces must be described as BETWEEN molecules (examiners 2017 Q7.5).",
+  "source": "MS 7404/2 Jun 2017 Q07.5; ER Jun 2017",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-015",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "calculation",
+  "front": "12.0 cm<sup>3</sup> of cyclohexanol (density 0.96 g cm<sup>−3</sup>, M<sub>r</sub> 100.0) is dehydrated, giving 6.15 g of cyclohexene (M<sub>r</sub> 82.0). Calculate the percentage yield.",
+  "back": "Mass cyclohexanol = 12.0 × 0.96 = 11.52 g<br>n = 11.52 / 100.0 = 0.1152 mol<br>Theoretical mass of cyclohexene = 0.1152 × 82.0 = 9.45 g<br>% yield = 6.15 / 9.45 × 100 = 65.1%",
+  "marks": [
+   "mass = <b>volume × density</b> = 11.52 g",
+   "moles <b>0.1152</b>, expected mass <b>9.45 g</b>",
+   "% yield = <b>65.1%</b>"
+  ],
+  "trap": "Yield is NOT mass of product / mass of reactant (examiners 2023). Convert volume to mass with density first.",
+  "source": "MS 7404/2 Jun 2023 Q07.3 (own numbers); ER Jun 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3353-016",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.3",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "explain",
+  "front": "Give reasons why the yield in an organic preparation is less than 100%.",
+  "back": "Incomplete reaction (or reversible); side reactions giving other products; product lost during transfer, separation and distillation (some left in the apparatus).",
+  "marks": [
+   "<b>incomplete reaction</b> / <b>side reactions</b>",
+   "<b>losses</b> on transfer / purification"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.5.3 (RP5)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3361-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.1",
+  "topic": "Functional group tests (RP6)",
+  "type": "test",
+  "front": "RP6: Give the test and positive result for a carboxylic acid.",
+  "back": "Add sodium carbonate or sodium hydrogencarbonate (solid or solution): effervescence (fizzing); the gas turns limewater cloudy. (Universal indicator also turns red/orange, pH below 7.)",
+  "marks": [
+   "<b>Na<sub>2</sub>CO<sub>3</sub> / NaHCO<sub>3</sub></b> (or Mg)",
+   "<b>effervescence / bubbles / fizzing</b>"
+  ],
+  "trap": "'Carbon dioxide is given off' is not an observation; say effervescence. Alcohols and ketones give no visible change.",
+  "source": "MS 7404/2 Jun 2019 Q01.1; MS Jun 2019 general instructions 3.11",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3361-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.1",
+  "topic": "Functional group tests (RP6)",
+  "type": "test",
+  "front": "RP6: Give the test and results for primary/secondary alcohols compared with tertiary alcohols.",
+  "back": "Warm with acidified potassium dichromate(VI) in a water bath. Primary and secondary alcohols (and aldehydes): orange to green. Tertiary alcohol: stays orange.",
+  "marks": [
+   "<b>acidified K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub></b>, <b>warm</b>",
+   "1°/2°: <b>orange to green</b>",
+   "3°: <b>stays orange</b>"
+  ],
+  "trap": "No acid, or 'dichromate(IV)', loses the reagent mark (later marks can still score).",
+  "source": "MS 7404/2 Jun 2019 Q01.2; MS Jun 2022 Q02",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3361-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.1",
+  "topic": "Functional group tests (RP6)",
+  "type": "test",
+  "front": "RP6: Give the test and result for an aldehyde.",
+  "back": "Warm with Tollens' reagent in a water bath: silver mirror. Or warm with Fehling's solution: blue to red precipitate.",
+  "marks": [
+   "<b>Tollens'</b>: <b>silver mirror</b>",
+   "<b>Fehling's</b>: <b>red precipitate</b>"
+  ],
+  "trap": "Wrong observations listed by AQA: 'silver precipitate' with Tollens' is allowed, but 'green precipitate' with dichromate is not.",
+  "source": "MS 7404/2 Jun 2019 Q01.2; MS Jun 2018 Q7.1",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3361-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.1",
+  "topic": "Functional group tests (RP6)",
+  "type": "test",
+  "front": "RP6: Give the test and result for an alkene.",
+  "back": "Shake with bromine water: orange to colourless.",
+  "marks": [
+   "<b>bromine water</b>",
+   "<b>orange to colourless</b>"
+  ],
+  "trap": "Alternative credited: acidified KMnO<sub>4</sub>, purple to colourless.",
+  "source": "MS 7404/2 Jun 2023 Q01.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3361-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.1",
+  "topic": "Functional group tests (RP6)",
+  "type": "test",
+  "front": "Give a chemical test to distinguish butanone from butanoic acid.",
+  "back": "Add sodium carbonate solution. Butanoic acid: effervescence. Butanone: no visible change.",
+  "marks": [
+   "<b>Na<sub>2</sub>CO<sub>3</sub></b> (or NaHCO<sub>3</sub> / Mg)",
+   "acid: <b>effervescence</b>",
+   "ketone: <b>no visible change</b>"
+  ],
+  "trap": "Examiners (2019): some mistook a skeletal ketone for an aldehyde and used Tollens'; test for the ACID instead.",
+  "source": "MS 7404/2 Jun 2019 Q01.1; ER Jun 2019",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3361-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.1",
+  "topic": "Functional group tests (RP6)",
+  "type": "test",
+  "front": "Give a chemical test to distinguish cyclohexane from cyclohexene.",
+  "back": "Bromine water: cyclohexene decolourises it (orange to colourless); cyclohexane stays orange.",
+  "marks": [
+   "<b>bromine water</b>",
+   "cyclohexene: <b>colourless</b>; cyclohexane: <b>stays orange</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2023 Q01.2; ER Jun 2023",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3361-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.1",
+  "topic": "Functional group tests (RP6)",
+  "type": "practical",
+  "front": "Plan how to identify propanal, propanone, propan-1-ol and propanoic acid using test-tube reactions.",
+  "back": "Test all four each time. 1: Na<sub>2</sub>CO<sub>3</sub>(aq): only propanoic acid fizzes. 2: warm with Tollens': only propanal gives a silver mirror. 3: warm the remaining two with acidified K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>: propan-1-ol turns orange to green; propanone stays orange.",
+  "marks": [
+   "<b>carbonate</b>: acid <b>effervescence</b>",
+   "<b>Tollens'</b>: aldehyde <b>silver mirror</b>",
+   "<b>dichromate</b> (after Tollens'): alcohol <b>orange to green</b>, ketone no change"
+  ],
+  "trap": "Do the aldehyde test before dichromate, because the aldehyde also turns dichromate green. Start each test with all compounds (examiners 2018).",
+  "source": "MS 7404/2 Jun 2018 Q7.1; MS Jun 2022 Q02; ER Jun 2018, Jun 2022",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3361-008",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.1",
+  "topic": "Functional group tests (RP6)",
+  "type": "recall",
+  "front": "What wording do examiners accept for a test where nothing happens, and what is not accepted?",
+  "back": "Accept 'no visible change' or 'stays orange/blue/colourless'. 'No observation' and 'nothing happens' gain no credit.",
+  "marks": [
+   "<b>no visible change</b> / stays (colour)"
+  ],
+  "trap": "Also describe what is SEEN: 'effervescence', 'white precipitate', not 'CO<sub>2</sub> is given off'.",
+  "source": "MS 7404/2 Jun 2019 general instructions 3.11",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3361-009",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.1",
+  "topic": "Functional group tests (RP6)",
+  "type": "recall",
+  "front": "Why does 'CN<sup>−</sup> ions' or '[Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup>' not score as a reagent?",
+  "back": "A reagent must be something you can take out of a bottle: potassium cyanide (KCN), Tollens' reagent (ammoniacal silver nitrate), sodium hydroxide (not OH<sup>−</sup>).",
+  "marks": [
+   "give the <b>complete reagent</b> (e.g. <b>KCN</b>, <b>Tollens' reagent</b>, <b>NaOH</b>)"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2019 general instructions 3.11",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3361-010",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.1",
+  "topic": "Functional group tests (RP6)",
+  "type": "practical",
+  "front": "Why are tests with Tollens' reagent and acidified dichromate warmed in a water bath rather than over a flame?",
+  "back": "Organic compounds are flammable, and a water bath gives gentle, controlled heating at a steady temperature.",
+  "marks": [
+   "<b>flammable</b>: no naked flame",
+   "<b>gentle / controlled</b> heating"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.6.1 (RP6)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3361-011",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.1",
+  "topic": "Functional group tests (RP6)",
+  "type": "practical",
+  "front": "Two of four unknown compounds are carboxylic acids with the same M<sub>r</sub>. How could they be told apart?",
+  "back": "Chemical tests and M<sub>r</sub> cannot separate them. Record their IR spectra and compare the fingerprint regions (below 1500 cm<sup>−1</sup>) with spectra of known compounds in a database; look for an exact match.",
+  "marks": [
+   "<b>IR spectroscopy</b>",
+   "<b>fingerprint region</b>",
+   "<b>exact match</b> to known spectra / database"
+  ],
+  "trap": "Examiners (2022 Q2): students mixed up IR and mass spectrometry, or tried to use M<sub>r</sub> when the acids had the same M<sub>r</sub>.",
+  "source": "MS 7404/2 Jun 2022 Q02; ER Jun 2022",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3362-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.2",
+  "topic": "Mass spectrometry",
+  "type": "recall",
+  "front": "How does high-resolution mass spectrometry find a molecular formula?",
+  "back": "It measures the m/z of the molecular ion to 4 decimal places. Calculate precise M<sub>r</sub> values of possible formulae from precise atomic masses (<sup>1</sup>H 1.0078, <sup>12</sup>C 12.0000, <sup>14</sup>N 14.0031, <sup>16</sup>O 15.9949) and pick the one that matches.",
+  "marks": [
+   "<b>precise m/z</b> of molecular ion (4 d.p.)",
+   "compare with <b>precise M<sub>r</sub></b> from <b>precise atomic masses</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.6.2",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3362-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.2",
+  "topic": "Mass spectrometry",
+  "type": "calculation",
+  "front": "A compound has a molecular ion at m/z 44.0261. Is it C<sub>3</sub>H<sub>8</sub>, CO<sub>2</sub> or C<sub>2</sub>H<sub>4</sub>O? (<sup>1</sup>H 1.0078, <sup>12</sup>C 12.0000, <sup>16</sup>O 15.9949)",
+  "back": "C<sub>3</sub>H<sub>8</sub> = 3(12.0000) + 8(1.0078) = 44.0624<br>CO<sub>2</sub> = 12.0000 + 2(15.9949) = 43.9898<br>C<sub>2</sub>H<sub>4</sub>O = 2(12.0000) + 4(1.0078) + 15.9949 = 44.0261<br>Answer: C<sub>2</sub>H<sub>4</sub>O.",
+  "marks": [
+   "precise M<sub>r</sub> of each: <b>44.0624</b>, <b>43.9898</b>, <b>44.0261</b>",
+   "<b>C<sub>2</sub>H<sub>4</sub>O</b>"
+  ],
+  "trap": "Show the working for each candidate; give values to 4 d.p.",
+  "source": "Spec 3.3.6.2 (own numbers); MS Jun 2023 Q01.3",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3362-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.2",
+  "topic": "Mass spectrometry",
+  "type": "calculation",
+  "front": "A ketone gives a molecular ion at m/z 58.0417. Show that it is C<sub>3</sub>H<sub>6</sub>O and not C<sub>4</sub>H<sub>10</sub>.",
+  "back": "C<sub>3</sub>H<sub>6</sub>O = 3(12.0000) + 6(1.0078) + 15.9949 = 58.0417 (matches)<br>C<sub>4</sub>H<sub>10</sub> = 4(12.0000) + 10(1.0078) = 58.0780",
+  "marks": [
+   "<b>C<sub>3</sub>H<sub>6</sub>O = 58.0417</b>",
+   "<b>C<sub>4</sub>H<sub>10</sub> = 58.0780</b>, so it is C<sub>3</sub>H<sub>6</sub>O"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.6.2 (own numbers)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3362-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.2",
+  "topic": "Mass spectrometry",
+  "type": "calculation",
+  "front": "Which of CO, N<sub>2</sub> and C<sub>2</sub>H<sub>4</sub> has a precise M<sub>r</sub> of 28.0312? (<sup>14</sup>N 14.0031)",
+  "back": "CO = 27.9949; N<sub>2</sub> = 28.0062; C<sub>2</sub>H<sub>4</sub> = 24.0000 + 4.0312 = 28.0312. Answer: C<sub>2</sub>H<sub>4</sub>.",
+  "marks": [
+   "<b>C<sub>2</sub>H<sub>4</sub></b> (28.0312)"
+  ],
+  "trap": "Examiners (2017 Q20): spot the odd one out quickly; a molecule with no O or N stands apart from the others.",
+  "source": "ER 7404/2 Jun 2017 Q20 (own numbers)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3362-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.2",
+  "topic": "Mass spectrometry",
+  "type": "calculation",
+  "front": "Calculate the precise M<sub>r</sub> of benzene, C<sub>6</sub>H<sub>6</sub>, to 4 decimal places (<sup>1</sup>H 1.0078, <sup>12</sup>C 12.0000).",
+  "back": "6(12.0000) + 6(1.0078) = 72.0000 + 6.0468 = 78.0468",
+  "marks": [
+   "<b>78.0468</b> (4 d.p.)"
+  ],
+  "trap": "Mark schemes penalise not giving answers to 4 d.p. (once).",
+  "source": "MS 7404/2 Jun 2023 Q01.3 (own numbers)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3362-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.2",
+  "topic": "Mass spectrometry",
+  "type": "recall",
+  "front": "In the mass spectrum of a chloroalkane with one Cl atom, why are there two molecular ion peaks 2 units apart, and what is their height ratio?",
+  "back": "Chlorine has two isotopes, <sup>35</sup>Cl and <sup>37</sup>Cl, in about a 3:1 ratio, so there are M and M+2 peaks with heights 3:1.",
+  "marks": [
+   "isotopes <b><sup>35</sup>Cl and <sup>37</sup>Cl</b>",
+   "<b>M : M+2 = 3 : 1</b>"
+  ],
+  "trap": "Examiners (2018 Q6.2): calculating M<sub>r</sub> for molecules with different isotopes was a challenge; 62% scored 0 or did not attempt.",
+  "source": "MS 7404/2 Jun 2018 Q6.2; ER Jun 2018",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3363-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.3",
+  "topic": "Infrared spectroscopy",
+  "type": "explain",
+  "front": "Explain why a molecule absorbs infrared radiation.",
+  "back": "Bonds vibrate (stretch and bend). A bond absorbs IR radiation at the frequency that matches its vibration, so each type of bond absorbs at a characteristic wavenumber.",
+  "marks": [
+   "<b>bonds vibrate</b>",
+   "absorb IR at the <b>frequency of the bond vibration</b> / characteristic <b>wavenumber</b>"
+  ],
+  "trap": "Examiners (2023 Q02.5): few described absorption at the frequency of the bond vibration.",
+  "source": "MS 7404/2 Jun 2023 Q02.5; ER Jun 2023",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3363-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.3",
+  "topic": "Infrared spectroscopy",
+  "type": "data",
+  "front": "Give the Data Sheet IR wavenumber ranges for O-H (alcohols), O-H (acids), C=O and C=C.",
+  "back": "O-H alcohols 3230 to 3550 cm<sup>−1</sup> (broad)<br>O-H acids 2500 to 3000 cm<sup>−1</sup> (very broad)<br>C=O 1680 to 1750 cm<sup>−1</sup><br>C=C 1620 to 1680 cm<sup>−1</sup>",
+  "marks": [
+   "O-H alcohol <b>3230 to 3550</b>",
+   "O-H acid <b>2500 to 3000</b>",
+   "C=O <b>1680 to 1750</b>",
+   "C=C <b>1620 to 1680</b>"
+  ],
+  "trap": "Always quote the bond AND its wavenumber range when using a spectrum.",
+  "source": "AQA Data Sheet; MS 7404/2 Jun 2018 Q6.5",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3363-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.3",
+  "topic": "Infrared spectroscopy",
+  "type": "data",
+  "front": "Give the Data Sheet IR ranges for C-H, N-H (amines), C≡N and C-O.",
+  "back": "C-H 2850 to 3300; N-H 3300 to 3500; C≡N 2220 to 2260; C-O 1000 to 1300 (all cm<sup>−1</sup>).",
+  "marks": [
+   "C-H <b>2850 to 3300</b>",
+   "N-H <b>3300 to 3500</b>",
+   "C≡N <b>2220 to 2260</b>",
+   "C-O <b>1000 to 1300</b>"
+  ],
+  "trap": "Almost every organic compound has C-H absorptions, so C-H peaks rarely identify anything.",
+  "source": "AQA Data Sheet",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3363-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.3",
+  "topic": "Infrared spectroscopy",
+  "type": "data",
+  "front": "An IR spectrum has a very broad absorption from 2500 to 3000 cm<sup>−1</sup> and a strong peak at 1710 cm<sup>−1</sup>. Identify the functional group.",
+  "back": "Carboxylic acid: O-H (acid) 2500 to 3000 plus C=O 1680 to 1750.",
+  "marks": [
+   "<b>O-H acid</b> 2500 to 3000",
+   "<b>C=O</b> 1680 to 1750: <b>carboxylic acid</b>"
+  ],
+  "trap": "",
+  "source": "AQA Data Sheet",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3363-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.3",
+  "topic": "Infrared spectroscopy",
+  "type": "data",
+  "front": "An IR spectrum shows a broad peak centred on 3400 cm<sup>−1</sup> and a strong peak at 1715 cm<sup>−1</sup>. A student says it is a carboxylic acid. Explain why this is wrong.",
+  "back": "The O-H at 3400 cm<sup>−1</sup> is in the alcohol range (3230 to 3550), not the acid range (2500 to 3000). With C=O at 1715 it is a molecule with an alcohol O-H and a C=O (e.g. a hydroxyketone), not an acid.",
+  "marks": [
+   "3400 is <b>alcohol O-H</b> (3230 to 3550), <b>not acid O-H</b> (2500 to 3000)",
+   "plus <b>C=O</b> 1680 to 1750"
+  ],
+  "trap": "Examiners (2017, 2019 and 2023): many students mistake an alcohol O-H for an acid O-H. Check the wavenumber.",
+  "source": "MS 7404/2 Jun 2019 Q23; ER Jun 2017 Q12, Jun 2019 Q23, Jun 2023 Q14",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3363-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.3",
+  "topic": "Infrared spectroscopy",
+  "type": "data",
+  "front": "An IR spectrum has a strong absorption at 1715 cm<sup>−1</sup> but nothing between 2500 and 3550 cm<sup>−1</sup> except C-H peaks. What type of compound could it be?",
+  "back": "An aldehyde or ketone (C=O 1680 to 1750) with no O-H, so not an acid or alcohol.",
+  "marks": [
+   "<b>C=O</b> 1680 to 1750",
+   "<b>no O-H</b>: aldehyde or <b>ketone</b>"
+  ],
+  "trap": "Examiners (2017 Q12): many called this a carboxylic acid even though there was no acid O-H peak at all.",
+  "source": "ER 7404/2 Jun 2017 Q12",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3363-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.3",
+  "topic": "Infrared spectroscopy",
+  "type": "data",
+  "front": "After heating 2-bromo-2-methylbutane with KOH, how could IR show that the product is an alkene, not an alcohol?",
+  "back": "Absorption at 1620 to 1680 cm<sup>−1</sup> (C=C) and no broad absorption at 3230 to 3550 cm<sup>−1</sup> (no alcohol O-H).",
+  "marks": [
+   "<b>C=C 1620 to 1680</b>",
+   "or <b>no O-H 3230 to 3550</b>"
+  ],
+  "trap": "Need the correct compound AND the bond with its wavenumber range.",
+  "source": "MS 7404/2 Jun 2018 Q6.5; ER Jun 2018",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3363-008",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.3",
+  "topic": "Infrared spectroscopy",
+  "type": "data",
+  "front": "How could IR show that propan-1-ol has been oxidised to propanal, and that the product is impure?",
+  "back": "Propanal shows C=O at 1680 to 1750 cm<sup>−1</sup>. If a broad O-H absorption (3230 to 3550 cm<sup>−1</sup>) is still present, unreacted propan-1-ol is an impurity.",
+  "marks": [
+   "appearance of <b>C=O</b> 1680 to 1750",
+   "remaining <b>O-H</b> 3230 to 3550 shows <b>alcohol impurity</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.6.3",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3363-009",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.3",
+  "topic": "Infrared spectroscopy",
+  "type": "definition",
+  "front": "What is the fingerprint region of an IR spectrum and how is it used?",
+  "back": "The region below about 1500 cm<sup>−1</sup>; its pattern is unique to each compound. Comparing it with spectra of known compounds (database) identifies the compound or confirms its identity.",
+  "marks": [
+   "region <b>below 1500 cm<sup>−1</sup></b>",
+   "<b>unique</b> to each compound; <b>compare with known spectra</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Nov 2020 Q13; MS Jun 2022 Q02",
+  "freq": 3,
+  "img": ""
+ },
+ {
+  "id": "c-o-3363-010",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.3",
+  "topic": "Infrared spectroscopy",
+  "type": "explain",
+  "front": "Explain how carbon dioxide, methane and water vapour contribute to global warming.",
+  "back": "The Earth's surface emits infrared radiation. Bonds in CO<sub>2</sub>, CH<sub>4</sub> and H<sub>2</sub>O absorb this IR (the bonds vibrate) and re-emit energy, some back towards the Earth, so the lower atmosphere warms.",
+  "marks": [
+   "Earth emits <b>infrared</b>",
+   "<b>bonds in CO<sub>2</sub>/CH<sub>4</sub>/H<sub>2</sub>O absorb IR</b> (vibrate)",
+   "energy <b>re-emitted</b>, atmosphere <b>warms</b>"
+  ],
+  "trap": "Do not say CO<sub>2</sub> is a polar molecule (not allowed); its C=O bonds are polar and vibrate.",
+  "source": "Spec 3.3.6.3; MS 7404/2 Jun 2023 Q02.5",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3363-011",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.3",
+  "topic": "Infrared spectroscopy",
+  "type": "explain",
+  "front": "Why are CFCs also greenhouse gases?",
+  "back": "They absorb infrared radiation, because their molecules have polar bonds (C-Cl, C-F) that vibrate.",
+  "marks": [
+   "<b>absorb infrared</b>",
+   "<b>polar bonds</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Nov 2021 Q04.6",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3363-012",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.3",
+  "topic": "Infrared spectroscopy",
+  "type": "data",
+  "front": "How would the IR spectrum of the product show that bromoethane has reacted with KCN?",
+  "back": "A sharp absorption at 2220 to 2260 cm<sup>−1</sup> for C≡N appears in propanenitrile.",
+  "marks": [
+   "<b>C≡N 2220 to 2260</b>"
+  ],
+  "trap": "",
+  "source": "AQA Data Sheet; Spec 3.3.6.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3313-017",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.3",
+  "topic": "Isomerism",
+  "type": "explain",
+  "front": "6-mark style: explain the difference between structural isomers and stereoisomers, using isomers of C<sub>4</sub>H<sub>8</sub> as examples.",
+  "back": "Structural isomers: same molecular formula, different structural formula: chain (methylpropene vs but-1-ene), position (but-1-ene vs but-2-ene), functional group (cyclobutane vs but-1-ene).<br>Stereoisomers: same structural formula, different arrangement in space: E- and Z-but-2-ene, which exist because there is no rotation about the C=C and each C has two different groups (H and CH<sub>3</sub>).",
+  "marks": [
+   "<b>structural</b>: same molecular, <b>different structural formula</b>",
+   "<b>stereo</b>: same structural, <b>different arrangement in space</b>",
+   "<b>lack of rotation about C=C</b>",
+   "<b>E and Z but-2-ene</b> drawn and named correctly",
+   "examples of <b>chain, position, functional group</b> isomers"
+  ],
+  "trap": "Levels of response: all three areas (definitions, E-Z cause and naming, structural isomer types) are needed for Level 3.",
+  "source": "MS 7404/2 Nov 2020 Q05; MS Jun 2017 Q03",
+  "freq": 3,
+  "img": "zbut2ene"
+ },
+ {
+  "id": "c-o-3311-020",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.1.1",
+  "topic": "Nomenclature",
+  "type": "calculation",
+  "front": "Show that the M<sub>r</sub> of an alkane with n carbon atoms is 14n + 2 (A<sub>r</sub> C 12.0, H 1.0).",
+  "back": "Alkane C<sub>n</sub>H<sub>2n+2</sub>: M<sub>r</sub> = 12.0n + 1.0(2n + 2) = 14.0n + 2.0",
+  "marks": [
+   "<b>C<sub>n</sub>H<sub>2n+2</sub></b>",
+   "<b>14n + 2</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2018 Q4.1",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3331-015",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "practical",
+  "front": "Describe how to prepare a sample of 2-chloro-2-methylpropane from 2-methylpropan-2-ol and concentrated hydrochloric acid.",
+  "back": "Shake the alcohol with concentrated HCl in a separating funnel (release pressure often). Let the layers separate and discard the aqueous layer. Wash the organic layer with NaHCO<sub>3</sub>(aq) to remove acid (release CO<sub>2</sub> pressure), then water. Dry with anhydrous CaCl<sub>2</sub> or Na<sub>2</sub>SO<sub>4</sub>, then distil, collecting the fraction at the boiling point.",
+  "marks": [
+   "shake with <b>conc HCl</b> in a <b>separating funnel</b>",
+   "wash with <b>NaHCO<sub>3</sub>(aq)</b>, <b>release pressure</b>",
+   "<b>dry</b> and <b>distil</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.3.1 (practical opportunity)",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3331-016",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.3.1",
+  "topic": "Nucleophilic substitution",
+  "type": "calculation",
+  "front": "3.00 cm<sup>3</sup> of 1-bromobutane (density 1.27 g cm<sup>−3</sup>, M<sub>r</sub> 136.9) is hydrolysed, giving 1.32 g of butan-1-ol (M<sub>r</sub> 74.0). Calculate the percentage yield.",
+  "back": "Mass = 3.00 × 1.27 = 3.81 g<br>n = 3.81 / 136.9 = 0.0278 mol<br>Expected mass of butan-1-ol = 0.0278 × 74.0 = 2.06 g<br>% yield = 1.32 / 2.06 × 100 = 64.1%",
+  "marks": [
+   "mass from <b>volume × density</b> (3.81 g)",
+   "moles <b>0.0278</b>; expected <b>2.06 g</b>",
+   "<b>64.1%</b>"
+  ],
+  "trap": "Examiners (2017 Q6.2): combining volume and density was beyond many students.",
+  "source": "MS 7404/2 Jun 2017 Q06.2 (own numbers); ER Jun 2017",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3342-013",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.2",
+  "topic": "Addition reactions of alkenes",
+  "type": "recall",
+  "front": "Name the major organic product when propene reacts with concentrated sulfuric acid and the product is then warmed with water.",
+  "back": "Propan-2-ol (via the secondary carbocation, giving CH<sub>3</sub>CH(OSO<sub>3</sub>H)CH<sub>3</sub>, which is hydrolysed).",
+  "marks": [
+   "<b>propan-2-ol</b>"
+  ],
+  "trap": "The minor product (via the primary carbocation) is propan-1-ol.",
+  "source": "MS 7404/2 Jun 2019 Q06.2; MS Jun 2022 Q07.7",
+  "freq": 2,
+  "img": "propan2ol"
+ },
+ {
+  "id": "c-o-3342-014",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.2",
+  "topic": "Addition reactions of alkenes",
+  "type": "explain",
+  "front": "Why is the reaction of ethene with HBr described as electrophilic addition?",
+  "back": "The δ+ H of HBr is an electrophile: it accepts a pair of electrons from the C=C. Addition: two molecules combine to form a single product, with the C=C becoming a single bond.",
+  "marks": [
+   "<b>H δ+</b> is an <b>electrophile</b> (electron pair acceptor)",
+   "<b>addition</b>: two reactants give <b>one product</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.4.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3343-010",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.4.3",
+  "topic": "Addition polymers",
+  "type": "recall",
+  "front": "Give an example of how knowledge of poly(alkenes) has developed over time.",
+  "back": "Poly(ethene) was first made by accident at very high pressure (giving branched, low-density poly(ethene)); later Ziegler-Natta catalysts allowed low-pressure production of unbranched, high-density poly(ethene). Plasticisers were developed to make flexible PVC.",
+  "marks": [
+   "<b>LDPE</b> at high pressure; later <b>catalysts</b> gave <b>HDPE</b>",
+   "<b>plasticisers</b> for flexible PVC"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.4.3",
+  "freq": 1,
+  "img": ""
+ },
+ {
+  "id": "c-o-3352-013",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.5.2",
+  "topic": "Oxidation of alcohols",
+  "type": "explain",
+  "front": "Explain why propan-2-ol has a higher boiling point than propanone.",
+  "back": "Propan-2-ol has hydrogen bonds between its molecules (O-H group). Propanone has only dipole-dipole and van der Waals forces. Hydrogen bonds are stronger, so more energy is needed to separate propan-2-ol molecules.",
+  "marks": [
+   "propan-2-ol has <b>stronger intermolecular forces</b>",
+   "<b>hydrogen bonds between molecules</b>",
+   "propanone: <b>dipole-dipole / van der Waals</b>"
+  ],
+  "trap": "Any reference to breaking covalent bonds loses the first two marks.",
+  "source": "MS 7404/2 Nov 2021 Q03.4",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3362-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.2",
+  "topic": "Mass spectrometry",
+  "type": "definition",
+  "front": "What does the molecular ion peak in a mass spectrum tell you?",
+  "back": "The molecular ion (M<sup>+</sup>) is the whole molecule with one electron removed; its m/z (the peak furthest to the right, ignoring small isotope peaks) gives the M<sub>r</sub>. In high resolution it gives the precise mass to 4 d.p.",
+  "marks": [
+   "<b>M<sup>+</sup></b>: molecule minus one electron",
+   "its <b>m/z = M<sub>r</sub></b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.6.2",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3362-008",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.2",
+  "topic": "Mass spectrometry",
+  "type": "calculation",
+  "front": "A compound has a molecular ion at m/z 60.0573. Is it CH<sub>4</sub>N<sub>2</sub>O, C<sub>3</sub>H<sub>8</sub>O or C<sub>2</sub>H<sub>4</sub>O<sub>2</sub>? (<sup>1</sup>H 1.0078, <sup>12</sup>C 12.0000, <sup>14</sup>N 14.0031, <sup>16</sup>O 15.9949)",
+  "back": "CH<sub>4</sub>N<sub>2</sub>O = 12.0000 + 4.0312 + 28.0062 + 15.9949 = 60.0323<br>C<sub>3</sub>H<sub>8</sub>O = 36.0000 + 8.0624 + 15.9949 = 60.0573<br>C<sub>2</sub>H<sub>4</sub>O<sub>2</sub> = 24.0000 + 4.0312 + 31.9898 = 60.0210<br>Answer: C<sub>3</sub>H<sub>8</sub>O.",
+  "marks": [
+   "precise M<sub>r</sub>: <b>60.0323, 60.0573, 60.0210</b>",
+   "<b>C<sub>3</sub>H<sub>8</sub>O</b>"
+  ],
+  "trap": "",
+  "source": "Spec 3.3.6.2 (own numbers)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3363-013",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.3",
+  "topic": "Infrared spectroscopy",
+  "type": "explain",
+  "front": "Why is it hard to tell propan-1-ol from propan-2-ol by the main IR absorptions, and how can IR still be used?",
+  "back": "Both have the same bonds (O-H 3230 to 3550, C-O, C-H), so the functional group peaks are the same. Their fingerprint regions (below 1500 cm<sup>−1</sup>) differ: compare each with database spectra for an exact match.",
+  "marks": [
+   "<b>same functional groups / same bonds</b>",
+   "use the <b>fingerprint region</b>, <b>compare with known spectra</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2018 Q7.1 (indicative content)",
+  "freq": 2,
+  "img": ""
+ },
+ {
+  "id": "c-o-3363-014",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "spec": "3.3.6.3",
+  "topic": "Infrared spectroscopy",
+  "type": "data",
+  "front": "A compound C<sub>4</sub>H<sub>8</sub>O has an IR peak at 1720 cm<sup>−1</sup>, no O-H absorption and gives no silver mirror with Tollens'. Suggest its identity.",
+  "back": "C=O but no O-H, and not an aldehyde, so a ketone: butanone, CH<sub>3</sub>COCH<sub>2</sub>CH<sub>3</sub>.",
+  "marks": [
+   "<b>C=O</b> (1680 to 1750), <b>no O-H</b>",
+   "no Tollens' reaction: <b>ketone</b>, <b>butanone</b>"
+  ],
+  "trap": "",
+  "source": "MS 7404/2 Jun 2018 Q7.1; Spec 3.3.6.3",
+  "freq": 2,
+  "img": ""
+ }
+]
