@@ -25,7 +25,7 @@ Tooling note: marimo is not installed on this machine, so the step notebooks are
 | 10 | Training | done | 7 models, 5-fold card-grouped CV, 35 fold runs logged in reports/runs.csv |
 | 11 | Tuning | done | nested grouped grid search; shipped LR C=1, tick threshold 0.65 (precision >= 0.90 on CV) |
 | 12 | Evaluation | done | shipped = LR without length: hard AUC 0.883, all 0.936, ECE 0.019; GBM reference 0.879 |
-| C | Gate C | todo | |
+| C | Gate C | approved-gate | approved by the user 2026-11-29 (shipped: LR without length, threshold 0.65) |
 | 13 | Error analysis | todo | |
 | 14 | Final test | todo | |
 | 15 | Deployment | todo | |
@@ -35,6 +35,7 @@ Tooling note: marimo is not installed on this machine, so the step notebooks are
 ## Gate approvals
 - Gate A: approved 2026-11-29
 - Gate B: approved 2026-11-29
+- Gate C: approved 2026-11-29
 
 ## Step 1: data inspection
 - Source: ml/data/answers.jsonl (written for this project: four answers per card, strong, partial, misconception,
