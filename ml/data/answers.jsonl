@@ -1,0 +1,1000 @@
+{"card_id": "b-m-3151-101", "kind": "strong", "answer": "its 2 strands of polynucleotides twisted round each other into a double helix. backbone is sugar and phosphate joined by phosphodiester bonds, and the bases in the middle pair up with H bonds, A goes with T and C goes with G", "labels": [1, 1, 1, 1]}
+{"card_id": "b-m-3151-101", "kind": "partial", "answer": "two polynucleotide chains coiled into a double helix, bases pair A to T and G to C", "labels": [1, 0, 0, 1]}
+{"card_id": "b-m-3151-101", "kind": "misconception", "answer": "dna is a single strand of nucleotides folded into a helix, the bases are held together by hydrogen bonds, adenine pairs with thymine and cytosine with guanine", "labels": [0, 0, 1, 1]}
+{"card_id": "b-m-3151-101", "kind": "vague", "answer": "its a long molecule made of nucleotides that carries genetic information in genes", "labels": [0, 0, 0, 0]}
+{"card_id": "b-c-323-122", "kind": "strong", "answer": "you wash them first so the red pigment that came out of the cells you sliced through is gone, otherwise it would add to the reading. keep the same size pieces (same surface area), same vol of water and leave them in for the same time", "labels": [1, 1]}
+{"card_id": "b-c-323-122", "kind": "partial", "answer": "controls are the size of the beetroot cubes, the volume of distilled water in each tube and how long they're left in", "labels": [0, 1]}
+{"card_id": "b-c-323-122", "kind": "misconception", "answer": "washing gets rid of dirt and bacteria so the results arent contaminated. control the size of the pieces, volume of water and time", "labels": [0, 1]}
+{"card_id": "b-c-323-122", "kind": "vague", "answer": "to make it a fair test and keep everything the same", "labels": [0, 0]}
+{"card_id": "b-c-324-169", "kind": "strong", "answer": "mice are used to make them so theres animal welfare issues, some drug trials have had volunteers get really bad side effects, and they are expensive so not everyone can get the treatment", "labels": [1, 1, 1]}
+{"card_id": "b-c-324-169", "kind": "partial", "answer": "animals (mice) have to suffer to make them which is an animal rights issue. also theyre really expensive so poorer patients or countries might not get access", "labels": [1, 0, 1]}
+{"card_id": "b-c-324-169", "kind": "misconception", "answer": "they use animals. also its expensive for the NHS", "labels": [0, 0, 1]}
+{"card_id": "b-c-324-169", "kind": "vague", "answer": "some people think its wrong and against their religion", "labels": [0, 0, 0]}
+{"card_id": "b-m-3142-068", "kind": "strong", "answer": "the primary structure decides how it folds into its tertiary structure so the active site has one particular shape. only one substrate has a shape complementary to that active site so only that one can bind and make an enzyme substrate complex", "labels": [1, 1, 1]}
+{"card_id": "b-m-3142-068", "kind": "partial", "answer": "its tertiary structure makes the active site a specific shape so only one substrate is complementary to it", "labels": [1, 1, 0]}
+{"card_id": "b-m-3142-068", "kind": "misconception", "answer": "the enzyme is complementary to the substrate, they have the same shape, so they form an enzyme substrate complex like a lock and key", "labels": [0, 0, 1]}
+{"card_id": "b-m-3142-068", "kind": "vague", "answer": "because each enzyme only works on one reaction", "labels": [0, 0, 0]}
+{"card_id": "c-i-3212-011", "kind": "strong", "answer": "Si is giant covalent (macromolecular), loads of strong covalent bonds between the atoms and you have to break lots of them to melt it, takes a lot of energy", "labels": [1, 1, 1]}
+{"card_id": "c-i-3212-011", "kind": "partial", "answer": "silicon has a macromolecular structure unlike the others in period 3", "labels": [1, 0, 0]}
+{"card_id": "c-i-3212-011", "kind": "misconception", "answer": "silicon has lots of strong covalent bonds and strong intermolecular forces between the molecules so it needs loads of energy to overcome the forces", "labels": [0, 1, 0]}
+{"card_id": "c-i-3212-011", "kind": "vague", "answer": "its a metalloid so it has the strongest bonding in the period", "labels": [0, 0, 0]}
+{"card_id": "b-e-3341-110", "kind": "strong", "answer": "wall is just one layer of thin endothelial cells so short diffusion distance, they branch loads so big SA, the lumen is really narrow so rbcs go slow and are pushed against the wall, and theres gaps between the cells so fluid can get out to make tissue fluid", "labels": [1, 1, 1, 1]}
+{"card_id": "b-e-3341-110", "kind": "partial", "answer": "walls are one cell thick so the diffusion path is short, and the lumen is narrow so red blood cells squeeze through slowly", "labels": [1, 0, 1, 0]}
+{"card_id": "b-e-3341-110", "kind": "misconception", "answer": "capillaries have thin walls made of muscle so substances diffuse quickly, theyre highly branched for a large surface area and have a narrow lumen", "labels": [0, 1, 1, 0]}
+{"card_id": "b-e-3341-110", "kind": "vague", "answer": "they are small and thin so stuff can get in and out easily", "labels": [0, 0, 0, 0]}
+{"card_id": "c-i-322-024", "kind": "strong", "answer": "BaSO4 doesnt dissolve so you get a white ppt straight away even with a tiny bit of sulfate, other group 2 sulfates are more soluble so wouldnt show up well", "labels": [1, 1]}
+{"card_id": "c-i-322-024", "kind": "partial", "answer": "you get a white precipitate if sulfate is there", "labels": [0, 1]}
+{"card_id": "c-i-322-024", "kind": "misconception", "answer": "barium sulfate is very soluble and forms a white precipitate", "labels": [0, 1]}
+{"card_id": "c-i-322-024", "kind": "vague", "answer": "because barium reacts with sulfate ions", "labels": [0, 0]}
+{"card_id": "b-e-332-021", "kind": "strong", "answer": "each gill has lots of thin filaments, and the filaments are covered in lamellae (at right angles). the lamellae have a really thin epithelium and loads of capillaries", "labels": [1, 1, 1]}
+{"card_id": "b-e-332-021", "kind": "partial", "answer": "gills are made of many gill filaments which are covered in lots of lamellae to increase surface area", "labels": [1, 1, 0]}
+{"card_id": "b-e-332-021", "kind": "misconception", "answer": "gills are made of filaments which have alveoli on them with a good blood supply", "labels": [1, 0, 0]}
+{"card_id": "b-e-332-021", "kind": "vague", "answer": "fish gills have a large surface area for gas exchange and use countercurrent flow", "labels": [0, 0, 0]}
+{"card_id": "c-o-3321-006", "kind": "strong", "answer": "nonane is a straight chain so the molecules can get closer together and touch more, so van der waals between them are stronger and need more energy to overcome", "labels": [1, 1]}
+{"card_id": "c-o-3321-006", "kind": "partial", "answer": "the unbranched chains can pack more closely together than branched ones", "labels": [1, 0]}
+{"card_id": "c-o-3321-006", "kind": "misconception", "answer": "nonane has a bigger surface area so it has more bonds which need more energy to break", "labels": [0, 0]}
+{"card_id": "c-o-3321-006", "kind": "vague", "answer": "branched molecules have lower boiling points", "labels": [0, 0]}
+{"card_id": "c-p-3144-001", "kind": "strong", "answer": "the enthalpy needed to break 1 mole of a particular covalent bond with everything as gases, averaged over lots of different compounds containing that bond", "labels": [1, 1]}
+{"card_id": "c-p-3144-001", "kind": "partial", "answer": "energy needed to break one mole of a covalent bond in the gaseous state", "labels": [1, 0]}
+{"card_id": "c-p-3144-001", "kind": "misconception", "answer": "the enthalpy to break one mole of a bond in gaseous molecules, averaged out over many molecules of the same compound", "labels": [1, 0]}
+{"card_id": "c-p-3144-001", "kind": "vague", "answer": "the average energy in a bond", "labels": [0, 0]}
+{"card_id": "b-e-3341-097", "kind": "strong", "answer": "they open and close because of pressure differences either side. av valves open when atrium pressure is higher than the ventricle and shut when the ventricle goes higher. semilunar ones open when ventricle pressure is above the artery and shut when the artery pressure is higher. shutting stops blood going backwards", "labels": [1, 1, 1, 1]}
+{"card_id": "b-e-3341-097", "kind": "partial", "answer": "valves are pushed open or shut by differences in blood pressure and when they close they stop backflow", "labels": [1, 0, 0, 1]}
+{"card_id": "b-e-3341-097", "kind": "misconception", "answer": "the valves are muscles that contract to open and relax to close, which stops blood flowing backwards", "labels": [0, 0, 0, 1]}
+{"card_id": "b-e-3341-097", "kind": "vague", "answer": "the valves open to let blood through and close at the end of each heartbeat", "labels": [0, 0, 0, 0]}
+{"card_id": "c-p-3143-003", "kind": "strong", "answer": "reactants minus products for combustion: [2(-394) + 3(-286)] - (-1367) = -1646 + 1367 = -279 kJ/mol", "labels": [1, 1, 1]}
+{"card_id": "c-p-3143-003", "kind": "partial", "answer": "dH = sum of combustion of reactants - products = (2 x -394 + 3 x -286) - (-1367) = -1646 - 1367 = -3013 kJ mol-1", "labels": [1, 1, 0]}
+{"card_id": "c-p-3143-003", "kind": "misconception", "answer": "products minus reactants: -1367 - (2x-394 + 3x-286) = -1367 + 1646 = +279 kJ mol-1", "labels": [0, 1, 0]}
+{"card_id": "c-p-3143-003", "kind": "vague", "answer": "-394 - 286 - 1367 = -2047 kJ/mol", "labels": [0, 0, 0]}
+{"card_id": "b-m-3152-123", "kind": "strong", "answer": "just one band halfway (hybrid 15N/14N) so it cant be conservative, that would have given a heavy band and a light band", "labels": [1, 1]}
+{"card_id": "b-m-3152-123", "kind": "partial", "answer": "there was a single intermediate density band", "labels": [1, 0]}
+{"card_id": "b-m-3152-123", "kind": "misconception", "answer": "a heavy band and a light band were seen which ruled out semi conservative replication", "labels": [0, 0]}
+{"card_id": "b-m-3152-123", "kind": "vague", "answer": "it showed dna replication is semi-conservative", "labels": [0, 0]}
+{"card_id": "c-i-3231-023", "kind": "strong", "answer": "NaF and NaCl only give HF or HCl fumes, no redox. NaBr makes HBr then Br2 and SO2. NaI makes HI then I2 plus SO2, S and H2S. so iodide is best reducing agent then bromide then chloride then fluoride", "labels": [1, 1, 1, 1]}
+{"card_id": "c-i-3231-023", "kind": "partial", "answer": "fluoride and chloride just give steamy fumes of HF/HCl, its only acid base. bromide gives bromine and sulfur dioxide", "labels": [1, 1, 0, 0]}
+{"card_id": "c-i-3231-023", "kind": "misconception", "answer": "all of them give hydrogen halide fumes and the halogen. NaBr gives Br2 and SO2, NaI gives I2 and SO2. reducing power increases down the group", "labels": [0, 1, 0, 1]}
+{"card_id": "c-i-3231-023", "kind": "vague", "answer": "they make misty fumes of the hydrogen halide and some give coloured gases", "labels": [0, 0, 0, 0]}
+{"card_id": "b-m-317-140", "kind": "strong", "answer": "its used up to break bonds in hydrolysis and its made when molecules join in condensation reactions", "labels": [1, 1]}
+{"card_id": "b-m-317-140", "kind": "partial", "answer": "water is used in hydrolysis reactions to break down big molecules", "labels": [1, 0]}
+{"card_id": "b-m-317-140", "kind": "misconception", "answer": "it is a good solvent and has a high specific heat capacity so it keeps organisms at constant temp", "labels": [0, 0]}
+{"card_id": "b-m-317-140", "kind": "vague", "answer": "all reactions in the body happen in water", "labels": [0, 0]}
+{"card_id": "b-m-313-044", "kind": "strong", "answer": "lipase breaks the ester bonds by adding a water molecule to each, giving glycerol and 3 fatty acids", "labels": [1, 1]}
+{"card_id": "b-m-313-044", "kind": "partial", "answer": "the ester bonds between glycerol and the fatty acids are broken by lipase", "labels": [1, 0]}
+{"card_id": "b-m-313-044", "kind": "misconception", "answer": "lipase adds water to break the glycosidic bonds forming glycerol and fatty acids", "labels": [0, 1]}
+{"card_id": "b-m-313-044", "kind": "vague", "answer": "lipase breaks the triglyceride into smaller molecules", "labels": [0, 0]}
+{"card_id": "c-i-3231-001", "kind": "strong", "answer": "how strongly an atom pulls the shared bonding pair of electrons towards itself in a covalent bond", "labels": [1, 1]}
+{"card_id": "c-i-3231-001", "kind": "partial", "answer": "the ability of an atom to attract electrons", "labels": [1, 0]}
+{"card_id": "c-i-3231-001", "kind": "misconception", "answer": "the power of an atom to attract a lone pair of electrons", "labels": [1, 0]}
+{"card_id": "c-i-3231-001", "kind": "vague", "answer": "how electronegative an element is, fluorine is the highest", "labels": [0, 0]}
+{"card_id": "c-o-3331-004", "kind": "strong", "answer": "use KCN in ethanol/water and heat under reflux, gives butanenitrile CH3CH2CH2CN. its useful cos it adds an extra carbon to the chain", "labels": [1, 1, 1]}
+{"card_id": "c-o-3331-004", "kind": "partial", "answer": "potassium cyanide in aqueous ethanol, makes butanenitrile which has one more carbon in the chain", "labels": [1, 0, 1]}
+{"card_id": "c-o-3331-004", "kind": "misconception", "answer": "CN- ions, heat under reflux, makes propanenitrile", "labels": [0, 1, 0]}
+{"card_id": "c-o-3331-004", "kind": "vague", "answer": "nucleophilic substitution with cyanide to make a nitrile", "labels": [0, 0, 0]}
+{"card_id": "b-m-311-003", "kind": "strong", "answer": "when water is added to split the bond joining two molecules", "labels": [1, 1]}
+{"card_id": "b-m-311-003", "kind": "partial", "answer": "a reaction that uses water", "labels": [0, 1]}
+{"card_id": "b-m-311-003", "kind": "misconception", "answer": "when water is used to break hydrogen bonds", "labels": [0, 1]}
+{"card_id": "b-m-311-003", "kind": "vague", "answer": "the opposite of condensation", "labels": [0, 0]}
+{"card_id": "c-p-3155-002", "kind": "strong", "answer": "the curve stays the same since temp hasnt changed, but Ea is lowered so it moves left on the graph. that means more particles have energy above Ea so you get more successful collisions per second", "labels": [1, 1, 1]}
+{"card_id": "c-p-3155-002", "kind": "partial", "answer": "more molecules have energy greater than or equal to the activation energy so there are more frequent successful collisions", "labels": [0, 1, 1]}
+{"card_id": "c-p-3155-002", "kind": "misconception", "answer": "the catalyst shifts the curve to the right so more molecules have energy above Ea, giving more successful collisions per unit time", "labels": [0, 1, 1]}
+{"card_id": "c-p-3155-002", "kind": "vague", "answer": "a catalyst provides an alternative route so the reaction is faster", "labels": [0, 0, 0]}
+{"card_id": "c-o-3351-012", "kind": "strong", "answer": "2 ethanols made, so (2x46.0)/180.0 x 100 = 51.1%", "labels": [1, 1]}
+{"card_id": "c-o-3351-012", "kind": "partial", "answer": "atom economy = 92.0/180.0 x 100 = 51%", "labels": [1, 0]}
+{"card_id": "c-o-3351-012", "kind": "misconception", "answer": "46.0/180.0 x 100 = 25.6%", "labels": [0, 0]}
+{"card_id": "c-o-3351-012", "kind": "vague", "answer": "its low because CO2 is a waste product", "labels": [0, 0]}
+{"card_id": "b-g-344-088", "kind": "strong", "answer": "individuals with useful features survive better and have more offspring, so over loads of generations the alleles for those features get more common in the population", "labels": [1, 1]}
+{"card_id": "b-g-344-088", "kind": "partial", "answer": "organisms with advantageous characteristics are more likely to survive and reproduce", "labels": [1, 0]}
+{"card_id": "b-g-344-088", "kind": "misconception", "answer": "organisms adapt to their environment during their life and pass these adaptations to their offspring", "labels": [0, 0]}
+{"card_id": "b-g-344-088", "kind": "vague", "answer": "survival of the fittest", "labels": [0, 0]}
+{"card_id": "b-c-3213-057", "kind": "strong", "answer": "homogenise the tissue in cold isotonic buffer to break cells open, filter out the debris, then spin at low speed so the nuclei (heaviest) go to the bottom as a pellet, then take the supernatant and spin it faster and faster to get mitochondria then ER then ribosomes", "labels": [1, 1, 1, 1]}
+{"card_id": "b-c-3213-057", "kind": "partial", "answer": "blend the cells, then centrifuge, the heaviest organelles form a pellet first, then the supernatant is spun at higher speeds", "labels": [1, 0, 1, 1]}
+{"card_id": "b-c-3213-057", "kind": "misconception", "answer": "cells are broken up in a blender then filtered. centrifuge at high speed first so the lightest organelles like ribosomes come out first, then slower speeds for bigger ones", "labels": [1, 0, 0, 1]}
+{"card_id": "b-c-3213-057", "kind": "vague", "answer": "it separates organelles using a centrifuge based on their density", "labels": [0, 0, 0, 0]}
+{"card_id": "c-p-3142-009", "kind": "strong", "answer": "q = mc dT = 50 x 4.18 x 43 = 8987 J = 8.99 kJ. moles CuSO4 = 0.05 (zinc is in excess). dH = -8.987/0.05 = -180 kJ/mol", "labels": [1, 1, 1]}
+{"card_id": "c-p-3142-009", "kind": "partial", "answer": "q = 50.0 x 4.18 x 43.0 = 8987 J, dH = -8987/0.05 = -179740 kJ mol-1", "labels": [1, 1, 0]}
+{"card_id": "c-p-3142-009", "kind": "misconception", "answer": "q = 50 x 4.18 x 43 = 8987 J. moles of Zn used up = 0.1 so dH = -89.9 kJ/mol", "labels": [1, 0, 0]}
+{"card_id": "c-p-3142-009", "kind": "vague", "answer": "its exothermic so dH is negative, about -43 kJ", "labels": [0, 0, 0]}
+{"card_id": "b-g-343-062", "kind": "strong", "answer": "10 means 5 pairs so gametes 2^5 = 32 combos, then zygotes 32 x 32 = 1024", "labels": [1, 1, 1]}
+{"card_id": "b-g-343-062", "kind": "partial", "answer": "n = 5 so 2^5 = 32 possible gametes", "labels": [1, 1, 0]}
+{"card_id": "b-g-343-062", "kind": "misconception", "answer": "2^10 = 1024 gamete combinations, and zygotes 1024 x 1024", "labels": [0, 0, 0]}
+{"card_id": "b-g-343-062", "kind": "vague", "answer": "lots of combinations because of independent segregation", "labels": [0, 0, 0]}
+{"card_id": "c-i-322-011", "kind": "strong", "answer": "Mg ox state goes 0 to +2 so it loses 2 electrons (oxidised), and Ti goes from +4 down to 0 so it gains them. mg gives electrons away so its the reducing agent", "labels": [1, 1]}
+{"card_id": "c-i-322-011", "kind": "partial", "answer": "magnesium is oxidised from 0 to +2 because it loses electrons", "labels": [1, 0]}
+{"card_id": "c-i-322-011", "kind": "misconception", "answer": "Mg gains electrons and goes from 0 to -2 so it reduces the titanium", "labels": [0, 0]}
+{"card_id": "c-i-322-011", "kind": "vague", "answer": "because magnesium is more reactive than titanium so it displaces it", "labels": [0, 0]}
+{"card_id": "b-e-3341-085", "kind": "strong", "answer": "in the lungs co2 diffuses out of the blood so the pH goes up, which raises haemoglobins affinity for o2 (curve shifts left) so it loads more oxygen", "labels": [1, 1, 1]}
+{"card_id": "b-e-3341-085", "kind": "partial", "answer": "carbon dioxide leaves the blood at the lungs", "labels": [1, 0, 0]}
+{"card_id": "b-e-3341-085", "kind": "misconception", "answer": "in the lungs theres high co2 which lowers the pH and increases affinity so more oxygen loads", "labels": [0, 0, 1]}
+{"card_id": "b-e-3341-085", "kind": "vague", "answer": "the bohr effect shifts the dissociation curve", "labels": [0, 0, 0]}
+{"card_id": "c-o-3323-009", "kind": "strong", "answer": "S = 2% of 1x10^6 g = 20000 g, /32.1 = 623 mol S so 623 mol SO2. 1:1 so 623 mol CaCO3 x 100.1 = 62400 g = 62 kg", "labels": [1, 1]}
+{"card_id": "c-o-3323-009", "kind": "partial", "answer": "mass sulfur 20000 g, moles = 20000/32.1 = 623 mol. mass CaCO3 = 623 x 100 = 62300 kg", "labels": [1, 0]}
+{"card_id": "c-o-3323-009", "kind": "misconception", "answer": "2% of 1 tonne is 20 kg, moles = 20/32.1 = 0.623, mass caco3 = 0.623 x 100.1 = 62.4 g", "labels": [0, 0]}
+{"card_id": "c-o-3323-009", "kind": "vague", "answer": "you need 1:1 so 1 tonne of CaCO3", "labels": [0, 0]}
+{"card_id": "b-e-3341-102", "kind": "strong", "answer": "5.2 dm3 is 5200 cm3, 5200/65 = 80 cm3", "labels": [1, 1]}
+{"card_id": "b-e-3341-102", "kind": "partial", "answer": "5.2 dm3 = 5200 cm3, so SV = 5200 x 65 = 338000 cm3", "labels": [1, 0]}
+{"card_id": "b-e-3341-102", "kind": "misconception", "answer": "SV = 5.2/65 = 0.08 cm3", "labels": [0, 0]}
+{"card_id": "b-e-3341-102", "kind": "vague", "answer": "stroke volume = cardiac output x heart rate", "labels": [0, 0]}
+{"card_id": "b-m-316-136", "kind": "strong", "answer": "atp is unstable and gets hydrolysed really quickly so its only an immediate energy source not long term, it just gets remade constantly. the long term stores are things like glycogen starch and fat (triglycerides)", "labels": [1, 1, 1]}
+{"card_id": "b-m-316-136", "kind": "partial", "answer": "ATP is an unstable molecule so it isnt used as a long-term store, instead its constantly made again from ADP and Pi", "labels": [1, 1, 0]}
+{"card_id": "b-m-316-136", "kind": "misconception", "answer": "atp is too big and insoluble so it would affect water potential, cells store glycogen and lipids instead", "labels": [0, 0, 1]}
+{"card_id": "b-m-316-136", "kind": "vague", "answer": "because ATP releases energy in small amounts", "labels": [0, 0, 0]}
+{"card_id": "b-m-3141-053", "kind": "strong", "answer": "the polypeptide folds up even more into a specific 3d shape, held in place by h bonds, ionic bonds and disulfide bridges which form between the R groups", "labels": [1, 1, 1]}
+{"card_id": "b-m-3141-053", "kind": "partial", "answer": "further folding of the chain into a 3D shape, held by hydrogen bonds, ionic bonds and disulphide bridges", "labels": [1, 1, 0]}
+{"card_id": "b-m-3141-053", "kind": "misconception", "answer": "the alpha helices and beta sheets fold into a 3d shape held together by hydrogen bonds only", "labels": [1, 0, 0]}
+{"card_id": "b-m-3141-053", "kind": "vague", "answer": "its the overall shape of the protein, like globular or fibrous", "labels": [0, 0, 0]}
+{"card_id": "c-p-3135-005", "kind": "strong", "answer": "BF3 trigonal planar at 120, BeCl2 is linear so 180", "labels": [1, 1]}
+{"card_id": "c-p-3135-005", "kind": "partial", "answer": "bf3 is trigonal planar with 120 degree bonds, becl2 is bent at 104.5", "labels": [1, 0]}
+{"card_id": "c-p-3135-005", "kind": "misconception", "answer": "BF3 is trigonal pyramidal 107 degrees because of a lone pair on boron and BeCl2 is bent", "labels": [0, 0]}
+{"card_id": "c-p-3135-005", "kind": "vague", "answer": "they spread out so electron pairs are as far apart as possible", "labels": [0, 0]}
+{"card_id": "b-c-322-079", "kind": "strong", "answer": "a lump of abnormal cells made when cell division (mitosis) goes out of control", "labels": [1, 1]}
+{"card_id": "b-c-322-079", "kind": "partial", "answer": "when cells divide by mitosis uncontrollably", "labels": [0, 1]}
+{"card_id": "b-c-322-079", "kind": "misconception", "answer": "a mass of cells which is always cancerous and spreads around the body", "labels": [1, 0]}
+{"card_id": "b-c-322-079", "kind": "vague", "answer": "cancer", "labels": [0, 0]}
+{"card_id": "b-e-332-040", "kind": "strong", "answer": "they pull in opposite directions, when one set contracts the other relaxes", "labels": [1, 1]}
+{"card_id": "b-e-332-040", "kind": "partial", "answer": "when the external intercostals contract the internal ones relax", "labels": [0, 1]}
+{"card_id": "b-e-332-040", "kind": "misconception", "answer": "they both contract at the same time to move the ribs up", "labels": [0, 0]}
+{"card_id": "b-e-332-040", "kind": "vague", "answer": "they are muscles between the ribs used in breathing", "labels": [0, 0]}
+{"card_id": "c-p-3125-024", "kind": "strong", "answer": "H+ + OH- -> H2O and CO3 2- + 2H+ -> CO2 + H2O", "labels": [1, 1]}
+{"card_id": "c-p-3125-024", "kind": "partial", "answer": "H+(aq) + OH-(aq) -> H2O(l), and for carbonate CO3 2- + H+ -> CO2 + H2O", "labels": [1, 0]}
+{"card_id": "c-p-3125-024", "kind": "misconception", "answer": "HCl + NaOH -> NaCl + H2O and Na2CO3 + 2HCl -> 2NaCl + CO2 + H2O", "labels": [0, 0]}
+{"card_id": "c-p-3125-024", "kind": "vague", "answer": "acid + alkali gives salt and water, acid + carbonate gives salt water and carbon dioxide", "labels": [0, 0]}
+{"card_id": "c-i-322-027", "kind": "strong", "answer": "add some dilute sulfuric acid. barium chloride gives a white precipitate, sodium chloride stays a colourless solution with no change", "labels": [1, 1, 1]}
+{"card_id": "c-i-322-027", "kind": "partial", "answer": "add sodium sulfate solution, BaCl2 goes cloudy white", "labels": [1, 1, 0]}
+{"card_id": "c-i-322-027", "kind": "misconception", "answer": "add silver nitrate, barium chloride gives a white precipitate and sodium chloride doesnt", "labels": [0, 0, 0]}
+{"card_id": "c-i-322-027", "kind": "vague", "answer": "do a flame test", "labels": [0, 0, 0]}
+{"card_id": "b-e-332-049", "kind": "strong", "answer": "the surfaces are wet and thin so if they were on the outside wed lose loads of water by evaporation, keeping them inside cuts down water loss", "labels": [1, 1]}
+{"card_id": "b-e-332-049", "kind": "partial", "answer": "so the body doesnt lose much water through them", "labels": [0, 1]}
+{"card_id": "b-e-332-049", "kind": "misconception", "answer": "so they are protected from damage and infection and kept at body temperature", "labels": [0, 0]}
+{"card_id": "b-e-332-049", "kind": "vague", "answer": "because the lungs are inside the chest", "labels": [0, 0]}
+{"card_id": "c-p-3133-003", "kind": "strong", "answer": "conduct cos the delocalised electrons can move through the structure and carry charge. malleable because the layers of positive ions can slide past each other and the delocalised electrons still hold them together so the bonding isnt broken", "labels": [1, 1]}
+{"card_id": "c-p-3133-003", "kind": "partial", "answer": "they have delocalised electrons which are free to move and carry the current", "labels": [1, 0]}
+{"card_id": "c-p-3133-003", "kind": "misconception", "answer": "metals conduct because the ions move and carry charge, and they are malleable because the bonds are weak", "labels": [0, 0]}
+{"card_id": "c-p-3133-003", "kind": "vague", "answer": "metallic bonding is strong", "labels": [0, 0]}
+{"card_id": "b-c-323-116", "kind": "strong", "answer": "change = 2.20 - 2.50 = -0.30, divide by original 2.50, x100 = -12.0%", "labels": [1, 1]}
+{"card_id": "b-c-323-116", "kind": "partial", "answer": "(2.20 - 2.50)/2.50 x 100 = 12%", "labels": [1, 0]}
+{"card_id": "b-c-323-116", "kind": "misconception", "answer": "0.30/2.20 x 100 = 13.6% decrease", "labels": [0, 0]}
+{"card_id": "b-c-323-116", "kind": "vague", "answer": "it lost 0.3 g so it decreased", "labels": [0, 0]}
+{"card_id": "b-m-3141-049", "kind": "strong", "answer": "the NH2 of one amino acid and the COOH of another join in a condensation reaction and a water is given off", "labels": [1, 1]}
+{"card_id": "b-m-3141-049", "kind": "partial", "answer": "a condensation reaction where water is removed", "labels": [1, 0]}
+{"card_id": "b-m-3141-049", "kind": "misconception", "answer": "hydrolysis between the carboxyl group and amine group of two amino acids", "labels": [0, 1]}
+{"card_id": "b-m-3141-049", "kind": "vague", "answer": "two amino acids join together to make a dipeptide", "labels": [0, 0]}
+{"card_id": "b-m-3141-051", "kind": "strong", "answer": "its the order of amino acids in the polypeptide, linked by peptide bonds that form by condensation", "labels": [1, 1, 1]}
+{"card_id": "b-m-3141-051", "kind": "partial", "answer": "the sequence of amino acids joined together with peptide bonds", "labels": [1, 1, 0]}
+{"card_id": "b-m-3141-051", "kind": "misconception", "answer": "the amino acid base sequence in a chain held by peptide bonds", "labels": [0, 1, 0]}
+{"card_id": "b-m-3141-051", "kind": "vague", "answer": "a chain of amino acids", "labels": [0, 0, 0]}
+{"card_id": "c-i-322-021", "kind": "strong", "answer": "1 tonne = 1x10^6 g, /64.1 = 15600 mol SO2, same for CaCO3 so 15600 x 100.1 = 1.56x10^6 g = 1.56 t", "labels": [1, 1, 1]}
+{"card_id": "c-i-322-021", "kind": "partial", "answer": "1.00 x 10^6 g / 64.1 = 1.56 x 10^4 mol. mass = 1.56 x 10^4 x 100.1 = 1.56 x 10^6 kg", "labels": [1, 1, 0]}
+{"card_id": "c-i-322-021", "kind": "misconception", "answer": "1 / 64.1 = 0.0156 mol, x 100.1 = 1.56 g", "labels": [0, 0, 0]}
+{"card_id": "c-i-322-021", "kind": "vague", "answer": "you need about the same mass of CaCO3, 1 tonne", "labels": [0, 0, 0]}
+{"card_id": "b-g-346-127", "kind": "strong", "answer": "they rip out hedgerows, grow one crop over huge areas (monoculture), spray pesticides and herbicides, drain wetlands and fill ponds, and let animals overgraze", "labels": [1, 1, 1, 1, 1]}
+{"card_id": "b-g-346-127", "kind": "partial", "answer": "removing hedges to make bigger fields and planting monocultures", "labels": [1, 1, 0, 0, 0]}
+{"card_id": "b-g-346-127", "kind": "misconception", "answer": "they grow one crop only and use pesticides, and they plant lots of hedgerows which takes up space", "labels": [0, 1, 1, 0, 0]}
+{"card_id": "b-g-346-127", "kind": "vague", "answer": "farming destroys habitats and uses chemicals", "labels": [0, 0, 0, 0, 0]}
+{"card_id": "b-e-333-061", "kind": "strong", "answer": "endopeptidases chop the protein in the middle into lots of smaller bits so theres way more ends for the exopeptidases to work on", "labels": [1, 1]}
+{"card_id": "b-e-333-061", "kind": "partial", "answer": "endopeptidases create more ends of polypeptide chains", "labels": [1, 0]}
+{"card_id": "b-e-333-061", "kind": "misconception", "answer": "endopeptidases break the protein into amino acids so exopeptidases dont have to do as much", "labels": [0, 0]}
+{"card_id": "b-e-333-061", "kind": "vague", "answer": "they work together to digest protein faster", "labels": [0, 0]}
+{"card_id": "c-p-3122-007", "kind": "strong", "answer": "1 g H2 is 1/2 = 0.5 mol, 1 dm3 is 1/24 = 0.042 mol, so the 1 g has way more molecules", "labels": [1, 1]}
+{"card_id": "c-p-3122-007", "kind": "partial", "answer": "1.00 g hydrogen is 0.5 mol so it has more", "labels": [1, 0]}
+{"card_id": "c-p-3122-007", "kind": "misconception", "answer": "1 g of H2 = 1/1 = 1 mol, 1 dm3 = 1/24 = 0.0417 mol so 1 g has more", "labels": [0, 1]}
+{"card_id": "c-p-3122-007", "kind": "vague", "answer": "they have the same number since its the same gas", "labels": [0, 0]}
+{"card_id": "c-p-3141-001", "kind": "strong", "answer": "its the heat energy change at constant pressure, standard conditions are 100 kPa and a stated temp, normally 298 K", "labels": [1, 1]}
+{"card_id": "c-p-3141-001", "kind": "partial", "answer": "standard conditions are 100 kPa and 298 K", "labels": [0, 1]}
+{"card_id": "c-p-3141-001", "kind": "misconception", "answer": "heat energy change measured at constant pressure, standard conditions are 1 atm and 25 degrees", "labels": [1, 0]}
+{"card_id": "c-p-3141-001", "kind": "vague", "answer": "the energy given out or taken in by a reaction", "labels": [0, 0]}
+{"card_id": "b-e-331-003", "kind": "strong", "answer": "SA = 6 x 9 = 54 cm2, vol = 27 cm3, so SA:V = 54/27 = 2:1", "labels": [1, 1, 1]}
+{"card_id": "b-e-331-003", "kind": "partial", "answer": "surface area 54 cm2, volume 27 cm3", "labels": [1, 1, 0]}
+{"card_id": "b-e-331-003", "kind": "misconception", "answer": "SA = 54 cm2 and volume = 27 cm3 so the ratio is 27/54 = 0.5:1", "labels": [1, 1, 0]}
+{"card_id": "b-e-331-003", "kind": "vague", "answer": "SA = 3 x 3 = 9, V = 27", "labels": [0, 0, 0]}
+{"card_id": "b-c-3213-053", "kind": "strong", "answer": "electrons have a much shorter wavelength than light so you can tell apart two points that are closer together, so better resolution", "labels": [1, 1]}
+{"card_id": "b-c-3213-053", "kind": "partial", "answer": "electrons have a smaller wavelength than light", "labels": [1, 0]}
+{"card_id": "b-c-3213-053", "kind": "misconception", "answer": "the electron microscope has a shorter wavelength so it has higher resolution and magnification", "labels": [0, 1]}
+{"card_id": "b-c-3213-053", "kind": "vague", "answer": "it uses electrons instead of light so you can see smaller things", "labels": [0, 0]}
+{"card_id": "c-i-rp4-014", "kind": "strong", "answer": "acidified silver nitrate, the NaI one goes yellow ppt and the Na2SO4 one has no visible change", "labels": [1, 1]}
+{"card_id": "c-i-rp4-014", "kind": "partial", "answer": "add silver nitrate with nitric acid, NaI makes a yellow precipitate", "labels": [1, 0]}
+{"card_id": "c-i-rp4-014", "kind": "misconception", "answer": "add silver nitrate: NaI gives a cream precipitate, Na2SO4 gives a white precipitate", "labels": [0, 0]}
+{"card_id": "c-i-rp4-014", "kind": "vague", "answer": "test for the iodide and sulfate ions", "labels": [0, 0]}
+{"card_id": "c-o-3332-005", "kind": "strong", "answer": "you get but-1-ene and also but-2-ene as both E and Z isomers, cos the H can come off either carbon next to the C-Br", "labels": [1, 1]}
+{"card_id": "c-o-3332-005", "kind": "partial", "answer": "but-1-ene", "labels": [1, 0]}
+{"card_id": "c-o-3332-005", "kind": "misconception", "answer": "but-1-ene and butan-2-ol", "labels": [1, 0]}
+{"card_id": "c-o-3332-005", "kind": "vague", "answer": "an alkene and water and KBr", "labels": [0, 0]}
+{"card_id": "b-e-3341-093", "kind": "strong", "answer": "kidney -> renal vein -> vena cava -> right atrium -> right ventricle -> pulmonary artery -> lungs", "labels": [1, 1, 1]}
+{"card_id": "b-e-3341-093", "kind": "partial", "answer": "leaves the kidney in the renal vein and goes back to the heart then to the lungs", "labels": [1, 0, 0]}
+{"card_id": "b-e-3341-093", "kind": "misconception", "answer": "renal vein, vena cava, left atrium, left ventricle, pulmonary vein to the lungs", "labels": [1, 0, 0]}
+{"card_id": "b-e-3341-093", "kind": "vague", "answer": "through the veins back to the heart which pumps it to the lungs", "labels": [0, 0, 0]}
+{"card_id": "b-m-3142-066", "kind": "strong", "answer": "both have the substrate binding to the active site to make an ES complex. but in induced fit the active site changes shape around the substrate, in lock and key its rigid and doesnt change", "labels": [1, 1]}
+{"card_id": "b-m-3142-066", "kind": "partial", "answer": "in both models an enzyme substrate complex is formed", "labels": [1, 0]}
+{"card_id": "b-m-3142-066", "kind": "misconception", "answer": "both have a complementary active site that the substrate binds to forming an E-S complex. difference is induced fit is a newer model", "labels": [1, 0]}
+{"card_id": "b-m-3142-066", "kind": "vague", "answer": "lock and key is the old model and induced fit is the new one", "labels": [0, 0]}
+{"card_id": "b-e-3342-139", "kind": "strong", "answer": "at the source companion cells actively load sucrose into the sieve tubes (co transport with H+). that lowers the water potential so water comes in from the xylem by osmosis and the hydrostatic pressure goes up. at the sink sucrose is taken out and used in respiration or turned to starch so the pressure there is lower. so theres a pressure gradient and the sap moves by mass flow source to sink", "labels": [1, 1, 1, 1, 1]}
+{"card_id": "b-e-3342-139", "kind": "partial", "answer": "sucrose is actively transported into the phloem by companion cells, this lowers the water potential so water moves in from the xylem by osmosis which raises the hydrostatic pressure", "labels": [1, 1, 1, 0, 0]}
+{"card_id": "b-e-3342-139", "kind": "misconception", "answer": "sucrose is pumped into the sieve tubes at the source which raises the water potential, so water leaves. at the sink sucrose is used up. sap moves from the source to the sink down a pressure gradient by mass flow", "labels": [1, 0, 0, 1, 1]}
+{"card_id": "b-e-3342-139", "kind": "vague", "answer": "sugars made in photosynthesis are transported in the phloem from leaves to where they are needed, cohesion and tension pull it along", "labels": [0, 0, 0, 0, 0]}
+{"card_id": "c-o-3313-010", "kind": "strong", "answer": "on the left carbon, ethyl beats methyl cos at the 2nd atom its C,H,H vs H,H,H. on the right carbon Cl beats H (bigger atomic number). the two higher priority groups are on opposite sides so its E", "labels": [1, 1, 1]}
+{"card_id": "c-o-3313-010", "kind": "partial", "answer": "Cl has higher priority than H. the high priority groups are on opposite sides so E isomer", "labels": [0, 1, 1]}
+{"card_id": "c-o-3313-010", "kind": "misconception", "answer": "ethyl is the bigger group so it has priority, Cl is higher than H. the priority groups are on opposite sides so its Z", "labels": [0, 1, 0]}
+{"card_id": "c-o-3313-010", "kind": "vague", "answer": "its E/Z isomerism because of the C=C which cant rotate", "labels": [0, 0, 0]}
+{"card_id": "b-g-345-112", "kind": "strong", "answer": "make antibodies against a protein like albumin from one species, then add them to the same protein from the other species. the more antibodies that bind (more precipitate) the more alike the proteins are so the more closely related", "labels": [1, 1, 1]}
+{"card_id": "b-g-345-112", "kind": "partial", "answer": "you take a protein from species A and inject it to make antibodies against it", "labels": [1, 0, 0]}
+{"card_id": "b-g-345-112", "kind": "misconception", "answer": "antibodies made against species A protein are mixed with species B protein. if more precipitate forms the species are less closely related", "labels": [1, 1, 0]}
+{"card_id": "b-g-345-112", "kind": "vague", "answer": "compare immunological differences between the species", "labels": [0, 0, 0]}
+{"card_id": "c-p-3131-005", "kind": "strong", "answer": "its a giant ionic lattice with strong electrostatic attraction between the Na+ and F- ions which are oppositely charged, so it takes loads of energy to overcome", "labels": [1, 1]}
+{"card_id": "c-p-3131-005", "kind": "partial", "answer": "there are strong electrostatic attractions between the oppositely charged sodium and fluoride ions", "labels": [1, 0]}
+{"card_id": "c-p-3131-005", "kind": "misconception", "answer": "it has strong ionic bonds and strong intermolecular forces between the NaF molecules that need lots of energy to break", "labels": [0, 0]}
+{"card_id": "c-p-3131-005", "kind": "vague", "answer": "ionic compounds have high melting points", "labels": [0, 0]}
+{"card_id": "b-g-342-035", "kind": "strong", "answer": "functional RNA like rRNA and tRNA, and genes get transcribed into mRNA too", "labels": [1, 1, 1]}
+{"card_id": "b-g-342-035", "kind": "partial", "answer": "transfer RNA", "labels": [0, 1, 0]}
+{"card_id": "b-g-342-035", "kind": "misconception", "answer": "genes can code for carbohydrates and lipids as well", "labels": [0, 0, 0]}
+{"card_id": "b-g-342-035", "kind": "vague", "answer": "enzymes and hormones", "labels": [0, 0, 0]}
+{"card_id": "b-e-3341-101", "kind": "strong", "answer": "HR = 60/0.8 = 75 bpm. SV = 130 - 55 = 75 cm3. CO = 75 x 75 = 5625 cm3/min", "labels": [1, 1, 1]}
+{"card_id": "b-e-3341-101", "kind": "partial", "answer": "heart rate is 60/0.80 = 75 beats per min, stroke volume is 130-55 = 75 cm3", "labels": [1, 1, 0]}
+{"card_id": "b-e-3341-101", "kind": "misconception", "answer": "heart rate = 0.8 x 60 = 48, SV = 75 cm3, CO = 48 x 75 = 3600 cm3 per min", "labels": [0, 1, 0]}
+{"card_id": "b-e-3341-101", "kind": "vague", "answer": "SV = 130 + 55 = 185 cm3", "labels": [0, 0, 0]}
+{"card_id": "c-p-3113-008", "kind": "strong", "answer": "IE goes down down the group. outer electron is in a higher shell, further out and more shielded, so even though theres more protons the nucleus attracts it less", "labels": [1, 1]}
+{"card_id": "c-p-3113-008", "kind": "partial", "answer": "it decreases because the atoms get bigger with more shells of electrons", "labels": [1, 0]}
+{"card_id": "c-p-3113-008", "kind": "misconception", "answer": "it increases because the nuclear charge increases so the electrons are held more strongly", "labels": [0, 0]}
+{"card_id": "c-p-3113-008", "kind": "vague", "answer": "ionisation energy decreases going down group 2", "labels": [0, 0]}
+{"card_id": "b-g-346-119", "kind": "strong", "answer": "how many different species there are in a community", "labels": [1, 1]}
+{"card_id": "b-g-346-119", "kind": "partial", "answer": "the number of different species present", "labels": [1, 0]}
+{"card_id": "b-g-346-119", "kind": "misconception", "answer": "number of different species in a population", "labels": [1, 0]}
+{"card_id": "b-g-346-119", "kind": "vague", "answer": "how many types of organisms there are and how evenly they are spread", "labels": [0, 0]}
+{"card_id": "b-m-312-021", "kind": "strong", "answer": "boil with dilute HCl to break the glycosidic bonds, neutralise with sodium hydrogencarbonate, then heat with benedicts again and it goes brick red if a non reducing sugar was there", "labels": [1, 1, 1]}
+{"card_id": "b-m-312-021", "kind": "partial", "answer": "heat with Benedicts solution again and if it turns red there was a non reducing sugar", "labels": [0, 1, 1]}
+{"card_id": "b-m-312-021", "kind": "misconception", "answer": "add acid to hydrolyse it then heat with Benedict's, positive result goes from blue to orange/red", "labels": [0, 1, 1]}
+{"card_id": "b-m-312-021", "kind": "vague", "answer": "do the iodine test instead", "labels": [0, 0, 0]}
+{"card_id": "b-m-3142-087", "kind": "strong", "answer": "3.2 is an anomaly so leave it out, (12.1+12.5+12.3)/3 = 12.3 cm3", "labels": [1, 1]}
+{"card_id": "b-m-3142-087", "kind": "partial", "answer": "ignore the 3.2 since it doesnt fit the others", "labels": [1, 0]}
+{"card_id": "b-m-3142-087", "kind": "misconception", "answer": "(12.1 + 12.5 + 3.2 + 12.3)/4 = 10.0 cm3", "labels": [0, 0]}
+{"card_id": "b-m-3142-087", "kind": "vague", "answer": "repeat the experiment and take the average", "labels": [0, 0]}
+{"card_id": "c-o-3331-016", "kind": "strong", "answer": "mass bromobutane = 3.00 x 1.27 = 3.81 g, mol = 3.81/136.9 = 0.0278. theoretical butanol = 0.0278 x 74 = 2.06 g. yield = 1.32/2.06 x 100 = 64.1%", "labels": [1, 1, 1]}
+{"card_id": "c-o-3331-016", "kind": "partial", "answer": "3.81 g, n = 0.0278 mol so max mass of alcohol 2.06 g", "labels": [1, 1, 0]}
+{"card_id": "c-o-3331-016", "kind": "misconception", "answer": "moles = 3.00/136.9 = 0.0219, x 74 = 1.62 g, yield = 1.32/1.62 x 100 = 81.5%", "labels": [0, 0, 0]}
+{"card_id": "c-o-3331-016", "kind": "vague", "answer": "1.32/3.00 x 100 = 44%", "labels": [0, 0, 0]}
+{"card_id": "c-i-3232-014", "kind": "strong", "answer": "turns brown because the chlorate(I) oxidises the iodide ions to iodine", "labels": [1, 1, 1]}
+{"card_id": "c-i-3232-014", "kind": "partial", "answer": "goes brown from the iodine that forms", "labels": [1, 1, 0]}
+{"card_id": "c-i-3232-014", "kind": "misconception", "answer": "a purple solution forms because I- ions are oxidised", "labels": [0, 0, 1]}
+{"card_id": "c-i-3232-014", "kind": "vague", "answer": "a reaction happens and the colour changes", "labels": [0, 0, 0]}
+{"card_id": "b-c-3212-032", "kind": "strong", "answer": "the thicker capsule covers the murein so phagocytes cant bind to it as easily, so less phagocytosis and the bacteria survive and keep dividing by binary fission", "labels": [1, 1]}
+{"card_id": "b-c-3212-032", "kind": "partial", "answer": "phagocytes find it harder to attach to the murein in the wall", "labels": [1, 0]}
+{"card_id": "b-c-3212-032", "kind": "misconception", "answer": "phagocytes are less likely to bind to the murein so the bacteria survive and divide by mitosis", "labels": [1, 0]}
+{"card_id": "b-c-3212-032", "kind": "vague", "answer": "the capsule protects the bacteria", "labels": [0, 0]}
+{"card_id": "b-e-3342-134", "kind": "strong", "answer": "some of the water the shoot takes up gets used for photosynthesis or keeping cells turgid, so uptake isnt the same as the water lost", "labels": [1, 1]}
+{"card_id": "b-e-3342-134", "kind": "partial", "answer": "some water is used up in photosynthesis", "labels": [1, 0]}
+{"card_id": "b-e-3342-134", "kind": "misconception", "answer": "because some water evaporates from the potometer itself", "labels": [0, 0]}
+{"card_id": "b-e-3342-134", "kind": "vague", "answer": "potometers are not very accurate", "labels": [0, 0]}
+{"card_id": "c-i-322-009", "kind": "strong", "answer": "M + 2H2O -> M(OH)2 + H2. pH goes up down the group as the hydroxides get more soluble so theres more OH- in solution", "labels": [1, 1, 1]}
+{"card_id": "c-i-322-009", "kind": "partial", "answer": "M + 2H2O gives M(OH)2 + H2, and the solution gets more alkaline going down", "labels": [1, 1, 0]}
+{"card_id": "c-i-322-009", "kind": "misconception", "answer": "M(s) + 2H2O(l) -> M(OH)2(aq) + H2(g). pH decreases down the group because the hydroxides get less soluble", "labels": [1, 0, 0]}
+{"card_id": "c-i-322-009", "kind": "vague", "answer": "they react to form an alkali and hydrogen", "labels": [0, 0, 0]}
+{"card_id": "b-c-323-110", "kind": "strong", "answer": "microvilli are folds in the membrane so loads more surface area and more room for carrier and channel proteins, and lots of mitochondria make ATP for active transport", "labels": [1, 1]}
+{"card_id": "b-c-323-110", "kind": "partial", "answer": "microvilli give a bigger surface area with more carrier proteins", "labels": [1, 0]}
+{"card_id": "b-c-323-110", "kind": "misconception", "answer": "microvilli are one cell thick to give a short diffusion pathway, and mitochondria provide ATP for active transport", "labels": [0, 1]}
+{"card_id": "b-c-323-110", "kind": "vague", "answer": "they help absorb things faster", "labels": [0, 0]}
+{"card_id": "b-c-323-120", "kind": "strong", "answer": "the phospholipids get more kinetic energy and move about more so the membrane gets more fluid, and above about 40C the proteins in it denature leaving gaps so the red pigment leaks out", "labels": [1, 1, 1]}
+{"card_id": "b-c-323-120", "kind": "partial", "answer": "the carrier and channel proteins denature at high temperatures so the betalain pigment leaks out", "labels": [0, 1, 1]}
+{"card_id": "b-c-323-120", "kind": "misconception", "answer": "the phospholipids denature and the membrane melts so the pigment escapes", "labels": [0, 0, 1]}
+{"card_id": "b-c-323-120", "kind": "vague", "answer": "heat damages the cells", "labels": [0, 0, 0]}
+{"card_id": "c-p-3161-004", "kind": "strong", "answer": "it moves right, the exothermic way, to try and raise the temperature back up and oppose the decrease", "labels": [1, 1]}
+{"card_id": "c-p-3161-004", "kind": "partial", "answer": "equilibrium moves in the exothermic direction", "labels": [1, 0]}
+{"card_id": "c-p-3161-004", "kind": "misconception", "answer": "it shifts left in the endothermic direction to oppose the change", "labels": [0, 0]}
+{"card_id": "c-p-3161-004", "kind": "vague", "answer": "the rate of reaction will decrease", "labels": [0, 0]}
+{"card_id": "c-o-3352-002", "kind": "strong", "answer": "acidified potassium dichromate(VI), goes orange to green", "labels": [1, 1]}
+{"card_id": "c-o-3352-002", "kind": "partial", "answer": "dichromate, it goes from orange to green", "labels": [0, 1]}
+{"card_id": "c-o-3352-002", "kind": "misconception", "answer": "acidified potassium dichromate(VI), turns from green to orange", "labels": [1, 0]}
+{"card_id": "c-o-3352-002", "kind": "vague", "answer": "an oxidising agent like acidified potassium manganate", "labels": [0, 0]}
+{"card_id": "c-p-3153-006", "kind": "strong", "answer": "its hard to tell exactly when the cross goes so the timing is subjective. SO2 is toxic so do it in a well ventilated room", "labels": [1, 1]}
+{"card_id": "c-p-3153-006", "kind": "partial", "answer": "deciding when the cross has disappeared is subjective", "labels": [1, 0]}
+{"card_id": "c-p-3153-006", "kind": "misconception", "answer": "the stopwatch could be started late. SO2 is a pollutant that causes acid rain", "labels": [0, 0]}
+{"card_id": "c-p-3153-006", "kind": "vague", "answer": "human error and wear goggles", "labels": [0, 0]}
+{"card_id": "b-c-324-168", "kind": "strong", "answer": "a well with no antigen in it but everything else done the same, to show the colour only comes from the antibody binding specifically to the antigen", "labels": [1, 1]}
+{"card_id": "b-c-324-168", "kind": "partial", "answer": "use a well that has no patient sample added", "labels": [1, 0]}
+{"card_id": "b-c-324-168", "kind": "misconception", "answer": "repeat the test 3 times to check its reliable", "labels": [0, 0]}
+{"card_id": "b-c-324-168", "kind": "vague", "answer": "a control to compare results with", "labels": [0, 0]}
+{"card_id": "b-g-342-040", "kind": "strong", "answer": "it stops translation at the ribosomes so the bacteria cant make proteins like enzymes they need to grow and divide", "labels": [1, 1]}
+{"card_id": "b-g-342-040", "kind": "partial", "answer": "it stops translation happening", "labels": [1, 0]}
+{"card_id": "b-g-342-040", "kind": "misconception", "answer": "it stops transcription of DNA into mRNA so no mRNA is made", "labels": [0, 0]}
+{"card_id": "b-g-342-040", "kind": "vague", "answer": "it kills the bacteria", "labels": [0, 0]}
+{"card_id": "b-c-324-166", "kind": "strong", "answer": "stick the antigen to the bottom of the well. add the patients serum, if theyve got the antibody it binds to the antigen. wash. add a second antibody with an enzyme on it that binds to the first antibody. wash again. add substrate and if it changes colour its positive", "labels": [1, 1, 1, 1]}
+{"card_id": "b-c-324-166", "kind": "partial", "answer": "antigen is fixed in the well, antibodies from the patient bind to it if they are complementary. then add the substrate and a colour change means positive", "labels": [1, 0, 0, 1]}
+{"card_id": "b-c-324-166", "kind": "misconception", "answer": "antibodies are fixed to the well and the patients antigen binds. wash. add a second antibody with an enzyme attached which binds to the first antibody, wash, add substrate, colour change means positive", "labels": [0, 1, 1, 1]}
+{"card_id": "b-c-324-166", "kind": "vague", "answer": "it uses antibodies and an enzyme to detect a disease", "labels": [0, 0, 0, 0]}
+{"card_id": "c-p-3135-002", "kind": "strong", "answer": "4 bonding pairs on the C and no lone pairs, they all repel the same and spread out as far as they can so its tetrahedral 109.5", "labels": [1, 1, 1]}
+{"card_id": "c-p-3135-002", "kind": "partial", "answer": "tetrahedral with a bond angle of 109.5 degrees", "labels": [0, 0, 1]}
+{"card_id": "c-p-3135-002", "kind": "misconception", "answer": "it has 4 bonding pairs and no lone pairs so it is square planar with 90 degree bond angles", "labels": [1, 0, 0]}
+{"card_id": "c-p-3135-002", "kind": "vague", "answer": "the electrons repel each other", "labels": [0, 0, 0]}
+{"card_id": "c-o-3311-005", "kind": "strong", "answer": "a family of compounds that all have the same functional group and general formula, each one goes up by a CH2", "labels": [1, 1]}
+{"card_id": "c-o-3311-005", "kind": "partial", "answer": "compounds with the same functional group", "labels": [1, 0]}
+{"card_id": "c-o-3311-005", "kind": "misconception", "answer": "compounds with the same molecular formula but each differs by CH2", "labels": [0, 1]}
+{"card_id": "c-o-3311-005", "kind": "vague", "answer": "like alkanes or alkenes, a group of similar compounds", "labels": [0, 0]}
+{"card_id": "c-o-3361-011", "kind": "strong", "answer": "you cant use tests or Mr since theyre the same, so run IR spectra and compare the fingerprint region (under 1500) against a database of known spectra to find an exact match", "labels": [1, 1, 1]}
+{"card_id": "c-o-3361-011", "kind": "partial", "answer": "use infrared spectroscopy and look at the fingerprint region", "labels": [1, 1, 0]}
+{"card_id": "c-o-3361-011", "kind": "misconception", "answer": "use mass spectrometry and compare the molecular ion peaks", "labels": [0, 0, 0]}
+{"card_id": "c-o-3361-011", "kind": "vague", "answer": "test them with sodium carbonate and see which fizzes", "labels": [0, 0, 0]}
+{"card_id": "c-p-3112-016", "kind": "strong", "answer": "missing abundance = 100 - 82.8 - 10.9 - 2.7 = 3.6%. then (52x82.8 + 53x10.9 + 54x2.7 + 3.6m)/100 = 52.09 so 3.6m = 179.9, m = 49.97 which is 50", "labels": [1, 1, 1]}
+{"card_id": "c-p-3112-016", "kind": "partial", "answer": "abundance of the 4th isotope is 3.6%", "labels": [1, 0, 0]}
+{"card_id": "c-p-3112-016", "kind": "misconception", "answer": "4th abundance = 3.6%. (52x82.8 + 53x10.9 + 54x2.7 + 3.6x)/100 = 52.09, x = 49.97", "labels": [1, 1, 0]}
+{"card_id": "c-p-3112-016", "kind": "vague", "answer": "the fourth isotope is probably 55", "labels": [0, 0, 0]}
+{"card_id": "c-o-3341-003", "kind": "strong", "answer": "each carbon is trigonal planar, everything flat in one plane, angles about 120", "labels": [1, 1]}
+{"card_id": "c-o-3341-003", "kind": "partial", "answer": "its trigonal planar around each carbon", "labels": [1, 0]}
+{"card_id": "c-o-3341-003", "kind": "misconception", "answer": "tetrahedral around each carbon with 109.5 degree angles", "labels": [0, 0]}
+{"card_id": "c-o-3341-003", "kind": "vague", "answer": "the double bond means it cant rotate", "labels": [0, 0]}
+{"card_id": "c-i-3232-006", "kind": "strong", "answer": "its only added at really low concentrations and the benefit of killing the bacteria that cause disease outweighs the toxic risk", "labels": [1, 1]}
+{"card_id": "c-i-3232-006", "kind": "partial", "answer": "the benefits of killing bacteria in water outweigh the risks", "labels": [1, 0]}
+{"card_id": "c-i-3232-006", "kind": "misconception", "answer": "only a small amount is used so it is not toxic at all", "labels": [0, 1]}
+{"card_id": "c-i-3232-006", "kind": "vague", "answer": "it kills germs", "labels": [0, 0]}
+{"card_id": "b-g-341-017", "kind": "strong", "answer": "the DNA is inside a nucleus with a nuclear envelope and theres a nucleolus, and theres also DNA in the mitochondria and chloroplasts", "labels": [1, 1, 1]}
+{"card_id": "b-g-341-017", "kind": "partial", "answer": "dna is held in a membrane bound nucleus, and mitochondria have their own DNA", "labels": [1, 0, 1]}
+{"card_id": "b-g-341-017", "kind": "misconception", "answer": "eukaryotes have a nucleus. prokaryotes have plasmids but eukaryotes dont have any circular dna", "labels": [1, 0, 0]}
+{"card_id": "b-g-341-017", "kind": "vague", "answer": "eukaryotic DNA is linear and wrapped around histones", "labels": [0, 0, 0]}
+{"card_id": "b-m-3152-118", "kind": "strong", "answer": "it links neighbouring nucleotides on the new strand together by condensation reactions making phosphodiester bonds", "labels": [1, 1]}
+{"card_id": "b-m-3152-118", "kind": "partial", "answer": "joins the adjacent nucleotides together", "labels": [1, 0]}
+{"card_id": "b-m-3152-118", "kind": "misconception", "answer": "it forms hydrogen bonds between the complementary bases on the two strands", "labels": [0, 0]}
+{"card_id": "b-m-3152-118", "kind": "vague", "answer": "it's the enzyme that replicates DNA", "labels": [0, 0]}
+{"card_id": "c-p-3122-004", "kind": "strong", "answer": "n = m/Mr, n = c x V (V in dm3, so divide cm3 by 1000), and number of particles = n x Avogadros constant", "labels": [1, 1, 1]}
+{"card_id": "c-p-3122-004", "kind": "partial", "answer": "moles = mass/Mr and moles = conc x vol in dm3", "labels": [1, 1, 0]}
+{"card_id": "c-p-3122-004", "kind": "misconception", "answer": "n = m/Mr, n = c/V, particles = n/L", "labels": [1, 0, 0]}
+{"card_id": "c-p-3122-004", "kind": "vague", "answer": "use the mole ratio from the equation", "labels": [0, 0, 0]}
+{"card_id": "c-i-rp4-007", "kind": "strong", "answer": "X is Mg2+ (insoluble hydroxide but soluble sulfate) and Y is Ba2+ (soluble hydroxide, insoluble sulfate)", "labels": [1, 1]}
+{"card_id": "c-i-rp4-007", "kind": "partial", "answer": "X is magnesium, Y is calcium", "labels": [1, 0]}
+{"card_id": "c-i-rp4-007", "kind": "misconception", "answer": "X is Ba2+ since it forms a hydroxide precipitate and Y is Mg2+", "labels": [0, 0]}
+{"card_id": "c-i-rp4-007", "kind": "vague", "answer": "both are group 2 ions with different solubilities", "labels": [0, 0]}
+{"card_id": "b-c-323-115", "kind": "strong", "answer": "the potato bits wont all start at the same mass so percentage change lets you compare them fairly", "labels": [1, 1]}
+{"card_id": "b-c-323-115", "kind": "partial", "answer": "so you can compare results", "labels": [0, 1]}
+{"card_id": "b-c-323-115", "kind": "misconception", "answer": "it is more accurate and reduces errors", "labels": [0, 0]}
+{"card_id": "b-c-323-115", "kind": "vague", "answer": "percentages are easier to plot", "labels": [0, 0]}
+{"card_id": "b-m-316-132", "kind": "strong", "answer": "its hydrolysed in one step so energy comes out fast, and in small manageable amounts. it gets made again really quickly from ADP and Pi, and the phosphate can be stuck onto other molecules to make them more reactive", "labels": [1, 1, 1, 1]}
+{"card_id": "b-m-316-132", "kind": "partial", "answer": "it releases energy in small manageable amounts and only takes one reaction to release it so its quick", "labels": [1, 1, 0, 0]}
+{"card_id": "b-m-316-132", "kind": "misconception", "answer": "ATP is a long term energy store which releases energy in small amounts when needed", "labels": [1, 0, 0, 0]}
+{"card_id": "b-m-316-132", "kind": "vague", "answer": "because it has lots of energy in its bonds", "labels": [0, 0, 0, 0]}
+{"card_id": "b-g-344-097", "kind": "strong", "answer": "the size of the zone also depends on how quickly the stuff diffuses through the agar and how concentrated it was on the disc, not just how good it is at killing bacteria", "labels": [1, 1]}
+{"card_id": "b-g-344-097", "kind": "partial", "answer": "some antimicrobials diffuse faster through agar so make bigger zones", "labels": [1, 0]}
+{"card_id": "b-g-344-097", "kind": "misconception", "answer": "because some bacteria are resistant to it", "labels": [0, 0]}
+{"card_id": "b-g-344-097", "kind": "vague", "answer": "the results might not be reliable", "labels": [0, 0]}
+{"card_id": "b-c-3211-024", "kind": "strong", "answer": "roots are in the soil so no light gets there, no photosynthesis, so no point having chloroplasts. palisade cells get loads of light so lots of chloroplasts to photosynthesise as much as possible", "labels": [1, 1]}
+{"card_id": "b-c-3211-024", "kind": "partial", "answer": "palisade cells need many chloroplasts to absorb light for photosynthesis", "labels": [0, 1]}
+{"card_id": "b-c-3211-024", "kind": "misconception", "answer": "root hair cells need space for a large surface area for water absorption. palisade cells photosynthesise so have many chloroplasts", "labels": [0, 1]}
+{"card_id": "b-c-3211-024", "kind": "vague", "answer": "they have different jobs", "labels": [0, 0]}
+{"card_id": "b-e-3342-128", "kind": "strong", "answer": "water evaporates out of the leaves through stomata, so mesophyll water potential drops and water is drawn out of the xylem by osmosis. that pulls on the water so theres tension in the xylem. water molecules stick to each other with H bonds (cohesion) so a whole continuous column gets pulled up, adhesion to the walls helps too", "labels": [1, 1, 1, 1, 1]}
+{"card_id": "b-e-3342-128", "kind": "partial", "answer": "water is lost from leaves by transpiration, this creates tension in the xylem and because water molecules are cohesive due to hydrogen bonding the column of water is pulled up", "labels": [1, 0, 1, 1, 1]}
+{"card_id": "b-e-3342-128", "kind": "misconception", "answer": "cohesion between water molecules creates tension which pulls the water up. water moves up the xylem by osmosis from the roots", "labels": [0, 0, 0, 1, 0]}
+{"card_id": "b-e-3342-128", "kind": "vague", "answer": "water moves from roots to leaves through the xylem vessels", "labels": [0, 0, 0, 0, 0]}
+{"card_id": "b-g-342-024", "kind": "strong", "answer": "dna has deoxyribose, mrna has ribose. dna has thymine but mrna has uracil instead. dna is double stranded, mrna single. dna is way longer. dna has hydrogen bonds between paired bases, mrna doesnt", "labels": [1, 1, 1, 1, 1]}
+{"card_id": "b-g-342-024", "kind": "partial", "answer": "DNA contains deoxyribose and mRNA ribose, DNA has thymine and mRNA has uracil, DNA is double stranded mRNA is single stranded", "labels": [1, 1, 0, 1, 0]}
+{"card_id": "b-g-342-024", "kind": "misconception", "answer": "DNA has deoxyribose and mrna has ribose. dna has uracil and mrna has thymine. DNA is found in the nucleus and mRNA in the cytoplasm", "labels": [1, 0, 0, 0, 0]}
+{"card_id": "b-g-342-024", "kind": "vague", "answer": "DNA stores the genetic code and mRNA carries it to the ribosome", "labels": [0, 0, 0, 0, 0]}
+{"card_id": "b-c-323-102", "kind": "strong", "answer": "net movement of water from high water potential to low water potential through a partially permeable membrane", "labels": [1, 1, 1]}
+{"card_id": "b-c-323-102", "kind": "partial", "answer": "water molecules move from a higher to a lower water potential", "labels": [1, 1, 0]}
+{"card_id": "b-c-323-102", "kind": "misconception", "answer": "movement of water from a high concentration of water to a low concentration across a partially permeable membrane", "labels": [1, 0, 1]}
+{"card_id": "b-c-323-102", "kind": "vague", "answer": "diffusion of water", "labels": [0, 0, 0]}
+{"card_id": "c-i-322-004", "kind": "strong", "answer": "more reactive as you go down, cos the 1st and 2nd ionisation energies get smaller so its easier to lose the outer electrons to make M2+", "labels": [1, 1]}
+{"card_id": "c-i-322-004", "kind": "partial", "answer": "reactivity increases down group 2", "labels": [1, 0]}
+{"card_id": "c-i-322-004", "kind": "misconception", "answer": "reactivity decreases down the group because the atoms get bigger", "labels": [0, 0]}
+{"card_id": "c-i-322-004", "kind": "vague", "answer": "they react with water to form hydroxides", "labels": [0, 0]}
+{"card_id": "b-c-3211-007", "kind": "strong", "answer": "they carry the modified proteins and lipids from the golgi to the cell membrane and fuse with it to release them (exocytosis)", "labels": [1, 1]}
+{"card_id": "b-c-3211-007", "kind": "partial", "answer": "transport proteins around the cell", "labels": [1, 0]}
+{"card_id": "b-c-3211-007", "kind": "misconception", "answer": "they make and fold proteins and digest old organelles", "labels": [0, 0]}
+{"card_id": "b-c-3211-007", "kind": "vague", "answer": "they are small sacs made by the golgi", "labels": [0, 0]}
+{"card_id": "c-i-rp4-002", "kind": "strong", "answer": "add dilute HCl, it fizzes and the gas turns limewater cloudy so its CO2. CO3 2- + 2H+ -> CO2 + H2O", "labels": [1, 1, 1]}
+{"card_id": "c-i-rp4-002", "kind": "partial", "answer": "add dilute acid and you will see effervescence", "labels": [1, 1, 0]}
+{"card_id": "c-i-rp4-002", "kind": "misconception", "answer": "add acid, bubbles form, the gas relights a glowing splint", "labels": [1, 1, 0]}
+{"card_id": "c-i-rp4-002", "kind": "vague", "answer": "test with limewater", "labels": [0, 0, 0]}
+{"card_id": "c-o-3342-006", "kind": "strong", "answer": "shake with bromine water, alkene turns it orange to colourless, an alkane leaves it orange", "labels": [1, 1, 1]}
+{"card_id": "c-o-3342-006", "kind": "partial", "answer": "add bromine water, it decolourises from orange", "labels": [1, 1, 0]}
+{"card_id": "c-o-3342-006", "kind": "misconception", "answer": "bromine water turns from orange to clear if theres a double bond", "labels": [1, 0, 0]}
+{"card_id": "c-o-3342-006", "kind": "vague", "answer": "alkenes are unsaturated so they react", "labels": [0, 0, 0]}
+{"card_id": "b-g-344-079", "kind": "strong", "answer": "a random mutation gives a few bacteria a resistance allele. the antibiotic is the selection pressure, the ones without it die, the resistant ones survive and divide by binary fission passing the allele on. so the allele frequency goes up over generations", "labels": [1, 1, 1, 1]}
+{"card_id": "b-g-344-079", "kind": "partial", "answer": "some bacteria have a resistance allele from a mutation and they survive and reproduce", "labels": [1, 0, 1, 0]}
+{"card_id": "b-g-344-079", "kind": "misconception", "answer": "the antibiotic causes mutations in the bacteria which make them resistant. these bacteria survive and reproduce so the frequency of the resistant allele increases", "labels": [0, 0, 1, 1]}
+{"card_id": "b-g-344-079", "kind": "vague", "answer": "bacteria become immune to the antibiotic when its overused", "labels": [0, 0, 0, 0]}
+{"card_id": "c-i-3232-011", "kind": "strong", "answer": "sodium chlorate(I), its bleach and is used as a disinfectant to kill bacteria", "labels": [1, 1]}
+{"card_id": "c-i-3232-011", "kind": "partial", "answer": "its called sodium chlorate(I)", "labels": [1, 0]}
+{"card_id": "c-i-3232-011", "kind": "misconception", "answer": "sodium chlorate(V), used as bleach", "labels": [0, 1]}
+{"card_id": "c-i-3232-011", "kind": "vague", "answer": "its a salt made with chlorine", "labels": [0, 0]}
+{"card_id": "c-p-3111-002", "kind": "strong", "answer": "tiny dense positive nucleus made of protons and neutrons, with electrons around it in energy levels (shells, sub shells and orbitals)", "labels": [1, 1]}
+{"card_id": "c-p-3111-002", "kind": "partial", "answer": "theres a nucleus with protons and neutrons in it", "labels": [1, 0]}
+{"card_id": "c-p-3111-002", "kind": "misconception", "answer": "protons, neutrons and electrons spread through a positive sphere, with electrons in shells", "labels": [0, 1]}
+{"card_id": "c-p-3111-002", "kind": "vague", "answer": "electrons orbit the nucleus", "labels": [0, 0]}
+{"card_id": "b-m-312-026", "kind": "strong", "answer": "0.2/1.0 x 10 = 2 cm3 of the stock, then add 8 cm3 of distilled water", "labels": [1, 1]}
+{"card_id": "b-m-312-026", "kind": "partial", "answer": "use 2 cm3 of the 1.0 mol dm-3 glucose", "labels": [1, 0]}
+{"card_id": "b-m-312-026", "kind": "misconception", "answer": "take 0.2 cm3 of stock and add 9.8 cm3 water", "labels": [0, 0]}
+{"card_id": "b-m-312-026", "kind": "vague", "answer": "dilute the stock solution with water", "labels": [0, 0]}
+{"card_id": "c-o-3333-003", "kind": "strong", "answer": "the Cl radical gets used in step 1 but made again in step 2, so it isnt used up and one Cl atom can break down thousands of ozone molecules", "labels": [1, 1]}
+{"card_id": "c-o-3333-003", "kind": "partial", "answer": "the chlorine radical is regenerated at the end of the cycle", "labels": [1, 0]}
+{"card_id": "c-o-3333-003", "kind": "misconception", "answer": "Cl2 molecules speed up the breakdown of ozone and one Cl2 can destroy lots of O3 molecules", "labels": [0, 1]}
+{"card_id": "c-o-3333-003", "kind": "vague", "answer": "chlorine speeds up the reaction by lowering activation energy", "labels": [0, 0]}
+{"card_id": "c-o-3313-005", "kind": "strong", "answer": "same molecular formula but a different functional group, eg propanal and propanone, or cyclohexane and hex-1-ene", "labels": [1, 1]}
+{"card_id": "c-o-3313-005", "kind": "partial", "answer": "compounds with the same molecular formula but different functional groups", "labels": [1, 0]}
+{"card_id": "c-o-3313-005", "kind": "misconception", "answer": "same functional group but in a different position, like propan-1-ol and propan-2-ol", "labels": [0, 0]}
+{"card_id": "c-o-3313-005", "kind": "vague", "answer": "isomers that have different properties", "labels": [0, 0]}
+{"card_id": "c-p-3122-002", "kind": "strong", "answer": "n = 2.84/142.1 = 0.0200 mol, 3 ions per Na2SO4 so 0.06 mol ions, x 6.022x10^23 = 3.61x10^22", "labels": [1, 1, 1]}
+{"card_id": "c-p-3122-002", "kind": "partial", "answer": "0.02 mol x 6.022 x 10^23 = 1.20 x 10^22 ions", "labels": [1, 0, 1]}
+{"card_id": "c-p-3122-002", "kind": "misconception", "answer": "0.0200 mol, times 6 ions (2 Na, 1 S, 4 O... ) no, 3 ions so 0.06, and 0.06 / 6.022x10^23 = 9.96x10^-26", "labels": [1, 1, 0]}
+{"card_id": "c-p-3122-002", "kind": "vague", "answer": "multiply the mass by avogadros number", "labels": [0, 0, 0]}
+{"card_id": "b-g-343-072", "kind": "strong", "answer": "similarities: both get independent segregation in meiosis, random fertilisation and random mutations. difference is only the normal population gets crossing over", "labels": [1, 1, 1, 1]}
+{"card_id": "b-g-343-072", "kind": "partial", "answer": "both have independent segregation but only the non mutant population has crossing over", "labels": [1, 0, 0, 1]}
+{"card_id": "b-g-343-072", "kind": "misconception", "answer": "both have mutations and random fertilisation. the difference is that the mutant one has no independent segregation", "labels": [0, 1, 1, 0]}
+{"card_id": "b-g-343-072", "kind": "vague", "answer": "both populations vary because of meiosis", "labels": [0, 0, 0, 0]}
+{"card_id": "c-p-317-014", "kind": "strong", "answer": "oxidation: Cl2 + 2H2O -> 2HClO + 2H+ + 2e-, reduction: Cl2 + 2e- -> 2Cl-. Cl goes up to +1 and down to -1 so its disproportionation", "labels": [1, 1, 1]}
+{"card_id": "c-p-317-014", "kind": "partial", "answer": "reduction Cl2 + 2e- -> 2Cl-. its disproportionation because chlorine is oxidised and reduced at the same time", "labels": [0, 1, 1]}
+{"card_id": "c-p-317-014", "kind": "misconception", "answer": "Cl2 + 2e- -> 2Cl- and Cl2 -> 2Cl+ + 2e-. its a displacement reaction", "labels": [0, 1, 0]}
+{"card_id": "c-p-317-014", "kind": "vague", "answer": "chlorine is oxidised and reduced", "labels": [0, 0, 0]}
+{"card_id": "b-g-343-064", "kind": "strong", "answer": "DNA replicates first so 12 chromosomes x 2 = 24 chromatids. after meiosis I theres 6 chromosomes in each cell, after meiosis II still 6 (but now single chromatids)", "labels": [1, 1, 1]}
+{"card_id": "b-g-343-064", "kind": "partial", "answer": "24 chromatids at the start", "labels": [1, 0, 0]}
+{"card_id": "b-g-343-064", "kind": "misconception", "answer": "12 chromatids at the start, 12 after meiosis I and 6 after meiosis II", "labels": [0, 0, 1]}
+{"card_id": "b-g-343-064", "kind": "vague", "answer": "meiosis halves the chromosome number", "labels": [0, 0, 0]}
+{"card_id": "b-m-317-139", "kind": "strong", "answer": "water is polar, the O is slightly negative and the Hs slightly positive, so the H of one molecule gets attracted to the O of the next one and thats a hydrogen bond", "labels": [1, 1]}
+{"card_id": "b-m-317-139", "kind": "partial", "answer": "because water molecules are polar", "labels": [1, 0]}
+{"card_id": "b-m-317-139", "kind": "misconception", "answer": "hydrogen bonds form between the hydrogen and oxygen atoms within each water molecule by sharing electrons", "labels": [0, 0]}
+{"card_id": "b-m-317-139", "kind": "vague", "answer": "water has hydrogen in it", "labels": [0, 0]}
+{"card_id": "b-e-332-041", "kind": "strong", "answer": "tidal volume is how much air goes in or out in a normal breath, breathing rate is breaths per min, PVR is total air in per min and PVR = TV x breathing rate", "labels": [1, 1, 1]}
+{"card_id": "b-e-332-041", "kind": "partial", "answer": "breathing rate is how many breaths you take per minute and PVR = tidal volume x breathing rate", "labels": [0, 1, 1]}
+{"card_id": "b-e-332-041", "kind": "misconception", "answer": "tidal volume is the max amount of air you can breathe out, breathing rate is breaths per minute, PVR = tidal volume / breathing rate", "labels": [0, 1, 0]}
+{"card_id": "b-e-332-041", "kind": "vague", "answer": "they are all measures of how much you breathe", "labels": [0, 0, 0]}
+{"card_id": "c-i-3231-011", "kind": "strong", "answer": "add some cyclohexane and shake, let it separate, halogen goes into the top organic layer, bromine is orange and iodine is purple", "labels": [1, 1]}
+{"card_id": "c-i-3231-011", "kind": "partial", "answer": "add hexane, shake and leave the layers to separate", "labels": [1, 0]}
+{"card_id": "c-i-3231-011", "kind": "misconception", "answer": "add starch, iodine turns blue black and bromine turns orange", "labels": [0, 0]}
+{"card_id": "c-i-3231-011", "kind": "vague", "answer": "look at the colour change of the solution", "labels": [0, 0]}
+{"card_id": "b-c-322-071", "kind": "strong", "answer": "in telophase the chromosomes get to the poles and uncoil and go thin, and a nuclear envelope forms around each set. cytokinesis is when the cytoplasm splits to make 2 identical cells", "labels": [1, 1, 1]}
+{"card_id": "b-c-322-071", "kind": "partial", "answer": "chromosomes reach opposite ends and unwind, then the cytoplasm divides", "labels": [1, 0, 1]}
+{"card_id": "b-c-322-071", "kind": "misconception", "answer": "the chromosomes line up on the equator and the nuclear membrane breaks down, then cytokinesis divides the cytoplasm into two", "labels": [0, 0, 1]}
+{"card_id": "b-c-322-071", "kind": "vague", "answer": "the cell finishes dividing into two", "labels": [0, 0, 0]}
+{"card_id": "c-i-322-017", "kind": "strong", "answer": "Mg(OH)2 is only a little bit soluble so the OH- concentration stays low and it wont burn you, but it still neutralises the acid. NaOH is really soluble and corrosive so it would damage your throat and stomach", "labels": [1, 1]}
+{"card_id": "c-i-322-017", "kind": "partial", "answer": "sodium hydroxide is too strong an alkali and is corrosive", "labels": [0, 1]}
+{"card_id": "c-i-322-017", "kind": "misconception", "answer": "magnesium hydroxide is more soluble so it neutralises the acid faster, NaOH is corrosive", "labels": [0, 1]}
+{"card_id": "c-i-322-017", "kind": "vague", "answer": "it is safer", "labels": [0, 0]}
+{"card_id": "c-p-3113-005", "kind": "strong", "answer": "energy needed to take one electron off each atom in a mole of gaseous atoms, making a mole of gaseous 1+ ions", "labels": [1, 1, 1]}
+{"card_id": "c-p-3113-005", "kind": "partial", "answer": "the energy needed to remove one electron from an atom", "labels": [0, 1, 0]}
+{"card_id": "c-p-3113-005", "kind": "misconception", "answer": "energy released when one electron is removed from each atom in one mole of atoms to make 1+ ions in the gas phase", "labels": [0, 1, 1]}
+{"card_id": "c-p-3113-005", "kind": "vague", "answer": "how much energy it takes to ionise something", "labels": [0, 0, 0]}
+{"card_id": "c-i-322-015", "kind": "strong", "answer": "its an antacid, it neutralises extra stomach acid for indigestion. Mg(OH)2 + 2HCl -> MgCl2 + 2H2O", "labels": [1, 1]}
+{"card_id": "c-i-322-015", "kind": "partial", "answer": "used as milk of magnesia to treat indigestion by neutralising stomach acid", "labels": [1, 0]}
+{"card_id": "c-i-322-015", "kind": "misconception", "answer": "its used in barium meals for x-rays. Mg(OH)2 + HCl -> MgCl + H2O", "labels": [0, 0]}
+{"card_id": "c-i-322-015", "kind": "vague", "answer": "it is a base used in medicine", "labels": [0, 0]}
+{"card_id": "b-g-341-009", "kind": "strong", "answer": "universal means the same codon codes for the same amino acid in every organism. non overlapping means every base is only read in one triplet. degenerate means most amino acids have more than one triplet coding for them", "labels": [1, 1, 1]}
+{"card_id": "b-g-341-009", "kind": "partial", "answer": "universal = same triplet codes for the same amino acid in all organisms, degenerate = more than one triplet codes for an amino acid", "labels": [1, 0, 1]}
+{"card_id": "b-g-341-009", "kind": "misconception", "answer": "universal: each codon codes for the same amino acid in all living things. non-overlapping: the genes dont overlap. degenerate: one triplet codes for more than one amino acid", "labels": [1, 0, 0]}
+{"card_id": "b-g-341-009", "kind": "vague", "answer": "the code is the same in all organisms and read in threes", "labels": [0, 0, 0]}
+{"card_id": "b-c-3211-008", "kind": "strong", "answer": "theyre a kind of golgi vesicle full of hydrolytic enzymes (lysozymes). they digest pathogens that phagocytes have engulfed and break down old organelles, and can release the enzymes out of the cell by exocytosis or even digest the whole cell (autolysis)", "labels": [1, 1, 1]}
+{"card_id": "b-c-3211-008", "kind": "partial", "answer": "vesicles from the golgi containing lysozymes which digest worn out organelles", "labels": [1, 1, 0]}
+{"card_id": "b-c-3211-008", "kind": "misconception", "answer": "lysosomes are enzymes that break down bacteria inside phagocytes", "labels": [0, 1, 0]}
+{"card_id": "b-c-3211-008", "kind": "vague", "answer": "they are the cells waste disposal system", "labels": [0, 0, 0]}
+{"card_id": "b-c-3211-005", "kind": "strong", "answer": "double membrane round it, inside theres thylakoids stacked up into grana joined by lamellae, and the stroma has starch grains, circular DNA and ribosomes. its where photosynthesis happens", "labels": [1, 1, 1, 1]}
+{"card_id": "b-c-3211-005", "kind": "partial", "answer": "surrounded by a double membrane with grana made of stacks of thylakoids, its where photosynthesis happens", "labels": [1, 1, 0, 1]}
+{"card_id": "b-c-3211-005", "kind": "misconception", "answer": "has a double membrane folded into cristae with a matrix inside, site of photosynthesis", "labels": [1, 0, 0, 1]}
+{"card_id": "b-c-3211-005", "kind": "vague", "answer": "green organelle in plant cells that contains chlorophyll", "labels": [0, 0, 0, 0]}
+{"card_id": "b-g-343-055", "kind": "strong", "answer": "haploid is 1 set of chromosomes, diploid is 2 sets (pairs). homologous chromosomes are a pair with the same genes at the same loci, one from mum one from dad", "labels": [1, 1, 1]}
+{"card_id": "b-g-343-055", "kind": "partial", "answer": "haploid = one set of chromosomes, diploid = two sets", "labels": [1, 1, 0]}
+{"card_id": "b-g-343-055", "kind": "misconception", "answer": "haploid means half the number of genes, diploid means double, homologous chromosomes are identical copies made by replication", "labels": [0, 0, 0]}
+{"card_id": "b-g-343-055", "kind": "vague", "answer": "gametes are haploid and body cells are diploid", "labels": [0, 0, 0]}
+{"card_id": "c-i-322-010", "kind": "strong", "answer": "TiCl4 + 2Mg -> Ti + 2MgCl2, magnesium is the reducing agent cos it donates electrons", "labels": [1, 1]}
+{"card_id": "c-i-322-010", "kind": "partial", "answer": "TiCl4 + 2Mg gives Ti + 2MgCl2", "labels": [1, 0]}
+{"card_id": "c-i-322-010", "kind": "misconception", "answer": "TiCl4 + Mg -> Ti + MgCl2, magnesium is an electron pair donor", "labels": [0, 0]}
+{"card_id": "c-i-322-010", "kind": "vague", "answer": "magnesium displaces titanium as it is more reactive", "labels": [0, 0]}
+{"card_id": "b-m-313-041", "kind": "strong", "answer": "unsaturated tails have C=C double bonds which put kinks in them so the phospholipids cant pack tightly and are further apart, so the membrane is more fluid", "labels": [1, 1, 1]}
+{"card_id": "b-m-313-041", "kind": "partial", "answer": "the double bonds make kinks in the tails which makes the membrane more fluid", "labels": [1, 0, 1]}
+{"card_id": "b-m-313-041", "kind": "misconception", "answer": "more cholesterol is added so the membrane becomes less fluid and more rigid", "labels": [0, 0, 0]}
+{"card_id": "b-m-313-041", "kind": "vague", "answer": "it changes how fluid the membrane is", "labels": [0, 0, 0]}
+{"card_id": "c-i-3231-006", "kind": "strong", "answer": "Cl2 + 2Br- -> 2Cl- + Br2, solution goes from colourless to orange/yellow", "labels": [1, 1]}
+{"card_id": "c-i-3231-006", "kind": "partial", "answer": "Cl2 + 2Br- -> Br2 + 2Cl-", "labels": [1, 0]}
+{"card_id": "c-i-3231-006", "kind": "misconception", "answer": "Cl2 + 2KBr -> 2KCl + Br2, a brown precipitate forms", "labels": [0, 0]}
+{"card_id": "c-i-3231-006", "kind": "vague", "answer": "chlorine displaces bromine because it is more reactive", "labels": [0, 0]}
+{"card_id": "c-p-3142-001", "kind": "strong", "answer": "q = mc delta T. q is heat in J, m is mass of the water (or solution) not the fuel, c is specific heat capacity which is 4.18, delta T is the temp change", "labels": [1, 1, 1]}
+{"card_id": "c-p-3142-001", "kind": "partial", "answer": "q = m x c x dT where c is 4.18 J/g/K", "labels": [1, 0, 1]}
+{"card_id": "c-p-3142-001", "kind": "misconception", "answer": "q = mcdT, m is the mass of fuel burnt, c = 4.18, dT in kelvin so add 273", "labels": [1, 0, 1]}
+{"card_id": "c-p-3142-001", "kind": "vague", "answer": "energy = mass x temperature", "labels": [0, 0, 0]}
+{"card_id": "b-g-341-013", "kind": "strong", "answer": "its DNA that doesnt code for any polypeptide, made of multiple repeats where the same short base sequence repeats loads of times between genes", "labels": [1, 1]}
+{"card_id": "b-g-341-013", "kind": "partial", "answer": "dna that does not code for proteins", "labels": [1, 0]}
+{"card_id": "b-g-341-013", "kind": "misconception", "answer": "introns, which are bits within genes that are removed during splicing", "labels": [0, 0]}
+{"card_id": "b-g-341-013", "kind": "vague", "answer": "junk DNA", "labels": [0, 0]}
+{"card_id": "b-c-324-142", "kind": "strong", "answer": "primary is slow cos theres only a few B and T cells that match and they need to go through clonal selection, fewer antibodies and you get symptoms. secondary is faster with way more antibody made because memory cells are already there and quickly turn into plasma cells, so no symptoms", "labels": [1, 1, 1, 1]}
+{"card_id": "b-c-324-142", "kind": "partial", "answer": "the primary response is slower with fewer antibodies made, the secondary response is faster and makes more antibodies", "labels": [1, 1, 0, 0]}
+{"card_id": "b-c-324-142", "kind": "misconception", "answer": "primary response is slow and produces few antibodies. the secondary response is quicker and stronger because antibodies remain in the blood from the first infection", "labels": [1, 1, 0, 0]}
+{"card_id": "b-c-324-142", "kind": "vague", "answer": "secondary response happens the second time you get infected", "labels": [0, 0, 0, 0]}
+{"card_id": "c-p-3142-002", "kind": "strong", "answer": "q = 200 x 4.18 x 16.5 = 13794 J = 13.8 kJ, n = 0.6/46 = 0.01304 mol, dcH = -13.8/0.01304 = -1060 kJ/mol", "labels": [1, 1, 1]}
+{"card_id": "c-p-3142-002", "kind": "partial", "answer": "q = 200 x 4.18 x 16.5 = 13794 J, n = 0.600/46.0 = 0.0130, so 13.794/0.0130 = 1060 kJ mol-1", "labels": [1, 1, 0]}
+{"card_id": "c-p-3142-002", "kind": "misconception", "answer": "q = 0.600 x 4.18 x 16.5 = 41.4 J, n = 0.0130 mol, dH = -0.0414/0.013 = -3.18 kJ/mol", "labels": [0, 1, 0]}
+{"card_id": "c-p-3142-002", "kind": "vague", "answer": "ethanol releases energy so it is exothermic", "labels": [0, 0, 0]}
+{"card_id": "c-o-3352-008", "kind": "strong", "answer": "warm both with tollens reagent (ammoniacal silver nitrate) in a water bath, the aldehyde makes a silver mirror and the ketone has no visible change", "labels": [1, 1, 1]}
+{"card_id": "c-o-3352-008", "kind": "partial", "answer": "heat with Tollens' reagent in a water bath, aldehyde gives a silver mirror", "labels": [1, 1, 0]}
+{"card_id": "c-o-3352-008", "kind": "misconception", "answer": "add silver nitrate, aldehydes give a silver mirror, ketones no visible change", "labels": [0, 0, 1]}
+{"card_id": "c-o-3352-008", "kind": "vague", "answer": "aldehydes can be oxidised but ketones cannot", "labels": [0, 0, 0]}
+{"card_id": "b-g-343-050", "kind": "strong", "answer": "a mutation changes the base sequence so a codon is different, so a different amino acid goes in and the primary structure changes. that means the H bonds, ionic bonds and disulfide bridges form in different places so the tertiary structure changes, the active site is a different shape and isnt complementary to the substrate anymore so fewer enzyme-substrate complexes form", "labels": [1, 1, 1, 1]}
+{"card_id": "b-g-343-050", "kind": "partial", "answer": "the base sequence changes so the codon changes, this changes the sequence of amino acids", "labels": [1, 1, 0, 0]}
+{"card_id": "b-g-343-050", "kind": "misconception", "answer": "the mutation changes the shape of the active site directly so the substrate is no longer complementary and no enzyme substrate complexes can form", "labels": [0, 0, 0, 1]}
+{"card_id": "b-g-343-050", "kind": "vague", "answer": "mutations damage the gene so the enzyme stops working", "labels": [0, 0, 0, 0]}
+{"card_id": "b-e-331-001", "kind": "strong", "answer": "bigger organism = smaller SA:V, because volume goes up as length cubed but SA only goes up as length squared, so volume grows quicker", "labels": [1, 1]}
+{"card_id": "b-e-331-001", "kind": "partial", "answer": "it decreases as the organism gets larger", "labels": [1, 0]}
+{"card_id": "b-e-331-001", "kind": "misconception", "answer": "it increases because a bigger organism has more surface area", "labels": [0, 0]}
+{"card_id": "b-e-331-001", "kind": "vague", "answer": "it changes so bigger animals need exchange systems", "labels": [0, 0]}
+{"card_id": "b-m-312-028", "kind": "strong", "answer": "Rf = spot distance / solvent front distance = 3.6/8.0 = 0.45", "labels": [1, 1]}
+{"card_id": "b-m-312-028", "kind": "partial", "answer": "Rf = distance moved by sugar divided by distance moved by solvent = 3.6/8 = 0.36", "labels": [1, 0]}
+{"card_id": "b-m-312-028", "kind": "misconception", "answer": "8.0/3.6 = 2.2 cm", "labels": [0, 0]}
+{"card_id": "b-m-312-028", "kind": "vague", "answer": "its how far the spot travels", "labels": [0, 0]}
+{"card_id": "c-o-3323-002", "kind": "strong", "answer": "(a) C8H18 + 8.5O2 -> 8CO + 9H2O (b) C8H18 + 4.5O2 -> 8C + 9H2O", "labels": [1, 1]}
+{"card_id": "c-o-3323-002", "kind": "partial", "answer": "C8H18 + 8 1/2 O2 -> 8CO + 9H2O. for carbon C8H18 + 4O2 -> 8C + 9H2O", "labels": [1, 0]}
+{"card_id": "c-o-3323-002", "kind": "misconception", "answer": "C8H18 + 12.5O2 -> 8CO + 9H2O and C8H18 + O2 -> C + H2O", "labels": [0, 0]}
+{"card_id": "c-o-3323-002", "kind": "vague", "answer": "octane + oxygen -> carbon monoxide + water", "labels": [0, 0]}
+{"card_id": "b-m-3142-094", "kind": "strong", "answer": "cut the potato into smaller pieces so more surface area, and use a more concentrated hydrogen peroxide", "labels": [1, 1]}
+{"card_id": "b-m-3142-094", "kind": "partial", "answer": "chop the potato chips up smaller to increase surface area", "labels": [1, 0]}
+{"card_id": "b-m-3142-094", "kind": "misconception", "answer": "use more surface area by cutting it up and heat it to 80 degrees", "labels": [1, 0]}
+{"card_id": "b-m-3142-094", "kind": "vague", "answer": "use more potato", "labels": [0, 0]}
+{"card_id": "c-i-3232-007", "kind": "strong", "answer": "chlorine gas itself is toxic if it leaks, and it reacts with organic stuff in the water to make chlorinated hydrocarbons which might cause cancer", "labels": [1, 1]}
+{"card_id": "c-i-3232-007", "kind": "partial", "answer": "chlorine is toxic", "labels": [1, 0]}
+{"card_id": "c-i-3232-007", "kind": "misconception", "answer": "it causes acid rain and makes the water taste bad", "labels": [0, 0]}
+{"card_id": "c-i-3232-007", "kind": "vague", "answer": "it can be dangerous", "labels": [0, 0]}
+{"card_id": "c-o-3353-001", "kind": "strong", "answer": "conc sulfuric acid (or conc phosphoric acid), heated to around 170 C", "labels": [1, 1]}
+{"card_id": "c-o-3353-001", "kind": "partial", "answer": "concentrated phosphoric acid", "labels": [1, 0]}
+{"card_id": "c-o-3353-001", "kind": "misconception", "answer": "heat with dilute sulfuric acid at 180 degrees", "labels": [0, 1]}
+{"card_id": "c-o-3353-001", "kind": "vague", "answer": "an acid catalyst and heat to remove water", "labels": [0, 0]}
+{"card_id": "b-m-316-135", "kind": "strong", "answer": "say its the site of aerobic respiration where ATP is made (ADP gets phosphorylated), never say energy is produced", "labels": [1, 1]}
+{"card_id": "b-m-316-135", "kind": "partial", "answer": "mitochondria are the site of aerobic respiration", "labels": [1, 0]}
+{"card_id": "b-m-316-135", "kind": "misconception", "answer": "mitochondria are where energy is produced for the cell", "labels": [0, 0]}
+{"card_id": "b-m-316-135", "kind": "vague", "answer": "mitochondria are the powerhouse of the cell", "labels": [0, 0]}
+{"card_id": "b-m-316-129", "kind": "strong", "answer": "ATP has ribose but a DNA nucleotide has deoxyribose, ATP has 3 phosphates not 1, and ATP's base is always adenine whereas DNA nucleotides can have A T C or G", "labels": [1, 1, 1]}
+{"card_id": "b-m-316-129", "kind": "partial", "answer": "ATP has three phosphate groups but a DNA nucleotide has one", "labels": [0, 1, 0]}
+{"card_id": "b-m-316-129", "kind": "misconception", "answer": "ATP has 3 phosphates while DNA has 1. ATP contains adenine and DNA nucleotides contain uracil", "labels": [0, 1, 0]}
+{"card_id": "b-m-316-129", "kind": "vague", "answer": "ATP is used for energy and DNA nucleotides make DNA", "labels": [0, 0, 0]}
+{"card_id": "c-o-3363-006", "kind": "strong", "answer": "the 1715 peak is a C=O, and theres no O-H anywhere so its not an alcohol or acid, so must be an aldehyde or ketone", "labels": [1, 1]}
+{"card_id": "c-o-3363-006", "kind": "partial", "answer": "1715 cm-1 is the C=O bond", "labels": [1, 0]}
+{"card_id": "c-o-3363-006", "kind": "misconception", "answer": "C=O at 1715 so its a carboxylic acid", "labels": [1, 0]}
+{"card_id": "c-o-3363-006", "kind": "vague", "answer": "an organic compound with a carbonyl", "labels": [0, 0]}
+{"card_id": "b-e-333-074", "kind": "strong", "answer": "fill the visking tubing with starch and amylase, sit it in water at 37 C. test the water every few mins, benedicts goes positive as maltose gets out but iodine stays orange since starch molecules are too big to get through", "labels": [1, 1, 1]}
+{"card_id": "b-e-333-074", "kind": "partial", "answer": "put starch and amylase in the tubing in a beaker of water. the maltose made is small enough to diffuse out but starch isnt", "labels": [1, 0, 1]}
+{"card_id": "b-e-333-074", "kind": "misconception", "answer": "starch and amylase go inside the tubing, water outside. starch is broken down and the starch diffuses out through the tubing", "labels": [1, 0, 1]}
+{"card_id": "b-e-333-074", "kind": "vague", "answer": "visking tubing is partially permeable like the gut wall", "labels": [0, 0, 0]}
+{"card_id": "b-e-3341-119", "kind": "strong", "answer": "carry the scalpel with the blade covered pointing down, always cut away from yourself, cut on a dissecting board or tile, use a sharp blade so you dont have to push hard, and put used blades in the sharps tray", "labels": [1, 1, 1, 1, 1]}
+{"card_id": "b-e-3341-119", "kind": "partial", "answer": "carry the scalpel with the blade facing down and protected, cut away from your body onto a cutting board", "labels": [1, 1, 1, 0, 0]}
+{"card_id": "b-e-3341-119", "kind": "misconception", "answer": "wear goggles and gloves and cut away from your body", "labels": [0, 1, 0, 0, 0]}
+{"card_id": "b-e-3341-119", "kind": "vague", "answer": "be careful, take care with sharp equipment and wash your hands afterwards", "labels": [0, 0, 0, 0, 0]}
+{"card_id": "c-o-3351-006", "kind": "strong", "answer": "a fuel thats made from biomass like plants so its renewable, eg bioethanol from fermenting sugar cane", "labels": [1, 1]}
+{"card_id": "c-o-3351-006", "kind": "partial", "answer": "bioethanol", "labels": [0, 1]}
+{"card_id": "c-o-3351-006", "kind": "misconception", "answer": "a fuel that is carbon neutral and releases no CO2, like bioethanol", "labels": [0, 1]}
+{"card_id": "c-o-3351-006", "kind": "vague", "answer": "a green fuel", "labels": [0, 0]}
+{"card_id": "c-p-3136-003", "kind": "strong", "answer": "going down the atoms get bigger with more shells, so the bonding pair is further from the nucleus and more shielded, so its attracted less strongly by the nucleus", "labels": [1, 1]}
+{"card_id": "c-p-3136-003", "kind": "partial", "answer": "the atoms get bigger and there is more shielding", "labels": [1, 0]}
+{"card_id": "c-p-3136-003", "kind": "misconception", "answer": "there are more shells and more shielding so the nucleus has a weaker attraction to the outer electrons", "labels": [1, 0]}
+{"card_id": "c-p-3136-003", "kind": "vague", "answer": "fluorine is the most electronegative element", "labels": [0, 0]}
+{"card_id": "b-g-344-091", "kind": "strong", "answer": "wash hands to get rid of microbes, disinfect the bench to kill bacteria on it, work by a lit bunsen so the rising air carries microbes up and away, flame the loop till its red hot to sterilise it, and only lift the petri dish lid a bit so microbes from the air cant get in", "labels": [1, 1, 1, 1, 1]}
+{"card_id": "b-g-344-091", "kind": "partial", "answer": "work near a bunsen burner because the upward current of air takes microbes away, flame the loop until red hot to sterilise, and only open the lid slightly to stop contaminants getting in", "labels": [0, 1, 0, 1, 1]}
+{"card_id": "b-g-344-091", "kind": "misconception", "answer": "use a bunsen burner because the heat kills all the bacteria in the air, wipe the bench with disinfectant to kill microbes, and sterilise the loop by flaming it", "labels": [0, 0, 1, 1, 0]}
+{"card_id": "b-g-344-091", "kind": "vague", "answer": "keep everything clean and sterile to avoid contamination", "labels": [0, 0, 0, 0, 0]}
+{"card_id": "c-o-3332-003", "kind": "strong", "answer": "OH- uses a lone pair on the O to grab an H from a carbon next to the C-Br, the C-H electrons go into the C-C making a double bond, and the C-Br bond breaks with the electrons going to Br. gives propene CH2=CHCH3 plus water and Br-", "labels": [1, 1, 1, 1]}
+{"card_id": "c-o-3332-003", "kind": "partial", "answer": "curly arrow from lone pair on OH- to the H on the carbon next door, curly arrow from C-Br to Br, you get propene CH3CH=CH2", "labels": [1, 0, 1, 1]}
+{"card_id": "c-o-3332-003", "kind": "misconception", "answer": "OH- attacks the delta positive carbon, the C-Br bond breaks and Br- leaves, then H+ is lost to form propene", "labels": [0, 0, 1, 1]}
+{"card_id": "c-o-3332-003", "kind": "vague", "answer": "elimination of HBr by the hydroxide to form an alkene", "labels": [0, 0, 0, 0]}
+{"card_id": "c-o-3312-003", "kind": "strong", "answer": "nucleophile donates a pair of electrons, electrophile accepts an electron pair", "labels": [1, 1]}
+{"card_id": "c-o-3312-003", "kind": "partial", "answer": "a nucleophile is a lone pair donor like OH-", "labels": [1, 0]}
+{"card_id": "c-o-3312-003", "kind": "misconception", "answer": "a nucleophile is attracted to the nucleus/positive charge and an electrophile is attracted to electrons", "labels": [0, 0]}
+{"card_id": "c-o-3312-003", "kind": "vague", "answer": "nucleophiles are negative and electrophiles are positive", "labels": [0, 0]}
+{"card_id": "b-e-333-072", "kind": "strong", "answer": "add benedicts and heat it in a boiling water bath, if theres maltose it goes green to orange to brick red precipitate", "labels": [1, 1]}
+{"card_id": "b-e-333-072", "kind": "partial", "answer": "add Benedict's reagent and heat it in a water bath", "labels": [1, 0]}
+{"card_id": "b-e-333-072", "kind": "misconception", "answer": "add dilute HCl and boil, neutralise, then add Benedict's, it turns brick red", "labels": [0, 1]}
+{"card_id": "b-e-333-072", "kind": "vague", "answer": "test it with benedicts to see if theres sugar", "labels": [0, 0]}
+{"card_id": "b-e-332-045", "kind": "strong", "answer": "no, correlation just means they go up together not that one causes the other. other things like pollution or genes or job could be involved, and youd need a controlled experiment or a mechanism (like carcinogens in tar causing mutations) to prove cause", "labels": [1, 1, 1]}
+{"card_id": "b-e-332-045", "kind": "partial", "answer": "no because correlation does not mean causation and there might be other factors like air pollution", "labels": [1, 1, 0]}
+{"card_id": "b-e-332-045", "kind": "misconception", "answer": "yes because the correlation is statistically significant, so it is not due to chance and smoking causes the cancer", "labels": [0, 0, 0]}
+{"card_id": "b-e-332-045", "kind": "vague", "answer": "smoking is bad for your lungs", "labels": [0, 0, 0]}
+{"card_id": "b-e-3341-087", "kind": "strong", "answer": "mouse hb has a lower affinity for o2 so at tissue pO2 it lets go of more oxygen, which it needs cos mice have a high metabolic rate (big SA:V so lose heat fast and respire loads)", "labels": [1, 1, 1]}
+{"card_id": "b-e-3341-087", "kind": "partial", "answer": "the mouse haemoglobin has a lower affinity for oxygen so it unloads more oxygen to respiring tissues", "labels": [1, 1, 0]}
+{"card_id": "b-e-3341-087", "kind": "misconception", "answer": "mouse haemoglobin has a higher affinity for oxygen so it loads oxygen more readily, which it needs because it has a high metabolic rate", "labels": [0, 0, 1]}
+{"card_id": "b-e-3341-087", "kind": "vague", "answer": "mice are smaller than horses", "labels": [0, 0, 0]}
+{"card_id": "b-e-3341-091", "kind": "strong", "answer": "different species have haemoglobins with slightly different amino acid sequences so slightly different shapes, so they have different affinities for oxygen that suit their environment or how active they are", "labels": [1, 1, 1]}
+{"card_id": "b-e-3341-091", "kind": "partial", "answer": "different types of haemoglobin have different affinities for oxygen", "labels": [0, 1, 0]}
+{"card_id": "b-e-3341-091", "kind": "misconception", "answer": "haemoglobins all have exactly the same structure but are found in different animals which live in different environments", "labels": [0, 0, 1]}
+{"card_id": "b-e-3341-091", "kind": "vague", "answer": "they are all proteins that carry oxygen", "labels": [0, 0, 0]}
+{"card_id": "b-c-323-096", "kind": "strong", "answer": "it binds to the phospholipid tails and stops them moving about so much, which makes the membrane more rigid and less permeable to water and ions", "labels": [1, 1]}
+{"card_id": "b-c-323-096", "kind": "partial", "answer": "makes the membrane less fluid", "labels": [0, 1]}
+{"card_id": "b-c-323-096", "kind": "misconception", "answer": "cholesterol lets water soluble molecules through the membrane quickly", "labels": [0, 0]}
+{"card_id": "b-c-323-096", "kind": "vague", "answer": "it is a lipid found in membranes", "labels": [0, 0]}
+{"card_id": "b-e-3341-103", "kind": "strong", "answer": "from rest to moderate both stroke volume and heart rate go up, then from moderate to intense its only heart rate going up because stroke volume has maxed out. CO = SV x HR", "labels": [1, 1]}
+{"card_id": "b-e-3341-103", "kind": "partial", "answer": "from moderate to intense only the heart rate increases", "labels": [0, 1]}
+{"card_id": "b-e-3341-103", "kind": "misconception", "answer": "cardiac output increases because the muscles need more oxygen for respiration so the heart beats faster", "labels": [0, 0]}
+{"card_id": "b-e-3341-103", "kind": "vague", "answer": "exercise makes the heart work harder", "labels": [0, 0]}
+{"card_id": "b-c-322-082", "kind": "strong", "answer": "cancer cells divide way more often (uncontrolled) so the drug hits them more, but normal cells that divide a lot like hair follicles or gut lining get damaged too so you get side effects", "labels": [1, 1]}
+{"card_id": "b-c-322-082", "kind": "partial", "answer": "because cancer cells divide much more rapidly than most healthy cells", "labels": [1, 0]}
+{"card_id": "b-c-322-082", "kind": "misconception", "answer": "cancer cells are bigger so take up more of the drug, the disadvantage is it also damages healthy cells that divide like hair cells", "labels": [0, 1]}
+{"card_id": "b-c-322-082", "kind": "vague", "answer": "the drug kills cancer", "labels": [0, 0]}
+{"card_id": "b-g-341-011", "kind": "strong", "answer": "the order of bases in the gene is read in threes (triplets) and each triplet codes for an amino acid, so it sets the order of amino acids, the primary structure", "labels": [1, 1, 1]}
+{"card_id": "b-g-341-011", "kind": "partial", "answer": "the sequence of bases in DNA determines the sequence of amino acids", "labels": [1, 0, 1]}
+{"card_id": "b-g-341-011", "kind": "misconception", "answer": "each triplet of amino acids in the gene codes for a base in the polypeptide", "labels": [0, 1, 0]}
+{"card_id": "b-g-341-011", "kind": "vague", "answer": "genes code for proteins", "labels": [0, 0, 0]}
+{"card_id": "b-m-3142-070", "kind": "strong", "answer": "above the optimum the H bonds and ionic bonds holding the tertiary structure break, so the active site changes shape and the substrate doesnt fit (not complementary) so fewer ES complexes form. its denatured", "labels": [1, 1, 1, 1]}
+{"card_id": "b-m-3142-070", "kind": "partial", "answer": "the active site changes shape and the enzyme becomes denatured", "labels": [0, 1, 0, 1]}
+{"card_id": "b-m-3142-070", "kind": "misconception", "answer": "the enzyme gets killed by the heat and the molecules move too fast to collide with the substrate", "labels": [0, 0, 0, 0]}
+{"card_id": "b-m-3142-070", "kind": "vague", "answer": "it gets too hot for the enzyme to work", "labels": [0, 0, 0, 0]}
+{"card_id": "b-m-3152-125", "kind": "strong", "answer": "after 3 gens theres 2^3 = 8 molecules, only 2 have an original 15N strand, so 2/8 = 25%", "labels": [1, 1]}
+{"card_id": "b-m-3152-125", "kind": "partial", "answer": "8 DNA molecules and 2 are hybrid", "labels": [1, 0]}
+{"card_id": "b-m-3152-125", "kind": "misconception", "answer": "each generation halves it so 50, 25, 12.5%", "labels": [0, 0]}
+{"card_id": "b-m-3152-125", "kind": "vague", "answer": "some still have the heavy nitrogen in them", "labels": [0, 0]}
+{"card_id": "b-g-346-126", "kind": "strong", "answer": "lots of species in even numbers means more complicated food webs, so if one species drops in number others can replace it and the community isnt affected much", "labels": [1, 1]}
+{"card_id": "b-g-346-126", "kind": "partial", "answer": "more species means more complex food webs and interactions", "labels": [1, 0]}
+{"card_id": "b-g-346-126", "kind": "misconception", "answer": "a high diversity index means a large population so the community can survive disease", "labels": [0, 0]}
+{"card_id": "b-g-346-126", "kind": "vague", "answer": "more biodiversity is better for the ecosystem", "labels": [0, 0]}
+{"card_id": "c-o-3353-016", "kind": "strong", "answer": "the reaction doesnt go to completion and there are side reactions, plus you lose some product when transferring and distilling", "labels": [1, 1]}
+{"card_id": "c-o-3353-016", "kind": "partial", "answer": "some product is left behind in the apparatus during separation", "labels": [0, 1]}
+{"card_id": "c-o-3353-016", "kind": "misconception", "answer": "side reactions happen and the reactants are impure", "labels": [1, 0]}
+{"card_id": "c-o-3353-016", "kind": "vague", "answer": "human error", "labels": [0, 0]}
+{"card_id": "c-o-3323-004", "kind": "strong", "answer": "N2 and O2 from the air react together because its so hot in the engine, N2 + O2 -> 2NO", "labels": [1, 1]}
+{"card_id": "c-o-3323-004", "kind": "partial", "answer": "nitrogen in the air reacts with oxygen to make NO", "labels": [1, 0]}
+{"card_id": "c-o-3323-004", "kind": "misconception", "answer": "nitrogen in the petrol is oxidised at high temperatures", "labels": [0, 1]}
+{"card_id": "c-o-3323-004", "kind": "vague", "answer": "its made by incomplete combustion of petrol", "labels": [0, 0]}
+{"card_id": "b-g-347-150", "kind": "strong", "answer": "any anomalies have less effect on the mean and the sample is more likely to be representative of the whole population", "labels": [1, 1]}
+{"card_id": "b-g-347-150", "kind": "partial", "answer": "its more representative of the population", "labels": [0, 1]}
+{"card_id": "b-g-347-150", "kind": "misconception", "answer": "it makes the result more accurate because there are no anomalies", "labels": [0, 0]}
+{"card_id": "b-g-347-150", "kind": "vague", "answer": "more data is better", "labels": [0, 0]}
+{"card_id": "c-i-3212-013", "kind": "strong", "answer": "they all only have van der waals between molecules. S8 is the biggest molecule with the most electrons, then P4, then Cl2, and Ar is just one atom. more electrons means stronger vdw so more energy to overcome", "labels": [1, 1, 1]}
+{"card_id": "c-i-3212-013", "kind": "partial", "answer": "S8 is a bigger molecule than P4 which is bigger than Cl2 and Ar is single atoms, the bigger ones have more electrons so stronger van der Waals", "labels": [1, 1, 0]}
+{"card_id": "c-i-3212-013", "kind": "misconception", "answer": "sulfur atoms are bigger than phosphorus atoms which are bigger than chlorine, so the covalent bonds need more energy to break", "labels": [0, 0, 1]}
+{"card_id": "c-i-3212-013", "kind": "vague", "answer": "they are all simple molecular so they have low melting points", "labels": [0, 0, 0]}
+{"card_id": "b-g-344-084", "kind": "strong", "answer": "thats the control, it shows what happens with no selection so you can compare the other tanks against it", "labels": [1, 1]}
+{"card_id": "b-g-344-084", "kind": "partial", "answer": "to act as a control", "labels": [1, 0]}
+{"card_id": "b-g-344-084", "kind": "misconception", "answer": "so the fish in that tank could breed and keep the population going", "labels": [0, 0]}
+{"card_id": "b-g-344-084", "kind": "vague", "answer": "to make the experiment fair", "labels": [0, 0]}
+{"card_id": "b-g-347-143", "kind": "strong", "answer": "if the 2SD bars overlap the difference probably isnt significant, its probably down to chance. if they dont overlap the difference is probably significant", "labels": [1, 1]}
+{"card_id": "b-g-347-143", "kind": "partial", "answer": "if they dont overlap then the difference is significant", "labels": [0, 1]}
+{"card_id": "b-g-347-143", "kind": "misconception", "answer": "if the error bars overlap the results are significant", "labels": [0, 0]}
+{"card_id": "b-g-347-143", "kind": "vague", "answer": "do a statistical test", "labels": [0, 0]}
+{"card_id": "b-m-318-147", "kind": "strong", "answer": "theyre dissolved in the cytoplasm and body fluids, some at high and some at low concentrations, and each one has a specific job", "labels": [1, 1]}
+{"card_id": "b-m-318-147", "kind": "partial", "answer": "dissolved in solution in the cytoplasm and in body fluids like blood", "labels": [1, 0]}
+{"card_id": "b-m-318-147", "kind": "misconception", "answer": "they are stored in vacuoles and only used for making ATP", "labels": [0, 0]}
+{"card_id": "b-m-318-147", "kind": "vague", "answer": "all over the body", "labels": [0, 0]}
+{"card_id": "c-p-3125-017", "kind": "strong", "answer": "so all the reactant thats splashed on the walls or dripped from the burette ends up in the mixture and reacts, and adding water doesnt change the moles so the titre isnt affected", "labels": [1, 1]}
+{"card_id": "c-p-3125-017", "kind": "partial", "answer": "so that all of the solution is washed down and reacts in the mixture", "labels": [1, 0]}
+{"card_id": "c-p-3125-017", "kind": "misconception", "answer": "to dilute the solution so the colour change is easier to see", "labels": [0, 0]}
+{"card_id": "c-p-3125-017", "kind": "vague", "answer": "to clean the flask", "labels": [0, 0]}
+{"card_id": "c-p-3113-011", "kind": "strong", "answer": "in sulfur theres a pair of electrons in one of the 3p orbitals, and they repel each other so its easier to remove one", "labels": [1, 1]}
+{"card_id": "c-p-3113-011", "kind": "partial", "answer": "sulfur has 2 electrons paired in the same 3p orbital", "labels": [1, 0]}
+{"card_id": "c-p-3113-011", "kind": "misconception", "answer": "sulfur has more shielding and its outer electron is further from the nucleus", "labels": [0, 0]}
+{"card_id": "c-p-3113-011", "kind": "vague", "answer": "because S is 3p4 and P is 3p3", "labels": [0, 0]}
+{"card_id": "b-m-3141-062", "kind": "strong", "answer": "run it on chromatography paper with a solvent, spray with ninhydrin to show the spots, work out Rf for each and compare with Rf values of known amino acids done the same way", "labels": [1, 1]}
+{"card_id": "b-m-3141-062", "kind": "partial", "answer": "calculate Rf for each spot by dividing the distance moved by the spot by the solvent front", "labels": [1, 0]}
+{"card_id": "b-m-3141-062", "kind": "misconception", "answer": "run known amino acids alongside and see which spots are the same colour", "labels": [0, 1]}
+{"card_id": "b-m-3141-062", "kind": "vague", "answer": "separate them on paper with a solvent", "labels": [0, 0]}
+{"card_id": "b-m-3151-104", "kind": "strong", "answer": "rRNA and proteins", "labels": [1, 1]}
+{"card_id": "b-m-3151-104", "kind": "partial", "answer": "mainly made of proteins", "labels": [0, 1]}
+{"card_id": "b-m-3151-104", "kind": "misconception", "answer": "tRNA and protein", "labels": [0, 1]}
+{"card_id": "b-m-3151-104", "kind": "vague", "answer": "they are small organelles that make proteins", "labels": [0, 0]}
+{"card_id": "c-i-3231-013", "kind": "strong", "answer": "NaCl + H2SO4 -> NaHSO4 + HCl, you see steamy white fumes of HCl, and its just acid-base not redox", "labels": [1, 1, 1]}
+{"card_id": "c-i-3231-013", "kind": "partial", "answer": "NaCl + H2SO4 gives NaHSO4 + HCl, misty fumes", "labels": [1, 1, 0]}
+{"card_id": "c-i-3231-013", "kind": "misconception", "answer": "misty fumes seen, its a redox reaction where Cl- is oxidised to Cl2", "labels": [0, 1, 0]}
+{"card_id": "c-i-3231-013", "kind": "vague", "answer": "a gas is given off", "labels": [0, 0, 0]}
+{"card_id": "b-e-333-076", "kind": "strong", "answer": "less starch gets hydrolysed into maltose, so less glucose ends up being made and absorbed and more starch just gets egested", "labels": [1, 1, 1]}
+{"card_id": "b-e-333-076", "kind": "partial", "answer": "amylase cant hydrolyse starch to maltose", "labels": [1, 1, 0]}
+{"card_id": "b-e-333-076", "kind": "misconception", "answer": "amylase digests proteins so less amino acids are absorbed, and less glucose is absorbed", "labels": [0, 0, 1]}
+{"card_id": "b-e-333-076", "kind": "vague", "answer": "there will be less digestion", "labels": [0, 0, 0]}
+{"card_id": "b-e-332-027", "kind": "strong", "answer": "stomata let CO2 diffuse in and O2 out, theres air spaces in the spongy mesophyll so gas gets to the cells, the mesophyll cells have a big surface area, and the leaf is thin so the diffusion distance is short", "labels": [1, 1, 1, 1]}
+{"card_id": "b-e-332-027", "kind": "partial", "answer": "the stomata allow carbon dioxide to diffuse in, and there are lots of air spaces in the spongy mesophyll", "labels": [1, 1, 0, 0]}
+{"card_id": "b-e-332-027", "kind": "misconception", "answer": "they have alveoli in the mesophyll which gives a large surface area, and the leaf is thin so there is a short diffusion pathway", "labels": [0, 0, 1, 1]}
+{"card_id": "b-e-332-027", "kind": "vague", "answer": "leaves are flat and green for photosynthesis", "labels": [0, 0, 0, 0]}
+{"card_id": "b-c-322-075", "kind": "strong", "answer": "makes two daughter cells that are genetically identical, used for growth, repairing tissues and asexual reproduction", "labels": [1, 1]}
+{"card_id": "b-c-322-075", "kind": "partial", "answer": "for growth and repair of tissue", "labels": [0, 1]}
+{"card_id": "b-c-322-075", "kind": "misconception", "answer": "it makes genetically different cells for growth and repair", "labels": [0, 1]}
+{"card_id": "b-c-322-075", "kind": "vague", "answer": "it is how cells divide", "labels": [0, 0]}
+{"card_id": "c-o-3342-008", "kind": "strong", "answer": "the major product comes from the more stable carbocation. the 2-bromo one goes through a secondary carbocation which is more stable than the primary one, because it has more alkyl groups pushing electrons onto it (positive inductive effect)", "labels": [1, 1, 1]}
+{"card_id": "c-o-3342-008", "kind": "partial", "answer": "2-bromopropane is formed from a secondary carbocation which is more stable than a primary carbocation", "labels": [1, 1, 0]}
+{"card_id": "c-o-3342-008", "kind": "misconception", "answer": "2-bromopropane is the more stable product because the bromine is in the middle of the chain", "labels": [0, 0, 0]}
+{"card_id": "c-o-3342-008", "kind": "vague", "answer": "markownikoffs rule says H goes on the carbon with more H", "labels": [0, 0, 0]}
+{"card_id": "b-g-345-102", "kind": "strong", "answer": "lets them recognise their own species and the opposite sex, shows the mate is sexually mature and ready, makes a pair bond and syncs up when they mate, so more chance of fertile offspring", "labels": [1, 1, 1, 1]}
+{"card_id": "b-g-345-102", "kind": "partial", "answer": "it allows organisms to recognise members of their own species, so they are more likely to produce fertile offspring", "labels": [1, 0, 0, 1]}
+{"card_id": "b-g-345-102", "kind": "misconception", "answer": "it shows a female which male is the strongest so the offspring will be stronger", "labels": [0, 1, 0, 0]}
+{"card_id": "b-g-345-102", "kind": "vague", "answer": "it attracts a mate", "labels": [0, 0, 0, 0]}
+{"card_id": "b-e-333-064", "kind": "strong", "answer": "droplets give a bigger surface area for lipase so the triglycerides get hydrolysed faster. micelles carry the fatty acids and monoglycerides to the epithelial cell membrane so they can be absorbed", "labels": [1, 1, 1]}
+{"card_id": "b-e-333-064", "kind": "partial", "answer": "lipid droplets increase the surface area so lipase can digest the lipid more quickly", "labels": [1, 1, 0]}
+{"card_id": "b-e-333-064", "kind": "misconception", "answer": "both droplets and micelles increase the surface area for lipase which makes digestion easier", "labels": [1, 0, 0]}
+{"card_id": "b-e-333-064", "kind": "vague", "answer": "bile salts emulsify the fats", "labels": [0, 0, 0]}
+{"card_id": "c-p-3123-004", "kind": "strong", "answer": "volume read is too small so you calculate fewer moles, and Mr = mass/moles so Mr comes out too big", "labels": [1, 1]}
+{"card_id": "c-p-3123-004", "kind": "partial", "answer": "the measured volume would be lower than it should be", "labels": [1, 0]}
+{"card_id": "c-p-3123-004", "kind": "misconception", "answer": "the volume would be less so the moles would be less so the Mr would be lower than expected", "labels": [1, 0]}
+{"card_id": "c-p-3123-004", "kind": "vague", "answer": "it would make the result inaccurate", "labels": [0, 0]}
+{"card_id": "c-p-3132-003", "kind": "strong", "answer": "its a coordinate (dative) bond, the F gives a lone pair to the H+ so both electrons come from F", "labels": [1, 1]}
+{"card_id": "c-p-3132-003", "kind": "partial", "answer": "dative covalent bond", "labels": [1, 0]}
+{"card_id": "c-p-3132-003", "kind": "misconception", "answer": "a hydrogen bond forms because F is very electronegative and attracts the H+", "labels": [0, 0]}
+{"card_id": "c-p-3132-003", "kind": "vague", "answer": "a covalent bond", "labels": [0, 0]}
+{"card_id": "b-g-344-100", "kind": "strong", "answer": "the pesticide is the selection pressure. insects that had the resistance allele survived more and reproduced, passed the allele to offspring, so it got more common each generation", "labels": [1, 1, 1]}
+{"card_id": "b-g-344-100", "kind": "partial", "answer": "the pesticide acts as a selection pressure so resistant insects survive and reproduce", "labels": [1, 1, 0]}
+{"card_id": "b-g-344-100", "kind": "misconception", "answer": "the pesticide causes mutations in the insects so they become resistant and the allele frequency increases", "labels": [0, 0, 1]}
+{"card_id": "b-g-344-100", "kind": "vague", "answer": "the insects got used to the pesticide", "labels": [0, 0, 0]}
+{"card_id": "c-o-3324-001", "kind": "strong", "answer": "needs UV light. initiation is Cl2 -> 2Cl. (radicals), UV splits the bond homolytically", "labels": [1, 1]}
+{"card_id": "c-o-3324-001", "kind": "partial", "answer": "it needs ultraviolet light to happen", "labels": [1, 0]}
+{"card_id": "c-o-3324-001", "kind": "misconception", "answer": "heat. initiation: Cl. + CH4 -> HCl + CH3.", "labels": [0, 0]}
+{"card_id": "c-o-3324-001", "kind": "vague", "answer": "free radicals are made which then react with methane", "labels": [0, 0]}
+{"card_id": "b-c-3211-025", "kind": "strong", "answer": "the golgi modifies the triglycerides, joining them to proteins to make lipoproteins (chylomicrons), then packages them into vesicles that leave by exocytosis", "labels": [1, 1, 1]}
+{"card_id": "b-c-3211-025", "kind": "partial", "answer": "the golgi packages the lipids into vesicles so they can be released from the cell by exocytosis", "labels": [0, 0, 1]}
+{"card_id": "b-c-3211-025", "kind": "misconception", "answer": "the golgi synthesises the triglycerides from fatty acids and glycerol and then packages them into vesicles for exocytosis", "labels": [0, 0, 1]}
+{"card_id": "b-c-3211-025", "kind": "vague", "answer": "these cells need to make a lot of lipid", "labels": [0, 0, 0]}
+{"card_id": "b-g-343-048", "kind": "strong", "answer": "because the code is degenerate, more than one triplet codes for most amino acids, so the changed triplet might still code for the same one. or the change could be in an intron which gets spliced out anyway", "labels": [1, 1, 1]}
+{"card_id": "b-g-343-048", "kind": "partial", "answer": "the genetic code is degenerate so the new codon can code for the same amino acid", "labels": [1, 1, 0]}
+{"card_id": "b-g-343-048", "kind": "misconception", "answer": "substitution doesnt cause a frameshift so the amino acid stays the same", "labels": [0, 0, 0]}
+{"card_id": "b-g-343-048", "kind": "vague", "answer": "some mutations are silent", "labels": [0, 0, 0]}
+{"card_id": "b-e-333-057", "kind": "strong", "answer": "amylase from the salivary glands and pancreas hydrolyses the glycosidic bonds in starch making maltose, then maltase (a membrane bound disaccharidase on the ileum epithelium) hydrolyses maltose into glucose", "labels": [1, 1, 1, 1]}
+{"card_id": "b-e-333-057", "kind": "partial", "answer": "salivary amylase hydrolyses starch into maltose in the mouth", "labels": [1, 1, 0, 0]}
+{"card_id": "b-e-333-057", "kind": "misconception", "answer": "amylase breaks starch down into glucose in the stomach, then maltase hydrolyses the rest to glucose", "labels": [1, 0, 0, 1]}
+{"card_id": "b-e-333-057", "kind": "vague", "answer": "starch is digested into sugars by enzymes in the gut", "labels": [0, 0, 0, 0]}
+{"card_id": "b-c-3213-039", "kind": "strong", "answer": "magnification is how many times bigger the image is than the actual object (image/actual). resolution is the smallest distance two points can be apart and still be seen as two separate points", "labels": [1, 1]}
+{"card_id": "b-c-3213-039", "kind": "partial", "answer": "magnification = image size / actual size", "labels": [1, 0]}
+{"card_id": "b-c-3213-039", "kind": "misconception", "answer": "magnification is how many times bigger the image is, and resolution is how much detail the magnification shows", "labels": [1, 0]}
+{"card_id": "b-c-3213-039", "kind": "vague", "answer": "how big and how clear the image is", "labels": [0, 0]}
+{"card_id": "b-e-3342-140", "kind": "strong", "answer": "companion cells actively co-transport sucrose into the sieve tubes, this lowers the water potential in there so water moves in from the xylem by osmosis and the pressure goes up", "labels": [1, 1, 1]}
+{"card_id": "b-e-3342-140", "kind": "partial", "answer": "sucrose is actively loaded into the phloem from the companion cells", "labels": [1, 0, 0]}
+{"card_id": "b-e-3342-140", "kind": "misconception", "answer": "sucrose enters the phloem by active transport which increases the water potential, so water enters by osmosis", "labels": [1, 0, 1]}
+{"card_id": "b-e-3342-140", "kind": "vague", "answer": "water enters the phloem and increases the pressure", "labels": [0, 0, 0]}
+{"card_id": "b-m-3151-112", "kind": "strong", "answer": "each base only pairs with one particular base using hydrogen bonds, A with T (or U in rna) and C with G", "labels": [1, 1]}
+{"card_id": "b-m-3151-112", "kind": "partial", "answer": "adenine pairs with thymine and cytosine pairs with guanine", "labels": [0, 1]}
+{"card_id": "b-m-3151-112", "kind": "misconception", "answer": "bases only join with one specific other base by hydrogen bonds, like A with G and C with T", "labels": [1, 0]}
+{"card_id": "b-m-3151-112", "kind": "vague", "answer": "the two strands match each other", "labels": [0, 0]}
+{"card_id": "b-g-342-039", "kind": "strong", "answer": "its complementary so it base pairs onto that bit of DNA, which stops RNA polymerase moving along or stops RNA nucleotides pairing with the template, so no mRNA is transcribed", "labels": [1, 1]}
+{"card_id": "b-g-342-039", "kind": "partial", "answer": "it binds to the DNA because it has complementary bases", "labels": [1, 0]}
+{"card_id": "b-g-342-039", "kind": "misconception", "answer": "it binds to the complementary DNA so helicase cant unzip the DNA for replication", "labels": [1, 0]}
+{"card_id": "b-g-342-039", "kind": "vague", "answer": "it blocks the gene", "labels": [0, 0]}
+{"card_id": "c-o-3323-003", "kind": "strong", "answer": "CO is toxic because it binds to haemoglobin so less oxygen gets carried round the body. carbon particulates cause breathing problems and also global dimming", "labels": [1, 1]}
+{"card_id": "c-o-3323-003", "kind": "partial", "answer": "CO binds to haemoglobin instead of oxygen", "labels": [1, 0]}
+{"card_id": "c-o-3323-003", "kind": "misconception", "answer": "CO is a greenhouse gas causing global warming, and soot causes respiratory problems like asthma", "labels": [0, 1]}
+{"card_id": "c-o-3323-003", "kind": "vague", "answer": "they are pollutants", "labels": [0, 0]}
+{"card_id": "b-g-343-051", "kind": "strong", "answer": "no, its only one base that changed, G to C, in one triplet, so its a substitution. an addition would cause a frame shift and change all the triplets after it so loads of amino acids would change", "labels": [1, 1, 1]}
+{"card_id": "b-g-343-051", "kind": "partial", "answer": "no, it is a substitution because G has been replaced with C", "labels": [1, 1, 0]}
+{"card_id": "b-g-343-051", "kind": "misconception", "answer": "yes because the C has been added in, which would cause a frameshift and change every amino acid afterwards", "labels": [0, 0, 0]}
+{"card_id": "b-g-343-051", "kind": "vague", "answer": "it is a mutation which changed the amino acid", "labels": [0, 0, 0]}
+{"card_id": "c-p-3125-018", "kind": "strong", "answer": "put a white tile under it and swirl, go drop by drop near the end point, read the bottom of the meniscus at eye level, and only add a couple of drops of indicator", "labels": [1, 1, 1, 1]}
+{"card_id": "c-p-3125-018", "kind": "partial", "answer": "use a white tile, add the solution one drop at a time near the end point and read the meniscus at eye level", "labels": [1, 1, 1, 0]}
+{"card_id": "c-p-3125-018", "kind": "misconception", "answer": "add lots of indicator so the colour change is obvious, add dropwise near the end point, read the bottom of the meniscus at eye level", "labels": [0, 1, 1, 0]}
+{"card_id": "c-p-3125-018", "kind": "vague", "answer": "repeat until concordant and be careful", "labels": [0, 0, 0, 0]}
+{"card_id": "b-e-3341-105", "kind": "strong", "answer": "the smooth muscle in the arteriole walls contracts, which narrows the lumen so less blood can get through to the capillaries", "labels": [1, 1]}
+{"card_id": "b-e-3341-105", "kind": "partial", "answer": "the arteriole constricts and narrows", "labels": [0, 1]}
+{"card_id": "b-e-3341-105", "kind": "misconception", "answer": "arterioles have valves that close to reduce blood flow", "labels": [0, 0]}
+{"card_id": "b-e-3341-105", "kind": "vague", "answer": "they are smaller so less blood goes through", "labels": [0, 0]}
+{"card_id": "b-m-312-018", "kind": "strong", "answer": "cell walls make the cell strong and rigid and stop it bursting when water comes in by osmosis, so it goes turgid which helps hold the plant up", "labels": [1, 1, 1]}
+{"card_id": "b-m-312-018", "kind": "partial", "answer": "they give strength and rigidity to the cell", "labels": [1, 0, 0]}
+{"card_id": "b-m-312-018", "kind": "misconception", "answer": "the cell wall is strong and controls what enters and leaves the cell", "labels": [1, 0, 0]}
+{"card_id": "b-m-312-018", "kind": "vague", "answer": "they protect the cell", "labels": [0, 0, 0]}
+{"card_id": "c-p-3153-007", "kind": "strong", "answer": "1000/9.0 = 111 s-1", "labels": [1, 1]}
+{"card_id": "c-p-3153-007", "kind": "partial", "answer": "1000 / 9.0 = 111.1 recurring (written 111.1 with a dot on the last 1)", "labels": [1, 0]}
+{"card_id": "c-p-3153-007", "kind": "misconception", "answer": "9.0/1000 = 0.009 s", "labels": [0, 0]}
+{"card_id": "c-p-3153-007", "kind": "vague", "answer": "rate = 1/time", "labels": [0, 0]}
+{"card_id": "b-e-3341-123", "kind": "strong", "answer": "the aorta wall has elastic tissue which stretches when the ventricle contracts and then recoils back when it relaxes, which keeps the pressure up and smooths it out", "labels": [1, 1, 1]}
+{"card_id": "b-e-3341-123", "kind": "partial", "answer": "the aorta has lots of elastic fibres in its wall", "labels": [1, 0, 0]}
+{"card_id": "b-e-3341-123", "kind": "misconception", "answer": "the aorta has thick muscle which contracts between heartbeats to pump blood and keep the pressure up", "labels": [0, 0, 1]}
+{"card_id": "b-e-3341-123", "kind": "vague", "answer": "the heart keeps beating", "labels": [0, 0, 0]}
+{"card_id": "b-g-345-110", "kind": "strong", "answer": "the two in the same genus, because they have a more recent common ancestor than with the one in the other genus", "labels": [1, 1]}
+{"card_id": "b-g-345-110", "kind": "partial", "answer": "the two species in the same genus are more closely related", "labels": [1, 0]}
+{"card_id": "b-g-345-110", "kind": "misconception", "answer": "the two in the same genus, because the third species isnt related to them at all", "labels": [1, 0]}
+{"card_id": "b-g-345-110", "kind": "vague", "answer": "they are all in the same family so they are related", "labels": [0, 0]}
+{"card_id": "c-o-3342-002", "kind": "strong", "answer": "its electrophilic addition. arrow from the C=C to an H on the H2SO4, arrow from the H-O bond onto the O, which gives a secondary carbocation CH3CH+CH3, then arrow from a lone pair on the O- of HSO4- to the C+, making CH3CH(OSO3H)CH3", "labels": [1, 1, 1, 1, 1]}
+{"card_id": "c-o-3342-002", "kind": "partial", "answer": "electrophilic addition, the double bond attacks a hydrogen on H2SO4 forming the carbocation CH3C+HCH3, then HSO4- adds", "labels": [1, 1, 0, 1, 0]}
+{"card_id": "c-o-3342-002", "kind": "misconception", "answer": "electrophilic addition: curly arrow from C=C to H in H2SO4, H-O bond breaks onto O, secondary carbocation forms, then the HSO4 (no charge) attacks the carbocation with an arrow from the S", "labels": [1, 1, 1, 1, 0]}
+{"card_id": "c-o-3342-002", "kind": "vague", "answer": "sulfuric acid adds across the double bond", "labels": [0, 0, 0, 0, 0]}
+{"card_id": "c-i-322-029", "kind": "strong", "answer": "radium has a bigger radius, lower first IE, reacts more vigorously with water, its hydroxide is more soluble but the sulfate is less soluble", "labels": [1, 1, 1, 1]}
+{"card_id": "c-i-322-029", "kind": "partial", "answer": "bigger atom and lower ionisation energy", "labels": [1, 1, 0, 0]}
+{"card_id": "c-i-322-029", "kind": "misconception", "answer": "larger radius, lower ionisation energy, more reactive with water, and both the hydroxide and sulfate are more soluble", "labels": [1, 1, 1, 0]}
+{"card_id": "c-i-322-029", "kind": "vague", "answer": "it follows the same trends as the rest of group 2", "labels": [0, 0, 0, 0]}
+{"card_id": "b-e-332-053", "kind": "strong", "answer": "the folded tube with no blood is a bronchiole, the thick walled one with rbcs is an arteriole, not a capillary since capillaries are only one cell thick", "labels": [1, 1]}
+{"card_id": "b-e-332-053", "kind": "partial", "answer": "the first one is a bronchiole", "labels": [1, 0]}
+{"card_id": "b-e-332-053", "kind": "misconception", "answer": "bronchiole and a capillary, since it has red blood cells in it", "labels": [1, 0]}
+{"card_id": "b-e-332-053", "kind": "vague", "answer": "an airway and a blood vessel", "labels": [0, 0]}
+{"card_id": "c-o-3352-010", "kind": "strong", "answer": "both of them get oxidised so both turn it orange to green, you cant tell them apart. use tollens instead, only the aldehyde gives a silver mirror", "labels": [1, 1]}
+{"card_id": "c-o-3352-010", "kind": "partial", "answer": "both would change the dichromate from orange to green", "labels": [1, 0]}
+{"card_id": "c-o-3352-010", "kind": "misconception", "answer": "secondary alcohols cant be oxidised so the dichromate stays orange, so actually you could. or use tollens", "labels": [0, 1]}
+{"card_id": "c-o-3352-010", "kind": "vague", "answer": "it is not a good test", "labels": [0, 0]}
+{"card_id": "c-o-3352-004", "kind": "strong", "answer": "(a) CH3CH2OH + [O] -> CH3CHO + H2O (b) CH3CH2OH + 2[O] -> CH3COOH + H2O", "labels": [1, 1]}
+{"card_id": "c-o-3352-004", "kind": "partial", "answer": "CH3CH2OH + 2[O] -> CH3COOH + H2O for the acid, and for the aldehyde CH3CH2OH + [O] -> CH3COH + H2O", "labels": [0, 1]}
+{"card_id": "c-o-3352-004", "kind": "misconception", "answer": "CH3CH2OH + [O] -> CH3CHO + H2 and CH3CH2OH + [O] -> CH3COOH", "labels": [0, 0]}
+{"card_id": "c-o-3352-004", "kind": "vague", "answer": "ethanol is oxidised by acidified dichromate", "labels": [0, 0]}
+{"card_id": "c-o-3353-013", "kind": "strong", "answer": "organic liquids and vapours are flammable, so a naked flame could set them alight. electric heaters are safer and easier to control", "labels": [1, 1]}
+{"card_id": "c-o-3353-013", "kind": "partial", "answer": "because the organic liquids are flammable", "labels": [1, 0]}
+{"card_id": "c-o-3353-013", "kind": "misconception", "answer": "so the liquid heats more evenly and doesnt get too hot", "labels": [0, 0]}
+{"card_id": "c-o-3353-013", "kind": "vague", "answer": "its safer", "labels": [0, 0]}
+{"card_id": "b-e-331-002", "kind": "strong", "answer": "gases go in by diffusion across the membrane. a single cell has a big SA:V and short distance so diffusion is fast enough, but a big organism has a small SA:V and the inner cells are too far away so diffusion would be way too slow", "labels": [1, 1, 1]}
+{"card_id": "b-e-331-002", "kind": "partial", "answer": "gas exchange happens by diffusion and single-celled organisms have a large surface area to volume ratio", "labels": [1, 1, 0]}
+{"card_id": "b-e-331-002", "kind": "misconception", "answer": "single celled organisms use active transport across their surface because they have a large SA:V. large organisms have a long diffusion distance so diffusion would be too slow", "labels": [0, 1, 1]}
+{"card_id": "b-e-331-002", "kind": "vague", "answer": "bigger organisms need more oxygen", "labels": [0, 0, 0]}
+{"card_id": "b-c-324-139", "kind": "strong", "answer": "a B cell with the complementary antibody on its surface binds the antigen, takes it in and presents it, a helper T cell then binds and activates it, so it divides by mitosis (clonal selection) into plasma cells that secrete antibodies and memory cells", "labels": [1, 1, 1, 1]}
+{"card_id": "b-c-324-139", "kind": "partial", "answer": "a B cell with a complementary antibody binds to the antigen and is selected, it divides by mitosis to form plasma cells which make antibodies, and memory cells", "labels": [1, 0, 1, 1]}
+{"card_id": "b-c-324-139", "kind": "misconception", "answer": "phagocytes engulf pathogens and present antigens to helper T cells which then kill infected cells. plasma cells release antibodies and memory cells form", "labels": [0, 1, 0, 1]}
+{"card_id": "b-c-324-139", "kind": "vague", "answer": "the immune response that involves antibodies", "labels": [0, 0, 0, 0]}
+{"card_id": "c-i-3231-015", "kind": "strong", "answer": "NaBr + H2SO4 -> NaHSO4 + HBr then 2HBr + H2SO4 -> Br2 + SO2 + 2H2O, sulfur goes from +6 to +4", "labels": [1, 1, 1]}
+{"card_id": "c-i-3231-015", "kind": "partial", "answer": "NaBr + H2SO4 -> NaHSO4 + HBr, the sulfur is reduced from +6 to +4", "labels": [1, 0, 1]}
+{"card_id": "c-i-3231-015", "kind": "misconception", "answer": "NaBr + H2SO4 -> NaHSO4 + HBr then HBr + H2SO4 -> Br2 + H2S + H2O, S goes from +6 to -2", "labels": [1, 0, 0]}
+{"card_id": "c-i-3231-015", "kind": "vague", "answer": "you get brown fumes of bromine", "labels": [0, 0, 0]}
+{"card_id": "c-o-3363-007", "kind": "strong", "answer": "youd see a peak at 1620 to 1680 for C=C and no broad O-H peak around 3230 to 3550 so its not an alcohol", "labels": [1, 1]}
+{"card_id": "c-o-3363-007", "kind": "partial", "answer": "there would be a peak around 1650 for the C=C bond", "labels": [1, 0]}
+{"card_id": "c-o-3363-007", "kind": "misconception", "answer": "there would be no C=O peak at 1700 so it isnt an alcohol", "labels": [0, 0]}
+{"card_id": "c-o-3363-007", "kind": "vague", "answer": "compare the spectrum with alkene spectra", "labels": [0, 0]}
+{"card_id": "b-e-3342-131", "kind": "strong", "answer": "more light = more stomata open so faster. hotter = water molecules have more kinetic energy so evaporate and diffuse faster. more humid = smaller water potential gradient between leaf and air so slower. wind blows the water vapour away from the leaf so the gradient stays steep, faster", "labels": [1, 1, 1, 1]}
+{"card_id": "b-e-3342-131", "kind": "partial", "answer": "light intensity increases rate because more stomata open, and wind removes water vapour from around the leaf keeping a steep gradient", "labels": [1, 0, 0, 1]}
+{"card_id": "b-e-3342-131", "kind": "misconception", "answer": "light increases photosynthesis so more water is used. higher temperature gives molecules more kinetic energy so faster evaporation. humidity increases the rate as theres more water around. wind removes the water vapour so faster", "labels": [0, 1, 0, 1]}
+{"card_id": "b-e-3342-131", "kind": "vague", "answer": "all of them increase transpiration except humidity which decreases it", "labels": [0, 0, 0, 0]}
+{"card_id": "b-g-341-014", "kind": "strong", "answer": "a long linear DNA molecule wound round histone proteins, after it replicates its 2 identical sister chromatids joined at the centromere", "labels": [1, 1]}
+{"card_id": "b-g-341-014", "kind": "partial", "answer": "DNA coiled around histones", "labels": [1, 0]}
+{"card_id": "b-g-341-014", "kind": "misconception", "answer": "a chromosome is a single gene that codes for a protein", "labels": [0, 0]}
+{"card_id": "b-g-341-014", "kind": "vague", "answer": "a structure in the nucleus that carries genetic info", "labels": [0, 0]}
+{"card_id": "c-p-3152-002", "kind": "strong", "answer": "it starts at the origin since no molecules have 0 energy, goes up to a peak at the most probable energy then tails off but never touches the x axis. the mean energy is a bit to the right of the peak", "labels": [1, 1, 1]}
+{"card_id": "c-p-3152-002", "kind": "partial", "answer": "it starts at zero and it never touches the energy axis", "labels": [1, 1, 0]}
+{"card_id": "c-p-3152-002", "kind": "misconception", "answer": "the curve starts above zero, has a peak and never meets the x-axis, and the peak is the mean energy", "labels": [0, 1, 0]}
+{"card_id": "c-p-3152-002", "kind": "vague", "answer": "it shows the distribution of energies of the molecules", "labels": [0, 0, 0]}
+{"card_id": "b-c-3213-040", "kind": "strong", "answer": "magnification = image size / actual size, and make sure both are in the same units first", "labels": [1, 1]}
+{"card_id": "b-c-3213-040", "kind": "partial", "answer": "M = I/A", "labels": [1, 0]}
+{"card_id": "b-c-3213-040", "kind": "misconception", "answer": "magnification = actual size / image size", "labels": [0, 0]}
+{"card_id": "b-c-3213-040", "kind": "vague", "answer": "use the triangle with I, A and M", "labels": [0, 0]}
+{"card_id": "b-g-343-058", "kind": "strong", "answer": "in meiosis 1 the homologous pairs line up randomly on the equator, and how each pair lines up doesnt depend on the other pairs, so each gamete gets a different mix of maternal and paternal chromosomes and so alleles", "labels": [1, 1, 1]}
+{"card_id": "b-g-343-058", "kind": "partial", "answer": "homologous pairs line up in random positions so gametes get different combinations of maternal and paternal chromosomes", "labels": [1, 0, 1]}
+{"card_id": "b-g-343-058", "kind": "misconception", "answer": "chromosomes swap sections of DNA when they line up so gametes get different combinations of alleles", "labels": [0, 0, 1]}
+{"card_id": "b-g-343-058", "kind": "vague", "answer": "it makes gametes genetically different", "labels": [0, 0, 0]}
+{"card_id": "b-c-3212-028", "kind": "strong", "answer": "circular DNA loose in the cytoplasm, a murein (peptidoglycan) cell wall and small 70S ribosomes", "labels": [1, 1, 1]}
+{"card_id": "b-c-3212-028", "kind": "partial", "answer": "a cell wall made of murein", "labels": [0, 1, 0]}
+{"card_id": "b-c-3212-028", "kind": "misconception", "answer": "plasmids, flagella, a murein cell wall and 70S ribosomes", "labels": [0, 1, 1]}
+{"card_id": "b-c-3212-028", "kind": "vague", "answer": "no nucleus and DNA", "labels": [0, 0, 0]}
+{"card_id": "b-c-324-172", "kind": "strong", "answer": "give them the antigen again later and measure antibodies, if memory cells are there the response is faster and you get a higher antibody concentration than the first time", "labels": [1, 1]}
+{"card_id": "b-c-324-172", "kind": "partial", "answer": "inject the mice with the same antigen again", "labels": [1, 0]}
+{"card_id": "b-c-324-172", "kind": "misconception", "answer": "inject them with the disease and see if they make more antibodies faster", "labels": [0, 1]}
+{"card_id": "b-c-324-172", "kind": "vague", "answer": "check their blood for memory cells", "labels": [0, 0]}
+{"card_id": "c-o-3342-014", "kind": "strong", "answer": "the H in HBr is delta positive so its an electrophile, it accepts an electron pair from the C=C. and its addition because the 2 molecules join to make one product", "labels": [1, 1]}
+{"card_id": "c-o-3342-014", "kind": "partial", "answer": "H in HBr is slightly positive and accepts a pair of electrons from the double bond", "labels": [1, 0]}
+{"card_id": "c-o-3342-014", "kind": "misconception", "answer": "bromide ion is the electrophile because it is attracted to the double bond, and its addition as two reactants form one product", "labels": [0, 1]}
+{"card_id": "c-o-3342-014", "kind": "vague", "answer": "HBr adds onto the alkene", "labels": [0, 0]}
+{"card_id": "c-o-3323-007", "kind": "strong", "answer": "NOx, CO, carbon particulates and unburnt hydrocarbons, a catalytic converter gets rid of them", "labels": [1, 1]}
+{"card_id": "c-o-3323-007", "kind": "partial", "answer": "a catalytic converter", "labels": [0, 1]}
+{"card_id": "c-o-3323-007", "kind": "misconception", "answer": "carbon dioxide and water, removed using flue gas desulfurisation", "labels": [0, 0]}
+{"card_id": "c-o-3323-007", "kind": "vague", "answer": "harmful gases from the exhaust", "labels": [0, 0]}
+{"card_id": "b-g-344-092", "kind": "strong", "answer": "25C so human pathogens which like body temp dont grow as well. not fully sealed so it doesnt go anaerobic, cos that would let nasty anaerobic bacteria grow", "labels": [1, 1]}
+{"card_id": "b-g-344-092", "kind": "partial", "answer": "at 25 degrees it is less likely that pathogens that infect humans will grow", "labels": [1, 0]}
+{"card_id": "b-g-344-092", "kind": "misconception", "answer": "25 degrees is the optimum temperature for the bacteria. lid not sealed so you can get it off easily", "labels": [0, 0]}
+{"card_id": "b-g-344-092", "kind": "vague", "answer": "for safety", "labels": [0, 0]}
+{"card_id": "b-m-3152-122", "kind": "strong", "answer": "grew bacteria in heavy 15N so all the dna was heavy, moved them to 14N, took DNA out after each generation and spun it in a centrifuge, where the band ends up tells you how dense it is", "labels": [1, 1, 1]}
+{"card_id": "b-m-3152-122", "kind": "partial", "answer": "bacteria were grown in 15N and then moved into a 14N medium", "labels": [1, 0, 0]}
+{"card_id": "b-m-3152-122", "kind": "misconception", "answer": "bacteria were grown in 14N then put into 15N, DNA extracted and centrifuged and the position of the bands showed the density", "labels": [0, 1, 1]}
+{"card_id": "b-m-3152-122", "kind": "vague", "answer": "they proved DNA replication is semi conservative", "labels": [0, 0, 0]}
+{"card_id": "c-i-3231-025", "kind": "strong", "answer": "because toxic gases come off like HBr, SO2, H2S and bromine vapour, so you do it in the fume cupboard", "labels": [1, 1]}
+{"card_id": "c-i-3231-025", "kind": "partial", "answer": "toxic gases like SO2 and H2S are given off", "labels": [1, 0]}
+{"card_id": "c-i-3231-025", "kind": "misconception", "answer": "because sulfuric acid is flammable", "labels": [0, 0]}
+{"card_id": "c-i-3231-025", "kind": "vague", "answer": "for health and safety reasons", "labels": [0, 0]}
+{"card_id": "b-g-343-070", "kind": "strong", "answer": "most mutations mess up a protein that already works fine so the tertiary structure changes and it works worse, or theres no effect at all cos of the degenerate code or the change being in non-coding DNA", "labels": [1, 1]}
+{"card_id": "b-g-343-070", "kind": "partial", "answer": "a lot of mutations happen in non-coding DNA or the code is degenerate so the amino acid is unchanged", "labels": [0, 1]}
+{"card_id": "b-g-343-070", "kind": "misconception", "answer": "mutations always cause cancer", "labels": [0, 0]}
+{"card_id": "b-g-343-070", "kind": "vague", "answer": "mutations are random", "labels": [0, 0]}
+{"card_id": "c-o-3353-010", "kind": "strong", "answer": "closing it stops vapour escaping, and the thermometer tells you the vapour temp so you only collect the product in its boiling range", "labels": [1, 1]}
+{"card_id": "c-o-3353-010", "kind": "partial", "answer": "the thermometer measures the temperature so you collect only the right fraction", "labels": [0, 1]}
+{"card_id": "c-o-3353-010", "kind": "misconception", "answer": "it would explode if left open because pressure builds up", "labels": [0, 0]}
+{"card_id": "c-o-3353-010", "kind": "vague", "answer": "to measure the temperature", "labels": [0, 0]}
+{"card_id": "c-o-3323-005", "kind": "strong", "answer": "causes acid rain, its removed by a catalytic converter", "labels": [1, 1]}
+{"card_id": "c-o-3323-005", "kind": "partial", "answer": "it forms photochemical smog", "labels": [1, 0]}
+{"card_id": "c-o-3323-005", "kind": "misconception", "answer": "its a greenhouse gas that causes global warming, removed using a catalytic converter", "labels": [0, 1]}
+{"card_id": "c-o-3323-005", "kind": "vague", "answer": "its a pollutant", "labels": [0, 0]}
+{"card_id": "b-g-344-087", "kind": "strong", "answer": "anatomical like thick fur, physiological like enzymes that work in the cold, behavioural like migrating", "labels": [1, 1, 1]}
+{"card_id": "b-g-344-087", "kind": "partial", "answer": "anatomical e.g. streamlined body shape, physiological e.g. hibernation slows metabolism", "labels": [1, 1, 0]}
+{"card_id": "b-g-344-087", "kind": "misconception", "answer": "structural like big ears, behavioural like courtship, and genetic like having mutations", "labels": [1, 0, 1]}
+{"card_id": "b-g-344-087", "kind": "vague", "answer": "adaptations help organisms survive", "labels": [0, 0, 0]}
+{"card_id": "c-i-3212-001", "kind": "strong", "answer": "it gets smaller across. each element has one more proton so nuclear charge goes up, but the electrons go into the same shell with about the same shielding, so the outer electrons are pulled in more strongly", "labels": [1, 1, 1, 1]}
+{"card_id": "c-i-3212-001", "kind": "partial", "answer": "the atomic radius decreases because there are more protons", "labels": [1, 1, 0, 0]}
+{"card_id": "c-i-3212-001", "kind": "misconception", "answer": "it decreases because more electrons are added and the shielding increases, so the nucleus attracts the outer electrons more", "labels": [1, 1, 0, 1]}
+{"card_id": "c-i-3212-001", "kind": "vague", "answer": "the atoms get smaller and more electronegative", "labels": [0, 0, 0, 0]}
+{"card_id": "c-i-3231-033", "kind": "strong", "answer": "add dilute ammonia. if it dissolves its AgCl so chloride, if it doesnt dissolve its bromide", "labels": [1, 1, 1]}
+{"card_id": "c-i-3231-033", "kind": "partial", "answer": "add dilute ammonia solution, if the precipitate dissolves it is chloride", "labels": [1, 1, 0]}
+{"card_id": "c-i-3231-033", "kind": "misconception", "answer": "look at the colour, AgCl is white and AgBr is cream. or add ammonia, AgCl dissolves and AgBr doesnt", "labels": [0, 1, 1]}
+{"card_id": "c-i-3231-033", "kind": "vague", "answer": "compare the colour of the precipitates", "labels": [0, 0, 0]}
+{"card_id": "b-c-324-129", "kind": "strong", "answer": "a foreign molecule, usually a protein, that triggers an immune response so antibodies get made", "labels": [1, 1]}
+{"card_id": "b-c-324-129", "kind": "partial", "answer": "a protein on the surface of a cell", "labels": [1, 0]}
+{"card_id": "b-c-324-129", "kind": "misconception", "answer": "a protein made by the body that stimulates an immune response", "labels": [0, 1]}
+{"card_id": "b-c-324-129", "kind": "vague", "answer": "something that antibodies attack", "labels": [0, 0]}
+{"card_id": "b-m-316-130", "kind": "strong", "answer": "ATP + H2O -> ADP + Pi, catalysed by ATP hydrolase", "labels": [1, 1]}
+{"card_id": "b-m-316-130", "kind": "partial", "answer": "ATP + water -> ADP + phosphate + energy", "labels": [1, 0]}
+{"card_id": "b-m-316-130", "kind": "misconception", "answer": "ATP + H2O -> ADP + Pi, using ATP synthase", "labels": [1, 0]}
+{"card_id": "b-m-316-130", "kind": "vague", "answer": "ATP releases energy when broken down", "labels": [0, 0]}
+{"card_id": "b-m-3142-067", "kind": "strong", "answer": "new evidence showed active sites change shape when substrates bind, and lock and key couldnt explain how the enzyme puts strain on bonds to lower activation energy", "labels": [1, 1]}
+{"card_id": "b-m-3142-067", "kind": "partial", "answer": "scientists found evidence that the active site changes shape when the substrate binds", "labels": [1, 0]}
+{"card_id": "b-m-3142-067", "kind": "misconception", "answer": "because lock and key was wrong as enzymes are not complementary to their substrates", "labels": [0, 0]}
+{"card_id": "b-m-3142-067", "kind": "vague", "answer": "because the induced fit model is better", "labels": [0, 0]}
+{"card_id": "b-m-3152-124", "kind": "strong", "answer": "two bands, half intermediate and half light. each hybrid splits and each strand templates a new 14N strand, so one hybrid and one light. dispersive would only give one band so its ruled out", "labels": [1, 1]}
+{"card_id": "b-m-3152-124", "kind": "partial", "answer": "one intermediate and one light band", "labels": [1, 0]}
+{"card_id": "b-m-3152-124", "kind": "misconception", "answer": "one heavy band and one light band, which shows conservative replication", "labels": [0, 0]}
+{"card_id": "b-m-3152-124", "kind": "vague", "answer": "it supported the semi conservative model", "labels": [0, 0]}
+{"card_id": "c-i-322-014", "kind": "strong", "answer": "they get less soluble down the group, so BaSO4 is the insoluble one", "labels": [1, 1]}
+{"card_id": "c-i-322-014", "kind": "partial", "answer": "barium sulfate is insoluble", "labels": [0, 1]}
+{"card_id": "c-i-322-014", "kind": "misconception", "answer": "solubility increases down the group, magnesium sulfate is insoluble", "labels": [0, 0]}
+{"card_id": "c-i-322-014", "kind": "vague", "answer": "it changes down the group", "labels": [0, 0]}
+{"card_id": "c-i-3212-003", "kind": "strong", "answer": "Al loses an electron from 3p but Mg loses from 3s. the 3p is higher energy and a bit further out, and its shielded by the 3s electrons, so its easier to remove", "labels": [1, 1, 1]}
+{"card_id": "c-i-3212-003", "kind": "partial", "answer": "aluminium's outer electron is in a 3p subshell which is higher in energy than the 3s of magnesium", "labels": [1, 1, 0]}
+{"card_id": "c-i-3212-003", "kind": "misconception", "answer": "aluminium has more shielding than magnesium so its outer electron is further away", "labels": [0, 0, 0]}
+{"card_id": "c-i-3212-003", "kind": "vague", "answer": "ionisation energy generally increases across the period but Al is an exception", "labels": [0, 0, 0]}
+{"card_id": "c-i-3211-002", "kind": "strong", "answer": "Ca is s block, Ti d block, Se p block, Sm is a lanthanide so f block", "labels": [1, 1, 1, 1]}
+{"card_id": "c-i-3211-002", "kind": "partial", "answer": "calcium is s, titanium is d, selenium is p", "labels": [1, 1, 1, 0]}
+{"card_id": "c-i-3211-002", "kind": "misconception", "answer": "Ca s, Ti d, Se p, Sm d block", "labels": [1, 1, 1, 0]}
+{"card_id": "c-i-3211-002", "kind": "vague", "answer": "they are in different groups of the periodic table", "labels": [0, 0, 0, 0]}
+{"card_id": "b-c-3213-064", "kind": "strong", "answer": "radius is 3.0 um, so V = 4/3 x pi x 27 = 113 um3", "labels": [1, 1]}
+{"card_id": "b-c-3213-064", "kind": "partial", "answer": "r = 6/2 = 3 so V = 4/3 x 3.14 x 3^2 = 37.7 um3", "labels": [1, 0]}
+{"card_id": "b-c-3213-064", "kind": "misconception", "answer": "V = 4/3 x pi x 6^3 = 905 um3", "labels": [0, 0]}
+{"card_id": "b-c-3213-064", "kind": "vague", "answer": "use the formula for volume of a sphere", "labels": [0, 0]}
+{"card_id": "c-p-3134-001", "kind": "strong", "answer": "ionic like NaCl, metallic like magnesium, macromolecular like diamond and graphite, and molecular like iodine and ice", "labels": [1, 1, 1, 1]}
+{"card_id": "c-p-3134-001", "kind": "partial", "answer": "ionic e.g. sodium chloride, metallic e.g. magnesium", "labels": [1, 1, 0, 0]}
+{"card_id": "c-p-3134-001", "kind": "misconception", "answer": "ionic: NaCl. metallic: Mg. giant covalent: diamond and graphite. molecular: silicon dioxide", "labels": [1, 1, 1, 0]}
+{"card_id": "c-p-3134-001", "kind": "vague", "answer": "ionic, covalent, metallic and simple", "labels": [0, 0, 0, 0]}
+{"card_id": "b-m-313-039", "kind": "strong", "answer": "shake the sample with ethanol, then pour it into some water and shake, goes cloudy milky white if lipid is there", "labels": [1, 1, 1]}
+{"card_id": "b-m-313-039", "kind": "partial", "answer": "add ethanol and shake, a milky emulsion forms if lipids are present", "labels": [1, 0, 1]}
+{"card_id": "b-m-313-039", "kind": "misconception", "answer": "add water to the sample first and shake, then add ethanol, a white emulsion forms", "labels": [0, 1, 1]}
+{"card_id": "b-m-313-039", "kind": "vague", "answer": "the emulsion test shows if fat is there", "labels": [0, 0, 0]}
+{"card_id": "b-e-332-048", "kind": "strong", "answer": "you cant breathe out fast so less air comes out per second, which means the airways are narrowed or blocked, like in asthma", "labels": [1, 1]}
+{"card_id": "b-e-332-048", "kind": "partial", "answer": "less air is breathed out in the first second", "labels": [0, 1]}
+{"card_id": "b-e-332-048", "kind": "misconception", "answer": "the lungs are smaller so the person has a low tidal volume", "labels": [0, 0]}
+{"card_id": "b-e-332-048", "kind": "vague", "answer": "they have a lung disease", "labels": [0, 0]}
+{"card_id": "b-g-344-081", "kind": "strong", "answer": "when the average phenotype is favoured and both extremes are selected against, so the mean stays the same but the range and SD get smaller, like human birth weight", "labels": [1, 1, 1, 1]}
+{"card_id": "b-g-344-081", "kind": "partial", "answer": "individuals with the average characteristic are selected for and those at the extremes are selected against, e.g. birth weight in humans", "labels": [1, 1, 0, 1]}
+{"card_id": "b-g-344-081", "kind": "misconception", "answer": "selection that favours the average phenotype so the mean shifts, eg antibiotic resistance", "labels": [1, 0, 0, 0]}
+{"card_id": "b-g-344-081", "kind": "vague", "answer": "selection that keeps the population stable", "labels": [0, 0, 0, 0]}
+{"card_id": "c-i-rp4-012", "kind": "strong", "answer": "write no visible change, and give an observation for every single substance you tested", "labels": [1, 1]}
+{"card_id": "c-i-rp4-012", "kind": "partial", "answer": "write no visible change", "labels": [1, 0]}
+{"card_id": "c-i-rp4-012", "kind": "misconception", "answer": "write nothing happened, or leave it blank if theres no precipitate", "labels": [0, 0]}
+{"card_id": "c-i-rp4-012", "kind": "vague", "answer": "record it in the table", "labels": [0, 0]}
+{"card_id": "b-e-3341-094", "kind": "strong", "answer": "they bring oxygenated blood to the heart muscle itself, if one gets blocked part of the muscle doesnt get enough oxygen, cant respire aerobically and dies, which is a heart attack", "labels": [1, 1]}
+{"card_id": "b-e-3341-094", "kind": "partial", "answer": "they supply the cardiac muscle with oxygen rich blood", "labels": [1, 0]}
+{"card_id": "b-e-3341-094", "kind": "misconception", "answer": "they carry deoxygenated blood away from the heart muscle. if blocked the muscle cant get oxygen for respiration and dies causing a heart attack", "labels": [0, 1]}
+{"card_id": "b-e-3341-094", "kind": "vague", "answer": "if blocked you get a heart attack", "labels": [0, 0]}
+{"card_id": "c-p-317-015", "kind": "strong", "answer": "Mg is the reducing agent, its oxidation state goes from 0 to +2 so it loses electrons, while Ti goes +4 to 0", "labels": [1, 1]}
+{"card_id": "c-p-317-015", "kind": "partial", "answer": "Mg is oxidised from 0 to +2 so it is the reducing agent", "labels": [1, 0]}
+{"card_id": "c-p-317-015", "kind": "misconception", "answer": "TiCl4 is the reducing agent because Ti goes from +4 to 0", "labels": [0, 1]}
+{"card_id": "c-p-317-015", "kind": "vague", "answer": "magnesium because it is more reactive", "labels": [0, 0]}
+{"card_id": "b-c-3212-037", "kind": "strong", "answer": "plasmids, a capsule and flagella", "labels": [1, 1, 1]}
+{"card_id": "b-c-3212-037", "kind": "partial", "answer": "a slime capsule and flagellum", "labels": [0, 1, 1]}
+{"card_id": "b-c-3212-037", "kind": "misconception", "answer": "plasmids and a cell wall", "labels": [1, 0, 0]}
+{"card_id": "b-c-3212-037", "kind": "vague", "answer": "some have extra DNA and things to help them move", "labels": [0, 0, 0]}
+{"card_id": "c-i-3231-022", "kind": "strong", "answer": "2I- -> I2 + 2e- (times 4), H2SO4 + 8H+ + 8e- -> H2S + 4H2O, overall H2SO4 + 8H+ + 8I- -> 4I2 + H2S + 4H2O", "labels": [1, 1, 1]}
+{"card_id": "c-i-3231-022", "kind": "partial", "answer": "iodide is oxidised: 2I- -> I2 + 2e-", "labels": [1, 0, 0]}
+{"card_id": "c-i-3231-022", "kind": "misconception", "answer": "2I- -> I2 + 2e-. H2SO4 + 2H+ + 2e- -> SO2 + 2H2O. overall H2SO4 + 2H+ + 2I- -> I2 + SO2 + 2H2O", "labels": [1, 0, 0]}
+{"card_id": "c-i-3231-022", "kind": "vague", "answer": "iodide reduces sulfuric acid to H2S, which smells of bad eggs", "labels": [0, 0, 0]}
+{"card_id": "c-p-3113-014", "kind": "strong", "answer": "group 6, the big jump comes after 6 electrons so the 7th is coming from a lower shell (2p) thats closer to the nucleus and less shielded, so takes way more energy", "labels": [1, 1, 1]}
+{"card_id": "c-p-3113-014", "kind": "partial", "answer": "its in group 6 because the jump means the 7th electron is removed from a shell closer to the nucleus", "labels": [1, 1, 0]}
+{"card_id": "c-p-3113-014", "kind": "misconception", "answer": "group 6, because the 7th electron is paired so it needs more energy to remove", "labels": [1, 0, 0]}
+{"card_id": "c-p-3113-014", "kind": "vague", "answer": "it has 6 electrons", "labels": [0, 0, 0]}
+{"card_id": "c-p-3122-003", "kind": "strong", "answer": "n = 5.30/106 = 0.0500 mol, 250 cm3 = 0.250 dm3, c = 0.05/0.25 = 0.200 mol dm-3", "labels": [1, 1, 1]}
+{"card_id": "c-p-3122-003", "kind": "partial", "answer": "moles = 5.30/106.0 = 0.05 mol, c = 0.05/250 = 0.0002 mol dm-3", "labels": [1, 0, 0]}
+{"card_id": "c-p-3122-003", "kind": "misconception", "answer": "n = 0.0500 mol, V = 0.250 dm3, c = 0.250/0.0500 = 5.00 mol dm-3", "labels": [1, 1, 0]}
+{"card_id": "c-p-3122-003", "kind": "vague", "answer": "5.30/250 = 0.0212", "labels": [0, 0, 0]}
+{"card_id": "b-c-322-088", "kind": "strong", "answer": "MI = cells in mitosis / total cells = 18/120 = 0.15", "labels": [1, 1]}
+{"card_id": "b-c-322-088", "kind": "partial", "answer": "number in mitosis divided by total number of cells", "labels": [1, 0]}
+{"card_id": "b-c-322-088", "kind": "misconception", "answer": "120/18 = 6.67", "labels": [0, 0]}
+{"card_id": "b-c-322-088", "kind": "vague", "answer": "its the proportion of cells dividing", "labels": [0, 0]}
+{"card_id": "b-g-346-131", "kind": "strong", "answer": "d can never go below 1, its 1 when every individual is the same species, so 0.38 means theyve messed up, like flipped the fraction or used wrong numbers", "labels": [1, 1]}
+{"card_id": "b-g-346-131", "kind": "partial", "answer": "the index of diversity is always at least 1", "labels": [1, 0]}
+{"card_id": "b-g-346-131", "kind": "misconception", "answer": "because a diversity index of 0.38 means the community has very low diversity, which is unlikely", "labels": [0, 0]}
+{"card_id": "b-g-346-131", "kind": "vague", "answer": "it seems too small", "labels": [0, 0]}
+{"card_id": "b-m-3142-071", "kind": "strong", "answer": "the H+ or OH- ions mess with the charges on the R groups and break the ionic and hydrogen bonds holding the tertiary structure, so the active site changes shape and fewer enzyme substrate complexes form", "labels": [1, 1, 1]}
+{"card_id": "b-m-3142-071", "kind": "partial", "answer": "the active site changes shape so the enzyme is denatured", "labels": [0, 1, 0]}
+{"card_id": "b-m-3142-071", "kind": "misconception", "answer": "the pH lowers the kinetic energy of the molecules so fewer enzyme substrate complexes form", "labels": [0, 0, 1]}
+{"card_id": "b-m-3142-071", "kind": "vague", "answer": "enzymes only work at their optimum pH", "labels": [0, 0, 0]}
+{"card_id": "b-c-3212-027", "kind": "strong", "answer": "tiny compared to eukaryotes, no nucleus or membrane bound organelles, one loop of circular DNA free in the cytoplasm and not bound to histones, small 70S ribosomes, a murein cell wall, and some have plasmids, a capsule and flagella", "labels": [1, 1, 1, 1, 1]}
+{"card_id": "b-c-3212-027", "kind": "partial", "answer": "no nucleus or membrane-bound organelles, cell wall made of murein, some have plasmids and flagella", "labels": [1, 0, 0, 1, 1]}
+{"card_id": "b-c-3212-027", "kind": "misconception", "answer": "no nucleus, linear DNA wrapped round histones, a cellulose cell wall, some have flagella and plasmids", "labels": [1, 0, 0, 1, 1]}
+{"card_id": "b-c-3212-027", "kind": "vague", "answer": "bacteria are prokaryotic cells and are small", "labels": [0, 0, 0, 0, 0]}
+{"card_id": "b-m-317-143", "kind": "strong", "answer": "it takes loads of energy to evaporate water, so sweating cools you down a lot without losing too much water", "labels": [1, 1]}
+{"card_id": "b-m-317-143", "kind": "partial", "answer": "water needs a lot of energy to turn into vapour", "labels": [1, 0]}
+{"card_id": "b-m-317-143", "kind": "misconception", "answer": "sweat is cold water so it cools the skin when it's released", "labels": [0, 0]}
+{"card_id": "b-m-317-143", "kind": "vague", "answer": "water helps control temperature", "labels": [0, 0]}
+{"card_id": "b-c-3211-012", "kind": "strong", "answer": "plants and algae have cellulose walls, fungi have chitin, bacteria have murein. walls give strength and stop the cell bursting", "labels": [1, 1, 1]}
+{"card_id": "b-c-3211-012", "kind": "partial", "answer": "plants have cell walls made of cellulose", "labels": [1, 0, 0]}
+{"card_id": "b-c-3211-012", "kind": "misconception", "answer": "plants have cellulose walls and fungi have murein. the wall stops the cell bursting", "labels": [1, 0, 1]}
+{"card_id": "b-c-3211-012", "kind": "vague", "answer": "plant cells and bacteria", "labels": [0, 0, 0]}
+{"card_id": "b-c-324-161", "kind": "strong", "answer": "antibiotics work by stopping enzymes that make the murein cell wall or attacking bacterial ribosomes. viruses dont have a cell wall or their own metabolism or ribosomes, and they hide inside host cells", "labels": [1, 1, 1]}
+{"card_id": "b-c-324-161", "kind": "partial", "answer": "antibiotics stop bacteria making their cell walls but viruses dont have a cell wall", "labels": [1, 1, 0]}
+{"card_id": "b-c-324-161", "kind": "misconception", "answer": "viruses are too small for antibiotics to find and they hide in cells", "labels": [0, 0, 1]}
+{"card_id": "b-c-324-161", "kind": "vague", "answer": "viruses are not alive", "labels": [0, 0, 0]}
+{"card_id": "c-i-3211-001", "kind": "strong", "answer": "the sub shell (s p d or f) that its highest energy electron is in, which comes from where it sits in the periodic table, set by proton number", "labels": [1, 1]}
+{"card_id": "c-i-3211-001", "kind": "partial", "answer": "which sub-shell the outer electron is in", "labels": [1, 0]}
+{"card_id": "c-i-3211-001", "kind": "misconception", "answer": "the number of outer electrons it has decides its block", "labels": [0, 0]}
+{"card_id": "c-i-3211-001", "kind": "vague", "answer": "where it is in the periodic table", "labels": [0, 0]}
+{"card_id": "c-i-322-018", "kind": "strong", "answer": "HCl added = 0.025 x 0.3 = 7.50x10^-3 mol. leftover HCl = NaOH = 0.0184 x 0.15 = 2.76x10^-3. so tablet used 7.50-2.76 = 4.74x10^-3 mol HCl, Mg(OH)2 is half that = 2.37x10^-3 mol. mass = 2.37x10^-3 x 58.3 = 0.138 g, so 0.138/0.250 x 100 = 55.3%", "labels": [1, 1, 1, 1, 1, 1]}
+{"card_id": "c-i-322-018", "kind": "partial", "answer": "HCl added 0.0250 x 0.300 = 0.00750 mol, NaOH = 0.0184 x 0.150 = 0.00276 mol, so HCl reacted with tablet = 0.00474 mol", "labels": [1, 1, 1, 0, 0, 0]}
+{"card_id": "c-i-322-018", "kind": "misconception", "answer": "n HCl = 7.50 x 10^-3, n NaOH = 2.76 x 10^-3 so n Mg(OH)2 = 2.76x10^-3 / 2 = 1.38 x 10^-3, mass = 0.0805 g so 32.2%", "labels": [1, 1, 0, 1, 0, 0]}
+{"card_id": "c-i-322-018", "kind": "vague", "answer": "its a back titration so you work out the excess acid", "labels": [0, 0, 0, 0, 0, 0]}
+{"card_id": "b-c-3213-063", "kind": "strong", "answer": "its a thin slice so the nucleus might be in a part of the cell that wasnt in the section, or it just didnt take up the stain", "labels": [1, 1]}
+{"card_id": "b-c-3213-063", "kind": "partial", "answer": "the section was cut through a part of the cell without the nucleus", "labels": [1, 0]}
+{"card_id": "b-c-3213-063", "kind": "misconception", "answer": "those cells are prokaryotic so they dont have a nucleus", "labels": [0, 0]}
+{"card_id": "b-c-3213-063", "kind": "vague", "answer": "the microscope resolution isnt good enough", "labels": [0, 0]}
+{"card_id": "c-i-3231-035", "kind": "strong", "answer": "silver ions make insoluble precipitates with chloride, bromide and iodide, and each one is a different colour so you can tell which halide it is", "labels": [1, 1]}
+{"card_id": "c-i-3231-035", "kind": "partial", "answer": "each halide gives a different coloured precipitate, white, cream or yellow", "labels": [0, 1]}
+{"card_id": "c-i-3231-035", "kind": "misconception", "answer": "silver nitrate reacts with halides to make soluble silver halides that change colour", "labels": [0, 0]}
+{"card_id": "c-i-3231-035", "kind": "vague", "answer": "its the standard test for halides", "labels": [0, 0]}
+{"card_id": "b-e-333-078", "kind": "strong", "answer": "set up tubes with milk, sodium carbonate and phenolphthalein, some with bile salts and some without, all same temp and volumes. add lipase and time how long until the pink goes, fatty acids make it more acidic. quicker with bile means faster digestion", "labels": [1, 1, 1]}
+{"card_id": "b-e-333-078", "kind": "partial", "answer": "have one tube with bile salts and one without, both with milk and lipase, and keep the temperature and volumes the same", "labels": [1, 0, 1]}
+{"card_id": "b-e-333-078", "kind": "misconception", "answer": "add lipase and bile to milk with phenolphthalein and time how long it takes to turn pink as glycerol is released", "labels": [0, 0, 0]}
+{"card_id": "b-e-333-078", "kind": "vague", "answer": "see if bile makes lipase work faster", "labels": [0, 0, 0]}
+{"card_id": "c-p-3125-009", "kind": "strong", "answer": "concordant ones are within 0.10 cm3 of each other, and the mean is the average of just the concordant titres, not the rough", "labels": [1, 1]}
+{"card_id": "c-p-3125-009", "kind": "partial", "answer": "titres within 0.1 cm3 of each other", "labels": [1, 0]}
+{"card_id": "c-p-3125-009", "kind": "misconception", "answer": "concordant titres are ones that are identical, the mean is the average of the concordant ones", "labels": [0, 1]}
+{"card_id": "c-p-3125-009", "kind": "vague", "answer": "average all your titres", "labels": [0, 0]}
