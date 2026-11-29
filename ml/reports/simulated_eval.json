@@ -1,0 +1,136 @@
+{
+  "setup": "Chemistry deck (581 cards), 90 simulated days, 40 reviews and 12 new cards a day; the learner forgets 2.2x faster than the general FSRS model; first-attempt success depends on card type and topic practice. Temporal split: last 20% of the timeline held out.",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "results": {
+    "mixed": {
+      "fsrs": {
+        "nTest": {
+          "mean": 713.2,
+          "sd": 7.8842
+        },
+        "general": {
+          "logLoss": {
+            "mean": 0.5603,
+            "sd": 0.0066
+          },
+          "rmseBins": {
+            "mean": 0.1044,
+            "sd": 0.0044
+          },
+          "auc": {
+            "mean": 0.5994,
+            "sd": 0.0181
+          }
+        },
+        "personal": {
+          "logLoss": {
+            "mean": 0.5264,
+            "sd": 0.0036
+          },
+          "rmseBins": {
+            "mean": 0.0452,
+            "sd": 0.0142
+          },
+          "auc": {
+            "mean": 0.5911,
+            "sd": 0.0245
+          }
+        }
+      },
+      "knowledgeTracing": {
+        "nTest": {
+          "mean": 117,
+          "sd": 0
+        },
+        "model": {
+          "logLoss": {
+            "mean": 0.5152,
+            "sd": 0.034
+          },
+          "auc": {
+            "mean": 0.6327,
+            "sd": 0.0478
+          }
+        },
+        "baseRate": {
+          "logLoss": {
+            "mean": 0.5517,
+            "sd": 0.0296
+          }
+        },
+        "oracleAuc": {
+          "mean": 0.6494,
+          "sd": 0.042
+        }
+      }
+    },
+    "spec": {
+      "fsrs": {
+        "nTest": {
+          "mean": 734.2,
+          "sd": 7.4673
+        },
+        "general": {
+          "logLoss": {
+            "mean": 0.5532,
+            "sd": 0.0116
+          },
+          "rmseBins": {
+            "mean": 0.1063,
+            "sd": 0.0038
+          },
+          "auc": {
+            "mean": 0.6608,
+            "sd": 0.0346
+          }
+        },
+        "personal": {
+          "logLoss": {
+            "mean": 0.5219,
+            "sd": 0.0095
+          },
+          "rmseBins": {
+            "mean": 0.0354,
+            "sd": 0.0062
+          },
+          "auc": {
+            "mean": 0.6627,
+            "sd": 0.0292
+          }
+        }
+      },
+      "knowledgeTracing": {
+        "nTest": {
+          "mean": 117,
+          "sd": 0
+        },
+        "model": {
+          "logLoss": {
+            "mean": 0.6598,
+            "sd": 0.0107
+          },
+          "auc": {
+            "mean": 0.5756,
+            "sd": 0.053
+          }
+        },
+        "baseRate": {
+          "logLoss": {
+            "mean": 0.6795,
+            "sd": 0.0328
+          }
+        },
+        "oracleAuc": {
+          "mean": 0.6303,
+          "sd": 0.0284
+        }
+      }
+    }
+  }
+}

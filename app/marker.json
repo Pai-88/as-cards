@@ -1,0 +1,67 @@
+{
+ "name": "recall-marker",
+ "version": "1.0.0",
+ "trained": "2026-11-29",
+ "features": [
+  "sim_full",
+  "sim_max",
+  "kw",
+  "overlap",
+  "num_frac",
+  "has_num",
+  "neg",
+  "sim_x_kw"
+ ],
+ "mean": [
+  0.438813,
+  0.52718,
+  0.425956,
+  0.402916,
+  0.092653,
+  0.1875,
+  0.063447,
+  0.301578
+ ],
+ "scale": [
+  0.205082,
+  0.245537,
+  0.440786,
+  0.380536,
+  0.282227,
+  0.390312,
+  0.243765,
+  0.336611
+ ],
+ "coef": [
+  -1.079885,
+  2.250586,
+  0.92985,
+  0.661961,
+  0.514972,
+  -0.443396,
+  0.128722,
+  -0.125517
+ ],
+ "intercept": -0.189775,
+ "threshold": 0.65,
+ "embedding_model": "Xenova/all-MiniLM-L6-v2 (quantized ONNX, mean pooling, L2 norm)",
+ "training": "2112 (answer, mark point) pairs from 198 cards; AI-written answers, AI examiner labels",
+ "metrics": {
+  "auc_hard": 0.8352954755309326,
+  "auc_all": 0.9188010512110236,
+  "precision": 0.8978494623655914,
+  "recall": 0.6761133603238867,
+  "false_tick_rate": 0.06666666666666667,
+  "mark_error": 0.4182692307692308,
+  "threshold": 0.65,
+  "n_pairs": 532,
+  "n_cards": 52,
+  "n_hard": 266,
+  "ece": 0.041675407301226326,
+  "app_rule": {
+   "precision": 0.8209606986899564,
+   "recall": 0.7611336032388664,
+   "false_tick_rate": 0.14385964912280702
+  }
+ }
+}

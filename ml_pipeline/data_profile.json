@@ -1,0 +1,183 @@
+{
+  "schema_version": "1",
+  "created": "2026-11-29",
+  "shape": {
+    "n_rows": 2644,
+    "n_cols": 11,
+    "memory_mb": 0.36,
+    "sampled": false,
+    "sample_rows": null
+  },
+  "target": {
+    "name": "label",
+    "task": "binary",
+    "n_classes": 2,
+    "class_balance": {
+      "0": 0.534,
+      "1": 0.466
+    },
+    "minority_frac": 0.466
+  },
+  "columns": {
+    "answer_id": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 1000,
+      "unique_frac": 0.3782,
+      "min": 0.0,
+      "median": 499.0,
+      "max": 999.0,
+      "skew": -0.0097,
+      "outlier_frac": 0.0
+    },
+    "card_id": {
+      "kind": "categorical",
+      "missing_frac": 0.0,
+      "n_unique": 250,
+      "unique_frac": 0.0946,
+      "n_levels": 250,
+      "top": {
+        "c-i-322-018": 0.0091,
+        "b-g-346-127": 0.0076,
+        "b-e-3342-139": 0.0076,
+        "b-e-3342-128": 0.0076,
+        "b-g-342-024": 0.0076
+      }
+    },
+    "subject": {
+      "kind": "categorical",
+      "missing_frac": 0.0,
+      "n_unique": 2,
+      "unique_frac": 0.0008,
+      "n_levels": 2,
+      "top": {
+        "Biology": 0.5976,
+        "Chemistry": 0.4024
+      }
+    },
+    "area": {
+      "kind": "categorical",
+      "missing_frac": 0.0,
+      "n_unique": 7,
+      "unique_frac": 0.0026,
+      "n_levels": 7,
+      "top": {
+        "Exchange and transport": 0.1619,
+        "Genetic information": 0.1573,
+        "Inorganic": 0.1452,
+        "Cells": 0.1437,
+        "Biological molecules": 0.1346
+      }
+    },
+    "card_type": {
+      "kind": "categorical",
+      "missing_frac": 0.0,
+      "n_unique": 10,
+      "unique_frac": 0.0038,
+      "n_levels": 10,
+      "top": {
+        "explain": 0.3207,
+        "recall": 0.2088,
+        "calculation": 0.1029,
+        "practical": 0.0998,
+        "definition": 0.0817
+      }
+    },
+    "kind": {
+      "kind": "categorical",
+      "missing_frac": 0.0,
+      "n_unique": 4,
+      "unique_frac": 0.0015,
+      "n_levels": 4,
+      "top": {
+        "strong": 0.25,
+        "partial": 0.25,
+        "misconception": 0.25,
+        "vague": 0.25
+      }
+    },
+    "mark_index": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 6,
+      "unique_frac": 0.0023,
+      "min": 0.0,
+      "median": 1.0,
+      "max": 5.0,
+      "skew": 0.9465,
+      "outlier_frac": 0.0666
+    },
+    "n_marks": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 5,
+      "unique_frac": 0.0019,
+      "min": 2.0,
+      "median": 3.0,
+      "max": 6.0,
+      "skew": 0.9257,
+      "outlier_frac": 0.0696
+    },
+    "answer_words": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 53,
+      "unique_frac": 0.02,
+      "min": 1.0,
+      "median": 13.0,
+      "max": 72.0,
+      "skew": 1.4026,
+      "outlier_frac": 0.0234
+    },
+    "mark_words": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 14,
+      "unique_frac": 0.0053,
+      "min": 1.0,
+      "median": 5.0,
+      "max": 14.0,
+      "skew": 0.6293,
+      "outlier_frac": 0.0015
+    },
+    "label": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 2,
+      "unique_frac": 0.0008,
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0,
+      "skew": 0.1366,
+      "outlier_frac": 0.0
+    }
+  },
+  "duplicates": {
+    "exact_row_frac": 0.0
+  },
+  "constant_columns": [],
+  "high_cardinality_categoricals": [
+    "card_id"
+  ],
+  "datetime_columns": [],
+  "time_col": null,
+  "group_col": "card_id",
+  "entity_candidates": [
+    "answer_id",
+    "card_id"
+  ],
+  "leakage_suspects": [],
+  "traits": {
+    "n_rows": 2644,
+    "n_features": 10,
+    "task": "binary",
+    "minority_frac": 0.466,
+    "has_datetime": false,
+    "has_groups": true,
+    "small_data": true,
+    "imbalanced": false,
+    "high_card_categoricals": [
+      "card_id"
+    ]
+  }
+}

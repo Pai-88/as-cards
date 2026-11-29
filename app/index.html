@@ -74,6 +74,7 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 .rowb .ic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:color-mix(in oklch,var(--acc) 18%,var(--raise2));color:var(--acc);flex:none}
 .rowb .ic svg{width:17px;height:17px}
 .rowb .lbl{flex:1}
+.rowsub{display:block;font:500 12.5px var(--sans);color:var(--ink3);margin-top:2px}
 .rowb .val{font:500 15px var(--round);color:var(--ink3)}
 .rowb .chev{width:8px;height:13px;color:var(--ink3);flex:none}
 .rowb:active{background:var(--raise2)}
@@ -176,6 +177,13 @@ details.set summary::-webkit-details-marker{display:none}
 .grades button small{display:block;font:500 11px var(--round);color:var(--ink3);margin-top:3px}
 .grades .g0{color:var(--again)} .grades .g1{color:var(--hard)} .grades .g2{color:var(--good)} .grades .g3{color:var(--easy)}
 .grades button.pick{border-color:currentColor;background:color-mix(in oklch,currentColor 16%,var(--raise))}
+.typebtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:10px;padding:14px;border-radius:16px;background:var(--raise);color:var(--ink2);font:600 15px var(--sans)}
+.typebtn svg{width:20px;height:20px}
+.typebtn:disabled{opacity:.6}
+.typed{width:100%;margin-top:20px;padding:14px;border-radius:14px;border:1px solid var(--hair);background:var(--raise2);color:var(--ink);font:16px/1.5 var(--sans);resize:vertical}
+.mstat{color:var(--ink3);font:500 12.5px var(--round);margin-top:8px;min-height:18px}
+.yours{margin-bottom:16px;padding:12px 14px;border-radius:14px;background:var(--raise2);color:var(--ink2);font-size:15px;line-height:1.5;white-space:pre-wrap}
+.yours .t{display:block;font:600 11px var(--round);letter-spacing:.12em;text-transform:uppercase;color:var(--ink3);margin-bottom:4px}
 .reveal{display:block;width:100%;margin-top:14px;padding:18px;border-radius:18px;background:var(--acc);color:var(--acc-ink);font:650 17px var(--sans)}
 .swipehint{text-align:center;color:var(--ink3);font:500 12px var(--round);margin-top:10px}
 .end{min-height:70vh;display:flex;flex-direction:column;justify-content:center}
@@ -199,6 +207,10 @@ details.set summary::-webkit-details-marker{display:none}
 .chart .tip{color:var(--ink2);font-size:13px;min-height:20px;margin:2px 0 8px}
 .chart svg{display:block;width:100%;height:auto;overflow:visible}
 .chart svg text{fill:var(--ink3);font:500 10px var(--round)}
+.ready{display:flex;align-items:baseline;gap:10px;margin:6px 0 10px}
+.ready b{font:600 40px/1 var(--round);letter-spacing:-.02em;color:var(--acc)}
+.ready span{color:var(--ink2);font-size:14px}
+.h3{font:600 16px var(--serif);margin:20px 0 4px}
 .legend{display:flex;gap:16px;font:500 12px var(--round);color:var(--ink2);margin:6px 0 2px}
 .legend i{display:inline-block;width:10px;height:3px;border-radius:2px;margin-right:6px;vertical-align:3px}
 .tb{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--hair)}
@@ -209,6 +221,7 @@ details.set summary::-webkit-details-marker{display:none}
 .tb .tr i:first-child{opacity:.35}
 .tb .pc{flex:0 0 40px;text-align:right;font:500 12px var(--round);color:var(--ink3)}
 sub,sup{font-size:.7em;line-height:0}
+.hidden{display:none!important}
 .homegrid,.cgrid{display:block}
 @media (min-width:820px){
   .tabs{top:0;right:auto;width:96px;flex-direction:column;justify-content:flex-start;gap:14px;padding:calc(var(--st) + 30px) 0 0;border-top:0;border-right:1px solid var(--hair)}
@@ -234,6 +247,7 @@ sub,sup{font-size:.7em;line-height:0}
 <main id="app"></main>
 <nav class="tabs" id="tabs"></nav>
 <script src="version.js"></script>
+<script src="ml.js"></script>
 <script>
 "use strict";
 const $ = (s, el = document) => el.querySelector(s);
@@ -257,6 +271,8 @@ const IC = {
   left: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>',
   right: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>',
   chev: '<svg class="chev" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m1.5 1.5 5 5-5 5"/></svg>',
+  spark: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5c.5 4.6 2.9 7 7.5 7.5-4.6.5-7 2.9-7.5 7.5-.5-4.6-2.9-7-7.5-7.5 4.6-.5 7-2.9 7.5-7.5zM19 15c.25 2 1.25 3 3.25 3.25-2 .25-3 1.25-3.25 3.25-.25-2-1.25-3-3.25-3.25 2-.25 3-1.25 3.25-3.25z"/></svg>',
+  kb: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h1M10.5 10h1M14.5 10h1M8 14h8"/></svg>',
   bolt: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 2 4.5 13.5h6L9.5 22l9-11.5h-6z"/></svg>',
   tick: '<svg viewBox="0 0 12 12" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.2 5 8.6 9.6 3.6"/></svg>'
 };
@@ -270,22 +286,162 @@ const isDue = id => { const s = st(id); return s && s.due <= NOW(); };
 const mastered = id => { const s = st(id); return s && s.iv >= 21; };
 function newToday() { const d = new Date().toDateString(); const t = store.get("newcount", { d, n: 0 }); return t.d === d ? t.n : 0; }
 function bumpNew() { const d = new Date().toDateString(); store.set("newcount", { d, n: newToday() + 1 }); }
-function nextIv(s, g) {
-  if (g === 1) return Math.max(1, Math.round((s.iv || 1) * 1.2));
-  if (g === 2) return s.reps === 0 ? 1 : s.reps === 1 ? 3 : Math.round(s.iv * s.ease);
-  return s.reps === 0 ? 4 : Math.round(Math.max(s.iv, 1) * s.ease * 1.3);
+/* ---------- ML 1: FSRS memory model (FSRS-4.5; parameters can be personalised on-device) ---------- */
+const W_DEF = [0.4872, 1.4003, 3.7145, 13.8206, 5.1618, 1.2298, 0.8975, 0.031, 1.6474, 0.1367, 1.0461, 2.1072, 0.0793, 0.3246, 1.587, 0.2272, 2.8755];
+const DECAY = -0.5, FACTOR = 19 / 81, RETAIN = 0.9;
+const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
+const W = () => (P.fsrs && P.fsrs.w) || W_DEF;
+const retr = (t, s) => Math.pow(1 + FACTOR * Math.max(0, t) / s, DECAY);
+const ivOf = s => Math.max(1, Math.round(s / FACTOR * (Math.pow(RETAIN, 1 / DECAY) - 1)));
+const d0 = (w, G) => clamp(w[4] - (G - 3) * w[5], 1, 10);
+function fsrsStep(prev, G, now, w) {
+  let s, d, lapses = prev ? prev.lapses || 0 : 0;
+  if (!prev || !prev.s) { s = w[G - 1]; d = d0(w, G); }
+  else {
+    const r = retr((now - prev.last) / DAY, prev.s);
+    d = clamp(w[7] * d0(w, 3) + (1 - w[7]) * (prev.d - w[6] * (G - 3)), 1, 10);
+    if (G === 1) { s = Math.min(prev.s, w[11] * Math.pow(prev.d, -w[12]) * (Math.pow(prev.s + 1, w[13]) - 1) * Math.exp(w[14] * (1 - r))); lapses++; }
+    else s = prev.s * (Math.exp(w[8]) * (11 - prev.d) * Math.pow(prev.s, -w[9]) * (Math.exp(w[10] * (1 - r)) - 1) * (G === 2 ? w[15] : 1) * (G === 4 ? w[16] : 1) + 1);
+  }
+  return { s: clamp(s, 0.1, 36500), d, last: now, lapses, reps: (prev ? prev.reps || 0 : 0) + 1 };
+}
+function migrate(t) {   // cards scheduled by the old SM-2 scheduler
+  if (!t || t.s) return t;
+  const iv = t.iv || 1;
+  return { s: Math.max(0.5, iv), d: 5 + Math.min(3, t.lapses || 0), last: t.due ? t.due - iv * DAY : NOW(), lapses: t.lapses || 0, reps: t.reps || 1 };
 }
 function schedule(id, g) {
-  const s = Object.assign({ reps: 0, iv: 0, ease: 2.5, due: 0, lapses: 0 }, S[id] || {});
-  if (g === 0) { s.reps = 0; s.iv = 0; s.ease = Math.max(1.3, s.ease - 0.2); s.lapses++; s.due = NOW() + 60e3; }
-  else { s.iv = nextIv(s, g); if (g === 1) s.ease = Math.max(1.3, s.ease - 0.15); if (g === 3) s.ease += 0.15; s.reps++; s.due = NOW() + s.iv * DAY; }
-  S[id] = s; save();
+  const n = fsrsStep(migrate(S[id]), g + 1, NOW(), W());
+  n.iv = g === 0 ? 0 : ivOf(n.s); n.due = g === 0 ? NOW() + 10 * 60e3 : NOW() + n.iv * DAY;
+  S[id] = n; save();
 }
 function ivLabel(id, g) {
-  if (g === 0) return "1 min";
-  const d = nextIv(Object.assign({ reps: 0, iv: 0, ease: 2.5 }, S[id] || {}), g);
+  if (g === 0) return "10 min";
+  const d = ivOf(fsrsStep(migrate(S[id]), g + 1, NOW(), W()).s);
   return d < 31 ? d + "d" : d < 365 ? Math.round(d / 30) + "mo" : (d / 365).toFixed(1) + "y";
 }
+function recallNow(id) { const t = migrate(S[id]); return t ? retr((NOW() - t.last) / DAY, t.s) : null; }
+function replayLoss(w, byCard) {
+  let L = 0, n = 0;
+  for (const revs of byCard) {
+    let st0 = null;
+    for (const [t, g] of revs) {
+      if (st0) { const dt = (t - st0.last) / DAY; if (dt >= 0.5) { const p = clamp(retr(dt, st0.s), 1e-4, 1 - 1e-4), y = g > 0 ? 1 : 0; L -= y * Math.log(p) + (1 - y) * Math.log(1 - p); n++; } }
+      st0 = fsrsStep(st0, g + 1, t, w);
+    }
+  }
+  return { L: n ? L / n : 0, n };
+}
+function fitMemory() {   // personalise FSRS by coordinate descent on log loss over his own review history
+  const log = store.get("log", []), m = {};
+  log.forEach(([id, t, g]) => (m[id] = m[id] || []).push([t, g]));
+  const byCard = Object.values(m), base = replayLoss(W_DEF, byCard);
+  if (base.n < 100) { P.fsrs = { w: null, n: base.n, at: NOW(), size: log.length }; save(); return; }
+  const reg = w => w.reduce((a, v, k) => a + 0.002 * Math.pow(Math.log(Math.max(1e-3, v) / Math.max(1e-3, W_DEF[k])), 2), 0);
+  let w = W_DEF.slice(), best = base.L;
+  for (let pass = 0; pass < 4; pass++) for (const k of [0, 1, 2, 3, 8, 9, 10, 11, 15, 16]) for (const f of [1.25, 0.8, 1.1, 0.9]) {
+    const c = w.slice(); c[k] *= f; const v = replayLoss(c, byCard).L + reg(c); if (v < best) { best = v; w = c; }
+  }
+  const own = replayLoss(w, byCard);
+  P.fsrs = { w: own.L < base.L ? w : null, n: base.n, lossDefault: base.L, lossOwn: own.L, at: NOW(), size: log.length }; save();
+}
+
+/* ---------- ML 2: weak-spot predictor (logistic regression on his first attempts) ---------- */
+let WEAK = null;
+const TYPES = ["definition", "recall", "explain", "calculation", "mechanism", "practical", "test", "shape", "data", "equation"];
+function feats(c, rate) { const x = [1, (c.freq || 1) / 3, Math.min(6, (c.marks || []).length) / 6, rate]; TYPES.forEach(t => x.push(c.type === t ? 1 : 0)); return x; }
+function fitWeak() {
+  const log = store.get("log", []), first = {};
+  log.forEach(([id, t, g]) => { if (!(id in first)) first[id] = g > 0 ? 1 : 0; });
+  const byId = {}; CARDS.forEach(c => byId[c.id] = c);
+  const ids = Object.keys(first).filter(id => byId[id]);
+  const mean = ids.length ? ids.reduce((a, id) => a + first[id], 0) / ids.length : 0.5, tp = {};
+  ids.forEach(id => { const c = byId[id], k = c.subject + "|" + c.topic; tp[k] = tp[k] || [0, 0]; tp[k][0] += first[id]; tp[k][1]++; });
+  const rate = (c, self) => { const v = tp[c.subject + "|" + c.topic] || [0, 0], a = v[0] - (self === undefined ? 0 : self), n = v[1] - (self === undefined ? 0 : 1); return (a + 2 * mean) / (Math.max(0, n) + 2); };
+  WEAK = { mean, rate, beta: null, n: ids.length };
+  if (ids.length < 30) return;
+  const X = ids.map(id => feats(byId[id], rate(byId[id], first[id]))), Y = ids.map(id => first[id]);
+  let b = new Array(X[0].length).fill(0);
+  for (let it = 0; it < 300; it++) {
+    const gr = new Array(b.length).fill(0);
+    X.forEach((x, j) => { const p = 1 / (1 + Math.exp(-x.reduce((a, v, k) => a + v * b[k], 0))); x.forEach((v, k) => gr[k] += (p - Y[j]) * v); });
+    b = b.map((v, k) => v - 0.5 * (gr[k] / X.length + (k ? 0.01 * v : 0)));
+  }
+  WEAK.beta = b;
+}
+function pKnow(c) {
+  const r = recallNow(c.id); if (r !== null) return r;
+  if (!WEAK) fitWeak();
+  if (!WEAK.beta) return WEAK.rate(c);
+  return 1 / (1 + Math.exp(-feats(c, WEAK.rate(c)).reduce((a, v, k) => a + v * WEAK.beta[k], 0)));
+}
+const examWeight = c => 0.6 + 0.2 * ((c.freq || 1) - 1);
+const risk = c => (1 - pKnow(c)) * examWeight(c);
+function readiness(cs) { let a = 0, b = 0; cs.forEach(c => { const w = examWeight(c); a += pKnow(c) * w; b += w; }); return b ? a / b : 0; }
+function refitModels() { const n = store.get("log", []).length; if (!P.fsrs || P.fsrs.size !== n) fitMemory(); fitWeak(); }
+
+/* ---------- ML 3: type and auto-mark (MiniLM sentence embeddings, on-device) + scoring-word match ---------- */
+let EMB = null;
+async function embedder(onProg) {
+  if (EMB) return EMB;
+  const T = await import("./vendor/transformers.min.js");
+  T.env.allowLocalModels = false; T.env.useBrowserCache = true;
+  EMB = await T.pipeline("feature-extraction", "Xenova/all-MiniLM-L6-v2", { quantized: true, progress_callback: onProg });
+  return EMB;
+}
+const plain = h => h.replace(/<[^>]+>/g, " ").replace(/&[a-z]+;/g, " ").replace(/\s+/g, " ").trim();
+const STOP = new Set("the a an of to in on and or is are be by for with as at it its this that from into than then so which has have more".split(" "));
+const ABBR = { bp: "bonding pair", bps: "bonding pairs", lp: "lone pair", lps: "lone pairs", ie: "ionisation energy", imf: "intermolecular forces", vdw: "van der waals",
+  conc: "concentrated", temp: "temperature", ppt: "precipitate", one: "1", two: "2", three: "3", four: "4", five: "5", six: "6", degrees: "", deg: "" };
+const toks = t => plain(t).toLowerCase().replace(/°/g, " ").replace(/[^a-z0-9+−\s]/g, " ").split(/\s+/)
+  .flatMap(w => (w in ABBR ? ABBR[w] : w).split(" ")).filter(w => w && (w.length > 1 || /\d/.test(w)) && !STOP.has(w));
+const stem = w => w.slice(0, 5);
+function kwScore(mark, ans) {
+  const A = new Set(toks(ans).map(stem)), bold = [...mark.matchAll(/<b>(.*?)<\/b>/g)].map(m => m[1]);
+  let best = 0;
+  (bold.length ? bold : [mark]).forEach(p => { const t = toks(p); if (t.length) best = Math.max(best, t.filter(w => A.has(stem(w))).length / t.length); });
+  return best;
+}
+/* Shipped marker (ml_pipeline, Gate C): logistic regression on the features below, exported to marker.json.
+   Features are computed exactly as ml/features.py computes them in training. */
+let MARKER = null, LASTMARK = null;
+fetch("marker.json").then(r => r.json()).then(j => { MARKER = j; }).catch(() => {});
+const NUMS = t => new Set(plain(t).match(/\d+(?:\.\d+)?/g) || []);
+const NEG = /\b(not|no|never|isn't|doesn't|don't|cannot|can't|won't)\b/i;
+function wordOverlap(mark, ans) { const A = new Set(toks(ans).map(stem)), t = toks(mark); return t.length ? t.filter(w => A.has(stem(w))).length / t.length : 0; }
+function markFeats(mark, ans, simFull, simMax) {
+  const kw = kwScore(mark, ans), nm = NUMS(mark), na = NUMS(ans);
+  return { sim_full: simFull, sim_max: simMax, kw, overlap: wordOverlap(mark, ans), num_frac: nm.size ? [...nm].filter(x => na.has(x)).length / nm.size : 0,
+    has_num: nm.size ? 1 : 0, neg: NEG.test(ans) ? 1 : 0, log_len: Math.log1p(toks(ans).length), sim_x_kw: simMax * kw };
+}
+/* his own corrections (ticks he kept or changed) personalise the shipped model once there are 20 of them */
+function markerModel() {
+  if (!MARKER) return null;
+  const ex = Object.values(store.get("markEx", {})).flat();
+  return ex.length >= 20 ? ML.tuneMarker(MARKER, ex) : MARKER;
+}
+async function autoMark(c, ans, onProg) {
+  const marks = c.marks || [], got = new Set();
+  LASTMARK = null;
+  if (!marks.length || !ans.trim()) return got;
+  const chunks = [ans, ...ans.split(/[.;\n]|,\s|\band\b|\bso\b|\bbecause\b/).map(x => x.trim()).filter(x => x.length > 3)];
+  let simF = null, simM = null;
+  try {
+    const e = await embedder(onProg), out = (await e([...marks.map(plain), ...chunks], { pooling: "mean", normalize: true })).tolist();
+    const M = out.slice(0, marks.length), C = out.slice(marks.length), dotv = (a, b) => a.reduce((s, v, j) => s + v * b[j], 0);
+    simF = M.map(m => dotv(C[0], m)); simM = M.map(m => Math.max(...C.map(x => dotv(x, m))));
+  } catch (err) { /* offline before the embedding model was ever downloaded */ }
+  const model = simM ? markerModel() : null;
+  if (model) {
+    const F = marks.map((m, k) => { const f = markFeats(m, ans, simF[k], simM[k]); return model.features.map(n => f[n]); });
+    F.forEach((x, k) => { if (ML.markerProb(model, x) >= model.threshold) got.add(k); });
+    LASTMARK = { id: c.id, F };
+  } else {
+    marks.forEach((m, k) => { if (kwScore(m, ans) >= 0.67) got.add(k); });   // fallback: scoring words only, strict
+  }
+  return got;
+}
+const escapeHtml = t => t.replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]);
 const subjectCards = () => CARDS.filter(c => c.subject === P.subject);
 function areasOf(sub) { const a = []; sub.forEach(c => { if (!a.includes(c.area)) a.push(c.area); }); return a; }
 function topicsOf(area) { const t = []; CARDS.forEach(c => { if (c.subject === P.subject && c.area === area && !t.includes(c.topic)) t.push(c.topic); }); return t; }
@@ -313,6 +469,7 @@ function unlogReview(c, g, isNew) {
   const H = store.get("hist", {}), k = dkey(NOW()), e = H[k] && H[k][c.subject]; if (!e) return;
   e.r = Math.max(0, e.r - 1); if (g >= 2) e.c = Math.max(0, e.c - 1); if (isNew) { e.n = Math.max(0, e.n - 1); store.set("newcount", { d: new Date().toDateString(), n: Math.max(0, newToday() - 1) }); }
   store.set("hist", H);
+  const L = store.get("log", []); for (let j = L.length - 1; j >= 0; j--) if (L[j][0] === c.id) { L.splice(j, 1); break; } store.set("log", L);
   const cs = CARDS.filter(x => x.subject === c.subject), SN = store.get("snap", {});
   if (SN[k]) { SN[k][c.subject] = { seen: cs.filter(x => st(x.id)).length, mast: cs.filter(x => mastered(x.id)).length }; store.set("snap", SN); }
 }
@@ -321,6 +478,7 @@ function logReview(c, g, isNew) {
   H[k] = H[k] || {}; const e = H[k][s] = H[k][s] || { r: 0, c: 0, n: 0 };
   e.r++; if (g >= 2) e.c++; if (isNew) e.n++;
   store.set("hist", H);
+  const L = store.get("log", []); L.push([c.id, NOW(), g]); store.set("log", L);
   const cs = CARDS.filter(x => x.subject === s), SN = store.get("snap", {});
   SN[k] = SN[k] || {}; SN[k][s] = { seen: cs.filter(x => st(x.id)).length, mast: cs.filter(x => mastered(x.id)).length };
   store.set("snap", SN);
@@ -363,6 +521,7 @@ function home() {
   </div>
   <button class="cta" id="go"><span>${q.length ? `Start ${q.length} card${q.length > 1 ? "s" : ""}` : "Nothing due right now"}</span>${IC.arrow}</button>
   <div class="rows">
+    <button class="rowb" id="smart"><span class="ic">${IC.spark}</span><span class="lbl">Smart session<small class="rowsub">Cards you're most likely to drop marks on</small></span><span class="val">20</span>${IC.chev}</button>
     <button class="rowb" id="bmgo"><span class="ic">${IC.bmOn}</span><span class="lbl">Bookmarked</span><span class="val">${bmCards().length}</span>${IC.chev}</button>
     <button class="rowb" id="cram"><span class="ic">${IC.bolt}</span><span class="lbl">Quick quiz</span><span class="val">20</span>${IC.chev}</button>
   </div></div><div class="colB">
@@ -398,6 +557,7 @@ function home() {
   $("#reset").onclick = () => { if (confirm("Reset all " + P.subject + " progress on this phone?")) { subjectCards().forEach(c => delete S[c.id]); save(); home(); } };
   $("#go").onclick = () => q.length && study(q, true);
   $("#cram").onclick = () => study(shuffle(pool.slice()).slice(0, 20), false);
+  $("#smart").onclick = () => { refitModels(); study(pool.slice().sort((a, b) => risk(b) - risk(a)).slice(0, 20), true); };
   $("#bmgo").onclick = () => { const b = bmCards(); if (b.length) study(b, true); else alert("No bookmarks yet. Cards you rate Again are bookmarked automatically, or tap the bookmark on any card."); };
 }
 
@@ -430,8 +590,9 @@ function study(cards, srs) {
       <button class="cta" id="back"><span>Back to Today</span>${IC.arrow}</button></section>`;
     $("#back").onclick = () => { TAB = "today"; route(); };
   }
-  function show(flipped, turn) {
-    const e = Q[i], c = e.c, got = new Set(), marks = c.marks || [], done = Q.filter(x => x.rec).length;
+  function show(flipped, turn, opts) {
+    opts = opts || {};
+    const e = Q[i], c = e.c, got = new Set(opts.ticks || []), marks = c.marks || [], done = Q.filter(x => x.rec).length, rn = recallNow(c.id);
     $("#app").innerHTML = `<section class="view sv">
       <div class="bar"><button class="close" id="x" aria-label="End session">${IC.x}</button>
         <button class="nav" id="bk" aria-label="Previous card" ${i > 0 ? "" : "disabled"}>${IC.left}</button>
@@ -439,21 +600,21 @@ function study(cards, srs) {
         <button class="nav" id="fw" aria-label="Next card" ${i < Q.length - 1 ? "" : "disabled"}>${IC.right}</button></div>
       <div class="stage"><article class="card ${turn ? "turn-in" : ""}" id="card">
         <div class="cmeta"><span class="ty">${TYPE[c.type] || c.type}</span><span class="dot"></span><span>${c.spec}</span>
-          ${e.rec ? `<span class="dot"></span><span>rated ${GN[e.rec.g]}</span>` : ""}
+          ${e.rec ? `<span class="dot"></span><span>rated ${GN[e.rec.g]}</span>` : rn !== null ? `<span class="dot"></span><span title="Predicted chance you remember this now">recall ${Math.round(100 * rn)}%</span>` : ""}
           <span class="freq" title="How often examined">${[1, 2, 3].map(n => `<i class="${n <= (c.freq || 1) ? "on" : ""}"></i>`).join("")}</span>
           <button class="bmk ${isBm(c.id) ? "on" : ""}" id="bmk" aria-label="Bookmark">${isBm(c.id) ? IC.bmOn : IC.bm}</button></div>
         <div class="q">${c.front}</div><div class="topic">${c.topic}</div>
-        ${flipped ? `<div class="ans"><div class="model">${c.back}</div>
-          ${marks.length ? `<div class="mk-h"><span>Mark yourself</span><b id="score">0 / ${marks.length}</b></div>
-          <ul class="mp">${marks.map((m, k) => `<li data-k="${k}" style="animation-delay:${80 + k * 70}ms"><span class="box">${IC.tick}</span><span>${m}</span></li>`).join("")}</ul>` : ""}
+        ${flipped ? `<div class="ans">${opts.typed !== undefined ? `<div class="yours"><span class="t">Your answer</span>${escapeHtml(opts.typed) || "<i>(blank)</i>"}</div>` : ""}<div class="model">${c.back}</div>
+          ${marks.length ? `<div class="mk-h"><span>${opts.typed !== undefined ? "Auto-marked: check the ticks" : "Mark yourself"}</span><b id="score">${got.size} / ${marks.length}</b></div>
+          <ul class="mp">${marks.map((m, k) => `<li data-k="${k}" class="${got.has(k) ? "got" : ""}" style="animation-delay:${80 + k * 70}ms"><span class="box">${IC.tick}</span><span>${m}</span></li>`).join("")}</ul>` : ""}
           ${c.trap ? `<div class="trap"><span class="t">Examiners see this mistake</span>${c.trap}</div>` : ""}
           ${c.img ? `<div class="fig"><img src="img/${c.img}.jpg" alt="" loading="lazy"></div>` : ""}
-          <div class="src">${c.source || ""}</div></div>` : `<div class="prompt">Answer in your head, then tap the card</div>`}
+          <div class="src">${c.source || ""}</div></div>` : `<div id="typebox" class="hidden"><textarea id="typed" class="typed" rows="4" placeholder="Type your answer as you would in the exam"></textarea><div id="mstat" class="mstat"></div></div><div class="prompt" id="prompt">Answer in your head, then tap the card</div>`}
       </article></div>
       ${flipped ? `<div class="dock">${srs ? `<div class="grades" id="grades">${["Again", "Hard", "Good", "Easy"].map((g, k) => `<button class="g${k}" data-g="${k}">${g}<small>${ivLabel(c.id, k)}</small></button>`).join("")}</div>`
         : `<div class="grades two" id="grades"><button class="g0" data-g="0">Missed it</button><button class="g2" data-g="2">Knew it</button></div>`}
         <button class="next" id="next">Choose a rating</button></div>${store.get("swiped", 0) < 3 ? `<div class="swipehint">Tip: swipe the card right if you knew it, left if not</div>` : ""}`
-        : `<button class="reveal" id="rv">Show answer</button>`}
+        : `<button class="reveal" id="rv">Show answer</button>${marks.length ? `<button class="typebtn" id="tp">${IC.kb}<span>Type your answer and auto-mark</span></button>` : ""}`}
     </section>`;
     $("#x").onclick = () => { TAB = "today"; route(); };
     $("#bk").onclick = () => { if (i > 0) go(i - 1); };
@@ -462,11 +623,23 @@ function study(cards, srs) {
     bmb.onclick = ev => { ev.stopPropagation(); const on = !isBm(c.id); setBm(c.id, on); bmb.classList.toggle("on", on); bmb.innerHTML = on ? IC.bmOn : IC.bm; };
     bmb.addEventListener("pointerdown", ev => ev.stopPropagation());
     if (!flipped) {
-      const turnOver = () => { card.classList.add("turn-out"); setTimeout(() => show(true, true), 170); };
-      $("#rv").onclick = turnOver; card.onclick = turnOver; return;
+      let typing = false;
+      const turnOver = (o) => { card.classList.add("turn-out"); setTimeout(() => show(true, true, o), 170); };
+      $("#rv").onclick = () => turnOver(); card.onclick = ev => { if (!typing) turnOver(); };
+      if ($("#tp")) $("#tp").onclick = async () => {
+        if (!typing) { typing = true; $("#typebox").classList.remove("hidden"); $("#prompt").classList.add("hidden"); $("#tp").innerHTML = `${IC.kb}<span>Check my answer</span>`; $("#typed").focus(); return; }
+        const ans = $("#typed").value, stat = $("#mstat"); $("#tp").disabled = true;
+        stat.textContent = EMB ? "Marking..." : "Getting the marking model ready (about 30 MB, only the first time)...";
+        const ticks = await autoMark(c, ans, p => { if (p.status === "progress" && p.file && p.file.endsWith(".onnx")) stat.textContent = `Downloading the marking model: ${Math.round(p.progress)}% (only the first time)`; });
+        turnOver({ typed: ans, ticks: [...ticks] });
+      };
+      return;
     }
     const grade = g => {
       if (e.rec) undo(e);
+      if (opts.ticks && LASTMARK && LASTMARK.id === c.id) {   // keep what he confirmed as a labelled example for the marker
+        const ex = store.get("markEx", {}); ex[c.id] = LASTMARK.F.map((f, k) => ({ f, y: got.has(k) ? 1 : 0 })); store.set("markEx", ex);
+      }
       const wasNew = !st(c.id), rec = { g, prev: S[c.id] ? Object.assign({}, S[c.id]) : null, bm: isBm(c.id), isNew: wasNew && srs, again: null };
       if (srs) { if (wasNew) bumpNew(); schedule(c.id, g); }
       logReview(c, g, wasNew && srs);
@@ -479,6 +652,7 @@ function study(cards, srs) {
     document.querySelectorAll("#grades button").forEach(b => b.onclick = () => pick(+b.dataset.g));
     $("#next").onclick = () => { if (chosen !== null) grade(chosen); };
     if (e.rec) pick(e.rec.g);
+    else if (opts.ticks && marks.length) { const r = got.size / marks.length; pick(srs ? (r === 1 ? 2 : r >= 0.5 ? 1 : 0) : (r === 1 ? 2 : 0)); }
     document.querySelectorAll(".mp li").forEach(li => li.onclick = () => {
       const k = +li.dataset.k; got.has(k) ? got.delete(k) : got.add(k); li.classList.toggle("got");
       $("#score").textContent = got.size + " / " + marks.length;
@@ -556,6 +730,20 @@ function lineChart(id, labels, series, tipFn) {
     el.querySelectorAll(".hit").forEach(r => r.onclick = () => { const i = +r.dataset.i; tip.textContent = tipFn(i); xh.setAttribute("x1", x(i)); xh.setAttribute("x2", x(i)); xh.setAttribute("visibility", "visible"); });
   } };
 }
+function readyBlock(sub) {
+  refitModels();
+  const areas = areasOf(sub), topics = [];
+  areas.forEach(a => topicsOf(a).forEach(t => { const cs = sub.filter(c => c.area === a && c.topic === t); topics.push({ t, a, r: readiness(cs), n: cs.length }); }));
+  const weakest = topics.slice().sort((x, y) => x.r - y.r).slice(0, 5), all = readiness(sub), f = P.fsrs || {};
+  const model = f.w ? `Personalised to your own reviews: prediction error (log loss) ${f.lossOwn.toFixed(3)}, against ${f.lossDefault.toFixed(3)} for the general model, over ${f.n} spaced reviews.`
+    : `Using the general FSRS memory model. It personalises itself after 100 reviews spaced a day or more apart (${f.n || 0} so far).`;
+  return `<div class="chart"><h2 class="h2">Exam readiness</h2><div class="tip">Predicted share of marks if these cards were examined today, weighted by how often AQA asks them.</div>
+    <div class="ready"><b>${Math.round(100 * all)}%</b><span>${P.subject} overall</span></div>
+    ${areas.map(a => { const cs = sub.filter(c => c.area === a); const r = readiness(cs); return `<div class="tb ah"><span class="nm">${a}</span><span class="tr"><i style="width:0"></i><i style="width:${100 * r}%"></i></span><span class="pc">${Math.round(100 * r)}%</span></div>`; }).join("")}
+    <h3 class="h3">Weakest topics</h3>
+    ${weakest.map(x => `<div class="tb"><span class="nm">${x.t}<small style="display:block;color:var(--ink3)">${x.a}</small></span><span class="tr"><i style="width:0"></i><i style="width:${100 * x.r}%;background:var(--again)"></i></span><span class="pc">${Math.round(100 * x.r)}%</span></div>`).join("")}
+    <p class="note" style="margin-top:12px">${model} Cards you have not studied yet are predicted from your first attempts on similar cards (a logistic regression trained on this device).</p></div>`;
+}
 function progress() {
   const s = P.subject, sub = subjectCards(), SN = store.get("snap", {});
   const days = []; for (let i = 29; i >= 0; i--) days.push(dkey(NOW() - i * DAY));
@@ -577,6 +765,7 @@ function progress() {
   $("#app").innerHTML = `<section class="view"><div style="display:flex;justify-content:space-between;align-items:center"><div class="eyebrow">Progress</div><button class="link" id="share">Share report</button></div><h1 class="title">${any ? `<em>${streak}</em>-day streak.` : "Your first review starts the graph."}</h1>${subjSwitch()}
     <div class="tiles"><div><b>${seen}<span style="display:inline;font-size:15px;color:var(--ink3)"> / ${sub.length}</span></b><span>cards seen</span></div>
       <div><b>${wr ? Math.round(100 * wc / wr) + "%" : "–"}</b><span>right, 7 days</span></div><div><b>${mast}</b><span>mastered</span></div></div>
+    ${readyBlock(sub)}
     <div class="cgrid"><div class="chart"><h2 class="h2">Reviews per day</h2><div class="tip">Last 30 days. Tap a bar.</div>${c1.svg}</div>
     <div class="chart"><h2 class="h2">Cards learned</h2><div class="legend"><span><i style="background:var(--s1)"></i>seen</span><span><i style="background:var(--s2)"></i>mastered</span></div><div class="tip">Tap the chart for any day.</div>${c2.svg}</div>
     <div class="chart"><h2 class="h2">Coming up</h2><div class="tip">Cards due over the next 14 days. Tap a bar.</div>${c3.svg}</div>
@@ -588,7 +777,7 @@ function progress() {
 }
 
 /* ---------- keep, back up, restore, report ---------- */
-const KEYS = ["srs", "hist", "snap", "bm", "prefs", "newcount"];
+const KEYS = ["srs", "hist", "snap", "bm", "prefs", "newcount", "log"];
 async function saveFile(name, text, type) {
   const file = new File([text], name, { type });
   if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], title: name }); return; } catch (e) { if (e.name === "AbortError") return; } }
@@ -634,7 +823,7 @@ async function shareReport() {
   try { await navigator.clipboard.writeText(text); alert("Report copied. Paste it into a message."); } catch (e) { alert(text); }
 }
 
-fetch("cards.json").then(r => r.json()).then(d => { CARDS = d; route(); })
+fetch("cards.json").then(r => r.json()).then(d => { CARDS = d; try { refitModels(); } catch (e) {} route(); })
   .catch(() => { $("#app").innerHTML = `<section class="view end"><h1 class="title">Open once while online.</h1><p class="lede">The cards download the first time; after that the app works offline.</p></section>`; });
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js").then(reg => {

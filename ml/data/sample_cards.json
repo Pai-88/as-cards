@@ -1,0 +1,3663 @@
+[
+ {
+  "id": "b-m-3151-101",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "DNA and RNA structure",
+  "type": "recall",
+  "front": "Describe the structure of a DNA molecule.",
+  "back": "Two polynucleotide strands wound into a double helix. Each strand has a sugar-phosphate backbone of nucleotides joined by phosphodiester bonds. The strands are held by hydrogen bonds between complementary base pairs: adenine with thymine, cytosine with guanine.",
+  "marks": [
+   "double helix of two polynucleotides",
+   "sugar-phosphate backbone / phosphodiester bonds",
+   "hydrogen bonds between complementary base pairs",
+   "A-T, C-G"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-c-323-122",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Transport across membranes",
+  "type": "practical",
+  "front": "In RP4, why are beetroot pieces washed before the experiment, and which variables are controlled?",
+  "back": "Washing removes pigment released from cells cut open during preparation, so only pigment leaking through membranes is measured. Control: size / surface area of pieces, volume of water, time, beetroot source, colorimeter filter.",
+  "marks": [
+   "wash to remove pigment from cut / damaged cells",
+   "control size / surface area , volume , time"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-c-324-169",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Discuss ethical issues in the use of monoclonal antibodies.",
+  "back": "Mice are used to produce them (animal welfare); trials of new monoclonal antibody drugs have caused serious side effects in volunteers; cost and fair access to treatment.",
+  "marks": [
+   "use of animals / mice (welfare)",
+   "trials / side effects",
+   "cost / access"
+  ],
+  "trap": "Writing 'use of animals' unqualified: must be about ethics or welfare."
+ },
+ {
+  "id": "b-m-3142-068",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Explain why enzymes are specific.",
+  "back": "The amino acid sequence (primary structure) determines the tertiary structure, so the active site has a specific shape. Only one substrate is complementary to it and can form an enzyme-substrate complex.",
+  "marks": [
+   "tertiary structure gives specific active site shape",
+   "only one substrate is complementary",
+   "forms enzyme-substrate complexes"
+  ],
+  "trap": "Writing 'enzyme is complementary to the substrate' with no mention of the active site; writing 'same shape' (ER 7401/2 2023 Q02.2, Q03.3)."
+ },
+ {
+  "id": "c-i-3212-011",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Period 3 physical properties",
+  "type": "explain",
+  "front": "Explain why silicon has the highest melting point in Period 3.",
+  "back": "Silicon is macromolecular (giant covalent). Every atom is held by strong covalent bonds, and many of these bonds must be broken to melt it, which needs a lot of energy.",
+  "marks": [
+   "Macromolecular / giant covalent structure",
+   "Many strong covalent bonds",
+   "Lots of energy needed to break them"
+  ],
+  "trap": "Do not mention intermolecular forces for silicon; there are no separate molecules."
+ },
+ {
+  "id": "b-e-3341-110",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in animals",
+  "type": "explain",
+  "front": "Explain how capillaries are adapted for exchange.",
+  "back": "Walls are a single layer of flattened endothelial cells, so the diffusion pathway is short. They are highly branched (large surface area) and close to cells. Narrow lumen slows red blood cells and brings them near the wall. Gaps (pores) between endothelial cells allow tissue fluid to form.",
+  "marks": [
+   "Wall one cell thick (endothelium): short diffusion pathway",
+   "Many/branched : large surface area",
+   "Narrow lumen",
+   "Gaps between cells let fluid out"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-i-322-024",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "explain",
+  "front": "Explain why barium chloride solution is used to test for sulfate ions.",
+  "back": "Barium sulfate is insoluble, so Ba 2+ gives a clear white precipitate with even small amounts of sulfate. The other Group 2 sulfates are more soluble, so their precipitates would be faint or absent.",
+  "marks": [
+   "BaSO 4 is insoluble",
+   "Gives a white precipitate (others too soluble)"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-e-332-021",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Gas exchange",
+  "type": "recall",
+  "front": "Describe the structure of fish gills.",
+  "back": "Each gill is made of many thin gill filaments. Each filament is covered in many gill lamellae at right angles to it. Lamellae have a thin epithelium and many capillaries.",
+  "marks": [
+   "Gills made of filaments",
+   "Filaments covered in lamellae",
+   "Lamellae have thin epithelium and many capillaries"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-o-3321-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Fractional distillation of crude oil",
+  "type": "explain",
+  "front": "Nonane boils at a higher temperature than its branched isomer 2,2,4-trimethylhexane. Explain why.",
+  "back": "The straight-chain molecules can pack closer together with more surface contact, so the van der Waals forces between molecules are stronger and more energy is needed to separate them.",
+  "marks": [
+   "nonane molecules pack closer / more surface contact",
+   "stronger van der Waals forces between molecules"
+  ],
+  "trap": "Surface area alone is ignored; you need the packing/contact idea. Never mention breaking bonds."
+ },
+ {
+  "id": "c-p-3144-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Bond enthalpies",
+  "type": "definition",
+  "front": "Define mean bond enthalpy .",
+  "back": "The enthalpy change to break one mole of a given covalent bond in the gaseous state , averaged over a range of different compounds .",
+  "marks": [
+   "break 1 mol of the bond, gaseous state",
+   "averaged over a range of compounds"
+  ],
+  "trap": "ER 2017 Q02.4: the idea that mean values come from a range of DIFFERENT compounds was not understood (not just different NH 3 molecules)."
+ },
+ {
+  "id": "b-e-3341-097",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in animals",
+  "type": "explain",
+  "front": "Explain how heart valves open and close.",
+  "back": "Valves are moved by pressure differences. Atrioventricular valves open when pressure in the atrium is higher than in the ventricle and close when ventricular pressure is higher. Semilunar valves open when ventricular pressure is higher than in the artery and close when arterial pressure is higher. Closing prevents backflow.",
+  "marks": [
+   "Valves move due to pressure differences",
+   "AV valves open when atrial pressure > ventricular ; close when ventricular > atrial",
+   "Semilunar valves open when ventricular > arterial ; close when arterial > ventricular",
+   "Prevent backflow"
+  ],
+  "trap": "Answers about valve size instead of whether valves are open or closed scored little (ER 7401/2 Nov 2020)."
+ },
+ {
+  "id": "c-p-3143-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Hess's law",
+  "type": "calculation",
+  "front": "Use Δ c H values (C −394, H 2 −286, C 2 H 5 OH −1367 kJ mol −1 ) to find Δ f H of ethanol.",
+  "back": "2C + 3H 2 + ½O 2 → C 2 H 5 OH ΔH = ΣΔ c H(reactants) − ΣΔ c H(products) = [2(−394) + 3(−286)] − [−1367] = −279 kJ mol −1",
+  "marks": [
+   "ΔH = Σ reactants − Σ products (combustion)",
+   "correct coefficients",
+   "−279 kJ mol −1"
+  ],
+  "trap": "MS 2019 P2: using products − reactants with combustion data gives the wrong sign (ECF allowed for M3 only)."
+ },
+ {
+  "id": "b-m-3152-123",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "DNA replication",
+  "type": "data",
+  "front": "In the Meselson and Stahl experiment, what band was seen after one generation in 14 N, and what did it rule out?",
+  "back": "One intermediate band (hybrid 15 N/ 14 N DNA). This rules out conservative replication, which would give one heavy and one light band.",
+  "marks": [
+   "one intermediate band",
+   "rules out conservative (heavy + light)"
+  ],
+  "trap": "Saying a heavy and a light band were seen after one generation."
+ },
+ {
+  "id": "c-i-3231-023",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Halogens: trends in properties",
+  "type": "data",
+  "front": "Summarise what each sodium halide gives with concentrated sulfuric acid.",
+  "back": "NaF, NaCl: HF / HCl only (misty fumes); acid-base NaBr: HBr, then Br 2 + SO 2 (S to +4) NaI: HI, then I 2 + SO 2 , S and H 2 S (S to +4, 0, −2) The further the sulfur is reduced, the stronger the halide reducing agent.",
+  "marks": [
+   "F − , Cl − : no redox",
+   "Br − : SO 2",
+   "I − : SO 2 , S, H 2 S",
+   "Reducing power I − > Br − > Cl − > F −"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-m-317-140",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Water",
+  "type": "recall",
+  "front": "Explain why water is an important metabolite.",
+  "back": "It is used in hydrolysis reactions and produced in condensation reactions.",
+  "marks": [
+   "used in hydrolysis",
+   "produced in condensation"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-m-313-044",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Lipids",
+  "type": "recall",
+  "front": "Describe the hydrolysis of a triglyceride by lipase.",
+  "back": "Lipase hydrolyses the ester bonds, adding water, producing glycerol (or monoglycerides) and fatty acids.",
+  "marks": [
+   "breaking of ester bonds",
+   "by addition of water"
+  ],
+  "trap": "Saying hydrogen bonds or glycosidic bonds are broken (ER 7401/2 2023 Q06.1)."
+ },
+ {
+  "id": "c-i-3231-001",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Halogens: trends in properties",
+  "type": "definition",
+  "front": "Define electronegativity.",
+  "back": "The power of an atom to attract the pair of electrons in a covalent bond.",
+  "marks": [
+   "Power of an atom to attract",
+   "the pair of electrons in a covalent bond (bonding / shared pair)"
+  ],
+  "trap": "MS 2017: not 'lone pair', not 'element'. ER 2022 Q04.2: some wrote attraction for a lone pair."
+ },
+ {
+  "id": "c-o-3331-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Nucleophilic substitution",
+  "type": "recall",
+  "front": "Give the reagent and conditions to convert 1-bromopropane into butanenitrile. Why is this reaction useful?",
+  "back": "Potassium cyanide (KCN) dissolved in ethanol and water (aqueous ethanol), heat under reflux. Product CH 3 CH 2 CH 2 CN, butanenitrile. It adds one carbon to the chain.",
+  "marks": [
+   "KCN in aqueous ethanol",
+   "reflux",
+   "butanenitrile ; chain extended by one C"
+  ],
+  "trap": "'Cyanide ion' or 'CN − ' is not a reagent; KCN is (MS general instructions 3.11). Name the nitrile counting the CN carbon."
+ },
+ {
+  "id": "b-m-311-003",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Monomers and polymers",
+  "type": "definition",
+  "front": "What is a hydrolysis reaction?",
+  "back": "A reaction that breaks a chemical bond between two molecules and involves the use of a water molecule .",
+  "marks": [
+   "breaks a bond between two molecules",
+   "uses / adds water"
+  ],
+  "trap": "Saying hydrolysis breaks hydrogen bonds: it breaks covalent bonds such as glycosidic, peptide and ester bonds (ER 7401/2 2023 Q06.1)."
+ },
+ {
+  "id": "c-p-3155-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Catalysts",
+  "type": "explain",
+  "front": "Use the Maxwell-Boltzmann distribution to explain how a catalyst increases rate.",
+  "back": "The curve does not change (same temperature). The catalyst lowers E a , so the line moves left and more molecules have energy ≥ the new E a  (bigger area beyond it). So there are more successful collisions per unit time .",
+  "marks": [
+   "same curve , E a moved to lower energy",
+   "more molecules have E ≥ E a",
+   "more frequent successful collisions"
+  ],
+  "trap": "Drawing a new curve for a catalyst (that is what temperature does)."
+ },
+ {
+  "id": "c-o-3351-012",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Alcohol production",
+  "type": "calculation",
+  "front": "Calculate the percentage atom economy for making ethanol by fermentation of glucose (M r glucose 180.0, ethanol 46.0).",
+  "back": "C 6 H 12 O 6 → 2C 2 H 5 OH + 2CO 2 Atom economy = (2 × 46.0) / 180.0 × 100 = 51.1%",
+  "marks": [
+   "2 × 46.0 / 180.0 × 100",
+   "51.1%"
+  ],
+  "trap": "Use the mass of the desired product from the balanced equation (2 mol ethanol), not 1 mol."
+ },
+ {
+  "id": "b-g-344-088",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Genetic diversity and adaptation",
+  "type": "explain",
+  "front": "Explain why selection leads to species that are better adapted to their environment.",
+  "back": "Individuals with advantageous anatomical, physiological or behavioural characteristics survive and reproduce more, so over many generations the alleles for these characteristics become more frequent, and the population as a whole becomes better adapted.",
+  "marks": [
+   "Advantageous characteristics: more survive and reproduce",
+   "Allele frequency increases over generations"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-c-3213-057",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Microscopy and cell fractionation",
+  "type": "practical",
+  "front": "Describe how cell fractionation and ultracentrifugation separate organelles.",
+  "back": "Homogenise (blend) tissue in a cold, buffered, isotonic solution. Filter to remove debris. Centrifuge at low speed: the heaviest organelles (nuclei) form a pellet. Spin the supernatant at increasing speeds to separate lighter organelles in turn (mitochondria, then ER, then ribosomes).",
+  "marks": [
+   "homogenise / break open cells",
+   "filter",
+   "centrifuge ; pellet of heaviest first",
+   "supernatant respun at increasing speeds"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3142-009",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Calorimetry",
+  "type": "calculation",
+  "front": "In a displacement reaction, 50.0 cm 3 of 1.00 mol dm −3 CuSO 4 reacts with excess Zn. The corrected ΔT is 43.0 K. Calculate ΔH.",
+  "back": "q = 50.0 × 4.18 × 43.0 = 8987 J n(CuSO 4 ) = 0.0500 mol (limiting) ΔH = −8.987 ÷ 0.0500 = −180 kJ mol −1",
+  "marks": [
+   "q = mcΔT",
+   "divide by moles of the limiting reagent",
+   "−180 kJ mol −1"
+  ],
+  "trap": "ER 2017 Q03.1: dividing by moles of the excess reagent."
+ },
+ {
+  "id": "b-g-343-062",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Mutation and meiosis",
+  "type": "calculation",
+  "front": "An organism has a diploid number of 10. How many different combinations of chromosomes can its gametes have (no crossing over)? How many combinations are possible in zygotes from random fertilisation?",
+  "back": "n = 5 homologous pairs. Gametes: 2 5 = 32 . Zygotes: (2 n ) 2 = 32 × 32 = 1024 .",
+  "marks": [
+   "Uses 2 n  with n = 5 (pairs, not 10)",
+   "32",
+   "Fertilisation: (2 n ) 2 = 1024"
+  ],
+  "trap": "n is the number of homologous PAIRS (half the diploid number)."
+ },
+ {
+  "id": "c-i-322-011",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "explain",
+  "front": "Use oxidation states to explain why magnesium acts as a reducing agent in the extraction of titanium from TiCl 4 .",
+  "back": "Mg goes from 0 to +2, so it loses electrons (is oxidised). Ti goes from +4 to 0, so it gains those electrons (is reduced). A species that gives electrons to another is a reducing agent.",
+  "marks": [
+   "Mg 0 → +2 , loses electrons",
+   "Ti +4 → 0 , gains electrons"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-e-3341-085",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in animals",
+  "type": "explain",
+  "front": "Explain why the Bohr effect helps haemoglobin load oxygen in the lungs.",
+  "back": "In the lungs carbon dioxide diffuses out of the blood, so blood pH rises. Haemoglobin's affinity for oxygen increases and the curve shifts left, so more oxygen is loaded.",
+  "marks": [
+   "CO 2  removed in lungs",
+   "pH rises , so affinity increases",
+   "More O 2 loaded"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-o-3323-009",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Combustion of alkanes",
+  "type": "calculation",
+  "front": "A power station burns 1.00 tonne of coal containing 2.0% sulfur by mass. Calculate the mass of CaCO 3 needed to remove all the SO 2 formed (S + O 2 → SO 2 ; CaCO 3 + SO 2 → CaSO 3 + CO 2 ). A r : S 32.1, Ca 40.1, C 12.0, O 16.0.",
+  "back": "Mass S = 0.020 × 1.00 × 10 6 g = 2.0 × 10 4 g n(SO 2 ) = n(S) = 2.0 × 10 4 / 32.1 = 623 mol n(CaCO 3 ) = 623 mol; M r = 100.1 Mass = 623 × 100.1 = 6.24 × 10 4 g = 62 kg",
+  "marks": [
+   "moles S = mass / 32.1 (= 623)",
+   "1:1 ratio, mass CaCO 3 = 623 × 100.1 = 62 kg (2 s.f.)"
+  ],
+  "trap": "Examiners (2019 Q4.3): most errors were in converting tonnes to grams and grams to kilograms; give standard form if asked."
+ },
+ {
+  "id": "b-e-3341-102",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in animals",
+  "type": "calculation",
+  "front": "Cardiac output is 5.2 dm 3 min −1 and heart rate is 65 beats min −1 . Calculate stroke volume in cm 3 .",
+  "back": "SV = CO ÷ HR = 5200 cm 3 ÷ 65 = 80 cm 3",
+  "marks": [
+   "Converts 5.2 dm 3 to 5200 cm 3",
+   "SV = CO ÷ HR = 80 cm 3"
+  ],
+  "trap": "Round to the significant figures asked; in Nov 2020 over half lost a mark by not giving 2 s.f. (ER 7401/2 Nov 2020)."
+ },
+ {
+  "id": "b-m-316-136",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "ATP",
+  "type": "explain",
+  "front": "Explain why cells cannot store large amounts of ATP.",
+  "back": "ATP is an immediate, short-term energy source: it is unstable and is hydrolysed rapidly, so it is continually resynthesised. Long-term energy stores are glycogen, starch and triglycerides.",
+  "marks": [
+   "not a long-term store / unstable",
+   "continually resynthesised",
+   "stores are glycogen / starch / triglycerides"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-m-3141-053",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Proteins",
+  "type": "recall",
+  "front": "Describe the tertiary structure of a protein.",
+  "back": "Further folding of the polypeptide into a specific 3D shape, held by hydrogen bonds, ionic bonds and disulfide bridges between R groups.",
+  "marks": [
+   "further folding into specific 3D shape",
+   "hydrogen and ionic bonds and disulfide bridges",
+   "between R groups"
+  ],
+  "trap": "Giving only hydrogen bonds; name all three if the marks allow."
+ },
+ {
+  "id": "c-p-3135-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Shapes of molecules",
+  "type": "shape",
+  "front": "Give the shape and bond angle of BF 3 and of BeCl 2 .",
+  "back": "BF 3 : 3 bonding pairs, trigonal planar, 120° . BeCl 2 : 2 bonding pairs, linear, 180° .",
+  "marks": [
+   "BF 3  trigonal planar 120°",
+   "BeCl 2  linear 180°"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-c-322-079",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Cell cycle and mitosis",
+  "type": "definition",
+  "front": "What is a tumour?",
+  "back": "A mass (lump) of abnormal cells resulting from uncontrolled mitosis (cell division).",
+  "marks": [
+   "mass / lump of (abnormal) cells",
+   "uncontrolled mitosis / cell division"
+  ],
+  "trap": "Giving only uncontrolled division without 'mass of cells' (ER 7401/1 2022 Q07.1)."
+ },
+ {
+  "id": "b-e-332-040",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Gas exchange",
+  "type": "definition",
+  "front": "Why are the internal and external intercostal muscles described as antagonistic?",
+  "back": "They work in opposite directions: when the external intercostals contract to raise the ribcage, the internal intercostals relax; in forced expiration the internal intercostals contract to lower the ribcage while the external intercostals relax.",
+  "marks": [
+   "Act in opposite directions",
+   "One contracts while the other relaxes"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3125-024",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "equation",
+  "front": "Write an ionic equation for the neutralisation of any strong acid by any alkali, and for the reaction of carbonate ions with acid.",
+  "back": "H + (aq) + OH − (aq) → H 2 O(l) CO 3 2− (aq) + 2H + (aq) → CO 2 (g) + H 2 O(l)",
+  "marks": [
+   "H + + OH − → H 2 O",
+   "CO 3 2− + 2H + → CO 2 + H 2 O"
+  ],
+  "trap": "Leaving spectator ions (Na + , Cl − ) in an ionic equation."
+ },
+ {
+  "id": "c-i-322-027",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "test",
+  "front": "Give a reagent to distinguish sodium chloride solution from barium chloride solution, and the observation for each.",
+  "back": "Add dilute sulfuric acid (or sodium sulfate solution). BaCl 2 : white precipitate (BaSO 4 ) NaCl: no visible change",
+  "marks": [
+   "Reagent: H 2 SO 4 / Na 2 SO 4 / any soluble sulfate",
+   "BaCl 2 : white precipitate",
+   "NaCl: no (visible) change"
+  ],
+  "trap": "ER 2019: many chose silver nitrate, which cannot work because both contain chloride. MS: 'nothing' and 'no observation' are not allowed."
+ },
+ {
+  "id": "b-e-332-049",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Gas exchange",
+  "type": "explain",
+  "front": "Why are the gas exchange surfaces of mammals inside the body?",
+  "back": "Gas exchange surfaces are moist and permeable, so if exposed they would lose a lot of water by evaporation. Being internal reduces water loss (and protects the delicate surface).",
+  "marks": [
+   "Moist surfaces would lose water by evaporation",
+   "Internal position reduces water loss"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3133-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Metallic bonding",
+  "type": "explain",
+  "front": "Why are metals good electrical conductors and malleable?",
+  "back": "Conductors: the delocalised electrons can move through the lattice and carry charge. Malleable: layers of ions can slide over each other while the delocalised electrons still hold them together.",
+  "marks": [
+   "delocalised electrons move",
+   "layers slide , bonding not broken"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-c-323-116",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Transport across membranes",
+  "type": "calculation",
+  "front": "A potato cylinder had a mass of 2.50 g before and 2.20 g after. Calculate the percentage change in mass.",
+  "back": "(2.20 − 2.50) ÷ 2.50 × 100 = −12.0%.",
+  "marks": [
+   "(final − initial) ÷ initial × 100",
+   "−12.0% (negative sign)"
+  ],
+  "trap": "Dividing by the final mass, or dropping the negative sign."
+ },
+ {
+  "id": "b-m-3141-049",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Proteins",
+  "type": "recall",
+  "front": "Describe how a peptide bond is formed.",
+  "back": "Condensation reaction between the amine group of one amino acid and the carboxyl group of another, releasing a molecule of water.",
+  "marks": [
+   "condensation (water released)",
+   "between amine group and carboxyl group"
+  ],
+  "trap": "Saying a peptide bond forms by hydrolysis."
+ },
+ {
+  "id": "b-m-3141-051",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Proteins",
+  "type": "definition",
+  "front": "Describe the primary structure of a protein.",
+  "back": "The sequence (order) of amino acids in a polypeptide chain, joined by peptide bonds formed in condensation reactions.",
+  "marks": [
+   "sequence / order of amino acids",
+   "joined by peptide bonds",
+   "(formed by condensation )"
+  ],
+  "trap": "Writing 'a chain of amino acids' without sequence or order, or 'amino acid base sequence' (ER 7401/1 2022 Q05.1, 2023 Q01.1)."
+ },
+ {
+  "id": "c-i-322-021",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "calculation",
+  "front": "What mass of CaCO 3 , in tonnes, removes 1.00 tonne of SO 2 ? (CaCO 3 + SO 2 → CaSO 3 + CO 2 ; M r : SO 2 64.1, CaCO 3 100.1)",
+  "back": "n(SO 2 ) = 1.00 × 10 6 g ÷ 64.1 = 1.560 × 10 4 mol n(CaCO 3 ) = 1.560 × 10 4 mol (1 : 1) mass = 1.560 × 10 4 × 100.1 = 1.56 × 10 6 g = 1.56 tonnes",
+  "marks": [
+   "Convert tonnes to g ( × 10 6 )",
+   "n(SO 2 ) = 1.56 × 10 4 mol",
+   "1.56 tonnes"
+  ],
+  "trap": "ER 2017 Q06.3: unit changes in an unfamiliar industrial context were the main cause of zero marks."
+ },
+ {
+  "id": "b-g-346-127",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Biodiversity within a community",
+  "type": "recall",
+  "front": "Give ways in which farming reduces biodiversity.",
+  "back": "Removing hedgerows; growing monocultures; using pesticides and herbicides; filling in ponds and draining wetlands; overgrazing; adding fertilisers that let a few species outcompete others.",
+  "marks": [
+   "Hedgerow removal",
+   "Monoculture",
+   "Pesticides/herbicides",
+   "Draining wetlands/ponds",
+   "Overgrazing /fertilisers"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-e-333-061",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Digestion and absorption",
+  "type": "explain",
+  "front": "Explain why the action of endopeptidases speeds up protein digestion by exopeptidases.",
+  "back": "Endopeptidases cut polypeptides into many shorter chains, which creates more ends for exopeptidases to act on.",
+  "marks": [
+   "Produces more ends",
+   "More sites for exopeptidase action"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3122-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "The mole and concentration",
+  "type": "calculation",
+  "front": "Which contains more molecules: 1.00 g of hydrogen gas, or 1.00 dm 3 of hydrogen gas at room temperature and pressure (molar volume about 24 dm 3 )?",
+  "back": "1.00 g H 2 = 1.00 ÷ 2.0 = 0.500 mol ; 1.00 dm 3 ≈ 1 ÷ 24 = 0.042 mol . The 1.00 g sample has about 12 times more molecules.",
+  "marks": [
+   "1 g H 2 = 0.5 mol",
+   "1 dm 3 gas ≈ 0.04 mol"
+  ],
+  "trap": "ER 2019 Q09: only about a third saw that 1 g of H 2 holds far more molecules than 1 dm 3 ."
+ },
+ {
+  "id": "c-p-3141-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Enthalpy change",
+  "type": "definition",
+  "front": "Define enthalpy change , ΔH, and state the standard conditions.",
+  "back": "ΔH is the heat energy change measured at constant pressure . Standard conditions: 100 kPa and a stated temperature, usually 298 K .",
+  "marks": [
+   "heat energy change at constant pressure",
+   "100 kPa and stated temperature (298 K)"
+  ],
+  "trap": "MS 2020 P2: 1 atmosphere is ignored; use 100 kPa."
+ },
+ {
+  "id": "b-e-331-003",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Surface area to volume ratio",
+  "type": "calculation",
+  "front": "A cube of agar has sides of 3 cm. Calculate its surface area, volume and SA:V.",
+  "back": "SA = 6 × 3 × 3 = 54 cm 2 V = 3 × 3 × 3 = 27 cm 3 SA:V = 54 ÷ 27 = 2:1",
+  "marks": [
+   "SA = 54 cm 2",
+   "V = 27 cm 3",
+   "Ratio 2:1 (given as x:1)"
+  ],
+  "trap": "Dividing volume by surface area (the wrong way round) and not writing the ratio as x:1 (ER 7401/1 Jun 2023)."
+ },
+ {
+  "id": "b-c-3213-053",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Microscopy and cell fractionation",
+  "type": "explain",
+  "front": "Explain why an electron microscope has a higher resolution than an optical microscope.",
+  "back": "Electrons have a shorter wavelength than light, so points closer together can be distinguished.",
+  "marks": [
+   "electrons have a shorter wavelength (than light)",
+   "so higher resolution"
+  ],
+  "trap": "Writing 'the electron microscope has a shorter wavelength': rejected; the wavelength belongs to electrons, not the microscope. Do not mention magnification."
+ },
+ {
+  "id": "c-i-rp4-014",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Required practical 4: ion tests",
+  "type": "test",
+  "front": "Two solutions contain either Na 2 SO 4 or NaI. Give a single test to tell them apart and the results.",
+  "back": "Add acidified silver nitrate: NaI gives a yellow precipitate, Na 2 SO 4 shows no visible change. (Or acidified BaCl 2 : white precipitate with Na 2 SO 4 , no visible change with NaI.)",
+  "marks": [
+   "Acidified AgNO 3 : NaI yellow precipitate",
+   "Na 2 SO 4 : no visible change"
+  ],
+  "trap": "If the reagent is wrong, the observation marks cannot be scored (MS 2019)."
+ },
+ {
+  "id": "c-o-3332-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Elimination from halogenoalkanes",
+  "type": "recall",
+  "front": "Name all the organic products of elimination when 2-bromobutane is heated with ethanolic KOH.",
+  "back": "But-1-ene, E-but-2-ene and Z-but-2-ene (H can be removed from C1 or C3).",
+  "marks": [
+   "but-1-ene",
+   "E- and Z-but-2-ene"
+  ],
+  "trap": "Examiners (2022 Q21): students found it hard to deduce which products form by substitution and/or elimination; the substitution product is butan-2-ol."
+ },
+ {
+  "id": "b-e-3341-093",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in animals",
+  "type": "recall",
+  "front": "Give the route of blood from a kidney to the lungs.",
+  "back": "Renal vein → vena cava → right atrium → right ventricle → pulmonary artery → lungs.",
+  "marks": [
+   "Renal vein",
+   "Vena cava to right atrium",
+   "Right ventricle to pulmonary artery"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-m-3142-066",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Give one similarity and one difference between the lock-and-key and induced-fit models.",
+  "back": "Similarity: in both, the substrate binds to the active site to form an enzyme-substrate complex. Difference: in induced fit the active site changes shape (flexible); in lock and key it does not (rigid). Or: in induced fit the active site is not initially complementary; in lock and key it is.",
+  "marks": [
+   "similarity: substrate binds to active site / enzyme-substrate complex",
+   "difference: active site changes shape in induced fit, does not in lock and key"
+  ],
+  "trap": "Saying the active site is complementary in both models, or giving only one side of the difference. Only 20% got both marks (ER 2022)."
+ },
+ {
+  "id": "b-e-3342-139",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in plants",
+  "type": "explain",
+  "front": "Explain how the mass flow hypothesis accounts for translocation in the phloem.",
+  "back": "At the source, sucrose is actively transported (co-transported with H + ) by companion cells into the sieve tubes. This lowers the water potential in the sieve tube, so water enters from the xylem by osmosis, raising the hydrostatic pressure. At the sink, sucrose is removed (actively) and used in respiration or stored as starch, so water potential rises, water leaves and pressure is lower. The pressure gradient causes mass flow from source to sink.",
+  "marks": [
+   "Sucrose actively transported/co-transported into phloem (companion cells)",
+   "Lowers water potential ; water enters by osmosis (from xylem)",
+   "Increases hydrostatic pressure",
+   "Sucrose removed/used at sink (lower pressure)",
+   "Pressure gradient : mass flow from source to sink"
+  ],
+  "trap": "Weak answers said 'sucrose affects water potential' (direction needed) or that adding solute RAISES water potential; many mixed in cohesion-tension terms. Only 25% scored in Nov 2020 (ER 7401/2 Nov 2020, 7401/1 Jun 2023)."
+ },
+ {
+  "id": "c-o-3313-010",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Isomerism",
+  "type": "explain",
+  "front": "Use CIP rules to decide whether CH 3 CH 2 C(CH 3 )=CHCl is E or Z when the ethyl group and the Cl are on opposite sides.",
+  "back": "Left C: ethyl (C,H,H at the second atom) beats methyl (H,H,H) at the first point of difference. Right C: Cl beats H. The two priority groups (ethyl, Cl) are on opposite sides, so it is the E isomer.",
+  "marks": [
+   "CH 2 CH 3 > CH 3  (first point of difference)",
+   "Cl > H",
+   "opposite sides so E"
+  ],
+  "trap": "Do not just compare the size of groups; compare atomic numbers atom by atom."
+ },
+ {
+  "id": "b-g-345-112",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Species and taxonomy",
+  "type": "explain",
+  "front": "Explain how immunology can be used to find how closely related two species are.",
+  "back": "Antibodies are made against a protein (e.g. albumin) from species A. These antibodies are mixed with the same protein from species B. The more antibody that binds (more precipitate), the more similar the protein's structure, so the more closely related the species.",
+  "marks": [
+   "Antibodies against a protein from one species",
+   "Mixed with the same protein from another species",
+   "More binding/precipitate = more similar = more closely related"
+  ],
+  "trap": "'Immunological differences' alone is too vague; refer to the amount of antibody bound (ER 7401/2 Jun 2019)."
+ },
+ {
+  "id": "c-p-3131-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Ionic bonding",
+  "type": "explain",
+  "front": "Explain why sodium fluoride has a high melting point.",
+  "back": "NaF is a giant ionic lattice with strong electrostatic forces of attraction between oppositely charged Na + and F − ions . A lot of energy is needed to overcome these forces.",
+  "marks": [
+   "(electrostatic) attraction between oppositely charged ions",
+   "lots of energy needed to overcome the forces"
+  ],
+  "trap": "MS 2019: any mention of intermolecular forces, covalent bonds, molecules or metallic bonding loses both marks."
+ },
+ {
+  "id": "b-g-342-035",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "DNA and protein synthesis",
+  "type": "recall",
+  "front": "Apart from proteins, what molecules can a gene code for?",
+  "back": "Functional RNA molecules: rRNA and tRNA (and genes are transcribed into mRNA).",
+  "marks": [
+   "rRNA",
+   "tRNA",
+   "(Pre-)mRNA"
+  ],
+  "trap": "Few students could name molecules other than proteins (ER 7401/2 Jun 2023)."
+ },
+ {
+  "id": "b-e-3341-101",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in animals",
+  "type": "calculation",
+  "front": "One cardiac cycle lasts 0.80 s. Left ventricle volume is 130 cm 3 at the end of filling and 55 cm 3 after contraction. Calculate heart rate, stroke volume and cardiac output.",
+  "back": "Heart rate = 60 ÷ 0.80 = 75 beats min −1 Stroke volume = 130 − 55 = 75 cm 3 Cardiac output = 75 × 75 = 5625 cm 3 min −1  (5.6 dm 3 min −1 )",
+  "marks": [
+   "Heart rate = 60 ÷ cycle time = 75",
+   "Stroke volume = 75 cm 3",
+   "CO = SV × HR = 5625 cm 3 min −1"
+  ],
+  "trap": "Over half scored zero on this type in 2017, adding and dividing numbers at random; read volumes and times carefully from the graph (ER 7401/1 Jun 2017, 7401/2 Jun 2022)."
+ },
+ {
+  "id": "c-p-3113-008",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "explain",
+  "front": "Explain the general trend in first ionisation energy down Group 2 (Be to Ba).",
+  "back": "First IE decreases . The outer electron is in a higher energy level / more shells , so it is further from the nucleus and more shielded . There is a weaker attraction between the nucleus and the outer electron , despite the extra protons.",
+  "marks": [
+   "outer electron in a higher energy level / more shielding / atoms larger",
+   "weaker attraction between nucleus and outer electron"
+  ],
+  "trap": "ER 2022 Q01.1: refer to the OUTER electron, not 'electrons' in general."
+ },
+ {
+  "id": "b-g-346-119",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Biodiversity within a community",
+  "type": "definition",
+  "front": "Define species richness.",
+  "back": "The number of different species in a community.",
+  "marks": [
+   "Number of different species",
+   "In a community (habitat/area)"
+  ],
+  "trap": "'In a population' is rejected; 'types' unqualified is ignored (MS 7401/1 Jun 2017, Jun 2023)."
+ },
+ {
+  "id": "b-m-312-021",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Carbohydrates",
+  "type": "test",
+  "front": "A sample gives a negative Benedict's test. Describe how you would show that it contains a non-reducing sugar.",
+  "back": "Heat with dilute hydrochloric acid to hydrolyse the glycosidic bonds, then neutralise with sodium hydrogencarbonate. Heat with Benedict's reagent: a red precipitate (colour change) shows non-reducing sugar was present.",
+  "marks": [
+   "heat with acid and neutralise (e.g. HCl, NaHCO 3 )",
+   "heat with Benedict's",
+   "red precipitate / colour change"
+  ],
+  "trap": "Missing the neutralising step; Benedict's does not work in acid."
+ },
+ {
+  "id": "b-m-3142-087",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Enzymes",
+  "type": "calculation",
+  "front": "Repeat readings were 12.1, 12.5, 3.2 and 12.3 cm 3 . Calculate a suitable mean.",
+  "back": "3.2 is anomalous, so ignore it: (12.1 + 12.5 + 12.3) ÷ 3 = 12.3 cm 3 .",
+  "marks": [
+   "exclude anomaly",
+   "mean = 12.3 cm 3"
+  ],
+  "trap": "Including the anomalous value in the mean (ER 7401/1 2023 Q05.2)."
+ },
+ {
+  "id": "c-o-3331-016",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Nucleophilic substitution",
+  "type": "calculation",
+  "front": "3.00 cm 3 of 1-bromobutane (density 1.27 g cm −3 , M r 136.9) is hydrolysed, giving 1.32 g of butan-1-ol (M r 74.0). Calculate the percentage yield.",
+  "back": "Mass = 3.00 × 1.27 = 3.81 g n = 3.81 / 136.9 = 0.0278 mol Expected mass of butan-1-ol = 0.0278 × 74.0 = 2.06 g % yield = 1.32 / 2.06 × 100 = 64.1%",
+  "marks": [
+   "mass from volume × density (3.81 g)",
+   "moles 0.0278 ; expected 2.06 g",
+   "64.1%"
+  ],
+  "trap": "Examiners (2017 Q6.2): combining volume and density was beyond many students."
+ },
+ {
+  "id": "c-i-3232-014",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "test",
+  "front": "Sodium chlorate(I) solution is added to acidified potassium iodide. What is seen and why?",
+  "back": "The solution turns brown (a black solid may form) because iodide ions are oxidised to iodine by the chlorate(I) ions.",
+  "marks": [
+   "Brown solution (allow black solid)",
+   "Due to iodine",
+   "I − oxidised"
+  ],
+  "trap": "MS 2016: black solid allowed, but NOT black solution or purple."
+ },
+ {
+  "id": "b-c-3212-032",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Prokaryotes and viruses",
+  "type": "data",
+  "front": "Some bacteria develop a thicker capsule. Phagocytes bind to murein in the cell wall. Suggest why the thicker capsule helps the bacteria survive.",
+  "back": "Phagocytes are less likely to bind to (or be stimulated by) the murein, so phagocytosis is reduced and the bacteria keep dividing by binary fission.",
+  "marks": [
+   "phagocytes less likely to bind to murein",
+   "reduced phagocytosis so bacteria divide / binary fission"
+  ],
+  "trap": "Saying the bacteria 'undergo mitosis': rejected."
+ },
+ {
+  "id": "b-e-3342-134",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in plants",
+  "type": "practical",
+  "front": "Why does a potometer measure water uptake rather than exactly the rate of transpiration?",
+  "back": "Some of the water taken up is used in photosynthesis and to keep cells turgid, so not all water taken up is lost by transpiration.",
+  "marks": [
+   "Some water used in photosynthesis /support (turgor)",
+   "So uptake is not equal to water lost"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-i-322-009",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "recall",
+  "front": "Give the general equation for Group 2 metals M (Ca to Ba) with water. How does the pH of the solution formed change down the group?",
+  "back": "M(s) + 2H 2 O(l) → M(OH) 2 (aq) + H 2 (g) The pH increases down the group, because the hydroxides become more soluble so there are more OH − ions in solution.",
+  "marks": [
+   "M + 2H 2 O → M(OH) 2 + H 2",
+   "pH increases down the group",
+   "Hydroxides more soluble so more OH −"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-c-323-110",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "Explain how microvilli and mitochondria help epithelial cells of the ileum absorb substances.",
+  "back": "Microvilli (folds of the cell-surface membrane) increase the surface area for more channel and carrier proteins, so faster diffusion, facilitated diffusion and co-transport. Many mitochondria release ATP for active transport.",
+  "marks": [
+   "microvilli increase surface area for diffusion / more carrier / channel proteins",
+   "mitochondria release ATP for active transport"
+  ],
+  "trap": "Confusing microvilli with villi: microvilli are not 'thin-walled' or 'one cell thick' (ER 7401/2 2022 Q03.1)."
+ },
+ {
+  "id": "b-c-323-120",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Transport across membranes",
+  "type": "explain",
+  "front": "Explain why beetroot membranes become more permeable at high temperature.",
+  "back": "Phospholipids gain kinetic energy and move more, so the bilayer becomes more fluid and gaps appear. Above about 40 °C, membrane proteins denature (channel and carrier proteins lose their tertiary structure), leaving holes, so pigment leaks out.",
+  "marks": [
+   "phospholipids more fluid / more movement",
+   "proteins denature",
+   "pigment leaks out"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3161-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Equilibria and Le Chatelier",
+  "type": "explain",
+  "front": "For an exothermic forward reaction, what happens to the equilibrium when the temperature is decreased?",
+  "back": "The position shifts right, in the exothermic direction , to increase the temperature / oppose the decrease . Yield (and K c ) increases.",
+  "marks": [
+   "shifts in the exothermic direction",
+   "to oppose the temperature decrease"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-o-3352-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Oxidation of alcohols",
+  "type": "recall",
+  "front": "Name the oxidising agent used to oxidise alcohols and its colour change.",
+  "back": "Acidified potassium dichromate(VI), K 2 Cr 2 O 7 with H 2 SO 4 . Orange (Cr 2 O 7 2− ) to green (Cr 3+ ).",
+  "marks": [
+   "acidified potassium dichromate(VI)",
+   "orange to green"
+  ],
+  "trap": "Penalised: 'dichromate' alone, 'dichromate(IV)', wrong formula, no acid. 'Yellow' or 'red' for dichromate are ignored."
+ },
+ {
+  "id": "c-p-3153-006",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Effect of temperature on rate",
+  "type": "practical",
+  "front": "Give two limitations of the disappearing-cross method and one safety point.",
+  "back": "It is hard to judge the exact moment the cross disappears (subjective, reaction time); at low temperature the reaction is very slow ; temperature falls during the run. Safety: SO 2 is toxic , so use a well-ventilated room / small volumes and dispose of the mixture quickly.",
+  "marks": [
+   "hard to judge the end point (cross disappearing)",
+   "SO 2 toxic"
+  ],
+  "trap": "MS 2020 P2: ignore 'acid rain' or 'pollutant' for the SO 2 hazard; 'toxic' is needed."
+ },
+ {
+  "id": "b-c-324-168",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Immune system",
+  "type": "practical",
+  "front": "Suggest a control for an ELISA test and explain its purpose.",
+  "back": "A well with no antigen (or no patient sample) treated in the same way. It shows the enzyme-linked antibody does not bind non-specifically, so any colour is due to the antigen-antibody binding.",
+  "marks": [
+   "well without antigen / sample",
+   "shows colour change only due to specific binding"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-g-342-040",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "DNA and protein synthesis",
+  "type": "data",
+  "front": "An antibiotic binds to bacterial ribosomes. Explain how it can stop bacterial growth.",
+  "back": "It prevents translation (tRNA binding or peptide bond formation), so the bacterium cannot make proteins such as enzymes needed for growth and division.",
+  "marks": [
+   "Prevents translation at ribosomes",
+   "No proteins/enzymes made, so no growth"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-c-324-166",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Immune system",
+  "type": "practical",
+  "front": "Describe the indirect ELISA test to detect antibodies in a patient's blood.",
+  "back": "Antigen is attached to the bottom of a well. Patient's serum is added; if specific antibodies are present they bind (complementary) to the antigen. Wash. A second antibody with an enzyme attached is added; it binds to the first antibody. Wash. Add substrate: the enzyme converts it to a coloured product, so a colour change is a positive result.",
+  "marks": [
+   "antigen fixed to well; (first) antibody binds / complementary",
+   "second antibody with enzyme attached added, binds to first",
+   "washing between steps",
+   "substrate added, colour change (only if enzyme present)"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3135-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Shapes of molecules",
+  "type": "shape",
+  "front": "State the shape and bond angle of CH 4 (and NH 4 + ). Explain.",
+  "back": "Tetrahedral, 109.5° . Four bonding pairs and no lone pairs repel equally and get as far apart as possible.",
+  "marks": [
+   "4 bonding pairs, 0 lone pairs",
+   "repel equally / as far apart as possible",
+   "tetrahedral, 109.5°"
+  ],
+  "trap": "ER 2017 Q18: a surprising number thought methane has a 90° bond angle."
+ },
+ {
+  "id": "c-o-3311-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Nomenclature",
+  "type": "definition",
+  "front": "Define the term homologous series .",
+  "back": "A series of compounds with the same functional group and the same general formula; each member differs from the next by CH 2 .",
+  "marks": [
+   "same functional group",
+   "same general formula / successive members differ by CH 2"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-o-3361-011",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Functional group tests (RP6)",
+  "type": "practical",
+  "front": "Two of four unknown compounds are carboxylic acids with the same M r . How could they be told apart?",
+  "back": "Chemical tests and M r cannot separate them. Record their IR spectra and compare the fingerprint regions (below 1500 cm −1 ) with spectra of known compounds in a database; look for an exact match.",
+  "marks": [
+   "IR spectroscopy",
+   "fingerprint region",
+   "exact match to known spectra / database"
+  ],
+  "trap": "Examiners (2022 Q2): students mixed up IR and mass spectrometry, or tried to use M r when the acids had the same M r ."
+ },
+ {
+  "id": "c-p-3112-016",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Isotopes and mass spectrometry",
+  "type": "calculation",
+  "front": "An element's mass spectrum shows a missing fourth isotope. Ar = 52.09; isotopes 52 (82.8%), 53 (10.9%), 54 (2.7%). Find the abundance and mass number of the fourth.",
+  "back": "Abundance = 100 − 82.8 − 10.9 − 2.7 = 3.6% (52 × 82.8 + 53 × 10.9 + 54 × 2.7 + 3.6m) ÷ 100 = 52.09 3.6m = 179.9, m = 50",
+  "marks": [
+   "3.6% by difference",
+   "weighted mean equation with unknown mass",
+   "mass number 50 (a whole number)"
+  ],
+  "trap": "Mass numbers must be whole numbers; round 49.97 to 50."
+ },
+ {
+  "id": "c-o-3341-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Structure of alkenes",
+  "type": "shape",
+  "front": "Describe the shape around each carbon of the C=C in ethene and give the bond angle.",
+  "back": "Trigonal planar around each C, all six atoms in one plane, H-C-H and H-C=C angles about 120°.",
+  "marks": [
+   "trigonal planar",
+   "120°"
+  ],
+  "trap": "Examiners (2022 Q16): students struggled to decide whether the shape changes in a reaction; C goes from trigonal planar (120°) to tetrahedral (109.5°) on addition."
+ },
+ {
+  "id": "c-i-3232-006",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "explain",
+  "front": "Chlorine is toxic. Explain why it is still used to treat drinking water.",
+  "back": "The health benefit of killing disease-causing bacteria outweighs the risk, because chlorine is used only in very low concentrations.",
+  "marks": [
+   "Health benefit outweighs the risk / toxic effects",
+   "Used in small quantities / low concentrations"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-g-341-017",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "DNA, genes and chromosomes",
+  "type": "recall",
+  "front": "Give two features of a eukaryotic cell, not seen in a prokaryote, that relate to where its DNA is found.",
+  "back": "DNA is enclosed in a membrane-bound nucleus with a nuclear envelope and nucleolus; DNA is also found in mitochondria (and chloroplasts in plants).",
+  "marks": [
+   "Nucleus / nuclear envelope",
+   "Nucleolus",
+   "DNA in mitochondria/chloroplasts"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-m-3152-118",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "DNA replication",
+  "type": "recall",
+  "front": "What is the role of DNA polymerase in replication?",
+  "back": "It joins adjacent nucleotides of the new strand in condensation reactions, forming phosphodiester bonds (the sugar-phosphate backbone).",
+  "marks": [
+   "joins adjacent nucleotides",
+   "condensation / forms phosphodiester bonds"
+  ],
+  "trap": "Saying it forms hydrogen bonds, forms ester bonds, joins complementary bases or joins the two strands: all rejected (ER 2023)."
+ },
+ {
+  "id": "c-p-3122-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "The mole and concentration",
+  "type": "recall",
+  "front": "Give the three key mole relationships used in AS calculations.",
+  "back": "n = mass ÷ M r  n = concentration × volume (dm 3 ) = c × V(cm 3 )/1000 number of particles = n × L",
+  "marks": [
+   "n = m/M r",
+   "n = cV (V in dm 3 )",
+   "N = nL"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-i-rp4-007",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Required practical 4: ion tests",
+  "type": "data",
+  "front": "Solution X gives a white precipitate with NaOH(aq) but no visible change with dilute H 2 SO 4 . Solution Y gives no visible change with NaOH(aq) but a white precipitate with dilute H 2 SO 4 . Identify the Group 2 ion in each.",
+  "back": "X: Mg 2+ (Mg(OH) 2 insoluble, MgSO 4 soluble) Y: Ba 2+ (Ba(OH) 2 soluble, BaSO 4 insoluble)",
+  "marks": [
+   "X Mg 2+",
+   "Y Ba 2+"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-c-323-115",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Transport across membranes",
+  "type": "practical",
+  "front": "Why is percentage change in mass used rather than change in mass?",
+  "back": "The cylinders may have different starting masses, so percentage change allows a fair comparison.",
+  "marks": [
+   "different initial masses",
+   "allows comparison"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-m-316-132",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "ATP",
+  "type": "explain",
+  "front": "Explain why ATP is suitable as the immediate energy source in cells.",
+  "back": "Hydrolysis releases energy in small, manageable amounts, in a single step, so energy is available quickly; it is soluble and moves easily within cells; it is quickly resynthesised; P i can phosphorylate other molecules, making them more reactive.",
+  "marks": [
+   "small, manageable amounts of energy",
+   "single-step hydrolysis, quick",
+   "resynthesised quickly",
+   "phosphorylates other compounds"
+  ],
+  "trap": "Calling ATP a long-term energy store."
+ },
+ {
+  "id": "b-g-344-097",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Genetic diversity and adaptation",
+  "type": "practical",
+  "front": "RP6: a larger clear zone does not always mean a more effective antimicrobial. Why?",
+  "back": "Zone size also depends on how fast the substance diffuses through the agar (e.g. molecule size, solubility) and on its concentration on the disc, not only on how well it kills or inhibits bacteria.",
+  "marks": [
+   "Depends on diffusion rate through agar",
+   "And concentration on disc"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-c-3211-024",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Eukaryotic cell structure",
+  "type": "explain",
+  "front": "Explain why root hair cells have no chloroplasts but palisade cells have many.",
+  "back": "Roots are underground with no light, so photosynthesis cannot occur; palisade cells receive the most light, so many chloroplasts maximise photosynthesis.",
+  "marks": [
+   "no light in roots, no photosynthesis",
+   "palisade: many chloroplasts for more photosynthesis"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-e-3342-128",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in plants",
+  "type": "explain",
+  "front": "Explain how water moves up the xylem according to the cohesion-tension theory.",
+  "back": "Water evaporates from mesophyll cells in leaves and diffuses out through stomata (transpiration). This lowers the water potential of the mesophyll cells, so water moves into them from the xylem by osmosis. This creates tension (negative pressure) in the xylem. Hydrogen bonds between water molecules give cohesion, so a continuous column of water is pulled up. Adhesion of water to xylem walls helps.",
+  "marks": [
+   "Water evaporates/transpires from leaves",
+   "Lower water potential in leaf cells: water drawn from xylem (osmosis)",
+   "Creates tension (negative pressure) in xylem",
+   "Hydrogen bonds between water molecules: cohesion",
+   "Continuous column of water pulled up (adhesion helps)"
+  ],
+  "trap": "Only evaporation/transpiration creates the tension: cohesion does NOT create tension, and water does not move up the xylem by osmosis. Do not mix in source and sink (translocation) (ER 7401/2 Jun 2019)."
+ },
+ {
+  "id": "b-g-342-024",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "DNA and protein synthesis",
+  "type": "recall",
+  "front": "Give four differences between a DNA molecule and an mRNA molecule.",
+  "back": "DNA has deoxyribose, mRNA has ribose. DNA has thymine, mRNA has uracil. DNA is long, mRNA is short. DNA is double-stranded, mRNA is single-stranded. DNA has hydrogen bonds between base pairs, mRNA has none.",
+  "marks": [
+   "Deoxyribose v ribose",
+   "Thymine v uracil",
+   "Long v short",
+   "Double v single stranded",
+   "Hydrogen bonds/base pairing v none"
+  ],
+  "trap": "Write base names in full (thymine, uracil), not T and U, and give paired statements (ER 7401/1 Jun 2022, 7401/2 Jun 2023)."
+ },
+ {
+  "id": "b-c-323-102",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Transport across membranes",
+  "type": "definition",
+  "front": "Define osmosis.",
+  "back": "The net movement of water molecules from a region of higher water potential to a region of lower water potential across a partially permeable membrane.",
+  "marks": [
+   "water molecules",
+   "higher to lower water potential",
+   "across a partially permeable membrane"
+  ],
+  "trap": "Writing 'semi-permeable' or describing it in terms of concentration of water only."
+ },
+ {
+  "id": "c-i-322-004",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "explain",
+  "front": "State and explain the trend in reactivity of Group 2 metals with water.",
+  "back": "Reactivity increases down the group. The first and second ionisation energies decrease, so the outer electrons are lost more easily to form M 2+ .",
+  "marks": [
+   "Reactivity increases down the group",
+   "Ionisation energies decrease / outer electrons lost more easily"
+  ],
+  "trap": "ER 2019 Q17: most knew Sr reacts more vigorously than Ca."
+ },
+ {
+  "id": "b-c-3211-007",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "What is the function of Golgi vesicles?",
+  "back": "They store and transport modified proteins and lipids from the Golgi apparatus to the cell-surface membrane, where they fuse with it and release their contents (exocytosis).",
+  "marks": [
+   "transport proteins / lipids",
+   "fuse with cell-surface membrane / exocytosis"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-i-rp4-002",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Required practical 4: ion tests",
+  "type": "test",
+  "front": "Describe the test for carbonate ions and write the ionic equation.",
+  "back": "Add a dilute acid (e.g. HCl). Effervescence; the gas turns limewater milky (cloudy), showing CO 2 . CO 3 2− + 2H + → CO 2 + H 2 O",
+  "marks": [
+   "Add dilute acid",
+   "Effervescence / bubbles / fizzing",
+   "Gas turns limewater milky / cloudy / white ppt (CO 2 )"
+  ],
+  "trap": "ER 2022 Q08.1: many did not identify the gas as CO 2 ; both the gas and the limewater result were needed."
+ },
+ {
+  "id": "c-o-3342-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Addition reactions of alkenes",
+  "type": "test",
+  "front": "Describe the test for a C=C bond and the result.",
+  "back": "Add bromine water and shake. Alkene: orange (yellow/brown) to colourless (decolourised). Alkane: stays orange (no visible change).",
+  "marks": [
+   "bromine water",
+   "orange to colourless",
+   "alkane: stays orange / no change"
+  ],
+  "trap": "'Clear' is ignored: clear is not a colour. 'Nothing happens' / 'no observation' is not an observation."
+ },
+ {
+  "id": "b-g-344-079",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Genetic diversity and adaptation",
+  "type": "explain",
+  "front": "Explain how antibiotic resistance becomes common in a bacterial population.",
+  "back": "Some bacteria already have an allele for resistance (from a random mutation). Exposure to the antibiotic is the selection pressure: non-resistant bacteria die, resistant bacteria survive and reproduce (binary fission), passing on the allele. The frequency of the resistance allele increases. This is directional selection.",
+  "marks": [
+   "(Some bacteria have) alleles for resistance (from mutation)",
+   "Antibiotic is the selection pressure : non-resistant die",
+   "Resistant survive and reproduce",
+   "Frequency of resistance allele increases"
+  ],
+  "trap": "Antibiotics do NOT cause the resistance mutation; 'immunity' of bacteria is rejected (MS 7402/1 Jun 2022)."
+ },
+ {
+  "id": "c-i-3232-011",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "recall",
+  "front": "Name NaClO and give a use of the solution made from chlorine and cold sodium hydroxide.",
+  "back": "Sodium chlorate(I). The solution is bleach, used as a disinfectant and to kill bacteria (and to treat water).",
+  "marks": [
+   "Sodium chlorate(I)",
+   "Bleach / disinfectant / kills bacteria"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3111-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Fundamental particles",
+  "type": "recall",
+  "front": "Describe the structure of an atom in the current model.",
+  "back": "A small, dense, positive nucleus containing protons and neutrons, surrounded by electrons in energy levels (shells, sub-shells and orbitals).",
+  "marks": [
+   "nucleus contains protons and neutrons",
+   "electrons in energy levels / shells / orbitals"
+  ],
+  "trap": "Saying only 'electrons orbit the nucleus' is ignored; the credited idea is energy levels."
+ },
+ {
+  "id": "b-m-312-026",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Carbohydrates",
+  "type": "calculation",
+  "front": "How would you make 10 cm 3 of 0.2 mol dm −3 glucose from a 1.0 mol dm −3 stock?",
+  "back": "Volume of stock = 0.2 ÷ 1.0 × 10 = 2 cm 3 . Mix 2 cm 3 stock with 8 cm 3 distilled water.",
+  "marks": [
+   "2 cm 3  stock",
+   "8 cm 3  water"
+  ],
+  "trap": "Giving only the stock volume and forgetting the water (ER 7401/2 2023 Q08.1: dilutions poorly answered)."
+ },
+ {
+  "id": "c-o-3333-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Ozone depletion",
+  "type": "explain",
+  "front": "Explain why chlorine atoms act as a catalyst in ozone depletion.",
+  "back": "The Cl• used in the first step is regenerated in the second step, so it is not used up and one Cl• can destroy a very large number of O 3 molecules.",
+  "marks": [
+   "Cl• is regenerated",
+   "one Cl• destroys many O 3"
+  ],
+  "trap": "It is chlorine atoms (radicals), not chlorine molecules, that catalyse the decomposition (MCQ distractor, Nov 2020 Q10)."
+ },
+ {
+  "id": "c-o-3313-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Isomerism",
+  "type": "recall",
+  "front": "What are functional group isomers? Give two examples.",
+  "back": "Same molecular formula but different functional groups: propanal and propanone (C 3 H 6 O); cyclohexane and hex-1-ene (C 6 H 12 ).",
+  "marks": [
+   "different functional group , same molecular formula",
+   "e.g. propanal / propanone or cycloalkane / alkene"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3122-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "The mole and concentration",
+  "type": "calculation",
+  "front": "How many sodium and sulfate ions in total are in 2.84 g of Na 2 SO 4 ? (Mr 142.1, L = 6.022 × 10 23 )",
+  "back": "n = 2.84 ÷ 142.1 = 0.0200 mol Each formula unit has 3 ions: 0.0200 × 3 × 6.022 × 10 23 = 3.61 × 10 22 ions",
+  "marks": [
+   "n = m/Mr",
+   "× 3 ions per formula",
+   "× L = 3.61 × 10 22"
+  ],
+  "trap": "ER 2017 Q14: many used the wrong formula NaSO 4 . ER 2018 Q11: the popular wrong answer was double the correct one; read what particle is asked for."
+ },
+ {
+  "id": "b-g-343-072",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Two rice populations both vary genetically, but only one carries a mutation that prevents crossing over. Give the similarities and the difference in the sources of variation.",
+  "back": "Similarities: both have independent segregation of chromosomes, random fertilisation of gametes and new mutations. Difference: crossing over causes variation only in the non-mutant population.",
+  "marks": [
+   "Both: independent segregation",
+   "Both: random fertilisation",
+   "Both: mutations",
+   "Crossing over only in non-mutant"
+  ],
+  "trap": "Organise the answer into similarities then differences (ER 7401/2 Jun 2023)."
+ },
+ {
+  "id": "c-p-317-014",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Redox",
+  "type": "equation",
+  "front": "Write the two half-equations for chlorine reacting with water (Cl 2 + H 2 O ⇌ HCl + HClO), and name the type of reaction.",
+  "back": "Oxidation: Cl 2 + 2H 2 O → 2HClO + 2H + + 2e − Reduction: Cl 2 + 2e − → 2Cl − Chlorine is both oxidised (0 → +1) and reduced (0 → −1) : a disproportionation .",
+  "marks": [
+   "oxidation half-equation to HClO",
+   "reduction to Cl −",
+   "disproportionation"
+  ],
+  "trap": "ER 2018 Q07.2: very few could write the oxidation half-equation."
+ },
+ {
+  "id": "b-g-343-064",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Mutation and meiosis",
+  "type": "calculation",
+  "front": "A cell has a diploid number of 12. How many chromatids are in the cell at the start of meiosis, and how many chromosomes are in each cell after meiosis I and after meiosis II?",
+  "back": "After replication: 12 chromosomes × 2 = 24 chromatids . After meiosis I: 6 chromosomes (each of 2 chromatids). After meiosis II: 6 chromosomes (single chromatids).",
+  "marks": [
+   "24 chromatids",
+   "6 after meiosis I",
+   "6 after meiosis II"
+  ],
+  "trap": "Read the question: it asks for chromatids, not chromosomes (ER 7401/2 Jun 2019: 37% correct)."
+ },
+ {
+  "id": "b-m-317-139",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Water",
+  "type": "explain",
+  "front": "Explain why hydrogen bonds form between water molecules.",
+  "back": "Water is polar: oxygen is δ− and hydrogens are δ+. The δ+ H of one molecule is attracted to the δ− O of another, forming hydrogen bonds.",
+  "marks": [
+   "water is polar (δ+ H, δ− O)",
+   "attraction forms hydrogen bonds between molecules"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-e-332-041",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Gas exchange",
+  "type": "definition",
+  "front": "Define tidal volume, breathing rate and pulmonary ventilation rate (PVR), and give the equation linking them.",
+  "back": "Tidal volume: volume of air breathed in or out in one normal breath. Breathing rate: number of breaths per minute. PVR: total volume of air moved into the lungs per minute. PVR = tidal volume × breathing rate",
+  "marks": [
+   "Tidal volume = volume per breath",
+   "Breathing rate = breaths per minute",
+   "PVR = tidal volume × breathing rate"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-i-3231-011",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Halogens: trends in properties",
+  "type": "practical",
+  "front": "How can you make the halogen produced in a displacement reaction easier to identify? Give the colours seen.",
+  "back": "Add a few drops of hexane (or cyclohexane), shake and let the layers separate. The halogen dissolves in the upper organic layer: chlorine pale green or colourless, bromine orange-red, iodine purple (violet).",
+  "marks": [
+   "Add hexane / cyclohexane and shake",
+   "Organic layer: Br 2 orange , I 2 purple"
+  ],
+  "trap": "Purple is only correct for iodine in an organic solvent (or as a vapour). In water iodine is brown."
+ },
+ {
+  "id": "b-c-322-071",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Cell cycle and mitosis",
+  "type": "recall",
+  "front": "Describe what happens in telophase and cytokinesis.",
+  "back": "Telophase: chromatids (now chromosomes) reach the poles, uncoil and become long and thin; nuclear envelopes re-form. Cytokinesis: the cytoplasm divides to give two genetically identical daughter cells.",
+  "marks": [
+   "chromosomes at poles , uncoil",
+   "nuclear envelopes re-form",
+   "cytokinesis : cytoplasm divides"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-i-322-017",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "explain",
+  "front": "Suggest why magnesium hydroxide, rather than sodium hydroxide, is used as an antacid.",
+  "back": "Mg(OH) 2 is only sparingly soluble, so the concentration of OH − in solution stays low and it is not corrosive, but the solid still neutralises the acid. NaOH is very soluble and strongly alkaline, so it would damage the mouth and gut.",
+  "marks": [
+   "Mg(OH) 2  sparingly soluble so low [OH − ] / weakly alkaline",
+   "NaOH is corrosive / strongly alkaline"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3113-005",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "definition",
+  "front": "Define first ionisation energy .",
+  "back": "The energy needed to remove one electron from each atom in one mole of gaseous atoms to form one mole of gaseous 1+ ions .",
+  "marks": [
+   "one mole of gaseous atoms",
+   "remove one electron from each",
+   "to form one mole of gaseous 1+ ions"
+  ],
+  "trap": "Missing 'gaseous' or 'one mole' loses the mark. Do not say 'energy given out'."
+ },
+ {
+  "id": "c-i-322-015",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "recall",
+  "front": "Give a use of magnesium hydroxide in medicine and write an equation for how it works.",
+  "back": "Antacid (milk of magnesia): it neutralises excess stomach acid to relieve indigestion; also a laxative. Mg(OH) 2 + 2HCl → MgCl 2 + 2H 2 O",
+  "marks": [
+   "Neutralise (excess stomach) acid / indigestion relief / laxative",
+   "Mg(OH) 2 + 2HCl → MgCl 2 + 2H 2 O"
+  ],
+  "trap": "ER 2018 Q17 and ER 2023: uses of Mg(OH) 2 , Ca(OH) 2 and BaSO 4 were often confused."
+ },
+ {
+  "id": "b-g-341-009",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "DNA, genes and chromosomes",
+  "type": "definition",
+  "front": "Explain what is meant by the genetic code being universal, non-overlapping and degenerate.",
+  "back": "Universal: the same triplet (codon) codes for the same amino acid in all organisms. Non-overlapping: each base is part of only one triplet (each triplet is read separately). Degenerate: more than one triplet codes for each (most) amino acid.",
+  "marks": [
+   "Universal : same triplet/codon always codes for the same amino acid",
+   "Non-overlapping : each base is only part of one triplet",
+   "Degenerate : more than one triplet/codon codes for each amino acid"
+  ],
+  "trap": "Talk about triplets/codons, not single bases. 'The code is the same in all organisms' is not enough for universal (ER 7401/1 Jun 2023)."
+ },
+ {
+  "id": "b-c-3211-008",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Describe the structure and functions of lysosomes.",
+  "back": "A type of Golgi vesicle containing hydrolytic enzymes (lysozymes). They release enzymes to digest pathogens engulfed by phagocytes, break down worn-out organelles, and can release enzymes outside the cell or digest the whole cell (autolysis).",
+  "marks": [
+   "Golgi vesicle with hydrolytic enzymes / lysozymes",
+   "digest pathogens / worn-out organelles",
+   "release enzymes (exocytosis) / autolysis"
+  ],
+  "trap": "Confusing lysosome (organelle) with lysozyme (enzyme)."
+ },
+ {
+  "id": "b-c-3211-005",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Describe the structure and function of a chloroplast.",
+  "back": "Double membrane (envelope); thylakoid membranes stacked into grana, linked by lamellae; fluid stroma containing starch grains, 70S ribosomes and circular DNA. Site of photosynthesis.",
+  "marks": [
+   "double membrane",
+   "thylakoids / grana",
+   "stroma (starch grains, DNA, ribosomes)",
+   "site of photosynthesis"
+  ],
+  "trap": "Confusing grana with cristae."
+ },
+ {
+  "id": "b-g-343-055",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Mutation and meiosis",
+  "type": "definition",
+  "front": "Define haploid, diploid and homologous chromosomes.",
+  "back": "Haploid (n): one set of chromosomes (one of each pair). Diploid (2n): two sets (pairs) of chromosomes. Homologous chromosomes: a pair, one maternal and one paternal, with the same genes at the same loci (but possibly different alleles).",
+  "marks": [
+   "Haploid : one set",
+   "Diploid : two sets/pairs",
+   "Homologous : same genes at same loci , one from each parent"
+  ],
+  "trap": "59% failed a simple haploid/diploid question in 2017 (ER 7401/1 Jun 2017)."
+ },
+ {
+  "id": "c-i-322-010",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "equation",
+  "front": "Write the equation for the extraction of titanium using magnesium and state the role of magnesium.",
+  "back": "TiCl 4 + 2Mg → Ti + 2MgCl 2 Magnesium is the reducing agent (electron donor).",
+  "marks": [
+   "TiCl 4 + 2Mg → Ti + 2MgCl 2  (allow multiples)",
+   "Mg is a reducing agent / electron donor"
+  ],
+  "trap": "MS 2019: 'electron donor' allowed but not 'electron pair donor'. ER 2019: the equation was not well known."
+ },
+ {
+  "id": "b-m-313-041",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Lipids",
+  "type": "explain",
+  "front": "Explain how increasing the proportion of unsaturated fatty acids in membrane phospholipids affects membrane fluidity.",
+  "back": "Unsaturated fatty acids have C=C double bonds that cause kinks (bends) in the tails, so phospholipids cannot pack closely and are further apart. The membrane becomes more fluid.",
+  "marks": [
+   "double bonds cause kinks / bends in tails",
+   "phospholipids further apart / less tightly packed",
+   "more fluid"
+  ],
+  "trap": "Writing about cholesterol when the data are about fatty acids (ER 7401/1 2023 Q03.4)."
+ },
+ {
+  "id": "c-i-3231-006",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Halogens: trends in properties",
+  "type": "equation",
+  "front": "Chlorine water is added to potassium bromide solution. Give the ionic equation and the observation.",
+  "back": "Cl 2 (aq) + 2Br − (aq) → 2Cl − (aq) + Br 2 (aq) Colourless solution turns yellow-orange.",
+  "marks": [
+   "Cl 2 + 2Br − → 2Cl − + Br 2",
+   "Orange / yellow solution"
+  ],
+  "trap": "No precipitate forms in displacement reactions."
+ },
+ {
+  "id": "c-p-3142-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Calorimetry",
+  "type": "recall",
+  "front": "State the equation for heat energy change in calorimetry and what each symbol means.",
+  "back": "q = mcΔT q = heat energy (J); m = mass of the substance whose temperature changes (usually water or solution, g); c = specific heat capacity (4.18 J g −1 K −1 , given); ΔT = temperature change (K or °C, same size).",
+  "marks": [
+   "q = mcΔT",
+   "m = mass of water / solution , not the fuel",
+   "c = 4.18 (given)"
+  ],
+  "trap": "ER 2019 P2 Q3.1: using the mass of fuel instead of water. ER 2019 Q20: do NOT add 273 to ΔT."
+ },
+ {
+  "id": "b-g-341-013",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "DNA, genes and chromosomes",
+  "type": "recall",
+  "front": "What is non-coding DNA between genes in eukaryotes?",
+  "back": "Much eukaryotic DNA does not code for polypeptides. Between genes there are non-coding multiple repeats: the same short base sequence repeated many times.",
+  "marks": [
+   "Non-coding",
+   "Multiple repeats of base sequences between genes"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-c-324-142",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Explain the differences between the primary and secondary immune responses.",
+  "back": "Primary response is slow, with a lag while the few specific B and T cells undergo clonal selection; symptoms may occur. Secondary response is faster and produces more antibody, because many memory cells are already present and divide rapidly into plasma cells; the pathogen is destroyed before symptoms.",
+  "marks": [
+   "primary: slower , fewer antibodies",
+   "secondary: faster , higher concentration of antibodies",
+   "due to memory cells",
+   "no symptoms in secondary"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3142-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Calorimetry",
+  "type": "calculation",
+  "front": "Burning 0.600 g of ethanol (M r 46.0) heats 200 g of water by 16.5 K. Calculate Δ c H. (c = 4.18 J g −1 K −1 )",
+  "back": "q = 200 × 4.18 × 16.5 = 13 794 J = 13.79 kJ n = 0.600 ÷ 46.0 = 0.01304 mol ΔH = −13.79 ÷ 0.01304 = −1060 kJ mol −1  (3 sf)",
+  "marks": [
+   "q = mcΔT with water mass",
+   "n(fuel)",
+   "ΔH = -q/n in kJ mol −1  and negative"
+  ],
+  "trap": "MS 2021: answer must be negative, at least 2 sf. MS 2023 P2: using 273 + ΔT gives a wrong value."
+ },
+ {
+  "id": "c-o-3352-008",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Oxidation of alcohols",
+  "type": "test",
+  "front": "Describe how Tollens' reagent distinguishes an aldehyde from a ketone.",
+  "back": "Warm each with Tollens' reagent (ammoniacal silver nitrate) in a water bath. Aldehyde: silver mirror (or black precipitate). Ketone: no visible change (stays colourless).",
+  "marks": [
+   "Tollens' (ammoniacal silver nitrate), warm",
+   "aldehyde: silver mirror",
+   "ketone: no visible change"
+  ],
+  "trap": "As a reagent, AgNO 3 alone, [Ag(NH 3 ) 2 ] + alone or 'the silver mirror test' are not credited (but later marks can score). 'Tolling's' is not credited."
+ },
+ {
+  "id": "b-g-343-050",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Explain how a gene mutation can lead to a non-functional enzyme.",
+  "back": "Change in base sequence changes a triplet/codon, so the amino acid sequence (primary structure) changes. Hydrogen, ionic bonds and disulfide bridges form in different places, so the tertiary structure changes. The active site changes shape, is no longer complementary to the substrate, and fewer enzyme-substrate complexes form.",
+  "marks": [
+   "Change in base sequence/triplet",
+   "Change in amino acid sequence/primary structure",
+   "Bonds in different places: tertiary structure changes",
+   "Active site shape changes ; no longer complementary ; fewer E-S complexes"
+  ],
+  "trap": "Write 'enzyme-substrate complexes' in full; 'E-S' alone was not accepted (ER 7401/2 Jun 2023)."
+ },
+ {
+  "id": "b-e-331-001",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Surface area to volume ratio",
+  "type": "recall",
+  "front": "How does surface area to volume ratio (SA:V) change as an organism gets larger, and why?",
+  "back": "As size increases, SA:V decreases . Surface area increases with the square of length but volume increases with the cube, so volume grows faster.",
+  "marks": [
+   "Larger organism has a smaller SA:V",
+   "Volume increases faster than surface area"
+  ],
+  "trap": "Students mix up which way round it goes: large organisms have a SMALL SA:V (ER 7401/1 Jun 2023)."
+ },
+ {
+  "id": "b-m-312-028",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Carbohydrates",
+  "type": "calculation",
+  "front": "In chromatography of sugars, a spot moved 3.6 cm and the solvent front 8.0 cm. Calculate the R f value.",
+  "back": "R f = distance moved by spot ÷ distance moved by solvent front = 3.6 ÷ 8.0 = 0.45 (no units).",
+  "marks": [
+   "R f = spot ÷ solvent front",
+   "= 0.45"
+  ],
+  "trap": "Putting units on R f , or dividing the wrong way (answer must be below 1)."
+ },
+ {
+  "id": "c-o-3323-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Combustion of alkanes",
+  "type": "equation",
+  "front": "Write equations for the incomplete combustion of octane forming (a) carbon monoxide and (b) carbon.",
+  "back": "(a) C 8 H 18 + 8½O 2 → 8CO + 9H 2 O (b) C 8 H 18 + 4½O 2 → 8C + 9H 2 O",
+  "marks": [
+   "C 8 H 18 + 8½O 2 → 8CO + 9H 2 O",
+   "C 8 H 18 + 4½O 2 → 8C + 9H 2 O"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-m-3142-094",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Enzymes",
+  "type": "practical",
+  "front": "Suggest two ways to increase the rate of a catalase reaction using potato chips in hydrogen peroxide.",
+  "back": "Cut the potato into smaller pieces or discs (larger surface area), increase hydrogen peroxide concentration, or raise the temperature towards the optimum (below about 40 °C).",
+  "marks": [
+   "increase surface area of potato",
+   "increase temperature (below optimum) / substrate concentration"
+  ],
+  "trap": "Suggesting temperatures above 40 °C: rejected."
+ },
+ {
+  "id": "c-i-3232-007",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Uses of chlorine and chlorate(I)",
+  "type": "recall",
+  "front": "Give two risks of treating water with chlorine.",
+  "back": "Chlorine gas is toxic (harms the lungs) if leaked. Chlorine reacts with organic matter in the water to form chlorinated hydrocarbons, some of which may cause cancer.",
+  "marks": [
+   "Cl 2 is toxic",
+   "Forms chlorinated hydrocarbons (possible carcinogens)"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-o-3353-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "recall",
+  "front": "Give the reagent and conditions for the dehydration of an alcohol to an alkene.",
+  "back": "Concentrated sulfuric acid or concentrated phosphoric acid, hot (about 150 to 200 °C). (Alternatively pass the vapour over hot Al 2 O 3 .)",
+  "marks": [
+   "conc H 2 SO 4  or conc H 3 PO 4",
+   "hot (150 to 200 °C)"
+  ],
+  "trap": "The name or formula of the acid must be correct; 'conc' can be given with the condition."
+ },
+ {
+  "id": "b-m-316-135",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "ATP",
+  "type": "recall",
+  "front": "Mitochondria are described as the site of ATP production. Which wording scores and which is rejected?",
+  "back": "Scores: site of aerobic respiration; ATP is made / ADP is phosphorylated. Energy is released, never 'produced' or 'made'.",
+  "marks": [
+   "aerobic respiration",
+   "ATP made / ADP phosphorylated"
+  ],
+  "trap": "'Energy is produced' is rejected (MS 2017 Q07.3, Q10.3; ER 7401/2 2022 Q01.4)."
+ },
+ {
+  "id": "b-m-316-129",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "ATP",
+  "type": "explain",
+  "front": "Give two differences between the structure of ATP and a DNA nucleotide.",
+  "back": "ATP has ribose, a DNA nucleotide has deoxyribose. ATP has three phosphate groups, a DNA nucleotide has one. ATP's base is always adenine; in DNA nucleotides the base varies (A, T, C or G).",
+  "marks": [
+   "ribose v deoxyribose",
+   "3 phosphates v 1",
+   "base always adenine v can vary"
+  ],
+  "trap": "Naming uracil as a DNA base (rejected)."
+ },
+ {
+  "id": "c-o-3363-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Infrared spectroscopy",
+  "type": "data",
+  "front": "An IR spectrum has a strong absorption at 1715 cm −1 but nothing between 2500 and 3550 cm −1 except C-H peaks. What type of compound could it be?",
+  "back": "An aldehyde or ketone (C=O 1680 to 1750) with no O-H, so not an acid or alcohol.",
+  "marks": [
+   "C=O 1680 to 1750",
+   "no O-H : aldehyde or ketone"
+  ],
+  "trap": "Examiners (2017 Q12): many called this a carboxylic acid even though there was no acid O-H peak at all."
+ },
+ {
+  "id": "b-e-333-074",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Digestion and absorption",
+  "type": "practical",
+  "front": "Describe how Visking tubing can be used as a model of digestion and absorption in the gut.",
+  "back": "Put starch and amylase inside Visking tubing (the 'gut') and stand it in water (the 'blood') at 37 °C. Test the water at intervals: Benedict's turns positive as maltose diffuses out, but iodine stays negative because starch molecules are too large to pass through.",
+  "marks": [
+   "Starch + amylase inside tubing; water outside",
+   "Test outside for reducing sugar (positive) and starch (negative)",
+   "Small products diffuse through; starch too large"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-e-3341-119",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in animals",
+  "type": "practical",
+  "front": "RP5: give three ways to reduce the risk of injury when cutting tissue with a scalpel during a dissection.",
+  "back": "Carry the scalpel with the blade protected or pointing down; cut away from your body (and fingers); cut onto a hard surface such as a dissecting board or tile; use a sharp blade (less force needed); dispose of used blades as instructed (e.g. into a tray).",
+  "marks": [
+   "Carry with blade protected (must be one of the three)",
+   "Cut away from body",
+   "Cut onto hard surface (board/tile)",
+   "Sharp blade",
+   "Dispose of blade as instructed"
+  ],
+  "trap": "Generic answers (goggles, gloves, wash hands, 'take care') were ignored; risk assessments must be specific to the practical (ER 7401/2 Jun 2022, Jun 2019)."
+ },
+ {
+  "id": "c-o-3351-006",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Alcohol production",
+  "type": "definition",
+  "front": "What is a biofuel? Give an example.",
+  "back": "A fuel produced from biomass (plant material, a renewable source), e.g. bioethanol made by fermenting sugar from crops.",
+  "marks": [
+   "fuel made from biomass / plants (renewable)",
+   "e.g. bioethanol"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3136-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Electronegativity and bond polarity",
+  "type": "explain",
+  "front": "Explain why electronegativity decreases down Group 7.",
+  "back": "The atoms are larger / have more shells , so the bonding pair is further from the nucleus and more shielded. There is a weaker attraction between the nucleus and the bonding pair of electrons .",
+  "marks": [
+   "larger atoms / more shielding / bonding pair further away",
+   "weaker attraction between nucleus and bonding pair"
+  ],
+  "trap": "ER 2023 Q06.1: only a quarter got both marks; most wrote about attraction for outer electrons."
+ },
+ {
+  "id": "b-g-344-091",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Genetic diversity and adaptation",
+  "type": "practical",
+  "front": "RP6: describe aseptic techniques used when transferring bacteria to an agar plate, and explain each.",
+  "back": "Wash hands and disinfect the bench to kill microbes; work next to a lit Bunsen burner so the upward air current carries microbes away; flame the inoculating loop/spreader until red hot (or dip spreader in alcohol and flame) to sterilise it; lift the Petri dish lid only slightly to stop microbes entering.",
+  "marks": [
+   "Wash hands /gloves to remove/kill microbes",
+   "Bunsen: upward current of air",
+   "Disinfect bench to kill microbes",
+   "Flame instrument to sterilise",
+   "Lift lid slightly to prevent entry of microbes"
+  ],
+  "trap": "Each technique must have its explanation; 'upward air current kills bacteria' is wrong; say HOW the loop or spreader is sterilised (ER 7401/2 Jun 2019)."
+ },
+ {
+  "id": "c-o-3332-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Elimination from halogenoalkanes",
+  "type": "mechanism",
+  "front": "Outline the elimination mechanism for 2-bromopropane with KOH in ethanol.",
+  "back": "M1: arrow from a lone pair on O of OH − to an H on a C adjacent to the C-Br. M2: arrow from that C-H bond to the C-C bond (forming C=C). M3: arrow from the C-Br bond to the Br. Products CH 2 =CHCH 3 + H 2 O + Br − .",
+  "marks": [
+   "arrow from lone pair on O of OH −  to H on adjacent C",
+   "arrow from C-H bond to C-C bond",
+   "arrow from C-Br bond to Br",
+   "propene structure"
+  ],
+  "trap": "The C-H to C-C arrow only scores if OH − is shown attacking that H. In 2023 just under a quarter got full marks on an elimination mechanism."
+ },
+ {
+  "id": "c-o-3312-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Reaction mechanisms",
+  "type": "definition",
+  "front": "Define nucleophile and electrophile .",
+  "back": "Nucleophile: an electron pair donor (has a lone pair), e.g. OH − , CN − , NH 3 . Electrophile: an electron pair acceptor, e.g. H + , the δ+ H of HBr, δ+ Br in Br 2 .",
+  "marks": [
+   "nucleophile: electron pair donor",
+   "electrophile: electron pair acceptor"
+  ],
+  "trap": "NH 4 + is not a nucleophile (no lone pair); students confused it with NH 3 (ER 2018 Q18). Only species with a lone pair can be nucleophiles (ER 2019 Q19)."
+ },
+ {
+  "id": "b-e-333-072",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Digestion and absorption",
+  "type": "practical",
+  "front": "Describe how to test a sample for maltose (a reducing sugar) produced when amylase digests starch.",
+  "back": "Add Benedict's solution to the sample and heat in a boiling water bath. A green, orange or red (brick-red) precipitate shows a reducing sugar such as maltose is present.",
+  "marks": [
+   "Heat with Benedict's solution (water bath)",
+   "Green/orange/red precipitate"
+  ],
+  "trap": "Describing the non-reducing sugar test is rejected here (MS 7401/2 Jun 2021)."
+ },
+ {
+  "id": "b-e-332-045",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Gas exchange",
+  "type": "data",
+  "front": "A study finds a statistically significant positive correlation between the number of cigarettes smoked per day and lung cancer deaths. Does this prove smoking causes lung cancer? Explain.",
+  "back": "No. A correlation shows the two variables change together but not that one causes the other. Other factors (e.g. air pollution, occupation, genetics) could be involved. Evidence of causation needs controlled experiments or a known mechanism (e.g. carcinogens in tar causing mutations).",
+  "marks": [
+   "Correlation is not causation",
+   "Other factors/variables may be involved",
+   "Causal link needs controlled experiment / mechanism"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-e-3341-087",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in animals",
+  "type": "data",
+  "front": "A mouse's haemoglobin dissociation curve is to the RIGHT of a horse's. Explain how this suits the mouse.",
+  "back": "Mouse haemoglobin has a lower affinity for oxygen, so it is less saturated at the pO 2 in tissues and more oxygen dissociates (is unloaded) for its high rate of respiration (high metabolic rate due to large SA:V).",
+  "marks": [
+   "Lower affinity for oxygen (less saturated at tissue pO 2 )",
+   "More oxygen unloaded/dissociated for respiration",
+   "High metabolic rate (large SA:V, more heat loss)"
+  ],
+  "trap": "Reject 'oxygen loaded more readily' for a right-shifted curve (MS 7402/1 Jun 2019)."
+ },
+ {
+  "id": "b-e-3341-091",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in animals",
+  "type": "recall",
+  "front": "What is meant by 'haemoglobins are a group of chemically similar molecules'?",
+  "back": "Different organisms have different types of haemoglobin with slightly different amino acid sequences (and so shapes), giving different oxygen affinities suited to their environment and metabolic rate.",
+  "marks": [
+   "Different amino acid sequences /structures",
+   "Different affinities for oxygen",
+   "Suited to environment / activity"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-c-323-096",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Transport across membranes",
+  "type": "recall",
+  "front": "What is the role of cholesterol in membranes?",
+  "back": "It binds to the fatty acid tails of phospholipids, restricting their movement; this makes the membrane less fluid and more rigid, and reduces permeability to water and ions.",
+  "marks": [
+   "restricts movement of other molecules",
+   "affects fluidity / rigidity / permeability"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-e-3341-103",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in animals",
+  "type": "data",
+  "front": "Cardiac output rises from rest to moderate exercise and again from moderate to intense exercise. Stroke volume rises from rest to moderate but then stays constant. Explain the increases in cardiac output.",
+  "back": "Rest to moderate: both stroke volume and heart rate increase. Moderate to intense: only heart rate increases (stroke volume has reached its maximum). Cardiac output = stroke volume × heart rate.",
+  "marks": [
+   "(Rest to moderate) increased stroke volume and heart rate",
+   "(Moderate to intense) increased heart rate only"
+  ],
+  "trap": "Writing about more respiration needing more oxygen was irrelevant (ER 7401/2 Jun 2023)."
+ },
+ {
+  "id": "b-c-322-082",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Cell cycle and mitosis",
+  "type": "explain",
+  "front": "Explain why drugs that target cell division affect cancer cells more than healthy cells, and give a disadvantage.",
+  "back": "Cancer cells divide more often (uncontrolled), so they are more affected. Disadvantage: healthy cells that divide (e.g. hair follicles, gut lining, bone marrow) are also damaged, causing side effects.",
+  "marks": [
+   "cancer cells divide more / uncontrollably",
+   "healthy dividing cells also damaged / side effects"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-g-341-011",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "DNA, genes and chromosomes",
+  "type": "explain",
+  "front": "Explain how a gene determines the structure of a polypeptide.",
+  "back": "The sequence of bases in the gene, read in triplets, determines the order (sequence) of amino acids in the polypeptide, i.e. its primary structure, which determines how it folds.",
+  "marks": [
+   "Base/nucleotide sequence",
+   "In triplets",
+   "Determines order of amino acids / primary structure"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-m-3142-070",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Explain why the rate of an enzyme reaction falls above the optimum temperature.",
+  "back": "Hydrogen bonds and ionic bonds in the tertiary structure break. The active site changes shape, so the substrate is no longer complementary and fewer enzyme-substrate complexes form. The enzyme is denatured.",
+  "marks": [
+   "hydrogen / ionic bonds break",
+   "tertiary structure / active site changes shape",
+   "not complementary , fewer enzyme-substrate complexes",
+   "denatured"
+  ],
+  "trap": "Saying the enzyme is killed; enzymes are not alive."
+ },
+ {
+  "id": "b-m-3152-125",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "DNA replication",
+  "type": "calculation",
+  "front": "Bacteria with all- 15 N DNA are grown for three generations in 14 N. What percentage of DNA molecules contain 15 N?",
+  "back": "After 3 generations there are 2 3 = 8 molecules; only 2 contain an original 15 N strand. 2 ÷ 8 × 100 = 25%.",
+  "marks": [
+   "8 molecules , 2 hybrid",
+   "25%"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-g-346-126",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Biodiversity within a community",
+  "type": "explain",
+  "front": "Explain why a community with a high index of diversity is often more stable.",
+  "back": "It has many species with more even numbers, so there are more food webs and interactions; if one species declines, others can take its place, so the community is less affected by change.",
+  "marks": [
+   "More species/interactions (complex food webs)",
+   "Less affected by loss of one species"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-o-3353-016",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "explain",
+  "front": "Give reasons why the yield in an organic preparation is less than 100%.",
+  "back": "Incomplete reaction (or reversible); side reactions giving other products; product lost during transfer, separation and distillation (some left in the apparatus).",
+  "marks": [
+   "incomplete reaction / side reactions",
+   "losses on transfer / purification"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-o-3323-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Combustion of alkanes",
+  "type": "explain",
+  "front": "Explain how nitrogen monoxide, NO, is formed in a petrol engine.",
+  "back": "Nitrogen and oxygen from the air react at the high temperature inside the engine: N 2 + O 2 → 2NO.",
+  "marks": [
+   "nitrogen and oxygen from air react",
+   "at high temperature"
+  ],
+  "trap": "The nitrogen does not come from the fuel. 'Heat', 'hot', 'pressure' and 'incomplete combustion' are ignored (MS 2018)."
+ },
+ {
+  "id": "b-g-347-150",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Investigating diversity",
+  "type": "explain",
+  "front": "Why does a larger sample size make a mean more reliable?",
+  "back": "Anomalous values have less effect on the mean, and the sample is more likely to be representative of the whole population.",
+  "marks": [
+   "Anomalies have less effect",
+   "More representative"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-i-3212-013",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Period 3 physical properties",
+  "type": "explain",
+  "front": "Explain the order of melting points: S 8 > P 4 > Cl 2 > Ar.",
+  "back": "All have only van der Waals forces between particles. S 8 molecules are the largest (most electrons), then P 4 , then Cl 2 , and Ar is a single atom. Bigger particles with more electrons have stronger van der Waals forces, so more energy is needed.",
+  "marks": [
+   "Molecule size: S 8 > P 4 > Cl 2 > Ar",
+   "More electrons so stronger van der Waals forces",
+   "More energy to overcome"
+  ],
+  "trap": "Compare the size of the molecules (S 8 vs P 4 ), not the size of the atoms."
+ },
+ {
+  "id": "b-g-344-084",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Genetic diversity and adaptation",
+  "type": "data",
+  "front": "In that fish experiment, one tank had no fish removed. Why was this needed?",
+  "back": "It is a control (baseline) to show what happens with no selection, so the effect of removing fish in the other tanks can be compared.",
+  "marks": [
+   "Control/baseline",
+   "Shows effect of no selection / to compare"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-g-347-143",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Investigating diversity",
+  "type": "data",
+  "front": "Two means are shown with error bars of ± 2 SD. How do you decide whether the difference between them is significant?",
+  "back": "If the ± 2 SD bars overlap, the difference is probably not significant (likely due to chance). If they do not overlap, the difference is probably significant (not due to chance).",
+  "marks": [
+   "Overlap : no significant difference / due to chance",
+   "No overlap : significant difference / not due to chance"
+  ],
+  "trap": "Say the DIFFERENCE is (not) significant, not 'the results are significant'; students still confuse which way round overlap works (ER 7401/1 Jun 2023)."
+ },
+ {
+  "id": "b-m-318-147",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Inorganic ions",
+  "type": "recall",
+  "front": "Where do inorganic ions occur in organisms?",
+  "back": "In solution in the cytoplasm and body fluids, some in high and some in very low concentrations; each has a specific role related to its properties.",
+  "marks": [
+   "in solution in cytoplasm and body fluids",
+   "specific role"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3125-017",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "practical",
+  "front": "Why are the inside walls of the conical flask rinsed with distilled water near the end point?",
+  "back": "To make sure all the solution from the burette (and the reactant on the walls) is in the reaction mixture . Water does not change the number of moles, so the result is unaffected.",
+  "marks": [
+   "ensures all reactants are in the mixture",
+   "water does not change moles"
+  ],
+  "trap": "MS: 'transfer of all the acid alone is not enough' unless linked to reacting."
+ },
+ {
+  "id": "c-p-3113-011",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "explain",
+  "front": "Why is the first ionisation energy of sulfur lower than that of phosphorus?",
+  "back": "In sulfur (3p 4 ) two electrons are paired in the same 3p orbital . The paired electrons repel , so one is easier to remove. Phosphorus (3p 3 ) has one electron in each 3p orbital.",
+  "marks": [
+   "electrons paired in a (3)p orbital in S",
+   "paired electrons repel"
+  ],
+  "trap": "'Do not allow just p 4 vs p 3 ': you must say the electrons pair and repel."
+ },
+ {
+  "id": "b-m-3141-062",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Proteins",
+  "type": "practical",
+  "front": "How could amino acids in a mixture be identified by chromatography?",
+  "back": "Run the mixture on chromatography paper with a solvent, develop the spots (e.g. ninhydrin), calculate the R f value of each spot and compare with R f values of known amino acids run under the same conditions.",
+  "marks": [
+   "calculate R f  (spot ÷ solvent front)",
+   "compare with known amino acids / standards"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-m-3151-104",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "DNA and RNA structure",
+  "type": "recall",
+  "front": "What are ribosomes made of?",
+  "back": "Ribosomal RNA (rRNA) and proteins.",
+  "marks": [
+   "RNA / rRNA",
+   "protein"
+  ],
+  "trap": "Writing tRNA or mRNA: rejected. Only 18% got both marks in 2022."
+ },
+ {
+  "id": "c-i-3231-013",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Halogens: trends in properties",
+  "type": "equation",
+  "front": "Solid sodium chloride reacts with concentrated sulfuric acid. Give the equation, the observation and the type of reaction.",
+  "back": "NaCl(s) + H 2 SO 4 (l) → NaHSO 4 (s) + HCl(g) Misty (steamy) white fumes of HCl. This is an acid-base reaction, not redox. NaF does the same, giving HF.",
+  "marks": [
+   "NaCl + H 2 SO 4 → NaHSO 4 + HCl",
+   "Misty white fumes",
+   "Acid-base (not redox)"
+  ],
+  "trap": "ER 2018 Q04.1: conc H 2 SO 4 cannot tell NaCl from NaF; both just give misty fumes."
+ },
+ {
+  "id": "b-e-333-076",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Digestion and absorption",
+  "type": "explain",
+  "front": "A drug inhibits amylase in the gut. Explain how it would affect carbohydrate absorption.",
+  "back": "Less starch is hydrolysed to maltose, so less glucose is produced and absorbed; more starch is egested in faeces.",
+  "marks": [
+   "Less hydrolysis of starch",
+   "To maltose",
+   "Less absorption of glucose OR more egested"
+  ],
+  "trap": "Use 'hydrolysis' and name maltose; vague 'less digestion' rarely scored (ER 7401/2 Nov 2020)."
+ },
+ {
+  "id": "b-e-332-027",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Gas exchange",
+  "type": "explain",
+  "front": "Explain how a dicotyledonous leaf is adapted for gas exchange.",
+  "back": "Stomata let carbon dioxide in and oxygen out by diffusion. Air spaces in the spongy mesophyll allow gases to diffuse to and from mesophyll cells. Mesophyll cells give a large surface area. The leaf is thin, so diffusion distances are short.",
+  "marks": [
+   "Stomata allow diffusion of CO 2 in/O 2 out",
+   "Air spaces in (spongy) mesophyll",
+   "Large surface area of mesophyll cells",
+   "Thin leaf: short diffusion pathway"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-c-322-075",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Cell cycle and mitosis",
+  "type": "recall",
+  "front": "Why is mitosis important?",
+  "back": "It produces two genetically identical daughter cells for growth, repair and replacement of tissues, and asexual reproduction.",
+  "marks": [
+   "genetically identical daughter cells",
+   "growth, repair , asexual reproduction"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-o-3342-008",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Addition reactions of alkenes",
+  "type": "explain",
+  "front": "Propene reacts with HBr to give 2-bromopropane as the major product and 1-bromopropane as the minor product. Explain why.",
+  "back": "2-bromopropane is formed via the more stable carbocation. Its intermediate is a secondary carbocation (CH 3 C + HCH 3 ), which is more stable than the primary carbocation (CH 3 CH 2 CH 2 + ) that leads to 1-bromopropane, because it has more electron-releasing alkyl groups (inductive effect).",
+  "marks": [
+   "major product formed via the more stable carbocation",
+   "secondary carbocation more stable than primary",
+   "more alkyl groups: inductive effect"
+  ],
+  "trap": "Talk about the stability of the CARBOCATION INTERMEDIATES, not the products; the products are not carbocations (examiners 2019, 2022, 2023)."
+ },
+ {
+  "id": "b-g-345-102",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Species and taxonomy",
+  "type": "explain",
+  "front": "Explain the importance of courtship behaviour.",
+  "back": "It allows recognition of members of the same species (and of the opposite sex), shows that a mate is sexually mature and receptive, forms a pair bond and synchronises mating, so the chance of successful mating and producing fertile offspring increases.",
+  "marks": [
+   "Species recognition (same species)",
+   "Recognise opposite sex / sexually mature",
+   "Pair bonding / synchronise mating",
+   "Increases chance of fertile offspring"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-e-333-064",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Digestion and absorption",
+  "type": "explain",
+  "front": "Give the advantage of (a) lipid droplet formation and (b) micelle formation during lipid digestion.",
+  "back": "(a) Droplets increase the surface area for lipase, so hydrolysis of triglycerides is faster. (b) Micelles carry fatty acids and monoglycerides to the membrane of the epithelial cells for absorption.",
+  "marks": [
+   "Droplets increase surface area for lipase",
+   "Faster hydrolysis of lipids",
+   "Micelles carry fatty acids and monoglycerides to the membrane"
+  ],
+  "trap": "Students lumped droplets and micelles together; 'easier digestion' does not mean faster; 'micelles increase surface area' is rejected (MS and ER 7401/1 Jun 2017)."
+ },
+ {
+  "id": "c-p-3123-004",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Ideal gas equation",
+  "type": "explain",
+  "front": "In the volatile-liquid M r experiment, some vapour escapes before the volume is read. What happens to the calculated M r ?",
+  "back": "The recorded volume is too low , so the calculated moles are too small . M r = mass ÷ moles, so the M r is too high .",
+  "marks": [
+   "lower volume recorded / fewer moles calculated",
+   "M r greater than the true value"
+  ],
+  "trap": "ER 2018 Q06.2: most said the M r would be LESS. Follow it through pV = nRT."
+ },
+ {
+  "id": "c-p-3132-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Covalent and dative bonding",
+  "type": "explain",
+  "front": "In H 2 F + , an H + ion has bonded to the F of an HF molecule. Name the new bond and explain how it forms.",
+  "back": "A co-ordinate (dative) bond : a lone pair of electrons on F is donated to H + , so both electrons in the shared pair come from F.",
+  "marks": [
+   "co-ordinate / dative bond",
+   "lone pair donated from F"
+  ],
+  "trap": "ER 2019 Q01.3: many called it a hydrogen bond. 'Just covalent' does not score the name mark."
+ },
+ {
+  "id": "b-g-344-100",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Genetic diversity and adaptation",
+  "type": "data",
+  "front": "After a pesticide was introduced, the frequency of a resistance allele in an insect population rose from 0.02 to 0.60 over 20 generations. Explain this.",
+  "back": "The pesticide is the selection pressure. Insects with the resistance allele were more likely to survive and reproduce, passing on the allele, so its frequency increased over generations (directional selection).",
+  "marks": [
+   "Pesticide = selection pressure",
+   "Resistant insects survive and reproduce",
+   "Pass on allele ; frequency increases"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-o-3324-001",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Chlorination of alkanes",
+  "type": "mechanism",
+  "front": "Outline the free-radical substitution of methane by chlorine: give the condition and the initiation step.",
+  "back": "Condition: ultraviolet (UV) light. Initiation: Cl 2 → 2Cl• UV provides the energy to break the Cl-Cl bond homolytically.",
+  "marks": [
+   "UV light",
+   "Cl 2 → 2Cl•"
+  ],
+  "trap": "Examiners (2018 Q23): a propagation step from ozone decomposition was mistaken for initiation; initiation only makes radicals from a non-radical."
+ },
+ {
+  "id": "b-c-3211-025",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Eukaryotic cell structure",
+  "type": "explain",
+  "front": "Cells absorbing lipid in the ileum have a lot of Golgi apparatus. Suggest why.",
+  "back": "The Golgi modifies the triglycerides, combining them with proteins to form lipoproteins (chylomicrons), and packages them into vesicles for release by exocytosis.",
+  "marks": [
+   "modifies / processes triglycerides",
+   "combines with proteins / lipoproteins",
+   "packaged into vesicles for exocytosis"
+  ],
+  "trap": "'Golgi synthesises triglycerides': rejected."
+ },
+ {
+  "id": "b-g-343-048",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Explain why a substitution mutation may not change the amino acid sequence of the polypeptide.",
+  "back": "The genetic code is degenerate: more than one triplet codes for the same amino acid, so the new triplet may still code for the same amino acid. (Also the change may be in an intron.)",
+  "marks": [
+   "Code is degenerate",
+   "New triplet codes for the same amino acid",
+   "OR mutation in an intron"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-e-333-057",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Digestion and absorption",
+  "type": "recall",
+  "front": "Describe the digestion of starch in mammals.",
+  "back": "Amylase (from salivary glands and pancreas) hydrolyses glycosidic bonds in starch to produce maltose. Maltase, a membrane-bound disaccharidase on the ileum epithelium, hydrolyses maltose into α-glucose.",
+  "marks": [
+   "Amylase hydrolyses starch",
+   "To maltose",
+   "Membrane-bound disaccharidase ( maltase )",
+   "Hydrolyses maltose to glucose (glycosidic bonds)"
+  ],
+  "trap": "Few students gave maltose as the product of amylase; 'breakdown' or 'digestion' is weaker than 'hydrolysis' (ER 7401/2 Nov 2020)."
+ },
+ {
+  "id": "b-c-3213-039",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Microscopy and cell fractionation",
+  "type": "definition",
+  "front": "Define magnification and resolution.",
+  "back": "Magnification: how many times larger the image is than the real object. Resolution: the minimum distance apart two points can be and still be seen as separate points.",
+  "marks": [
+   "magnification: image size ÷ actual size / times larger",
+   "resolution: minimum distance between two points seen as separate"
+  ],
+  "trap": "Saying higher magnification means more detail: detail depends on resolution."
+ },
+ {
+  "id": "b-e-3342-140",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in plants",
+  "type": "explain",
+  "front": "Explain how a pressure increase is generated at the source in the phloem.",
+  "back": "Sucrose is co-transported (actively transported) into the phloem sieve tubes. This decreases the water potential inside the phloem. Water enters by osmosis from the xylem, increasing the hydrostatic pressure.",
+  "marks": [
+   "Sucrose co-transported / actively transported into phloem",
+   "Decrease in water potential (inside phloem)",
+   "Water enters by osmosis"
+  ],
+  "trap": "Facilitated diffusion is ignored; just 'water enters' is not enough (ER 7401/1 Jun 2023)."
+ },
+ {
+  "id": "b-m-3151-112",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "DNA and RNA structure",
+  "type": "definition",
+  "front": "What is meant by complementary base pairing?",
+  "back": "Each base pairs only with one specific base by hydrogen bonds: adenine with thymine (uracil in RNA), cytosine with guanine.",
+  "marks": [
+   "specific pairs held by hydrogen bonds",
+   "A-T (A-U) , C-G"
+  ],
+  "trap": "Writing A pairs with G."
+ },
+ {
+  "id": "b-g-342-039",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "DNA and protein synthesis",
+  "type": "data",
+  "front": "A synthetic molecule binds by complementary base pairing to a section of DNA in a gene. Suggest how this stops the protein being made.",
+  "back": "It binds to the DNA (it is complementary), which prevents RNA polymerase binding/moving along, or prevents RNA nucleotides pairing with the template, so transcription (mRNA production) is reduced or stopped.",
+  "marks": [
+   "Complementary to / base pairs with DNA",
+   "Prevents RNA polymerase binding OR prevents RNA nucleotides binding OR stops transcription"
+  ],
+  "trap": "Only 2% scored 2 marks; some wrongly said it blocks helicase (ER 7401/2 Jun 2022)."
+ },
+ {
+  "id": "c-o-3323-003",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Combustion of alkanes",
+  "type": "explain",
+  "front": "Why is carbon monoxide from incomplete combustion dangerous, and why are carbon particulates a problem?",
+  "back": "CO is toxic: it binds to haemoglobin and reduces oxygen transport in the blood. Carbon (soot) particulates cause breathing problems and global dimming.",
+  "marks": [
+   "CO toxic : binds to haemoglobin",
+   "carbon particulates: respiratory problems"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-g-343-051",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Mutation and meiosis",
+  "type": "data",
+  "front": "A DNA triplet CGT is changed to CCT, so glycine is replaced by proline. Is this an addition mutation? Explain.",
+  "back": "No. Only one base has changed (G to C) in one codon, so it is a substitution. An addition would cause a frame shift, changing all following triplets and more than one amino acid.",
+  "marks": [
+   "G to C in one triplet",
+   "Substitution (not addition)",
+   "Addition would cause frame shift , affecting more than one amino acid"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3125-018",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "practical",
+  "front": "Give four points of good titration technique that improve accuracy.",
+  "back": "Use a white tile under the flask; swirl the flask; add dropwise near the end point ; read the bottom of the meniscus at eye level ; use only a few drops (2 to 3) of indicator ; titrate until a permanent colour change.",
+  "marks": [
+   "white tile / swirl",
+   "dropwise near end point",
+   "bottom of meniscus at eye level",
+   "few drops of indicator"
+  ],
+  "trap": "MS 2022 LOR: too much indicator affects the end point; stopping when the colour 'just' changes without swirling means not all acid has reacted."
+ },
+ {
+  "id": "b-e-3341-105",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in animals",
+  "type": "explain",
+  "front": "Explain how arterioles reduce the blood flow into capillaries.",
+  "back": "The smooth (circular) muscle in the arteriole wall contracts, constricting (narrowing) the lumen, so less blood flows to the capillaries.",
+  "marks": [
+   "Muscle contracts",
+   "Constricts/narrows the arteriole lumen"
+  ],
+  "trap": "Arterioles do not have valves; most students did not know the role of muscle in arteriole walls (ER 7401/2 Nov 2020)."
+ },
+ {
+  "id": "b-m-312-018",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Carbohydrates",
+  "type": "explain",
+  "front": "Explain why cellulose cell walls are important to plant cells.",
+  "back": "They provide strength and rigidity and resist the pressure of water entering by osmosis, so the cell becomes turgid and does not burst; turgid cells support the plant.",
+  "marks": [
+   "strength / rigidity",
+   "prevents cell bursting when water enters by osmosis",
+   "turgid cells give support"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3153-007",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Effect of temperature on rate",
+  "type": "calculation",
+  "front": "A run takes 9.0 s for the cross to disappear. Calculate the rate as 1000/t and give it correctly.",
+  "back": "1000 ÷ 9.0 = 111 s −1  (or 110). Give a finite number of significant figures.",
+  "marks": [
+   "111 (or 110)",
+   "no recurring dot"
+  ],
+  "trap": "ER 2022 P2 Q1.1: some used a recurring dot above the last digit; this is not appropriate."
+ },
+ {
+  "id": "b-e-3341-123",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in animals",
+  "type": "explain",
+  "front": "Explain why blood pressure in the aorta does not fall to zero between heartbeats.",
+  "back": "The elastic tissue in the aorta wall stretches during ventricular systole and recoils during diastole, pushing blood on and maintaining pressure.",
+  "marks": [
+   "Elastic tissue in wall",
+   "Stretches then recoils",
+   "Maintains/ smooths pressure"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-g-345-110",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Species and taxonomy",
+  "type": "data",
+  "front": "Two species in the same genus, and a third species in a different genus of the same family. Which two are most closely related, and why?",
+  "back": "The two in the same genus are more closely related, because they share a more recent common ancestor than either does with the species in the other genus.",
+  "marks": [
+   "Same genus: more closely related",
+   "More recent common ancestor"
+  ],
+  "trap": "Do not say the third species is 'not related' or has no common ancestor (MS 7402/1 Jun 2018)."
+ },
+ {
+  "id": "c-o-3342-002",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Addition reactions of alkenes",
+  "type": "mechanism",
+  "front": "Outline the mechanism for the reaction of propene with concentrated sulfuric acid.",
+  "back": "Electrophilic addition. M2: arrow from C=C to an H of H 2 SO 4 . M3: arrow from the H-O bond to the O. M4: secondary carbocation CH 3 C + HCH 3 . M5: arrow from a lone pair on the negatively charged O of HSO 4 − to the C + . Product CH 3 CH(OSO 3 H)CH 3 .",
+  "marks": [
+   "M1 electrophilic addition",
+   "M2 C=C to H of H 2 SO 4",
+   "M3 H-O bond breaks",
+   "M4 carbocation",
+   "M5 lone pair on O − of HSO 4 −  to C +"
+  ],
+  "trap": "Most common error (examiners 2019 and 2022): leaving the negative charge off the hydrogensulfate ion."
+ },
+ {
+  "id": "c-i-322-029",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "recall",
+  "front": "Radium is below barium in Group 2. Predict how its atomic radius, first ionisation energy, reaction with water, and the solubilities of its hydroxide and sulfate compare with barium.",
+  "back": "Larger atomic radius; lower first IE; reacts more vigorously with water; Ra(OH) 2 more soluble; RaSO 4 less soluble (insoluble).",
+  "marks": [
+   "Radius larger",
+   "First IE lower",
+   "More reactive with water",
+   "Hydroxide more soluble , sulfate less soluble"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-e-332-053",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Gas exchange",
+  "type": "data",
+  "front": "In a micrograph of lung tissue, a tube with a folded lining and no blood cells, and a vessel with a thick wall containing red blood cells, are seen. Identify them.",
+  "back": "The airway is a bronchiole. The thick-walled vessel containing blood is an artery/arteriole (or vein), not a capillary, because a capillary wall is only one cell thick and its lumen fits one red blood cell.",
+  "marks": [
+   "Bronchiole",
+   "Artery/arteriole/vein (reject capillary)"
+  ],
+  "trap": "Many called the blood vessel a capillary (ER 7401/1 Nov 2020)."
+ },
+ {
+  "id": "c-o-3352-010",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Oxidation of alcohols",
+  "type": "test",
+  "front": "Why can acidified potassium dichromate(VI) NOT be used to tell an aldehyde from a secondary alcohol?",
+  "back": "Both are oxidised, so both turn the dichromate from orange to green. Use Tollens' or Fehling's instead: only the aldehyde reacts.",
+  "marks": [
+   "both turn orange to green",
+   "use Tollens' / Fehling's"
+  ],
+  "trap": "Common incorrect answer in 2023 Q01.1 and 2018/2022 planning questions."
+ },
+ {
+  "id": "c-o-3352-004",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Oxidation of alcohols",
+  "type": "equation",
+  "front": "Write equations using [O] for the oxidation of ethanol to (a) ethanal and (b) ethanoic acid.",
+  "back": "(a) CH 3 CH 2 OH + [O] → CH 3 CHO + H 2 O (b) CH 3 CH 2 OH + 2[O] → CH 3 COOH + H 2 O",
+  "marks": [
+   "CH 3 CH 2 OH + [O] → CH 3 CHO + H 2 O",
+   "CH 3 CH 2 OH + 2[O] → CH 3 COOH + H 2 O"
+  ],
+  "trap": "Ethanal is CH 3 CHO, not CH 3 COH (not credited)."
+ },
+ {
+  "id": "c-o-3353-013",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "practical",
+  "front": "Why should an electric heater or water bath be used rather than a Bunsen burner when distilling organic liquids?",
+  "back": "Organic liquids and vapours are flammable; a naked flame could ignite them. Electric heating is also easier to control.",
+  "marks": [
+   "organic vapours are flammable",
+   "no naked flame"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-e-331-002",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Surface area to volume ratio",
+  "type": "explain",
+  "front": "Explain why a single-celled organism can exchange gases across its body surface but a large multicellular organism needs a specialised gas exchange surface.",
+  "back": "Gases are exchanged by diffusion across the cell-surface membrane. A single cell has a large SA:V and a short diffusion distance. A large organism has a small SA:V, so the diffusion pathway to inner cells is too long and diffusion would be too slow to meet its needs.",
+  "marks": [
+   "Gas exchange by diffusion (across cell-surface membrane)",
+   "Single-celled organisms have a large(r) SA:V OR large organisms have a small(er) SA:V",
+   "(In large organisms) diffusion pathway too long OR diffusion too slow"
+  ],
+  "trap": "Examiners saw active transport wrongly included, insects called single-celled, and answers not placed in the context of larger organisms (ER 7401/1 Jun 2023)."
+ },
+ {
+  "id": "b-c-324-139",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Describe the humoral response.",
+  "back": "A B cell with a complementary antibody on its surface binds the antigen, takes it in and presents it. A helper T cell binds and stimulates the B cell to divide by mitosis (clonal selection). The clones become plasma cells, which secrete monoclonal antibodies specific to the antigen, and memory cells.",
+  "marks": [
+   "B cell with complementary antibody binds antigen",
+   "helper T cell stimulates B cell",
+   "clonal selection , divides by mitosis",
+   "plasma cells secrete antibodies; memory cells formed"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-i-3231-015",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Halogens: trends in properties",
+  "type": "equation",
+  "front": "Give the two equations for solid sodium bromide with concentrated sulfuric acid, and the change in oxidation state of sulfur.",
+  "back": "NaBr + H 2 SO 4 → NaHSO 4 + HBr 2HBr + H 2 SO 4 → Br 2 + SO 2 + 2H 2 O Sulfur: +6 → +4",
+  "marks": [
+   "NaBr + H 2 SO 4 → NaHSO 4 + HBr",
+   "2HBr + H 2 SO 4 → Br 2 + SO 2 + 2H 2 O",
+   "S +6 → +4"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-o-3363-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Infrared spectroscopy",
+  "type": "data",
+  "front": "After heating 2-bromo-2-methylbutane with KOH, how could IR show that the product is an alkene, not an alcohol?",
+  "back": "Absorption at 1620 to 1680 cm −1 (C=C) and no broad absorption at 3230 to 3550 cm −1 (no alcohol O-H).",
+  "marks": [
+   "C=C 1620 to 1680",
+   "or no O-H 3230 to 3550"
+  ],
+  "trap": "Need the correct compound AND the bond with its wavenumber range."
+ },
+ {
+  "id": "b-e-3342-131",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in plants",
+  "type": "explain",
+  "front": "Explain how light intensity, temperature, humidity and air movement affect the rate of transpiration.",
+  "back": "Light: more stomata open, so faster transpiration. Temperature: more kinetic energy, faster evaporation and diffusion, so faster. Humidity: higher humidity reduces the water potential gradient between leaf and air, so slower. Air movement: removes water vapour from around the leaf, maintaining the gradient, so faster.",
+  "marks": [
+   "Light: stomata open",
+   "Temperature: more kinetic energy /faster evaporation",
+   "Humidity: smaller water potential gradient",
+   "Wind: removes water vapour , keeps gradient"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-g-341-014",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "DNA, genes and chromosomes",
+  "type": "definition",
+  "front": "What is a chromosome?",
+  "back": "A long, linear DNA molecule and its associated histone proteins, coiled and condensed (visible during division). After replication it consists of two identical sister chromatids joined at the centromere.",
+  "marks": [
+   "DNA molecule + histones",
+   "Two chromatids after replication"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3152-002",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Maxwell-Boltzmann distribution",
+  "type": "recall",
+  "front": "Describe the key features of a Maxwell-Boltzmann curve.",
+  "back": "Starts at the origin (no molecules have zero energy); rises to a peak at the most probable energy ; has a long tail that approaches but never touches the energy axis (no maximum energy). The mean energy is to the right of the peak .",
+  "marks": [
+   "starts at origin",
+   "never meets the x-axis",
+   "mean energy greater than most probable energy"
+  ],
+  "trap": "MS 2019 P2 Q11: the mean energy is greater than the most probable energy."
+ },
+ {
+  "id": "b-c-3213-040",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Microscopy and cell fractionation",
+  "type": "equation",
+  "front": "Give the equation linking magnification, image size and actual size.",
+  "back": "Magnification = size of image ÷ size of real object (actual size = image size ÷ magnification). Use the same units for both sizes.",
+  "marks": [
+   "magnification = image ÷ actual",
+   "convert to same units"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-g-343-058",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Explain how independent segregation of homologous chromosomes produces genetic variation.",
+  "back": "In meiosis I homologous pairs line up randomly at the equator. Which chromosome of each pair goes to which pole is independent of the other pairs, so each gamete gets a different combination of maternal and paternal chromosomes (and so alleles).",
+  "marks": [
+   "Homologous pairs line up randomly",
+   "Independent of other pairs",
+   "Different combinations of maternal and paternal chromosomes/alleles"
+  ],
+  "trap": "Chromosomes line up in a random arrangement; 'random movement of chromosomes' was not credited (ER 7401/2 Jun 2019)."
+ },
+ {
+  "id": "b-c-3212-028",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Prokaryotes and viruses",
+  "type": "recall",
+  "front": "Name structures found in ALL bacteria but not in eukaryotic cells.",
+  "back": "Circular DNA free in the cytoplasm, a murein (peptidoglycan) cell wall, and small 70S ribosomes in the cytoplasm.",
+  "marks": [
+   "circular DNA (in cytoplasm)",
+   "murein / peptidoglycan cell wall",
+   "70S ribosomes"
+  ],
+  "trap": "Writing plasmids, flagella or DNA unqualified: not in all bacteria / not unique (ER 7401/1 2022 Q03.5)."
+ },
+ {
+  "id": "b-c-324-172",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Immune system",
+  "type": "data",
+  "front": "In a vaccination trial, mice received three injections. How would you show that memory cells had been produced?",
+  "back": "Inject the antigen again (booster or challenge) and show a faster, higher antibody response than after the first injection, or that symptoms do not develop.",
+  "marks": [
+   "inject antigen again",
+   "faster / higher antibody concentration than first response"
+  ],
+  "trap": "Saying 'inject the disease': must refer to antigen or pathogen."
+ },
+ {
+  "id": "c-o-3342-014",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Addition reactions of alkenes",
+  "type": "explain",
+  "front": "Why is the reaction of ethene with HBr described as electrophilic addition?",
+  "back": "The δ+ H of HBr is an electrophile: it accepts a pair of electrons from the C=C. Addition: two molecules combine to form a single product, with the C=C becoming a single bond.",
+  "marks": [
+   "H δ+ is an electrophile (electron pair acceptor)",
+   "addition : two reactants give one product"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-o-3323-007",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Combustion of alkanes",
+  "type": "recall",
+  "front": "Name the pollutants from internal combustion engines and the device that removes them.",
+  "back": "Nitrogen oxides (NO x ), carbon monoxide, carbon (soot) and unburned hydrocarbons; a catalytic converter (Pt/Rh on a ceramic honeycomb) removes NO x , CO and unburned hydrocarbons.",
+  "marks": [
+   "NO x , CO, carbon, unburned hydrocarbons",
+   "catalytic converter"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-g-344-092",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Genetic diversity and adaptation",
+  "type": "practical",
+  "front": "RP6: why are plates incubated at about 25 °C rather than 37 °C, and why is the lid taped but not fully sealed?",
+  "back": "25 °C reduces the chance of growing human pathogens (which grow best at body temperature). Fully sealing would create anaerobic conditions that favour harmful anaerobic bacteria; taping stops the lid coming off.",
+  "marks": [
+   "25 °C: reduces growth of human pathogens",
+   "Not sealed: avoids anaerobic conditions /anaerobic pathogens"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-m-3152-122",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "DNA replication",
+  "type": "practical",
+  "front": "Outline the Meselson and Stahl experiment.",
+  "back": "Bacteria were grown in medium with heavy nitrogen ( 15 N) so all DNA was heavy, then moved to light nitrogen ( 14 N). DNA was extracted after each generation and centrifuged; its position (band) in the tube shows its density.",
+  "marks": [
+   "grown in  15 N then transferred to  14 N",
+   "DNA extracted and centrifuged",
+   "band position shows density"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-i-3231-025",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Halogens: trends in properties",
+  "type": "practical",
+  "front": "Why are the reactions of sodium halides with concentrated sulfuric acid done in a fume cupboard?",
+  "back": "Toxic and corrosive gases are made: hydrogen halides, SO 2 , H 2 S and halogen vapour. Concentrated sulfuric acid is also corrosive (wear gloves and goggles).",
+  "marks": [
+   "Toxic gases (HX, SO 2 , H 2 S, Br 2 )",
+   "Fume cupboard"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-g-343-070",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Mutation and meiosis",
+  "type": "explain",
+  "front": "Suggest why most gene mutations are harmful or neutral rather than beneficial.",
+  "back": "Most change a protein that already works well, giving a different tertiary structure that functions less well, or have no effect (degenerate code, introns, non-coding DNA). Only rarely does the change improve the protein in a given environment.",
+  "marks": [
+   "Usually alters a working protein (harmful)",
+   "Often no effect (degenerate code/non-coding DNA)"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-o-3353-010",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Dehydration of alcohols and RP5",
+  "type": "practical",
+  "front": "RP5: Why should the top of the still head be closed with a thermometer rather than left open?",
+  "back": "A closed system stops vapour escaping. The thermometer measures the vapour temperature so only the product is collected, in the right boiling range, and other components are not distilled over.",
+  "marks": [
+   "closed to stop gases/vapour escaping",
+   "thermometer to collect only the product at its boiling range"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-o-3323-005",
+  "subject": "Chemistry",
+  "area": "Organic",
+  "topic": "Combustion of alkanes",
+  "type": "recall",
+  "front": "Give one environmental problem caused by NO from car engines and how it is removed from exhaust gases.",
+  "back": "Problem: acid rain (or photochemical smog / respiratory problems). Removed in a catalytic converter.",
+  "marks": [
+   "acid rain / smog / respiratory problems",
+   "catalytic converter"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-g-344-087",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Genetic diversity and adaptation",
+  "type": "recall",
+  "front": "Name the three types of adaptation, with an example of each.",
+  "back": "Anatomical (structural), e.g. thick fur or a streamlined shape. Physiological (biochemical processes), e.g. enzymes that work at low temperature, or haemoglobin with high oxygen affinity. Behavioural, e.g. courtship displays or migration.",
+  "marks": [
+   "Anatomical",
+   "Physiological",
+   "Behavioural"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-i-3212-001",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Period 3 physical properties",
+  "type": "explain",
+  "front": "Explain the trend in atomic radius across Period 3 from Na to Cl.",
+  "back": "Atomic radius decreases. Nuclear charge increases (one more proton each time) while the outer electrons go into the same shell with similar shielding, so the outer electrons are attracted more strongly and pulled closer.",
+  "marks": [
+   "Radius decreases",
+   "Nuclear charge increases / more protons",
+   "Electrons added to the same shell / similar shielding",
+   "Stronger attraction between nucleus and outer electrons"
+  ],
+  "trap": "Do not say shielding increases across a period. Do not say 'more electrons so bigger'."
+ },
+ {
+  "id": "c-i-3231-033",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Halogens: trends in properties",
+  "type": "test",
+  "front": "A silver nitrate test gives a pale precipitate that could be AgCl or AgBr. Describe how to decide which it is.",
+  "back": "Add dilute ammonia solution. If the precipitate dissolves, chloride was present. If it does not dissolve, bromide was present (it would dissolve in concentrated ammonia).",
+  "marks": [
+   "Add dilute ammonia",
+   "Dissolves : chloride",
+   "Does not dissolve : bromide"
+  ],
+  "trap": "MS Nov 2021 also credits adding chlorine water to the original solution: no visible change for chloride, orange-brown solution for bromide."
+ },
+ {
+  "id": "b-c-324-129",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Immune system",
+  "type": "definition",
+  "front": "What is an antigen?",
+  "back": "A foreign protein (or other molecule) that stimulates an immune response leading to the production of antibodies.",
+  "marks": [
+   "foreign protein / molecule",
+   "stimulates an immune response / antibody production"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-m-316-130",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "ATP",
+  "type": "equation",
+  "front": "Write the equation for ATP hydrolysis and name the enzyme.",
+  "back": "ATP + H 2 O → ADP + P i (energy released). Catalysed by ATP hydrolase.",
+  "marks": [
+   "ATP + water → ADP + P i",
+   "ATP hydrolase"
+  ],
+  "trap": "Saying ATP synthase hydrolyses ATP."
+ },
+ {
+  "id": "b-m-3142-067",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Why was the lock-and-key model replaced by the induced-fit model?",
+  "back": "New evidence: enzymes were found to change shape when substrate binds, and lock and key cannot explain how strain on bonds lowers activation energy. Scientific models change when new evidence does not fit.",
+  "marks": [
+   "new evidence (active site changes shape)",
+   "lock and key could not explain lowering of activation energy / flexibility"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-m-3152-124",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "DNA replication",
+  "type": "data",
+  "front": "What did Meselson and Stahl see after two generations in 14 N, and why does this support semi-conservative replication?",
+  "back": "Two bands: half intermediate and half light. Each hybrid molecule separated, and each strand was a template for a new light strand, giving one hybrid and one light molecule. Dispersive replication would give a single band.",
+  "marks": [
+   "intermediate and light bands (1:1)",
+   "matches semi-conservative; dispersive ruled out"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-i-322-014",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "recall",
+  "front": "State the trend in solubility of the Group 2 sulfates. Which one is insoluble?",
+  "back": "Solubility decreases down the group (the opposite trend to the hydroxides): MgSO 4 is soluble, BaSO 4 is insoluble.",
+  "marks": [
+   "Solubility decreases down the group",
+   "BaSO 4  is insoluble"
+  ],
+  "trap": "Mixing up the two trends. Hydroxides up, sulfates down."
+ },
+ {
+  "id": "c-i-3212-003",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Period 3 physical properties",
+  "type": "explain",
+  "front": "Explain why the first ionisation energy of aluminium is lower than that of magnesium.",
+  "back": "Al's outer electron is in the 3p sub-shell, Mg's is in 3s. The 3p electron is higher in energy (slightly further from the nucleus) and is partly shielded by the 3s electrons, so less energy is needed to remove it.",
+  "marks": [
+   "Al electron removed from 3p (Mg from 3s )",
+   "3p is higher in energy / further from the nucleus",
+   "3p electron shielded by the 3s electrons"
+  ],
+  "trap": "Answers that just say 'Al has more shielding' with no sub-shell named do not score. Name 3s and 3p."
+ },
+ {
+  "id": "c-i-3211-002",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Periodic Table blocks",
+  "type": "recall",
+  "front": "Give the block for each element: calcium, titanium, selenium, samarium.",
+  "back": "Ca: s block (outer 4s) Ti: d block (3d) Se: p block (4p) Sm: f block (lanthanide, 4f)",
+  "marks": [
+   "Ca s",
+   "Ti d",
+   "Se p",
+   "Sm f"
+  ],
+  "trap": "Lanthanides and actinides (the two rows printed below the table) are f block."
+ },
+ {
+  "id": "b-c-3213-064",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Microscopy and cell fractionation",
+  "type": "calculation",
+  "front": "A spherical cell has a diameter of 6.0 μm. Calculate its volume (V = 4/3 π r 3 ).",
+  "back": "r = 3.0 μm. V = 4/3 × π × 3.0 3 = 113 μm 3 (3 s.f.).",
+  "marks": [
+   "radius = half the diameter",
+   "113 μm 3"
+  ],
+  "trap": "Using the diameter as the radius (ER 7401/1 2023 Q04.1)."
+ },
+ {
+  "id": "c-p-3134-001",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Bonding and physical properties",
+  "type": "recall",
+  "front": "Name the four types of crystal structure and give the two examples of each that AQA uses.",
+  "back": "Ionic : sodium chloride (also MgO). Metallic : magnesium (also sodium). Macromolecular (giant covalent) : diamond, graphite. Molecular : iodine, ice.",
+  "marks": [
+   "ionic: NaCl",
+   "metallic: Mg",
+   "macromolecular: diamond, graphite",
+   "molecular: iodine, ice"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-m-313-039",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Lipids",
+  "type": "test",
+  "front": "Describe the emulsion test for lipids.",
+  "back": "Shake the sample with ethanol, then pour the ethanol into water and shake. A milky-white emulsion shows lipid is present.",
+  "marks": [
+   "shake with ethanol",
+   "add to water",
+   "milky / white emulsion"
+  ],
+  "trap": "Adding water before ethanol: the lipid must dissolve in ethanol first."
+ },
+ {
+  "id": "b-e-332-048",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Gas exchange",
+  "type": "data",
+  "front": "A spirometer gives FEV 1 (volume exhaled in the first second) and FVC (total volume forcibly exhaled). What does a low FEV 1 /FVC ratio suggest?",
+  "back": "Air cannot be breathed out quickly, suggesting the airways are narrowed or obstructed (e.g. asthma or emphysema), so ventilation and gas exchange are reduced.",
+  "marks": [
+   "Airways narrowed/obstructed",
+   "Less air exhaled per second"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-g-344-081",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Genetic diversity and adaptation",
+  "type": "definition",
+  "front": "What is stabilising selection? Give an example.",
+  "back": "Selection where individuals with the average (modal) characteristic are favoured and both extremes are selected against, so the mean stays the same but the range/standard deviation decreases. Example: human birth weight.",
+  "marks": [
+   "Average/mean phenotype favoured",
+   "Extremes selected against",
+   "Range/SD reduced",
+   "e.g. human birth weight"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-i-rp4-012",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Required practical 4: ion tests",
+  "type": "practical",
+  "front": "How should you record a test where nothing appears to happen?",
+  "back": "Write 'no visible change' (or 'no reaction', 'stays colourless'). Each observation must be stated positively for each substance tested.",
+  "marks": [
+   "No (visible) change",
+   "State an observation for every substance"
+  ],
+  "trap": "MS 2019 and Nov 2020: 'Do not allow nothing, no observation, and observations by omission (e.g. no ppt)'."
+ },
+ {
+  "id": "b-e-3341-094",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Mass transport in animals",
+  "type": "recall",
+  "front": "What is the function of the coronary arteries, and what happens if one is blocked?",
+  "back": "They carry oxygenated blood (with glucose) to the heart muscle. If one is blocked, part of the heart muscle receives too little oxygen, cannot respire aerobically and may die (myocardial infarction, heart attack).",
+  "marks": [
+   "Supply heart muscle with oxygenated blood",
+   "Blockage: less O 2 , less aerobic respiration, muscle dies (heart attack)"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-317-015",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Redox",
+  "type": "explain",
+  "front": "In 2Mg + TiCl 4 → 2MgCl 2 + Ti, identify the reducing agent using oxidation states.",
+  "back": "Mg is the reducing agent: its oxidation state rises 0 → +2 (it loses electrons), while Ti falls +4 → 0 (gains electrons).",
+  "marks": [
+   "Mg 0 → +2 (loses electrons)",
+   "Ti +4 → 0"
+  ],
+  "trap": "MS 2019: 'electron donor' is allowed but 'electron pair donor' is not."
+ },
+ {
+  "id": "b-c-3212-037",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Prokaryotes and viruses",
+  "type": "recall",
+  "front": "Give two structures found in some bacteria but not all.",
+  "back": "Plasmids, capsule, flagella.",
+  "marks": [
+   "plasmids",
+   "capsule",
+   "flagella"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-i-3231-022",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Halogens: trends in properties",
+  "type": "equation",
+  "front": "Write the half-equation for sulfuric acid being reduced to hydrogen sulfide, and the overall equation with iodide ions.",
+  "back": "H 2 SO 4 + 8H + + 8e − → H 2 S + 4H 2 O 2I − → I 2 + 2e − (× 4) H 2 SO 4 + 8H + + 8I − → 4I 2 + H 2 S + 4H 2 O",
+  "marks": [
+   "2I − → I 2 + 2e −",
+   "H 2 SO 4 + 8H + + 8e − → H 2 S + 4H 2 O",
+   "H 2 SO 4 + 8H + + 8I − → 4I 2 + H 2 S + 4H 2 O (allow 8HI)"
+  ],
+  "trap": "ER 2023 Q06.3: the H 2 S half-equation was hard, and many did not cancel the electrons in the overall equation."
+ },
+ {
+  "id": "c-p-3113-014",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Electron configuration and ionisation energy",
+  "type": "data",
+  "front": "An element's successive IEs show a large jump between the 6th and 7th. Identify its group and explain the jump.",
+  "back": "Group 6 (e.g. sulfur in Period 3). After six electrons are removed, the 7th comes from a lower energy level (the 2nd shell / 2p) that is closer to the nucleus and less shielded , so much more energy is needed.",
+  "marks": [
+   "large jump after the 6th electron → Group 6",
+   "7th removed from a lower energy level / closer to nucleus",
+   "less shielded"
+  ],
+  "trap": "ER 2023 Q01.3: the jump is NOT due to pairing of electrons and not just 'a full shell'."
+ },
+ {
+  "id": "c-p-3122-003",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "The mole and concentration",
+  "type": "calculation",
+  "front": "Calculate the concentration of a solution made by dissolving 5.30 g of Na 2 CO 3 (Mr 106.0) to make 250 cm 3 of solution.",
+  "back": "n = 5.30 ÷ 106.0 = 0.0500 mol c = n/V = 0.0500 ÷ 0.250 dm 3 = 0.200 mol dm −3",
+  "marks": [
+   "n = m/Mr",
+   "volume in dm 3  (÷1000)",
+   "c = n/V = 0.200 mol dm −3"
+  ],
+  "trap": "ER 2022 Q02.2: errors were a wrong Mr or rearranging c = n/V wrongly."
+ },
+ {
+  "id": "b-c-322-088",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Cell cycle and mitosis",
+  "type": "calculation",
+  "front": "In a field of view, 18 of 120 cells are in mitosis. Calculate the mitotic index.",
+  "back": "Mitotic index = number of cells in mitosis ÷ total number of cells = 18 ÷ 120 = 0.15.",
+  "marks": [
+   "MI = cells in mitosis ÷ total cells",
+   "0.15"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-g-346-131",
+  "subject": "Biology",
+  "area": "Genetic information",
+  "topic": "Biodiversity within a community",
+  "type": "calculation",
+  "front": "In an index of diversity calculation, a student gets d = 0.38. Why should this make them check their working?",
+  "back": "The index of diversity is always 1 or more (d = 1 when every individual is the same species). A value below 1 means the numerator and denominator have been mixed up or the wrong values were used.",
+  "marks": [
+   "d ≥ 1 always",
+   "Value below 1 shows an error (e.g. wrong values from the chart)"
+  ],
+  "trap": "Using cumulative bar heights instead of individual species counts gave 0.37 to 0.38, which earned only a method mark (MS 7401/1 Jun 2021)."
+ },
+ {
+  "id": "b-m-3142-071",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Enzymes",
+  "type": "explain",
+  "front": "Explain how a pH away from the optimum reduces enzyme activity.",
+  "back": "H + or OH − ions interact with charged R groups and break ionic and hydrogen bonds in the tertiary structure. The active site changes shape, so fewer enzyme-substrate complexes form.",
+  "marks": [
+   "H + / OH − ions affect ionic / hydrogen bonds",
+   "tertiary structure / active site changes",
+   "fewer enzyme-substrate complexes"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-c-3212-027",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Prokaryotes and viruses",
+  "type": "recall",
+  "front": "Describe the features of a prokaryotic cell.",
+  "back": "Much smaller than eukaryotic cells; cytoplasm without membrane-bound organelles; no nucleus; one circular DNA molecule free in the cytoplasm, not associated with proteins; smaller (70S) ribosomes; murein (peptidoglycan) cell wall. Many have plasmids, a capsule and flagella.",
+  "marks": [
+   "no membrane-bound organelles / no nucleus",
+   "circular DNA free in cytoplasm, not bound to proteins",
+   "70S (smaller) ribosomes",
+   "murein cell wall",
+   "plasmids, capsule, flagella in some"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-m-317-143",
+  "subject": "Biology",
+  "area": "Biological molecules",
+  "topic": "Water",
+  "type": "explain",
+  "front": "Explain how the large latent heat of vaporisation of water is important to organisms.",
+  "back": "A lot of energy is needed to evaporate water, so evaporation (e.g. sweating) provides a cooling effect with little loss of water.",
+  "marks": [
+   "large latent heat of vaporisation",
+   "cooling with little loss of water"
+  ],
+  "trap": "Saying sweat cools because water is cold."
+ },
+ {
+  "id": "b-c-3211-012",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Eukaryotic cell structure",
+  "type": "recall",
+  "front": "Which organisms have cell walls, and what are they made of?",
+  "back": "Plants and algae: cellulose. Fungi: chitin. (Prokaryotes: murein.) Walls give strength and support and prevent the cell bursting.",
+  "marks": [
+   "plants / algae: cellulose",
+   "fungi: chitin",
+   "prevents bursting / support"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-c-324-161",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Immune system",
+  "type": "explain",
+  "front": "Explain why antibiotics are ineffective against viruses.",
+  "back": "Many antibiotics work by inhibiting enzymes that make the murein cell wall (causing osmotic lysis) or by targeting bacterial ribosomes and metabolism. Viruses have no cell wall, no ribosomes and no metabolism of their own, and they replicate inside host cells.",
+  "marks": [
+   "antibiotics target murein cell wall / bacterial enzymes / ribosomes",
+   "viruses have no cell wall / no metabolism",
+   "viruses are inside host cells"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-i-3211-001",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Periodic Table blocks",
+  "type": "definition",
+  "front": "What decides whether an element is classified as s, p, d or f block?",
+  "back": "The sub-shell that holds its highest-energy (outer) electron. This follows from its position in the Periodic Table, which is set by its proton number.",
+  "marks": [
+   "Block = sub-shell (s, p, d or f) of the highest-energy electron",
+   "Position in the table is determined by proton number"
+  ],
+  "trap": "Saying 'the number of outer electrons' decides the block. Group number and block are different ideas."
+ },
+ {
+  "id": "c-i-322-018",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Group 2, the alkaline earth metals",
+  "type": "calculation",
+  "front": "A 0.250 g antacid tablet (active ingredient Mg(OH) 2 ) is added to 25.0 cm 3 of 0.300 mol dm −3 HCl (excess). The unreacted HCl needs 18.40 cm 3 of 0.150 mol dm −3 NaOH. Find the % by mass of Mg(OH) 2 in the tablet. (M r Mg(OH) 2 = 58.3)",
+  "back": "n(HCl) added = 0.0250 × 0.300 = 7.50 × 10 −3 mol n(HCl) left = n(NaOH) = 0.01840 × 0.150 = 2.76 × 10 −3 mol n(HCl) used by tablet = 4.74 × 10 −3 mol n(Mg(OH) 2 ) = 4.74 × 10 −3 ÷ 2 = 2.37 × 10 −3 mol mass = 2.37 × 10 −3 × 58.3 = 0.138 g; % = 0.138 ÷ 0.250 × 100 = 55.3%",
+  "marks": [
+   "n(HCl) added 7.50 × 10 −3",
+   "excess HCl = n(NaOH) 2.76 × 10 −3",
+   "subtract : 4.74 × 10 −3 mol reacted",
+   "÷ 2 for Mg(OH) 2",
+   "mass 0.138 g",
+   "55.3%"
+  ],
+  "trap": "ER 2023 Q02.6: students did not see that the NaOH measures the excess acid, so the acid used by the tablet is found by subtraction; many also missed the 1 : 2 ratio."
+ },
+ {
+  "id": "b-c-3213-063",
+  "subject": "Biology",
+  "area": "Cells",
+  "topic": "Microscopy and cell fractionation",
+  "type": "data",
+  "front": "In a thin section of tissue under a microscope, some cells appear to have no nucleus. Suggest why.",
+  "back": "The section is a thin slice, so in those cells the nucleus lies in a part of the cell not in the slice (or the nucleus has not taken up stain).",
+  "marks": [
+   "section / slice ; nucleus in another plane",
+   "OR nucleus not stained"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-i-3231-035",
+  "subject": "Chemistry",
+  "area": "Inorganic",
+  "topic": "Halogens: trends in properties",
+  "type": "explain",
+  "front": "Explain why silver nitrate solution is used to identify halide ions.",
+  "back": "Silver ions form insoluble silver halides with Cl − , Br − and I − , and each precipitate has a different colour, so the halide can be identified.",
+  "marks": [
+   "Ag + forms insoluble silver halide precipitates",
+   "Different colours for each halide"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "b-e-333-078",
+  "subject": "Biology",
+  "area": "Exchange and transport",
+  "topic": "Digestion and absorption",
+  "type": "practical",
+  "front": "Describe how to investigate the effect of bile salts on the rate of lipid digestion by lipase.",
+  "back": "Mix milk (lipid), sodium carbonate solution and phenolphthalein (pink in alkali) in tubes, with and without bile salts, at the same temperature. Add the same volume of lipase and time how long it takes for the pink colour to disappear (fatty acids lower the pH). Faster colour change with bile salts shows faster hydrolysis.",
+  "marks": [
+   "Lipid + lipase with and without bile salts",
+   "Indicator shows pH fall from fatty acids; record time",
+   "Control temperature, volumes, concentrations"
+  ],
+  "trap": ""
+ },
+ {
+  "id": "c-p-3125-009",
+  "subject": "Chemistry",
+  "area": "Physical",
+  "topic": "Equations, yield, atom economy and titrations",
+  "type": "definition",
+  "front": "What are concordant titres and how is the mean titre found?",
+  "back": "Concordant titres are within 0.10 cm 3 of each other . The mean titre is the average of the concordant titres only (ignore the rough and any outliers), quoted to 2 dp.",
+  "marks": [
+   "within 0.10 cm 3",
+   "mean of concordant results only"
+  ],
+  "trap": "ER 2019 Q06.1 and ER 2022 Q02.4: students averaged all titres. MS: do not say 'identical results'. Titres must be recorded to 2 dp."
+ }
+]
