@@ -104,6 +104,7 @@ details.set{margin-top:30px}
 details.set summary{list-style:none;font:600 15px var(--sans);color:var(--ink2);cursor:pointer;padding:6px 0}
 details.set summary::-webkit-details-marker{display:none}
 .opt{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--hair);font-size:15px}
+.opt input[type=date]{background:var(--raise);color:var(--ink);border:1px solid var(--hair);border-radius:10px;padding:6px 10px;font:inherit;color-scheme:dark}
 .opt select{background:var(--raise);color:var(--ink);border:1px solid var(--hair);border-radius:10px;padding:7px 10px;font:inherit}
 .sw{width:50px;height:30px;border-radius:15px;background:var(--raise2);position:relative;transition:.25s var(--ease);flex:none}
 .sw:after{content:"";position:absolute;width:26px;height:26px;border-radius:50%;background:var(--ink);top:2px;left:2px;transition:.25s var(--ease)}
@@ -161,6 +162,7 @@ details.set summary::-webkit-details-marker{display:none}
 .mp li.got .box{background:var(--acc);border-color:var(--acc)}
 .mp li.got .box svg{opacity:1}
 .trap{margin-top:16px;padding:14px 16px;border-radius:14px;background:oklch(0.24 0.04 45);color:oklch(0.88 0.05 60);font-size:14.5px;line-height:1.5}
+.trap.hit{box-shadow:inset 0 0 0 1.5px oklch(0.80 0.12 55)}
 .trap .t{display:block;font:600 11px var(--round);letter-spacing:.12em;text-transform:uppercase;color:oklch(0.80 0.12 55);margin-bottom:4px}
 .fig{margin-top:16px;border-radius:16px;overflow:hidden;background:oklch(0.98 0.004 85)}
 .fig img{display:block;width:100%;height:auto}
@@ -332,53 +334,52 @@ function replayLoss(w, byCard) {
   }
   return { L: n ? L / n : 0, n };
 }
-function fitMemory() {   // personalise FSRS by coordinate descent on log loss over his own review history
-  const log = store.get("log", []), m = {};
-  log.forEach(([id, t, g]) => (m[id] = m[id] || []).push([t, g]));
-  const byCard = Object.values(m), base = replayLoss(W_DEF, byCard);
+let FITTING = false;
+/* Personalise FSRS with ML.fitFSRS (Adam, L2 pull to the defaults). Fitted on the first 80% of his review timeline and
+   kept only if it predicts the last 20% better than the general model; then refitted on everything. */
+function fitMemory() {
+  const log = store.get("log", []), cards = ML.byCard(log), base = replayLoss(W_DEF, cards);
   if (base.n < 100) { P.fsrs = { w: null, n: base.n, at: NOW(), size: log.length }; save(); return; }
-  const reg = w => w.reduce((a, v, k) => a + 0.002 * Math.pow(Math.log(Math.max(1e-3, v) / Math.max(1e-3, W_DEF[k])), 2), 0);
-  let w = W_DEF.slice(), best = base.L;
-  for (let pass = 0; pass < 4; pass++) for (const k of [0, 1, 2, 3, 8, 9, 10, 11, 15, 16]) for (const f of [1.25, 0.8, 1.1, 0.9]) {
-    const c = w.slice(); c[k] *= f; const v = replayLoss(c, byCard).L + reg(c); if (v < best) { best = v; w = c; }
-  }
-  const own = replayLoss(w, byCard);
-  P.fsrs = { w: own.L < base.L ? w : null, n: base.n, lossDefault: base.L, lossOwn: own.L, at: NOW(), size: log.length }; save();
+  const times = log.map(r => r[1]).sort((a, b) => a - b), cut = times[Math.floor(times.length * 0.8)], later = t => t >= cut;
+  const gen = ML.fsrsMetrics(W_DEF, cards, later), own = ML.fsrsMetrics(ML.fitFSRS(cards, { keep: t => t < cut, steps: 80 }), cards, later);
+  const better = own.n >= 20 && own.logLoss < gen.logLoss;
+  P.fsrs = { w: better ? ML.fitFSRS(cards, { steps: 80 }) : null, n: base.n, nTest: own.n, lossDefault: gen.logLoss, lossOwn: own.logLoss, at: NOW(), size: log.length };
+  save();
 }
 
 /* ---------- ML 2: weak-spot predictor (logistic regression on his first attempts) ---------- */
-let WEAK = null;
-const TYPES = ["definition", "recall", "explain", "calculation", "mechanism", "practical", "test", "shape", "data", "equation"];
-function feats(c, rate) { const x = [1, (c.freq || 1) / 3, Math.min(6, (c.marks || []).length) / 6, rate]; TYPES.forEach(t => x.push(c.type === t ? 1 : 0)); return x; }
+let WEAK = null, BYID = null;
+const byIdMap = () => BYID || (BYID = Object.fromEntries(CARDS.map(c => [c.id, c])));
 function fitWeak() {
-  const log = store.get("log", []), first = {};
+  const log = store.get("log", []);
+  if (WEAK && WEAK.size === log.length) return;
+  const first = {}, byId = byIdMap();
   log.forEach(([id, t, g]) => { if (!(id in first)) first[id] = g > 0 ? 1 : 0; });
-  const byId = {}; CARDS.forEach(c => byId[c.id] = c);
   const ids = Object.keys(first).filter(id => byId[id]);
   const mean = ids.length ? ids.reduce((a, id) => a + first[id], 0) / ids.length : 0.5, tp = {};
   ids.forEach(id => { const c = byId[id], k = c.subject + "|" + c.topic; tp[k] = tp[k] || [0, 0]; tp[k][0] += first[id]; tp[k][1]++; });
-  const rate = (c, self) => { const v = tp[c.subject + "|" + c.topic] || [0, 0], a = v[0] - (self === undefined ? 0 : self), n = v[1] - (self === undefined ? 0 : 1); return (a + 2 * mean) / (Math.max(0, n) + 2); };
-  WEAK = { mean, rate, beta: null, n: ids.length };
+  const rate = c => { const v = tp[c.subject + "|" + c.topic] || [0, 0]; return (v[0] + 2 * mean) / (v[1] + 2); };
+  WEAK = { mean, rate, kt: null, p: new Map(), n: ids.length, size: log.length };
   if (ids.length < 30) return;
-  const X = ids.map(id => feats(byId[id], rate(byId[id], first[id]))), Y = ids.map(id => first[id]);
-  let b = new Array(X[0].length).fill(0);
-  for (let it = 0; it < 300; it++) {
-    const gr = new Array(b.length).fill(0);
-    X.forEach((x, j) => { const p = 1 / (1 + Math.exp(-x.reduce((a, v, k) => a + v * b[k], 0))); x.forEach((v, k) => gr[k] += (p - Y[j]) * v); });
-    b = b.map((v, k) => v - 0.5 * (gr[k] / X.length + (k ? 0.01 * v : 0)));
-  }
-  WEAK.beta = b;
+  const { rows, hist } = ML.ktRows(log, byId), now = NOW();     // knowledge tracing (DAS3H-style), see app/ml.js
+  WEAK.kt = ML.fitKT(rows);
+  CARDS.forEach(c => { if (!st(c.id)) WEAK.p.set(c.id, ML.predictKT(WEAK.kt, ML.ktFeatures(c, now, hist))); });
 }
 function pKnow(c) {
   const r = recallNow(c.id); if (r !== null) return r;
   if (!WEAK) fitWeak();
-  if (!WEAK.beta) return WEAK.rate(c);
-  return 1 / (1 + Math.exp(-feats(c, WEAK.rate(c)).reduce((a, v, k) => a + v * WEAK.beta[k], 0)));
+  return WEAK.p.has(c.id) ? WEAK.p.get(c.id) : WEAK.rate(c);
 }
 const examWeight = c => 0.6 + 0.2 * ((c.freq || 1) - 1);
 const risk = c => (1 - pKnow(c)) * examWeight(c);
 function readiness(cs) { let a = 0, b = 0; cs.forEach(c => { const w = examWeight(c); a += pKnow(c) * w; b += w; }); return b ? a / b : 0; }
-function refitModels() { const n = store.get("log", []).length; if (!P.fsrs || P.fsrs.size !== n) fitMemory(); fitWeak(); }
+function refitModels() {
+  const n = store.get("log", []).length;
+  if (!FITTING && (!P.fsrs || Math.abs(n - (P.fsrs.size || 0)) >= 20)) {   // memory refit is heavier: every 20 reviews, after render
+    FITTING = true; setTimeout(() => { try { fitMemory(); } finally { FITTING = false; } }, 30);
+  }
+  fitWeak();
+}
 
 /* ---------- ML 3: type and auto-mark (MiniLM sentence embeddings, on-device) + scoring-word match ---------- */
 let EMB = null;
@@ -404,7 +405,11 @@ function kwScore(mark, ans) {
 }
 /* Shipped marker (ml_pipeline, Gate C): logistic regression on the features below, exported to marker.json.
    Features are computed exactly as ml/features.py computes them in training. */
-let MARKER = null, LASTMARK = null;
+let MARKER = null, LASTMARK = null, LASTSPOT = null, NB = {};
+fetch("neighbours.json").then(r => r.json()).then(j => { NB = j; }).catch(() => {});
+/* Mistake spotter (ml/spotter.py): the answer is on topic, close to the card's examiner trap, and at least as close to
+   the trap as to the model answer. Thresholds chosen on development cards (ml/reports/spotter_rule.json). */
+const SPOT = { trap_sim_min: 0.52, margin_min: -0.08, back_sim_min: 0.35 };
 fetch("marker.json").then(r => r.json()).then(j => { MARKER = j; }).catch(() => {});
 const NUMS = t => new Set(plain(t).match(/\d+(?:\.\d+)?/g) || []);
 const NEG = /\b(not|no|never|isn't|doesn't|don't|cannot|can't|won't)\b/i;
@@ -422,7 +427,7 @@ function markerModel() {
 }
 async function autoMark(c, ans, onProg) {
   const marks = c.marks || [], got = new Set();
-  LASTMARK = null;
+  LASTMARK = null; LASTSPOT = null;
   if (!marks.length || !ans.trim()) return got;
   const chunks = [ans, ...ans.split(/[.;\n]|,\s|\band\b|\bso\b|\bbecause\b/).map(x => x.trim()).filter(x => x.length > 3)];
   let simF = null, simM = null;
@@ -436,6 +441,11 @@ async function autoMark(c, ans, onProg) {
     const F = marks.map((m, k) => { const f = markFeats(m, ans, simF[k], simM[k]); return model.features.map(n => f[n]); });
     F.forEach((x, k) => { if (ML.markerProb(model, x) >= model.threshold) got.add(k); });
     LASTMARK = { id: c.id, F };
+    if (c.trap) try {   // separate call, so the marker's own batch (and its features) stay exactly as evaluated
+      const o = (await (await embedder())([plain(c.trap), plain(c.back), ...chunks], { pooling: "mean", normalize: true })).tolist(), dotv = (a, b) => a.reduce((s, v, j) => s + v * b[j], 0);
+      const ts = Math.max(...o.slice(2).map(x => dotv(x, o[0]))), bs = Math.max(...o.slice(2).map(x => dotv(x, o[1])));
+      LASTSPOT = { id: c.id, hit: ts >= SPOT.trap_sim_min && bs >= SPOT.back_sim_min && ts - bs >= SPOT.margin_min };
+    } catch (err) { /* no embeddings: no spotter */ }
   } else {
     marks.forEach((m, k) => { if (kwScore(m, ans) >= 0.67) got.add(k); });   // fallback: scoring words only, strict
   }
@@ -521,7 +531,7 @@ function home() {
   </div>
   <button class="cta" id="go"><span>${q.length ? `Start ${q.length} card${q.length > 1 ? "s" : ""}` : "Nothing due right now"}</span>${IC.arrow}</button>
   <div class="rows">
-    <button class="rowb" id="smart"><span class="ic">${IC.spark}</span><span class="lbl">Smart session<small class="rowsub">Cards you're most likely to drop marks on</small></span><span class="val">20</span>${IC.chev}</button>
+    <button class="rowb" id="smart"><span class="ic">${IC.spark}</span><span class="lbl">For you<small class="rowsub">Your weak spots, caught mistakes and cards at your level</small></span><span class="val">20</span>${IC.chev}</button>
     <button class="rowb" id="bmgo"><span class="ic">${IC.bmOn}</span><span class="lbl">Bookmarked</span><span class="val">${bmCards().length}</span>${IC.chev}</button>
     <button class="rowb" id="cram"><span class="ic">${IC.bolt}</span><span class="lbl">Quick quiz</span><span class="val">20</span>${IC.chev}</button>
   </div></div><div class="colB">
@@ -557,8 +567,16 @@ function home() {
   $("#reset").onclick = () => { if (confirm("Reset all " + P.subject + " progress on this phone?")) { subjectCards().forEach(c => delete S[c.id]); save(); home(); } };
   $("#go").onclick = () => q.length && study(q, true);
   $("#cram").onclick = () => study(shuffle(pool.slice()).slice(0, 20), false);
-  $("#smart").onclick = () => { refitModels(); study(pool.slice().sort((a, b) => risk(b) - risk(a)).slice(0, 20), true); };
+  $("#smart").onclick = () => { refitModels(); const B = byIdMap(); study(forYouIds(pool).map(id => B[id]), true); };
   $("#bmgo").onclick = () => { const b = bmCards(); if (b.length) study(b, true); else alert("No bookmarks yet. Cards you rate Again are bookmarked automatically, or tap the bookmark on any card."); };
+}
+
+/* adaptive session (ML.forYou in app/ml.js) */
+function forYouIds(pool) {
+  const M = store.get("mistakes", {}), now = NOW(), log = store.get("log", []), misses = [];
+  for (let k = log.length - 1; k >= 0 && now - log[k][1] < 7 * DAY && misses.length < 10; k--) if (log[k][2] === 0 && !misses.includes(log[k][0])) misses.push(log[k][0]);
+  const items = pool.map(c => { const s = st(c.id); return { id: c.id, due: isDue(c.id), recall: s ? recallNow(c.id) : 0, seen: !!s, mastered: mastered(c.id), p: pKnow(c), freq: c.freq || 1, risk: risk(c), mistakeAt: M[c.id] }; });
+  return ML.forYou(items, { n: 20, now, neighbours: NB, recentMisses: misses }).ids;
 }
 
 /* ---------- study ---------- */
@@ -575,6 +593,7 @@ function study(cards, srs) {
     setBm(e.c.id, r.bm);
     unlogReview(e.c, r.g, r.isNew);
     if (r.again && !r.again.rec) { const k = Q.indexOf(r.again); if (k > -1) { Q.splice(k, 1); if (k < i) i--; } }
+    (r.rel || []).forEach(en => { if (!en.rec) { const k = Q.indexOf(en); if (k > -1) { Q.splice(k, 1); if (k < i) i--; } } });
     e.rec = null;
   }
   const go = n => { i = n; window.scrollTo(0, 0); show(false, false); };
@@ -600,14 +619,14 @@ function study(cards, srs) {
         <button class="nav" id="fw" aria-label="Next card" ${i < Q.length - 1 ? "" : "disabled"}>${IC.right}</button></div>
       <div class="stage"><article class="card ${turn ? "turn-in" : ""}" id="card">
         <div class="cmeta"><span class="ty">${TYPE[c.type] || c.type}</span><span class="dot"></span><span>${c.spec}</span>
-          ${e.rec ? `<span class="dot"></span><span>rated ${GN[e.rec.g]}</span>` : rn !== null ? `<span class="dot"></span><span title="Predicted chance you remember this now">recall ${Math.round(100 * rn)}%</span>` : ""}
+          ${e.related ? `<span class="dot"></span><span>related</span>` : ""}${e.rec ? `<span class="dot"></span><span>rated ${GN[e.rec.g]}</span>` : rn !== null ? `<span class="dot"></span><span title="Predicted chance you remember this now">recall ${Math.round(100 * rn)}%</span>` : ""}
           <span class="freq" title="How often examined">${[1, 2, 3].map(n => `<i class="${n <= (c.freq || 1) ? "on" : ""}"></i>`).join("")}</span>
           <button class="bmk ${isBm(c.id) ? "on" : ""}" id="bmk" aria-label="Bookmark">${isBm(c.id) ? IC.bmOn : IC.bm}</button></div>
         <div class="q">${c.front}</div><div class="topic">${c.topic}</div>
         ${flipped ? `<div class="ans">${opts.typed !== undefined ? `<div class="yours"><span class="t">Your answer</span>${escapeHtml(opts.typed) || "<i>(blank)</i>"}</div>` : ""}<div class="model">${c.back}</div>
           ${marks.length ? `<div class="mk-h"><span>${opts.typed !== undefined ? "Auto-marked: check the ticks" : "Mark yourself"}</span><b id="score">${got.size} / ${marks.length}</b></div>
           <ul class="mp">${marks.map((m, k) => `<li data-k="${k}" class="${got.has(k) ? "got" : ""}" style="animation-delay:${80 + k * 70}ms"><span class="box">${IC.tick}</span><span>${m}</span></li>`).join("")}</ul>` : ""}
-          ${c.trap ? `<div class="trap"><span class="t">Examiners see this mistake</span>${c.trap}</div>` : ""}
+          ${c.trap ? `<div class="trap${opts.trapHit ? " hit" : ""}"><span class="t">${opts.trapHit ? "Check this common mistake: your answer looks close to it" : "Examiners see this mistake"}</span>${c.trap}</div>` : ""}
           ${c.img ? `<div class="fig"><img src="img/${c.img}.jpg" alt="" loading="lazy"></div>` : ""}
           <div class="src">${c.source || ""}</div></div>` : `<div id="typebox" class="hidden"><textarea id="typed" class="typed" rows="4" placeholder="Type your answer as you would in the exam"></textarea><div id="mstat" class="mstat"></div></div><div class="prompt" id="prompt">Answer in your head, then tap the card</div>`}
       </article></div>
@@ -631,7 +650,7 @@ function study(cards, srs) {
         const ans = $("#typed").value, stat = $("#mstat"); $("#tp").disabled = true;
         stat.textContent = EMB ? "Marking..." : "Getting the marking model ready (about 30 MB, only the first time)...";
         const ticks = await autoMark(c, ans, p => { if (p.status === "progress" && p.file && p.file.endsWith(".onnx")) stat.textContent = `Downloading the marking model: ${Math.round(p.progress)}% (only the first time)`; });
-        turnOver({ typed: ans, ticks: [...ticks] });
+        turnOver({ typed: ans, ticks: [...ticks], trapHit: !!(LASTSPOT && LASTSPOT.id === c.id && LASTSPOT.hit) });
       };
       return;
     }
@@ -643,7 +662,13 @@ function study(cards, srs) {
       const wasNew = !st(c.id), rec = { g, prev: S[c.id] ? Object.assign({}, S[c.id]) : null, bm: isBm(c.id), isNew: wasNew && srs, again: null };
       if (srs) { if (wasNew) bumpNew(); schedule(c.id, g); }
       logReview(c, g, wasNew && srs);
+      if (opts.trapHit && g <= 1) { const M = store.get("mistakes", {}); M[c.id] = NOW(); store.set("mistakes", M); }
       if (g === 0) { setBm(c.id, true); rec.again = { c, rec: null }; Q.splice(Math.min(Q.length, i + 4), 0, rec.again); }
+      if (g === 0 && srs) {   // related cards (ml/neighbours.py): fix the idea, not just the card
+        const inQ = new Set(Q.map(x => x.c.id)), B = byIdMap();
+        (NB[c.id] || []).map(id => B[id]).filter(x => x && !inQ.has(x.id) && !mastered(x.id) && !(recallNow(x.id) >= 0.9)).slice(0, 2)
+          .forEach((x, k) => { const en = { c: x, rec: null, related: true }; Q.splice(Math.min(Q.length, i + 5 + k), 0, en); (rec.rel = rec.rel || []).push(en); });
+      }
       e.rec = rec; advance();
     };
     let chosen = null;
@@ -735,14 +760,35 @@ function readyBlock(sub) {
   const areas = areasOf(sub), topics = [];
   areas.forEach(a => topicsOf(a).forEach(t => { const cs = sub.filter(c => c.area === a && c.topic === t); topics.push({ t, a, r: readiness(cs), n: cs.length }); }));
   const weakest = topics.slice().sort((x, y) => x.r - y.r).slice(0, 5), all = readiness(sub), f = P.fsrs || {};
-  const model = f.w ? `Personalised to your own reviews: prediction error (log loss) ${f.lossOwn.toFixed(3)}, against ${f.lossDefault.toFixed(3)} for the general model, over ${f.n} spaced reviews.`
+  const model = f.w ? `Memory model personalised to you: on your most recent ${f.nTest} reviews (held back while fitting) its prediction error is ${f.lossOwn.toFixed(3)}, against ${f.lossDefault.toFixed(3)} for the general model.`
+    : f.lossOwn ? `Using the general FSRS memory model: a version fitted to you did not predict your recent reviews better (${f.lossOwn.toFixed(3)} vs ${f.lossDefault.toFixed(3)}), so it was not used.`
     : `Using the general FSRS memory model. It personalises itself after 100 reviews spaced a day or more apart (${f.n || 0} so far).`;
   return `<div class="chart"><h2 class="h2">Exam readiness</h2><div class="tip">Predicted share of marks if these cards were examined today, weighted by how often AQA asks them.</div>
     <div class="ready"><b>${Math.round(100 * all)}%</b><span>${P.subject} overall</span></div>
     ${areas.map(a => { const cs = sub.filter(c => c.area === a); const r = readiness(cs); return `<div class="tb ah"><span class="nm">${a}</span><span class="tr"><i style="width:0"></i><i style="width:${100 * r}%"></i></span><span class="pc">${Math.round(100 * r)}%</span></div>`; }).join("")}
     <h3 class="h3">Weakest topics</h3>
     ${weakest.map(x => `<div class="tb"><span class="nm">${x.t}<small style="display:block;color:var(--ink3)">${x.a}</small></span><span class="tr"><i style="width:0"></i><i style="width:${100 * x.r}%;background:var(--again)"></i></span><span class="pc">${Math.round(100 * x.r)}%</span></div>`).join("")}
-    <p class="note" style="margin-top:12px">${model} Cards you have not studied yet are predicted from your first attempts on similar cards (a logistic regression trained on this device).</p></div>`;
+    <p class="note" style="margin-top:12px">${model} Cards you have not studied yet are predicted by a knowledge-tracing model trained on this device from your first attempts and recent practice in each topic.</p></div>`;
+}
+function planBlock(sub) {
+  const ex = P.exam || {}, target = ex.target || 0.8;
+  let body = `<p class="note">Add the exam date to see how many cards a day keep you on track.</p>`;
+  if (ex.date) {
+    const exT = new Date(ex.date + "T09:00").getTime(), days = Math.ceil((exT - NOW()) / DAY);
+    if (days < 1) body = `<p class="note">That date has passed. Pick the next exam.</p>`;
+    else {
+      if (!WEAK) fitWeak();
+      const items = sub.map(c => ({ id: c.id, weight: examWeight(c), state: S[c.id] ? Object.assign({}, migrate(S[c.id]), { due: S[c.id].due }) : null, pUnseen: pKnow(c) }));
+      const pl = ML.planFor(items, W(), NOW(), exT, target), when = new Date(exT).toLocaleDateString(undefined, { day: "numeric", month: "short" });
+      body = `<div class="ready"><b>${pl.perDay || "150+"}</b><span>cards a day to reach ${Math.round(100 * target)}% by ${when} (${days} days)</span></div>
+        ${pl.curve.map(([n, r]) => `<div class="tb"><span class="nm"${n === pl.perDay ? ' style="color:var(--acc)"' : ""}>${n} a day</span><span class="tr"><i style="width:0"></i><i style="width:${100 * r}%${n === pl.perDay ? "" : ";opacity:.55"}"></i></span><span class="pc">${Math.round(100 * r)}%</span></div>`).join("")}
+        ${pl.perDay ? "" : `<p class="note" style="margin-top:10px">Even 150 a day falls short: lower the target or focus on the most-examined cards.</p>`}`;
+    }
+  }
+  return `<div class="chart"><h2 class="h2">Exam plan</h2><div class="tip">Runs your memory model forward to exam day for each daily workload: due reviews first, then new cards in order of risk.</div>
+    <div class="opt"><span>Exam date</span><input type="date" id="exd" value="${ex.date || ""}"></div>
+    <div class="opt"><span>Target readiness</span><select id="ext">${[0.6, 0.7, 0.8, 0.9].map(t => `<option value="${t}" ${t === target ? "selected" : ""}>${100 * t}%</option>`).join("")}</select></div>
+    ${body}</div>`;
 }
 function progress() {
   const s = P.subject, sub = subjectCards(), SN = store.get("snap", {});
@@ -766,6 +812,7 @@ function progress() {
     <div class="tiles"><div><b>${seen}<span style="display:inline;font-size:15px;color:var(--ink3)"> / ${sub.length}</span></b><span>cards seen</span></div>
       <div><b>${wr ? Math.round(100 * wc / wr) + "%" : "–"}</b><span>right, 7 days</span></div><div><b>${mast}</b><span>mastered</span></div></div>
     ${readyBlock(sub)}
+    ${planBlock(sub)}
     <div class="cgrid"><div class="chart"><h2 class="h2">Reviews per day</h2><div class="tip">Last 30 days. Tap a bar.</div>${c1.svg}</div>
     <div class="chart"><h2 class="h2">Cards learned</h2><div class="legend"><span><i style="background:var(--s1)"></i>seen</span><span><i style="background:var(--s2)"></i>mastered</span></div><div class="tip">Tap the chart for any day.</div>${c2.svg}</div>
     <div class="chart"><h2 class="h2">Coming up</h2><div class="tip">Cards due over the next 14 days. Tap a bar.</div>${c3.svg}</div>
@@ -774,10 +821,12 @@ function progress() {
     <p class="fine">A card counts as mastered once its next review is three weeks or more away.</p></section>`;
   bindSubj(); [c1, c2, c3].forEach(c => c.bind());
   $("#share").onclick = shareReport;
+  $("#exd").onchange = e => { P.exam = Object.assign({}, P.exam, { date: e.target.value }); save(); progress(); };
+  $("#ext").onchange = e => { P.exam = Object.assign({}, P.exam, { target: +e.target.value }); save(); progress(); };
 }
 
 /* ---------- keep, back up, restore, report ---------- */
-const KEYS = ["srs", "hist", "snap", "bm", "prefs", "newcount", "log"];
+const KEYS = ["srs", "hist", "snap", "bm", "prefs", "newcount", "log", "markEx", "mistakes"];
 async function saveFile(name, text, type) {
   const file = new File([text], name, { type });
   if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], title: name }); return; } catch (e) { if (e.name === "AbortError") return; } }

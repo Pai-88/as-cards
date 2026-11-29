@@ -11,6 +11,8 @@ Code and data for Recall's on-device models. Results, protocol and limits are in
 | `features.py` | Auto-marker features, computed exactly as `app/index.html` computes them on the phone |
 | `data/answers.jsonl` | 1,000 labelled typed answers (see below) |
 | `data/sample_cards.json` | The 250 cards those answers belong to |
+| `spotter.py` | Mistake spotter: features, threshold choice on development cards, one test scoring (`reports/spotter_rule.json`) |
+| `neighbours.py` | Related cards: writes `app/neighbours.json` and a proxy check (`reports/neighbours_eval.json`) |
 | `simulate.mjs` | Seeded simulated learner used to test the memory and weak-spot models before real review data exists |
 | `evaluate_sim.mjs` | Evaluates FSRS and knowledge tracing on simulated learners; writes `reports/simulated_eval.json` |
 | `reports/` | Saved evaluation outputs |

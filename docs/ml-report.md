@@ -1,12 +1,16 @@
 # Recall: machine-learning report
 
-Recall uses machine learning in three places, all on the phone (no server, nothing leaves the device):
+Recall uses machine learning in seven places, all on the phone (no server, nothing leaves the device):
 
 | Model | Job in the app | Status | Evaluated on | Headline result |
 |---|---|---|---|---|
 | Auto-marker | Ticks the mark points a typed answer earns | **Live** (`app/marker.json`) | 2,644 labelled (answer, mark point) pairs, test set touched once | Hard-answer ROC-AUC 0.835; 90% of ticks correct; wrong ticks 6.7% vs 14.4% for the old rule |
-| Memory model (FSRS-4.5) | Predicts recall probability and schedules reviews | Live in a simpler form; evaluated version in `app/ml.js` | Simulated learners, temporal hold-out | Personalising cuts calibration error from 0.104 to 0.045 |
-| Weak-spot predictor (knowledge tracing) | Predicts success on cards not yet seen | Live in a simpler form; evaluated version in `app/ml.js` | Simulated learners, temporal hold-out | AUC 0.633 against an oracle ceiling of 0.649 |
+| Memory model (FSRS-4.5) | Predicts recall probability and schedules reviews | **Live** (`ML.fitFSRS`) | Simulated learners, temporal hold-out | Personalising cuts calibration error from 0.104 to 0.045 |
+| Weak-spot predictor (knowledge tracing) | Predicts success on cards not yet seen | **Live** (`ML.fitKT`) | Simulated learners, temporal hold-out | AUC 0.633 against an oracle ceiling of 0.649 |
+| Exam planner | Cards a day needed to reach a target by the exam | **Live** (Progress) | Unit tests; simulation of the two models above | Readiness rises with workload when time is short |
+| Mistake spotter | Highlights the examiner trap when a typed answer matches it | **Live** | 600 labelled answers, test cards scored once | Catches 33% of misconception answers; flags 6% of strong ones (2 of 33) |
+| Related cards | Queues the closest cards in meaning after a miss | **Live** (`app/neighbours.json`) | Proxy: shared specification sub-topic | 68% of neighbours share the sub-topic vs 10% at random |
+| "For you" session | Picks an adaptive 20-card session from the models above | **Live** (Today) | Unit tests of its ordering rules | Harder new cards as mastery rises |
 
 Read the limits section before quoting any number: the auto-marker data is AI-written and AI-labelled, and the two
 scheduling models have only been tested on simulated learners.
@@ -163,10 +167,11 @@ equation operators; no pre-ticks on method-only calculation mark points.
 after every review by the FSRS-4.5 equations; recall probability after t days is (1 + 19t / 81S)^-0.5. The review is
 scheduled when predicted recall falls to 0.9.
 
-**What is live.** `app/index.html` (`fitMemory`) personalises the 17 default weights by a coordinate search on log
-loss over the student's own review log, and keeps the defaults unless the personal fit is better. The evaluated
-version, `ML.fitFSRS` in `app/ml.js` (Adam on central-difference gradients, L2 pull towards the defaults), is not
-yet wired into the app; replacing `fitMemory` with it is the next app change.
+**What is live.** Once there are 100 reviews spaced at least half a day apart, `fitMemory` runs `ML.fitFSRS` (Adam on
+central-difference gradients of log loss, L2 pull towards the defaults) on the first 80% of his review timeline and
+scores it against the general model on the last 20%. The personal weights are used only if they predict those later
+reviews better, and are then refitted on everything. It reruns every 20 reviews, after the screen has drawn (about
+0.7 s for 2,000 reviews in a desktop browser). The Progress screen shows both held-out losses.
 
 **Evaluation (`node ml/evaluate_sim.mjs`).** No real review log exists yet, so the models are tested on simulated
 learners (`ml/simulate.mjs`): the Chemistry deck (581 cards), 90 days, 40 reviews and 12 new cards a day, a learner
@@ -191,9 +196,10 @@ answer length, card type) and practice history in windows of 1, 7, 30 days and a
 same topic and area), a DAS3H-style logistic model (`ML.fitKT`). The app uses this for cards the student has not seen;
 seen cards use the memory model.
 
-**What is live.** `app/index.html` (`fitWeak`) is a simpler logistic regression (exam frequency, mark count, card
-type, smoothed topic success rate), fitted once there are 30 first attempts. `ML.fitKT` is the evaluated version, not
-yet wired in.
+**What is live.** After 30 first attempts, `fitWeak` fits `ML.fitKT` on his first attempts and predicts every unseen
+card; before that it falls back to a smoothed per-topic success rate. On a simulated two-month history in the browser it
+learned that calculation cards are harder (predicted 0.25 success for new calculation cards against 0.58 for the rest,
+matching the simulator's built-in difficulty).
 
 | Study order | Model | Log loss | AUC | Oracle AUC |
 |---|---|---|---|---|
@@ -208,12 +214,63 @@ a distribution shift the model handles less well. Test sets are small (117 first
 
 ## 4. Exam planner
 
-`ML.simulatePlan` and `ML.planFor` replay FSRS forward to exam day for a given number of cards a day (due reviews
-first, then unseen cards in risk order) and report the smallest daily workload that reaches a target readiness. It is
-unit-tested (`tests/ml.test.mjs`: when time is short, more cards a day gives higher predicted readiness) but has no
-screen in the app yet.
+`ML.simulatePlan` and `ML.planFor` replay FSRS forward to exam day for each daily workload (5 to 150 cards: due reviews
+first, then unseen cards in risk order) and report the smallest workload that reaches the target readiness. Outcomes
+are simulated rather than assumed: each review succeeds with the model's own predicted recall (an unseen card with its
+knowledge-tracing prediction) and a miss returns the next day, averaged over three seeded runs. An earlier version that
+assumed every review was answered correctly said 15 cards a day reached 95% on a simulated history; with simulated
+outcomes the same history needs 30 a day for 80%. On the Progress screen he enters the exam date and a target (60 to
+90%). Limits: it ignores days off, and its accuracy is only as good as the two models it replays.
 
-## 5. Reproduce
+## 5. Mistake spotter (`ml/spotter.py`)
+
+**What it does.** For a typed answer it measures, with the same MiniLM embeddings, how close the closest clause is to
+the card's examiner trap (`trap_sim`) and to the model answer (`back_sim`). It flags the answer when it is on topic,
+close to the trap, and at least as close to the trap as to the right answer. The trap box on the card back is then
+outlined and headed "Check this common mistake: your answer looks close to it". A caught mistake is saved only if he
+then rates the card Again or Hard, and feeds the "For you" session for 14 days.
+
+**Protocol.** 600 answers to the 150 sample cards that have a trap. Labels are noisy: answers written as misconceptions
+count as positives, strong answers as clean negatives. The contract allowed at most 2% of strong answers to be flagged.
+Three thresholds were chosen by grid search on the development cards (the marker's train and validation cards) to
+maximise F1 on misconception answers, then scored once on the test cards.
+
+| | Development cards (468 answers) | Test cards (132 answers, scored once) |
+|---|---|---|
+| Misconception answers flagged | {d['misconception_flagged']:.0%} | {t['misconception_flagged']:.0%} |
+| Partial answers flagged | {d['partial_flagged']:.0%} | {t['partial_flagged']:.0%} |
+| Vague answers flagged | {d['vague_flagged']:.0%} | {t['vague_flagged']:.0%} |
+| Strong answers flagged | {d['strong_flagged']:.1%} | **{t['strong_flagged']:.1%}** (2 of 33; contract was 2%) |
+| Flags that are misconception answers | {d['precision_vs_kind']:.0%} | {t['precision_vs_kind']:.0%} |
+
+The test missed the 2% limit. Both false flags were correct answers to cards whose trap is written as advice ("use the
+mass of 2 mol ethanol, not 1 mol"; "the name or formula of the acid must be correct"), so a correct answer sits close
+to the trap text. The thresholds were not retuned on the test. Because of that failure mode, the flag is worded as a
+check rather than an accusation and never changes the marks or the grade. Most misconception answers are not caught:
+many make a different mistake from the one the examiners' report lists.
+
+## 6. Related cards (`ml/neighbours.py`)
+
+Each card is embedded (question plus model answer, one at a time so batch padding cannot change the int8 result) and
+its 5 nearest cards in the same subject are stored in `app/neighbours.json` (108 KB, cached offline). When he rates a
+card Again in a spaced session, the two closest neighbours that are not mastered and not already at 90% or higher
+predicted recall are added a few cards later, tagged "related"; re-rating the card removes them again.
+
+There are no labels for "related", so the check is a proxy over all 1,208 cards: {nb['same_subtopic']:.0%} of neighbours share
+the card's specification sub-topic (against {nb['rand_subtopic']:.0%} for random cards of the same subject) and {nb['same_area']:.0%} share its area
+(against {nb['rand_area']:.0%}). `tools/build.py --check` fails if a card has no entry, so the file is rebuilt with the card bank.
+
+## 7. "For you" session (`ML.forYou`)
+
+Replaces the old risk-ranked Smart session on the Today screen. It fills 20 slots in this order: due cards with the
+lowest predicted recall (at most half), mistakes the spotter caught in the last 14 days, related cards of his misses in
+the last 7 days, new cards whose predicted success is closest to a target, and finally the riskiest remaining cards.
+The target for new cards falls from 0.85 to 0.60 as the share of mastered cards rises, so a stronger student is given
+harder new cards. Unit tests check the ordering, the 14-day window, the related-card filters and that the target falls
+with mastery. It is a rule built on the models above, not a trained model, and has not been evaluated against learning
+outcomes.
+
+## 8. Reproduce
 
 ```bash
 python3 ml/get_model.py                 # download and hash-check the MiniLM ONNX files into ml/model/
@@ -223,15 +280,18 @@ python3 ml_pipeline/03_model.py         # steps 9 to 12: baselines, nested CV, f
 python3 ml_pipeline/04_eval.py errors   # step 13
 python3 ml_pipeline/04_eval.py export   # step 15: writes app/marker.json
 node ml/evaluate_sim.mjs                # FSRS and knowledge tracing on simulated learners
+python3 ml/spotter.py features && python3 ml/spotter.py select   # mistake spotter thresholds (development cards)
+python3 ml/neighbours.py                # related cards: app/neighbours.json + proxy check
 node --test tests/ml.test.mjs
 ```
 
 `04_eval.py test` (step 14) is deliberately not listed: the guard refuses a second scoring of the test set.
 
-## 6. Limits
+## 9. Limits
 
 - Auto-marker data is synthetic: AI-written answers, labelled by one AI examiner. The numbers show the marker learns
   that marking standard on unseen cards; accuracy on real students is unknown until real answers are labelled. The
   student's own confirmed ticks are collected for exactly that.
 - The memory and weak-spot results come from a simulator built for this project; real learners are noisier.
-- The live app still runs the simpler memory and weak-spot fits; the evaluated versions are in `app/ml.js`.
+- The mistake spotter missed its own false-alarm target on the test cards (6% of strong answers, 2 of 33).
+- The planner and the "For you" session are built on models evaluated only on simulated learners.

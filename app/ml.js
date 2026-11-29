@@ -8,6 +8,8 @@
  *    with on-device human-in-the-loop fine-tuning from the student's corrections.
  * 4. Exam planner: simulates the review schedule up to the exam date and finds the daily workload that reaches a
  *    target readiness.
+ * 5. "For you" picker: an adaptive session from due cards, caught mistakes, related cards and new cards at the
+ *    right difficulty.
  */
 (function (root) {
   "use strict";
@@ -159,22 +161,31 @@
   /* ---------------- 4. exam planner ---------------- */
   /**
    * Expected readiness on exam day if `perDay` cards are studied each day: due reviews first, then new cards in
-   * risk order. Seen cards end at FSRS retrievability; unseen cards at the knowledge-tracing prediction.
+   * risk order, with each review's success drawn from the model's own prediction (averaged over seeded runs).
+   * Seen cards end at FSRS retrievability; unseen cards at the knowledge-tracing prediction.
    * cards: [{id, weight, state|null, pUnseen}]
    */
-  function simulatePlan(cards, w, now, examTime, perDay) {
+  function simulatePlan(cards, w, now, examTime, perDay, runs = 3) {
     const days = Math.max(0, Math.floor((examTime - now) / DAY));
-    const st = new Map(cards.map(c => [c.id, c.state ? Object.assign({}, c.state) : null]));
-    const queue = cards.filter(c => !c.state).sort((a, b) => (1 - b.pUnseen) * b.weight - (1 - a.pUnseen) * a.weight);
-    let qi = 0;
-    for (let d = 0; d < days; d++) {
-      const t = now + d * DAY; let cap = perDay;
-      for (const c of cards) { const s = st.get(c.id); if (cap > 0 && s && s.due <= t) { const n = fsrsStep(s, 3, t, w); n.due = t + ivOf(n.s) * DAY; st.set(c.id, n); cap--; } }
-      while (cap > 0 && qi < queue.length) { const c = queue[qi++]; const n = fsrsStep(null, 3, t, w); n.due = t + ivOf(n.s) * DAY; st.set(c.id, n); cap--; }
+    let total = 0;
+    for (let run = 0; run < runs; run++) {
+      // outcomes are simulated, not assumed: a review succeeds with the model's own predicted recall (a new card with
+      // its knowledge-tracing prediction); a miss is rated Again and comes back the next day. Seeded, so repeatable.
+      let seed = 1 + run * 7919; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+      const st = new Map(cards.map(c => [c.id, c.state ? Object.assign({}, c.state) : null]));
+      const queue = cards.filter(c => !c.state).sort((a, b) => (1 - b.pUnseen) * b.weight - (1 - a.pUnseen) * a.weight);
+      let qi = 0;
+      const review = (c, s, t, p) => { const ok = rnd() < p; const n = fsrsStep(s, ok ? 3 : 1, t, w); n.due = t + (ok ? ivOf(n.s) : 1) * DAY; st.set(c.id, n); };
+      for (let d = 0; d < days; d++) {
+        const t = now + d * DAY; let cap = perDay;
+        for (const c of cards) { const s = st.get(c.id); if (cap > 0 && s && s.due <= t) { review(c, s, t, retr((t - s.last) / DAY, s.s)); cap--; } }
+        while (cap > 0 && qi < queue.length) { const c = queue[qi++]; review(c, null, t, c.pUnseen); cap--; }
+      }
+      let a = 0, b = 0;
+      for (const c of cards) { const s = st.get(c.id); const p = s ? retr((examTime - s.last) / DAY, s.s) : c.pUnseen; a += p * c.weight; b += c.weight; }
+      total += b ? a / b : 0;
     }
-    let a = 0, b = 0;
-    for (const c of cards) { const s = st.get(c.id); const p = s ? retr((examTime - s.last) / DAY, s.s) : c.pUnseen; a += p * c.weight; b += c.weight; }
-    return b ? a / b : 0;
+    return total / runs;
   }
   function planFor(cards, w, now, examTime, target) {
     const curve = [5, 10, 15, 20, 30, 40, 60, 80, 100, 150].map(n => [n, simulatePlan(cards, w, now, examTime, n)]);
@@ -182,8 +193,31 @@
     return { curve, perDay: hit ? hit[0] : null };
   }
 
+  /* ---------------- 5. "For you" session picker ---------------- */
+  /**
+   * Picks the next n cards for an adaptive session. items: [{id, due, recall, seen, mastered, p, freq, risk, mistakeAt}]
+   * (recall = FSRS recall now for seen cards; p = predicted first-attempt success for unseen cards; mistakeAt = time the
+   * mistake spotter last caught a trap he then rated Again or Hard). recentMisses: card ids he rated Again lately.
+   * Order: due cards with the lowest recall (up to half), recent mistakes, neighbours of recent misses (not mastered,
+   * recall below 0.9),
+   * then new cards whose predicted success is closest to a target that falls from 0.85 to 0.60 as mastery rises
+   * (harder new cards as he gets stronger), then the riskiest remaining cards.
+   */
+  function forYou(items, { n = 20, now = Date.now(), neighbours = {}, recentMisses = [], mistakeDays = 14 } = {}) {
+    const byId = new Map(items.map(x => [x.id, x])), picked = [], why = {}, has = new Set();
+    const add = (x, reason) => { if (x && !has.has(x.id) && picked.length < n) { has.add(x.id); picked.push(x.id); why[x.id] = reason; } };
+    items.filter(x => x.due).sort((a, b) => a.recall - b.recall).slice(0, Math.ceil(n / 2)).forEach(x => add(x, "due"));
+    items.filter(x => x.mistakeAt && now - x.mistakeAt < mistakeDays * DAY).sort((a, b) => a.mistakeAt - b.mistakeAt).forEach(x => add(x, "mistake"));
+    recentMisses.forEach(id => (neighbours[id] || []).map(j => byId.get(j)).filter(x => x && !x.mastered && !(x.seen && x.recall >= 0.9)).slice(0, 2).forEach(x => add(x, "related")));
+    const mastery = items.length ? items.filter(x => x.mastered).length / items.length : 0;
+    const target = 0.85 - 0.25 * Math.min(1, 2 * mastery);
+    items.filter(x => !x.seen).map(x => [x, Math.abs(x.p - target) - 0.03 * (x.freq || 1)]).sort((a, b) => a[1] - b[1]).forEach(([x]) => add(x, "new"));
+    items.slice().sort((a, b) => b.risk - a.risk).forEach(x => add(x, "risk"));
+    return { ids: picked, why, target };
+  }
+
   const api = { DAY, W_DEF, retr, ivOf, fsrsStep, byCard, fsrsPredict, fsrsMetrics, fitFSRS, evaluateFSRS,
     TYPES, itemFeatures, historyFeatures, ktFeatures, ktRows, fitLogistic, fitKT, predictKT, evaluateKT, markerProb, tuneMarker,
-    simulatePlan, planFor, logLoss, auc, binnedRmse, sigmoid, dot, clamp };
+    simulatePlan, planFor, forYou, logLoss, auc, binnedRmse, sigmoid, dot, clamp };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.ML = api;
 })(typeof self !== "undefined" ? self : this);
