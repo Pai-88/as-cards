@@ -235,6 +235,7 @@ sub,sup{font-size:.7em;line-height:0}
 <nav class="tabs" id="tabs"></nav>
 <script>
 "use strict";
+const VERSION = "29 Nov 15:16";
 const $ = (s, el = document) => el.querySelector(s);
 const DAY = 864e5, NOW = () => Date.now();
 const store = {
@@ -381,7 +382,7 @@ function home() {
     <div class="opt"><span>Restore from a backup file</span><button class="link" id="rs">Restore</button><input type="file" id="rsf" accept=".json,application/json" hidden></div>
     <div class="opt"><span>Reset ${P.subject} progress</span><button class="link" id="reset" style="color:var(--again)">Reset</button></div>
   </details>
-  <p class="fine">Built from the AQA specification, past-paper mark schemes and examiners' reports. Questions are paraphrased; answers are not official AQA mark schemes. Works offline; progress stays on this device.</p>
+  <p class="fine">Built from the AQA specification, past-paper mark schemes and examiners' reports. Questions are paraphrased; answers are not official AQA mark schemes. Works offline; progress stays on this device.<br><span id="ver"></span></p>
   </div></div></section>`;
   bindSubj();
   document.querySelectorAll(".arow").forEach(b => b.onclick = () => { const k = selKey(b.dataset.a); P.sel[k] = !P.sel[k]; if (!P.sel[k]) delete P.topics[k]; save(); home(); });
@@ -390,6 +391,7 @@ function home() {
   $("#hf2").onclick = tog;
   $("#goal").onchange = e => { P.goal = +e.target.value; save(); home(); };
   $("#npd").onchange = e => { P.newPerDay = +e.target.value; save(); home(); };
+  if (window.caches) caches.keys().then(k => { const v = k.find(x => x.startsWith("recall-")); if (v && $("#ver")) $("#ver").textContent = "Version " + VERSION + " (" + v.slice(7, 13) + ")"; });
   $("#bk").onclick = backup;
   $("#rs").onclick = () => $("#rsf").click();
   $("#rsf").onchange = e => restore(e.target.files[0]);
