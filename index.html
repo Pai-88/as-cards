@@ -409,7 +409,7 @@ function study(queue, srs) {
     setBm(r.c.id, r.bm);
     if (r.counted) unlogReview(r.c, r.g, r.isNew);
     if (r.ins >= 0) { const k = queue.lastIndexOf(r.c); if (k > r.i) queue.splice(k, 1); }
-    i = r.i; window.scrollTo(0, 0); show(true, true, r.g);
+    i = r.i; window.scrollTo(0, 0); show(false, false);
   }
   function skip() {
     if (i >= queue.length - 1) return;
