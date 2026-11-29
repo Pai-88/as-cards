@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>AS Cards</title>
+<meta name="description" content="AQA AS Biology and Chemistry flashcards built from the specification, mark schemes and examiner reports.">
+<meta name="theme-color" content="#12110f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="AS Cards">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{
+  --bg:oklch(0.155 0.006 70);
+  --raise:oklch(0.195 0.007 70);
+  --raise2:oklch(0.235 0.008 70);
+  --hair:oklch(0.30 0.008 70);
+  --ink:oklch(0.955 0.008 85);
+  --ink2:oklch(0.76 0.012 80);
+  --ink3:oklch(0.56 0.012 75);
+  --chem:oklch(0.79 0.115 62);
+  --bio:oklch(0.80 0.095 152);
+  --acc:var(--chem);
+  --acc-ink:oklch(0.22 0.04 62);
+  --again:oklch(0.70 0.15 32);
+  --hard:oklch(0.80 0.12 78);
+  --good:oklch(0.80 0.10 152);
+  --easy:oklch(0.78 0.08 240);
+  --s1:#3987e5; --s2:#d95926;
+  --serif:ui-serif,"New York","Iowan Old Style",Charter,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;
+  --round:ui-rounded,"SF Pro Rounded",-apple-system,system-ui,sans-serif;
+  --st:env(safe-area-inset-top);--sb:env(safe-area-inset-bottom);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+body.bio{--acc:var(--bio);--acc-ink:oklch(0.22 0.04 152)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased;overscroll-behavior-y:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.view{max-width:620px;margin:0 auto;padding:calc(var(--st) + 22px) 20px calc(var(--sb) + 104px);animation:in .42s var(--ease) both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.eyebrow{font:600 12px/1 var(--round);letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}
+.title{font:600 34px/1.08 var(--serif);letter-spacing:-.015em;margin:10px 0 0}
+.title em{font-style:italic;color:var(--acc)}
+.lede{color:var(--ink2);margin:8px 0 0;font-size:15px}
+.subj{display:flex;gap:22px;margin:22px 0 26px;border-bottom:1px solid var(--hair)}
+.subj button{font:600 17px/1 var(--serif);color:var(--ink3);padding:0 0 12px;position:relative;transition:color .2s}
+.subj button.on{color:var(--ink)}
+.subj button.on:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--acc);border-radius:2px}
+.subj small{font:500 12px var(--round);color:var(--ink3);margin-left:6px}
+.today{display:grid;grid-template-columns:132px 1fr;gap:22px;align-items:center}
+.ring{position:relative;width:132px;height:132px}
+.ring svg{transform:rotate(-90deg)}
+.ring .c{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.ring .c b{font:600 34px/1 var(--round);letter-spacing:-.02em}
+.ring .c span{font:500 11px/1.3 var(--round);color:var(--ink3);letter-spacing:.06em;text-transform:uppercase;margin-top:4px}
+.nums{display:flex;flex-direction:column;gap:12px}
+.num{display:flex;align-items:baseline;gap:10px}
+.num b{font:600 26px/1 var(--round);min-width:46px;letter-spacing:-.02em}
+.num span{color:var(--ink2);font-size:14px}
+.cta{display:flex;align-items:center;justify-content:space-between;width:100%;margin:28px 0 12px;padding:18px 20px;border-radius:18px;background:var(--acc);color:var(--acc-ink);font:650 17px var(--sans);transition:transform .15s var(--ease)}
+.cta:active{transform:scale(.985)}
+.cta svg{width:22px;height:22px}
+.quiet{display:flex;gap:18px;margin-bottom:34px}
+.rows{margin:6px 0 38px;border-radius:16px;background:var(--raise);overflow:hidden}
+.rowb{display:flex;align-items:center;gap:14px;width:100%;padding:15px 16px;text-align:left;font:500 16px var(--sans)}
+.rowb+.rowb{border-top:1px solid var(--hair)}
+.rowb .ic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:color-mix(in oklch,var(--acc) 18%,var(--raise2));color:var(--acc);flex:none}
+.rowb .ic svg{width:17px;height:17px}
+.rowb .lbl{flex:1}
+.rowb .val{font:500 15px var(--round);color:var(--ink3)}
+.rowb .chev{width:8px;height:13px;color:var(--ink3);flex:none}
+.rowb:active{background:var(--raise2)}
+.link{font:600 15px var(--sans);color:var(--acc)}
+.link.dim{color:var(--ink2)}
+.h2{font:600 21px/1.2 var(--serif);margin:0 0 4px}
+.note{color:var(--ink3);font-size:13px;margin:0 0 14px}
+.area{border-top:1px solid var(--hair)}
+.area:last-of-type{border-bottom:1px solid var(--hair)}
+.arow{display:flex;align-items:center;gap:14px;width:100%;padding:16px 2px;text-align:left}
+.tick{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--ink3);flex:none;display:grid;place-items:center;transition:.2s}
+.area.sel .tick{background:var(--acc);border-color:var(--acc)}
+.tick svg{width:12px;height:12px;opacity:0;stroke:var(--acc-ink)}
+.area.sel .tick svg{opacity:1}
+.aname{flex:1;font:500 17px var(--sans)}
+.ameta{font:500 13px var(--round);color:var(--ink3);text-align:right}
+.hairbar{height:2px;background:var(--raise2);border-radius:2px;margin-top:8px;overflow:hidden;position:relative}
+.hairbar i{position:absolute;left:0;top:0;bottom:0;background:var(--acc);opacity:.45}
+.hairbar i+i{opacity:1}
+.chips{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s var(--ease)}
+.area.sel .chips{grid-template-rows:1fr}
+.chips>div{overflow:hidden;display:flex;flex-wrap:wrap;gap:7px;padding-left:36px}
+.area.sel .chips>div{padding-bottom:16px}
+.chip{font:500 13px var(--sans);padding:7px 11px;border-radius:999px;background:var(--raise);color:var(--ink2);border:1px solid var(--hair)}
+.chip.on{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+details.set{margin-top:30px}
+details.set summary{list-style:none;font:600 15px var(--sans);color:var(--ink2);cursor:pointer;padding:6px 0}
+details.set summary::-webkit-details-marker{display:none}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--hair);font-size:15px}
+.opt select{background:var(--raise);color:var(--ink);border:1px solid var(--hair);border-radius:10px;padding:7px 10px;font:inherit}
+.sw{width:50px;height:30px;border-radius:15px;background:var(--raise2);position:relative;transition:.25s var(--ease);flex:none}
+.sw:after{content:"";position:absolute;width:26px;height:26px;border-radius:50%;background:var(--ink);top:2px;left:2px;transition:.25s var(--ease)}
+.sw.on{background:var(--acc)} .sw.on:after{left:22px}
+.fine{color:var(--ink3);font-size:12px;line-height:1.6;margin-top:28px}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:8px 10px calc(var(--sb) + 6px);display:flex;justify-content:space-around;
+  background:color-mix(in oklch,var(--bg) 82%,transparent);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-top:1px solid var(--hair)}
+.tabs button{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:76px;padding:4px 0;color:var(--ink3);font:500 11px var(--round);letter-spacing:.02em}
+.tabs button.on{color:var(--acc)}
+.tabs svg{width:25px;height:25px}
+.sv{padding-bottom:calc(var(--sb) + 30px)}
+.bar{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.close{width:34px;height:34px;border-radius:50%;background:var(--raise);display:grid;place-items:center;color:var(--ink2)}
+.close svg{width:14px;height:14px}
+.track{flex:1;height:3px;border-radius:2px;background:var(--raise2);overflow:hidden}
+.track i{display:block;height:100%;background:var(--acc);transition:width .4s var(--ease)}
+.count{font:500 13px var(--round);color:var(--ink3);min-width:52px;text-align:right}
+.stage{perspective:1400px}
+.card{background:var(--raise);border-radius:24px;padding:24px 22px 22px;min-height:58vh;display:flex;flex-direction:column;position:relative;
+  box-shadow:0 1px 0 oklch(1 0 0 / .05) inset,0 30px 60px -30px oklch(0 0 0 / .7);transform-origin:50% 50%;will-change:transform;touch-action:pan-y}
+.card.turn-out{transition:transform .17s cubic-bezier(.55,0,1,.45),opacity .17s;transform:rotateY(80deg);opacity:.4}
+.card.turn-in{animation:turnin .34s var(--ease) both}
+@keyframes turnin{from{transform:rotateY(-80deg);opacity:.4}to{transform:none;opacity:1}}
+.cmeta{display:flex;align-items:center;gap:10px;font:500 12px var(--round);color:var(--ink3);letter-spacing:.03em}
+.cmeta .ty{color:var(--acc);font-weight:600;text-transform:uppercase;letter-spacing:.1em}
+.cmeta .dot{width:3px;height:3px;border-radius:50%;background:var(--ink3)}
+.freq{margin-left:auto;display:flex;gap:3px}
+.bmk{width:34px;height:34px;margin:-8px -8px -8px 4px;display:grid;place-items:center;color:var(--ink3);border-radius:50%;transition:color .2s,transform .15s}
+.bmk svg{width:20px;height:20px}
+.bmk.on{color:var(--acc)}
+.bmk:active{transform:scale(.85)}
+.fchip{display:inline-flex;align-items:center;gap:6px;margin:0 0 10px}
+.fchip svg{width:14px;height:14px}
+.freq i{width:6px;height:6px;border-radius:50%;background:var(--raise2)}
+.freq i.on{background:var(--acc)}
+.q{font:500 23px/1.35 var(--serif);letter-spacing:-.005em;margin:22px 0 0}
+.topic{font:500 12.5px var(--round);color:var(--ink3);margin-top:12px;letter-spacing:.01em}
+.prompt{margin-top:auto;padding-top:28px;text-align:center;color:var(--ink3);font:500 13px var(--round)}
+.ans{margin-top:22px;padding-top:20px;border-top:1px solid var(--hair)}
+.model{font-size:16.5px;line-height:1.55;color:var(--ink)}
+.mk-h{display:flex;justify-content:space-between;align-items:baseline;margin:22px 0 10px}
+.mk-h span:first-child{font:600 12px var(--round);letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}
+.mk-h b{font:600 15px var(--round);color:var(--acc)}
+.mp{list-style:none;margin:0;padding:0}
+.mp li{display:flex;gap:12px;align-items:flex-start;padding:11px 12px;border-radius:14px;margin-bottom:6px;background:var(--raise2);font-size:15px;line-height:1.45;cursor:pointer;
+  transition:background .2s,transform .12s;opacity:0;animation:rise .4s var(--ease) forwards}
+.mp li:active{transform:scale(.99)}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.mp .box{flex:none;width:22px;height:22px;border-radius:7px;border:1.5px solid var(--ink3);display:grid;place-items:center;margin-top:1px;transition:.2s}
+.mp .box svg{width:12px;height:12px;stroke:var(--acc-ink);opacity:0}
+.mp li.got{background:color-mix(in oklch,var(--acc) 16%,var(--raise2))}
+.mp li.got .box{background:var(--acc);border-color:var(--acc)}
+.mp li.got .box svg{opacity:1}
+.trap{margin-top:16px;padding:14px 16px;border-radius:14px;background:oklch(0.24 0.04 45);color:oklch(0.88 0.05 60);font-size:14.5px;line-height:1.5}
+.trap .t{display:block;font:600 11px var(--round);letter-spacing:.12em;text-transform:uppercase;color:oklch(0.80 0.12 55);margin-bottom:4px}
+.fig{margin-top:16px;border-radius:16px;overflow:hidden;background:oklch(0.98 0.004 85)}
+.fig img{display:block;width:100%;height:auto}
+.src{margin-top:18px;color:color-mix(in oklch,var(--ink3) 80%,transparent);font:500 11.5px/1.5 var(--round)}
+.dock{position:sticky;bottom:calc(var(--sb) + 10px);margin-top:14px;padding:8px;border-radius:22px;background:color-mix(in oklch,var(--bg) 80%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.grades{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.next{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:8px;padding:15px;border-radius:16px;background:var(--raise2);color:var(--ink3);font:650 16px var(--sans);transition:background .2s,color .2s,transform .12s}
+.next svg{width:18px;height:18px}
+.next.ready{background:var(--acc);color:var(--acc-ink)}
+.next:active{transform:scale(.985)}
+.grades.two{grid-template-columns:1fr 1fr}
+.grades button{padding:12px 4px 10px;border-radius:14px;background:var(--raise);font:650 15px var(--sans);border:1.5px solid transparent;transition:transform .12s,border-color .2s}
+.grades button:active{transform:scale(.96)}
+.grades button small{display:block;font:500 11px var(--round);color:var(--ink3);margin-top:3px}
+.grades .g0{color:var(--again)} .grades .g1{color:var(--hard)} .grades .g2{color:var(--good)} .grades .g3{color:var(--easy)}
+.grades button.pick{border-color:currentColor;background:color-mix(in oklch,currentColor 16%,var(--raise))}
+.reveal{display:block;width:100%;margin-top:14px;padding:18px;border-radius:18px;background:var(--acc);color:var(--acc-ink);font:650 17px var(--sans)}
+.swipehint{text-align:center;color:var(--ink3);font:500 12px var(--round);margin-top:10px}
+.end{min-height:70vh;display:flex;flex-direction:column;justify-content:center}
+.end .title{font-size:40px}
+.search{width:100%;padding:14px 16px;border-radius:14px;border:1px solid var(--hair);background:var(--raise);color:var(--ink);font:inherit;margin:0 0 6px;-webkit-appearance:none}
+.search::placeholder{color:var(--ink3)}
+.li{border-bottom:1px solid var(--hair);padding:16px 2px;cursor:pointer}
+.li .f{font:500 16.5px/1.4 var(--serif)}
+.li .m{font:500 12px var(--round);color:var(--ink3);margin-top:6px}
+.li .b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s var(--ease)}
+.li.open .b{grid-template-rows:1fr}
+.li .b>div{overflow:hidden}
+.li .b .model{margin-top:12px;color:var(--ink2);font-size:15px}
+.li .mp li{animation:none;opacity:1;cursor:default}
+.tiles{display:grid;grid-template-columns:1.25fr 1fr 1fr;margin:0 0 30px;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.tiles div{padding:16px 0 14px}
+.tiles div+div{padding-left:16px;border-left:1px solid var(--hair)}
+.tiles b{display:block;font:600 30px/1 var(--round);letter-spacing:-.02em}
+.tiles span{display:block;margin-top:6px;font:500 12px var(--round);color:var(--ink3)}
+.chart{margin-bottom:34px}
+.chart .tip{color:var(--ink2);font-size:13px;min-height:20px;margin:2px 0 8px}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart svg text{fill:var(--ink3);font:500 10px var(--round)}
+.legend{display:flex;gap:16px;font:500 12px var(--round);color:var(--ink2);margin:6px 0 2px}
+.legend i{display:inline-block;width:10px;height:3px;border-radius:2px;margin-right:6px;vertical-align:3px}
+.tb{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--hair)}
+.tb .nm{flex:0 0 46%;font-size:13.5px;line-height:1.3;color:var(--ink2)}
+.tb.ah .nm{font:600 15px var(--serif);color:var(--ink)}
+.tb .tr{flex:1;height:6px;border-radius:3px;background:var(--raise2);position:relative;overflow:hidden}
+.tb .tr i{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--acc)}
+.tb .tr i:first-child{opacity:.35}
+.tb .pc{flex:0 0 40px;text-align:right;font:500 12px var(--round);color:var(--ink3)}
+sub,sup{font-size:.7em;line-height:0}
+.homegrid,.cgrid{display:block}
+@media (min-width:820px){
+  .tabs{top:0;right:auto;width:96px;flex-direction:column;justify-content:flex-start;gap:14px;padding:calc(var(--st) + 30px) 0 0;border-top:0;border-right:1px solid var(--hair)}
+  .tabs button{min-width:0;width:96px;padding:10px 0;font-size:12px}
+  .tabs svg{width:27px;height:27px}
+  .view{max-width:1120px;padding:calc(var(--st) + 40px) 48px 60px 144px}
+  .title{font-size:46px}
+  .homegrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:start}
+  .colA{position:sticky;top:calc(var(--st) + 30px)}
+  .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px 44px}
+  .sv{max-width:820px;padding-left:48px;padding-right:48px}
+  .card{padding:36px 38px 32px;border-radius:28px;min-height:62vh}
+  .q{font-size:30px}
+  .model{font-size:18px}
+  .mp li{font-size:16px}
+  #list{columns:2;column-gap:44px}
+  .li{break-inside:avoid}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav class="tabs" id="tabs"></nav>
+<script>
+"use strict";
+const $ = (s, el = document) => el.querySelector(s);
+const DAY = 864e5, NOW = () => Date.now();
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+let CARDS = [], S = store.get("srs", {});
+let P = Object.assign({ subject: "Chemistry", sel: {}, topics: {}, newPerDay: 20, hiFreq: false, goal: 40 }, store.get("prefs", {}));
+const TYPE = { definition: "Definition", recall: "Recall", explain: "Explain", calculation: "Calculate", mechanism: "Mechanism",
+  practical: "Practical", test: "Test", shape: "Shape", data: "Data", equation: "Equation" };
+const IC = {
+  today: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="13" height="16" rx="2.5"/><path d="M8 3h10.5A2.5 2.5 0 0 1 21 5.5V17"/><path d="M8 11h5M8 15h3"/></svg>',
+  lib: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>',
+  prog: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
+  x: '<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 2l10 10M12 2 2 12"/></svg>',
+  arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+  bm: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6.5 3.5h11a1 1 0 0 1 1 1V21l-6.5-4.6L5.5 21V4.5a1 1 0 0 1 1-1z"/></svg>',
+  bmOn: '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6.5 3.5h11a1 1 0 0 1 1 1V21l-6.5-4.6L5.5 21V4.5a1 1 0 0 1 1-1z"/></svg>',
+  chev: '<svg class="chev" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m1.5 1.5 5 5-5 5"/></svg>',
+  bolt: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 2 4.5 13.5h6L9.5 22l9-11.5h-6z"/></svg>',
+  tick: '<svg viewBox="0 0 12 12" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.2 5 8.6 9.6 3.6"/></svg>'
+};
+function save() { store.set("srs", S); store.set("prefs", P); }
+let BM = store.get("bm", {});
+const isBm = id => !!BM[id];
+function setBm(id, on) { if (on) BM[id] = NOW(); else delete BM[id]; store.set("bm", BM); }
+const bmCards = () => subjectCards().filter(c => isBm(c.id)).sort((a, b) => BM[b.id] - BM[a.id]);
+const st = id => S[id] || null;
+const isDue = id => { const s = st(id); return s && s.due <= NOW(); };
+const mastered = id => { const s = st(id); return s && s.iv >= 21; };
+function newToday() { const d = new Date().toDateString(); const t = store.get("newcount", { d, n: 0 }); return t.d === d ? t.n : 0; }
+function bumpNew() { const d = new Date().toDateString(); store.set("newcount", { d, n: newToday() + 1 }); }
+function nextIv(s, g) {
+  if (g === 1) return Math.max(1, Math.round((s.iv || 1) * 1.2));
+  if (g === 2) return s.reps === 0 ? 1 : s.reps === 1 ? 3 : Math.round(s.iv * s.ease);
+  return s.reps === 0 ? 4 : Math.round(Math.max(s.iv, 1) * s.ease * 1.3);
+}
+function schedule(id, g) {
+  const s = Object.assign({ reps: 0, iv: 0, ease: 2.5, due: 0, lapses: 0 }, S[id] || {});
+  if (g === 0) { s.reps = 0; s.iv = 0; s.ease = Math.max(1.3, s.ease - 0.2); s.lapses++; s.due = NOW() + 60e3; }
+  else { s.iv = nextIv(s, g); if (g === 1) s.ease = Math.max(1.3, s.ease - 0.15); if (g === 3) s.ease += 0.15; s.reps++; s.due = NOW() + s.iv * DAY; }
+  S[id] = s; save();
+}
+function ivLabel(id, g) {
+  if (g === 0) return "1 min";
+  const d = nextIv(Object.assign({ reps: 0, iv: 0, ease: 2.5 }, S[id] || {}), g);
+  return d < 31 ? d + "d" : d < 365 ? Math.round(d / 30) + "mo" : (d / 365).toFixed(1) + "y";
+}
+const subjectCards = () => CARDS.filter(c => c.subject === P.subject);
+function areasOf(sub) { const a = []; sub.forEach(c => { if (!a.includes(c.area)) a.push(c.area); }); return a; }
+function topicsOf(area) { const t = []; CARDS.forEach(c => { if (c.subject === P.subject && c.area === area && !t.includes(c.topic)) t.push(c.topic); }); return t; }
+const selKey = a => P.subject + "|" + a;
+function selected() {
+  const sub = subjectCards(), anySel = areasOf(sub).some(a => P.sel[selKey(a)]);
+  return sub.filter(c => {
+    if (anySel && !P.sel[selKey(c.area)]) return false;
+    const tk = P.topics[selKey(c.area)];
+    if (tk && tk.length && !tk.includes(c.topic)) return false;
+    return !(P.hiFreq && (c.freq || 1) < 3);
+  });
+}
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function buildQueue(pool) {
+  const due = pool.filter(c => isDue(c.id)).sort((a, b) => st(a.id).due - st(b.id).due);
+  const nw = pool.filter(c => !st(c.id)).sort((a, b) => (b.freq || 1) - (a.freq || 1) || a.spec.localeCompare(b.spec, undefined, { numeric: true }))
+    .slice(0, Math.max(0, P.newPerDay - newToday()));
+  return due.concat(nw);
+}
+function greet() { const h = new Date().getHours(); return h < 5 ? "Late night" : h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening"; }
+function dkey(t) { const d = new Date(t); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+function dayStat(k, s) { const H = store.get("hist", {}); return (H[k] && H[k][s]) || { r: 0, c: 0, n: 0 }; }
+function logReview(c, g, isNew) {
+  const H = store.get("hist", {}), k = dkey(NOW()), s = c.subject;
+  H[k] = H[k] || {}; const e = H[k][s] = H[k][s] || { r: 0, c: 0, n: 0 };
+  e.r++; if (g >= 2) e.c++; if (isNew) e.n++;
+  store.set("hist", H);
+  const cs = CARDS.filter(x => x.subject === s), SN = store.get("snap", {});
+  SN[k] = SN[k] || {}; SN[k][s] = { seen: cs.filter(x => st(x.id)).length, mast: cs.filter(x => mastered(x.id)).length };
+  store.set("snap", SN);
+}
+
+/* ---------- shell ---------- */
+let TAB = "today";
+function tabs() {
+  const t = $("#tabs"); t.style.display = "";
+  t.innerHTML = [["today", "Today", IC.today], ["lib", "Library", IC.lib], ["prog", "Progress", IC.prog]]
+    .map(([k, l, i]) => `<button data-k="${k}" class="${TAB === k ? "on" : ""}" aria-label="${l}">${i}<span>${l}</span></button>`).join("");
+  t.querySelectorAll("button").forEach(b => b.onclick = () => { TAB = b.dataset.k; route(); });
+}
+function route() { document.body.classList.toggle("bio", P.subject === "Biology"); tabs(); window.scrollTo(0, 0); ({ today: home, lib: library, prog: progress })[TAB](); }
+function subjSwitch() {
+  return `<div class="subj">${["Chemistry", "Biology"].map(s => `<button data-s="${s}" class="${P.subject === s ? "on" : ""}">${s}<small>${CARDS.filter(c => c.subject === s).length}</small></button>`).join("")}</div>`;
+}
+function bindSubj() { document.querySelectorAll(".subj button").forEach(b => b.onclick = () => { P.subject = b.dataset.s; save(); route(); }); }
+
+/* ---------- today ---------- */
+function home() {
+  const sub = subjectCards(), pool = selected(), q = buildQueue(pool);
+  const due = pool.filter(c => isDue(c.id)).length, nw = q.length - due;
+  const done = dayStat(dkey(NOW()), P.subject).r, goal = P.goal, frac = Math.min(1, done / goal);
+  const mast = sub.filter(c => mastered(c.id)).length, areas = areasOf(sub), R = 58, C = 2 * Math.PI * R;
+  $("#app").innerHTML = `<section class="view">
+  <div class="eyebrow">AQA AS · ${P.subject === "Chemistry" ? "7404" : "7401"}</div>
+  <h1 class="title">${greet()}.</h1>
+  ${subjSwitch()}
+  <div class="homegrid"><div class="colA">
+  <div class="today">
+    <div class="ring"><svg width="132" height="132" viewBox="0 0 132 132"><circle cx="66" cy="66" r="${R}" fill="none" stroke="var(--raise2)" stroke-width="8"/>
+      <circle cx="66" cy="66" r="${R}" fill="none" stroke="var(--acc)" stroke-width="8" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - frac)}" style="transition:stroke-dashoffset .8s var(--ease)"/></svg>
+      <div class="c"><b>${done}</b><span>of ${goal}<br>today</span></div></div>
+    <div class="nums">
+      <div class="num"><b>${due}</b><span>due for review</span></div>
+      <div class="num"><b>${nw}</b><span>new to learn</span></div>
+      <div class="num"><b>${Math.round(100 * mast / Math.max(1, sub.length))}%</b><span>mastered</span></div>
+    </div>
+  </div>
+  <button class="cta" id="go"><span>${q.length ? `Start ${q.length} card${q.length > 1 ? "s" : ""}` : "Nothing due right now"}</span>${IC.arrow}</button>
+  <div class="rows">
+    <button class="rowb" id="bmgo"><span class="ic">${IC.bmOn}</span><span class="lbl">Bookmarked</span><span class="val">${bmCards().length}</span>${IC.chev}</button>
+    <button class="rowb" id="cram"><span class="ic">${IC.bolt}</span><span class="lbl">Quick quiz</span><span class="val">20</span>${IC.chev}</button>
+  </div></div><div class="colB">
+  <h2 class="h2">Topics</h2><p class="note">Pick areas to focus on. None picked means everything.</p>
+  ${areas.map(a => {
+    const cs = sub.filter(c => c.area === a), seen = cs.filter(c => st(c.id)).length, m = cs.filter(c => mastered(c.id)).length, on = !!P.sel[selKey(a)];
+    return `<div class="area ${on ? "sel" : ""}"><button class="arow" data-a="${a}"><span class="tick">${IC.tick}</span>
+      <span style="flex:1"><span class="aname">${a}</span><div class="hairbar"><i style="width:${100 * seen / cs.length}%"></i><i style="width:${100 * m / cs.length}%"></i></div></span>
+      <span class="ameta">${cs.length}</span></button>
+      <div class="chips"><div>${topicsOf(a).map(t => `<button class="chip ${(P.topics[selKey(a)] || []).includes(t) ? "on" : ""}" data-a="${a}" data-t="${t}">${t}</button>`).join("")}</div></div></div>`;
+  }).join("")}
+  <details class="set"><summary>Settings</summary>
+    <div class="opt"><span>Daily goal (reviews)</span><select id="goal">${[20, 40, 60, 100, 150].map(n => `<option ${n === P.goal ? "selected" : ""}>${n}</option>`).join("")}</select></div>
+    <div class="opt"><span>New cards per day</span><select id="npd">${[10, 20, 30, 50, 100].map(n => `<option ${n === P.newPerDay ? "selected" : ""}>${n}</option>`).join("")}</select></div>
+    <div class="opt"><span>Most-examined only</span><button class="sw ${P.hiFreq ? "on" : ""}" id="hf2" aria-label="Most-examined only"></button></div>
+    <div class="opt"><span>Back up all progress to a file</span><button class="link" id="bk">Back up</button></div>
+    <div class="opt"><span>Restore from a backup file</span><button class="link" id="rs">Restore</button><input type="file" id="rsf" accept=".json,application/json" hidden></div>
+    <div class="opt"><span>Reset ${P.subject} progress</span><button class="link" id="reset" style="color:var(--again)">Reset</button></div>
+  </details>
+  <p class="fine">Built from the AQA specification, past-paper mark schemes and examiners' reports. Questions are paraphrased; answers are not official AQA mark schemes. Works offline; progress stays on this device.</p>
+  </div></div></section>`;
+  bindSubj();
+  document.querySelectorAll(".arow").forEach(b => b.onclick = () => { const k = selKey(b.dataset.a); P.sel[k] = !P.sel[k]; if (!P.sel[k]) delete P.topics[k]; save(); home(); });
+  document.querySelectorAll(".chip").forEach(b => b.onclick = () => { const k = selKey(b.dataset.a), t = P.topics[k] || [], i = t.indexOf(b.dataset.t); i < 0 ? t.push(b.dataset.t) : t.splice(i, 1); P.topics[k] = t; save(); home(); });
+  const tog = () => { P.hiFreq = !P.hiFreq; save(); home(); };
+  $("#hf2").onclick = tog;
+  $("#goal").onchange = e => { P.goal = +e.target.value; save(); home(); };
+  $("#npd").onchange = e => { P.newPerDay = +e.target.value; save(); home(); };
+  $("#bk").onclick = backup;
+  $("#rs").onclick = () => $("#rsf").click();
+  $("#rsf").onchange = e => restore(e.target.files[0]);
+  $("#reset").onclick = () => { if (confirm("Reset all " + P.subject + " progress on this phone?")) { subjectCards().forEach(c => delete S[c.id]); save(); home(); } };
+  $("#go").onclick = () => q.length && study(q, true);
+  $("#cram").onclick = () => study(shuffle(pool.slice()).slice(0, 20), false);
+  $("#bmgo").onclick = () => { const b = bmCards(); if (b.length) study(b, true); else alert("No bookmarks yet. Cards you rate Again are bookmarked automatically, or tap the bookmark on any card."); };
+}
+
+/* ---------- study ---------- */
+function study(queue, srs) {
+  $("#tabs").style.display = "none";
+  let i = 0; const total = queue.length;
+  function finish() {
+    $("#app").innerHTML = `<section class="view end"><div class="eyebrow">Session complete</div><h1 class="title">${total} card${total > 1 ? "s" : ""}, <em>done</em>.</h1>
+      <p class="lede">${dayStat(dkey(NOW()), P.subject).r} reviews today. Come back when cards fall due again.</p>
+      <button class="cta" id="back"><span>Back to Today</span>${IC.arrow}</button></section>`;
+    $("#back").onclick = () => { TAB = "today"; route(); };
+  }
+  function show(flipped, turn) {
+    if (i >= queue.length) return finish();
+    const c = queue[i], got = new Set(), marks = c.marks || [];
+    $("#app").innerHTML = `<section class="view sv">
+      <div class="bar"><button class="close" id="x" aria-label="End session">${IC.x}</button><div class="track"><i style="width:${100 * i / queue.length}%"></i></div><div class="count">${i + 1} of ${queue.length}</div></div>
+      <div class="stage"><article class="card ${turn ? "turn-in" : ""}" id="card">
+        <div class="cmeta"><span class="ty">${TYPE[c.type] || c.type}</span><span class="dot"></span><span>${c.spec}</span>
+          <span class="freq" title="How often examined">${[1, 2, 3].map(n => `<i class="${n <= (c.freq || 1) ? "on" : ""}"></i>`).join("")}</span>
+          <button class="bmk ${isBm(c.id) ? "on" : ""}" id="bmk" aria-label="Bookmark">${isBm(c.id) ? IC.bmOn : IC.bm}</button></div>
+        <div class="q">${c.front}</div><div class="topic">${c.topic}</div>
+        ${flipped ? `<div class="ans"><div class="model">${c.back}</div>
+          ${marks.length ? `<div class="mk-h"><span>Mark yourself</span><b id="score">0 / ${marks.length}</b></div>
+          <ul class="mp">${marks.map((m, k) => `<li data-k="${k}" style="animation-delay:${80 + k * 70}ms"><span class="box">${IC.tick}</span><span>${m}</span></li>`).join("")}</ul>` : ""}
+          ${c.trap ? `<div class="trap"><span class="t">Examiners see this mistake</span>${c.trap}</div>` : ""}
+          ${c.img ? `<div class="fig"><img src="img/${c.img}.jpg" alt="" loading="lazy"></div>` : ""}
+          <div class="src">${c.source || ""}</div></div>` : `<div class="prompt">Answer in your head, then tap the card</div>`}
+      </article></div>
+      ${flipped ? `<div class="dock">${srs ? `<div class="grades" id="grades">${["Again", "Hard", "Good", "Easy"].map((g, k) => `<button class="g${k}" data-g="${k}">${g}<small>${ivLabel(c.id, k)}</small></button>`).join("")}</div>`
+        : `<div class="grades two" id="grades"><button class="g0" data-g="0">Missed it</button><button class="g2" data-g="2">Knew it</button></div>`}
+        <button class="next" id="next">Choose a rating</button></div>${store.get("swiped", 0) < 3 ? `<div class="swipehint">Tip: swipe the card right if you knew it, left if not</div>` : ""}`
+        : `<button class="reveal" id="rv">Show answer</button>`}
+    </section>`;
+    $("#x").onclick = () => { TAB = "today"; route(); };
+    const card = $("#card");
+    const bmb = $("#bmk");
+    bmb.onclick = e => { e.stopPropagation(); const on = !isBm(c.id); setBm(c.id, on); bmb.classList.toggle("on", on); bmb.innerHTML = on ? IC.bmOn : IC.bm; };
+    bmb.addEventListener("pointerdown", e => e.stopPropagation());
+    if (!flipped) {
+      const go = () => { card.classList.add("turn-out"); setTimeout(() => show(true, true), 170); };
+      $("#rv").onclick = go; card.onclick = go; return;
+    }
+    const grade = g => {
+      const wasNew = !st(c.id);
+      if (srs) { if (wasNew) bumpNew(); schedule(c.id, g); }
+      logReview(c, g, wasNew && srs);
+      if (g === 0) setBm(c.id, true);
+      if (g === 0) queue.splice(Math.min(queue.length, i + 4), 0, c);
+      i++; window.scrollTo(0, 0); show(false, false);
+    };
+    let chosen = null;
+    const pick = g => { chosen = g; document.querySelectorAll("#grades button").forEach(b => b.classList.toggle("pick", +b.dataset.g === g));
+      const n = $("#next"); n.classList.add("ready"); n.innerHTML = `Next ${IC.arrow}`; };
+    document.querySelectorAll("#grades button").forEach(b => b.onclick = () => pick(+b.dataset.g));
+    $("#next").onclick = () => { if (chosen !== null) grade(chosen); };
+    document.querySelectorAll(".mp li").forEach(li => li.onclick = () => {
+      const k = +li.dataset.k; got.has(k) ? got.delete(k) : got.add(k); li.classList.toggle("got");
+      $("#score").textContent = got.size + " / " + marks.length;
+      const r = got.size / marks.length, sug = srs ? (r === 1 ? 2 : r >= 0.5 ? 1 : 0) : (r === 1 ? 2 : 0);
+      pick(sug);
+    });
+    let x0 = null, dx = 0;
+    card.addEventListener("pointerdown", e => { if (e.target.closest(".mp")) return; x0 = e.clientX; dx = 0; card.style.transition = "none"; });
+    card.addEventListener("pointermove", e => { if (x0 === null) return; dx = e.clientX - x0; if (Math.abs(dx) > 6) card.style.transform = `translateX(${dx}px) rotate(${dx / 40}deg)`; });
+    const up = () => { if (x0 === null) return; x0 = null; card.style.transition = "transform .3s var(--ease)";
+      if (Math.abs(dx) > 100) { store.set("swiped", store.get("swiped", 0) + 1); card.style.transform = `translateX(${dx > 0 ? 600 : -600}px) rotate(${dx > 0 ? 12 : -12}deg)`; setTimeout(() => grade(dx > 0 ? 2 : 0), 180); }
+      else card.style.transform = ""; };
+    card.addEventListener("pointerup", up); card.addEventListener("pointercancel", up);
+  }
+  show(false, false);
+}
+
+/* ---------- library ---------- */
+function library() {
+  const pool = subjectCards();
+  $("#app").innerHTML = `<section class="view"><div class="eyebrow">Library</div><h1 class="title">Every card, <em>searchable</em>.</h1>${subjSwitch()}
+    <button class="chip fchip" id="bmf">${IC.bm}Bookmarked only (${bmCards().length})</button>
+    <input class="search" id="q" type="search" placeholder="Search ${pool.length} ${P.subject} cards" autocomplete="off"><div id="list"></div></section>`;
+  let onlyBm = false;
+  $("#bmf").onclick = () => { onlyBm = !onlyBm; $("#bmf").classList.toggle("on", onlyBm); draw(); };
+  bindSubj();
+  const strip = h => h.replace(/<[^>]+>/g, "").toLowerCase();
+  function draw() {
+    const q = $("#q").value.trim().toLowerCase();
+    const res = pool.filter(c => !onlyBm || isBm(c.id)).filter(c => !q || strip(c.front + " " + c.back + " " + c.topic + " " + c.spec + " " + (c.marks || []).join(" ")).includes(q)).slice(0, 120);
+    $("#list").innerHTML = res.map(c => `<div class="li"><div class="f">${c.front}</div><div class="m">${c.spec} · ${c.topic}${mastered(c.id) ? " · mastered" : st(c.id) ? " · learning" : ""}${isBm(c.id) ? " · bookmarked" : ""}</div>
+      <div class="b"><div><div class="model">${c.back}</div>${(c.marks || []).length ? `<ul class="mp" style="margin-top:12px">${c.marks.map(m => `<li><span class="box"></span><span>${m}</span></li>`).join("")}</ul>` : ""}
+      ${c.trap ? `<div class="trap"><span class="t">Examiners see this mistake</span>${c.trap}</div>` : ""}${c.img ? `<div class="fig"><img src="img/${c.img}.jpg" alt="" loading="lazy"></div>` : ""}<div class="src">${c.source || ""}</div>
+      <button class="link unbm" data-id="${c.id}" style="margin-top:12px">${isBm(c.id) ? "Remove bookmark" : "Bookmark this card"}</button></div></div></div>`).join("")
+      || `<p class="note" style="margin-top:20px">No cards match. Try a word like "enthalpy" or "osmosis", or a spec number like 3.1.3.</p>`;
+    document.querySelectorAll(".li").forEach(el => el.onclick = () => el.classList.toggle("open"));
+    document.querySelectorAll(".unbm").forEach(b => b.onclick = e => { e.stopPropagation(); const id = b.dataset.id; setBm(id, !isBm(id)); b.textContent = isBm(id) ? "Remove bookmark" : "Bookmark this card"; $("#bmf").innerHTML = `${IC.bm}Bookmarked only (${bmCards().length})`; });
+  }
+  $("#q").oninput = draw; draw();
+}
+
+/* ---------- progress ---------- */
+function niceMax(v) { if (v <= 5) return 5; const p = Math.pow(10, Math.floor(Math.log10(v))), m = v / p; return (m <= 2 ? 2 : m <= 5 ? 5 : 10) * p; }
+function fmtDay(k) { const [y, m, d] = k.split("-").map(Number); return new Date(y, m - 1, d).toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" }); }
+function barChart(id, vals, color, tipFn, xTick) {
+  const W = 340, H = 150, L = 26, B = 18, n = vals.length, mx = niceMax(Math.max(1, ...vals)), bw = (W - L) / n, y = v => (H - B) - (H - B - 8) * v / mx;
+  let g = "";
+  [0, mx / 2, mx].forEach(t => { g += `<line x1="${L}" x2="${W}" y1="${y(t)}" y2="${y(t)}" stroke="var(--hair)" stroke-width="1"/><text x="${L - 6}" y="${y(t) + 3}" text-anchor="end">${t}</text>`; });
+  vals.forEach((v, i) => {
+    const x = L + i * bw, h = (H - B) - y(v);
+    if (v > 0) g += `<path d="M${x + 1},${H - B} v${-Math.max(0, h - 3)} q0,-3 3,-3 h${Math.max(0, bw - 8)} q3,0 3,3 v${Math.max(0, h - 3)} z" fill="${color}"/>`;
+    g += `<rect class="hit" data-i="${i}" x="${x}" y="0" width="${bw}" height="${H}" fill="transparent"/>`;
+    const t = xTick(i); if (t) g += `<text x="${x + bw / 2}" y="${H - 4}" text-anchor="middle">${t}</text>`;
+  });
+  return { svg: `<svg viewBox="0 0 ${W} ${H}" id="${id}" role="img">${g}</svg>`, bind() {
+    const el = document.getElementById(id), tip = el.parentNode.querySelector(".tip");
+    el.querySelectorAll(".hit").forEach(r => r.onclick = () => { tip.textContent = tipFn(+r.dataset.i); el.querySelectorAll(".hit").forEach(o => o.setAttribute("fill", "transparent")); r.setAttribute("fill", "oklch(1 0 0 / .05)"); });
+  } };
+}
+function lineChart(id, labels, series, tipFn) {
+  const W = 340, H = 150, L = 30, B = 18, R = 56, n = labels.length, mx = niceMax(Math.max(1, ...series.flatMap(s => s.vals)));
+  const x = i => L + (W - L - R) * (n === 1 ? 0.5 : i / (n - 1)), y = v => (H - B) - (H - B - 8) * v / mx, step = (W - L - R) / Math.max(1, n - 1);
+  let g = "";
+  [0, mx / 2, mx].forEach(t => { g += `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--hair)"/><text x="${L - 6}" y="${y(t) + 3}" text-anchor="end">${t}</text>`; });
+  [0, n - 1].forEach(i => g += `<text x="${x(i)}" y="${H - 4}" text-anchor="${i ? "end" : "start"}">${fmtDay(labels[i]).replace(/^\S+\s*/, "")}</text>`);
+  series.forEach(s => {
+    g += `<polyline fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="${s.vals.map((v, i) => x(i) + "," + y(v)).join(" ")}"/>`;
+    const lv = s.vals[n - 1];
+    g += `<circle cx="${x(n - 1)}" cy="${y(lv)}" r="4" fill="${s.color}" stroke="var(--bg)" stroke-width="2"/><text x="${x(n - 1) + 8}" y="${y(lv) + 3}" style="fill:var(--ink2)">${lv} ${s.short}</text>`;
+  });
+  g += `<line class="xh" x1="0" x2="0" y1="4" y2="${H - B}" stroke="var(--ink3)" stroke-width="1" visibility="hidden"/>`;
+  for (let i = 0; i < n; i++) g += `<rect class="hit" data-i="${i}" x="${x(i) - step / 2}" y="0" width="${step}" height="${H}" fill="transparent"/>`;
+  return { svg: `<svg viewBox="0 0 ${W} ${H}" id="${id}" role="img">${g}</svg>`, bind() {
+    const el = document.getElementById(id), tip = el.parentNode.querySelector(".tip"), xh = el.querySelector(".xh");
+    el.querySelectorAll(".hit").forEach(r => r.onclick = () => { const i = +r.dataset.i; tip.textContent = tipFn(i); xh.setAttribute("x1", x(i)); xh.setAttribute("x2", x(i)); xh.setAttribute("visibility", "visible"); });
+  } };
+}
+function progress() {
+  const s = P.subject, sub = subjectCards(), SN = store.get("snap", {});
+  const days = []; for (let i = 29; i >= 0; i--) days.push(dkey(NOW() - i * DAY));
+  const day = k => dayStat(k, s), reviews = days.map(k => day(k).r);
+  let streak = 0; for (let i = 0; i < 3650; i++) { if (day(dkey(NOW() - i * DAY)).r) streak++; else if (i > 0) break; }
+  const wk = days.slice(-7).map(day), wr = wk.reduce((a, e) => a + e.r, 0), wc = wk.reduce((a, e) => a + e.c, 0);
+  const seen = sub.filter(c => st(c.id)).length, mast = sub.filter(c => mastered(c.id)).length;
+  let ls = { seen: 0, mast: 0 }; const first = Object.keys(SN).filter(k => SN[k][s]).sort()[0];
+  const ld = first ? days.filter(k => k >= first) : [dkey(NOW())];
+  const pts = ld.map(k => { if (SN[k] && SN[k][s]) ls = SN[k][s]; return ls; }); pts[pts.length - 1] = { seen, mast };
+  const today0 = new Date(new Date().toDateString()).getTime(), fd = [...Array(14).keys()];
+  const due = fd.map(i => sub.filter(c => { const t = st(c.id); if (!t) return false; const dd = Math.max(0, Math.floor((t.due - today0) / DAY)); return i === 0 ? dd <= 0 : dd === i; }).length);
+  const c1 = barChart("bc1", reviews, "var(--acc)", i => { const e = day(days[i]); return `${fmtDay(days[i])}: ${e.r} reviews, ${e.r ? Math.round(100 * e.c / e.r) : 0}% right, ${e.n} new`; }, i => (i % 7 === 2 ? fmtDay(days[i]).replace(/^\S+\s*/, "") : ""));
+  const c2 = lineChart("lc1", ld, [{ vals: pts.map(p => p.seen), color: "var(--s1)", short: "seen" }, { vals: pts.map(p => p.mast), color: "var(--s2)", short: "mastered" }], i => `${fmtDay(ld[i])}: ${pts[i].seen} seen, ${pts[i].mast} mastered`);
+  const c3 = barChart("bc2", due, "var(--acc)", i => `${i === 0 ? "Today, including overdue" : i === 1 ? "Tomorrow" : "In " + i + " days"}: ${due[i]} due`, i => (i === 0 ? "today" : i % 7 === 0 ? "+" + i + "d" : ""));
+  const row = (nm, cs, cls) => { const sn = cs.filter(c => st(c.id)).length, m = cs.filter(c => mastered(c.id)).length;
+    return `<div class="tb ${cls}"><span class="nm">${nm}</span><span class="tr"><i style="width:${100 * sn / cs.length}%"></i><i style="width:${100 * m / cs.length}%"></i></span><span class="pc">${Math.round(100 * m / cs.length)}%</span></div>`; };
+  const any = reviews.some(v => v);
+  $("#app").innerHTML = `<section class="view"><div style="display:flex;justify-content:space-between;align-items:center"><div class="eyebrow">Progress</div><button class="link" id="share">Share report</button></div><h1 class="title">${any ? `<em>${streak}</em>-day streak.` : "Your first review starts the graph."}</h1>${subjSwitch()}
+    <div class="tiles"><div><b>${seen}<span style="display:inline;font-size:15px;color:var(--ink3)"> / ${sub.length}</span></b><span>cards seen</span></div>
+      <div><b>${wr ? Math.round(100 * wc / wr) + "%" : "–"}</b><span>right, 7 days</span></div><div><b>${mast}</b><span>mastered</span></div></div>
+    <div class="cgrid"><div class="chart"><h2 class="h2">Reviews per day</h2><div class="tip">Last 30 days. Tap a bar.</div>${c1.svg}</div>
+    <div class="chart"><h2 class="h2">Cards learned</h2><div class="legend"><span><i style="background:var(--s1)"></i>seen</span><span><i style="background:var(--s2)"></i>mastered</span></div><div class="tip">Tap the chart for any day.</div>${c2.svg}</div>
+    <div class="chart"><h2 class="h2">Coming up</h2><div class="tip">Cards due over the next 14 days. Tap a bar.</div>${c3.svg}</div>
+    </div><div class="chart"><h2 class="h2">Mastery by topic</h2><div class="legend"><span><i style="background:var(--acc);opacity:.35"></i>seen</span><span><i style="background:var(--acc)"></i>mastered</span></div>
+      ${areasOf(sub).map(a => { const cs = sub.filter(c => c.area === a); return row(a, cs, "ah") + topicsOf(a).map(t => row(t, cs.filter(c => c.topic === t), "")).join(""); }).join("")}</div>
+    <p class="fine">A card counts as mastered once its next review is three weeks or more away.</p></section>`;
+  bindSubj(); [c1, c2, c3].forEach(c => c.bind());
+  $("#share").onclick = shareReport;
+}
+
+/* ---------- keep, back up, restore, report ---------- */
+const KEYS = ["srs", "hist", "snap", "bm", "prefs", "newcount"];
+async function saveFile(name, text, type) {
+  const file = new File([text], name, { type });
+  if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], title: name }); return; } catch (e) { if (e.name === "AbortError") return; } }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(file); a.download = name; document.body.appendChild(a); a.click(); a.remove();
+}
+function backup() {
+  const data = { app: "AS Cards", version: 1, exported: new Date().toISOString() };
+  KEYS.forEach(k => data[k] = store.get(k, null));
+  saveFile(`as-cards-backup-${dkey(NOW())}.json`, JSON.stringify(data), "application/json");
+  store.set("lastBackup", NOW());
+}
+function restore(file) {
+  if (!file) return;
+  file.text().then(t => {
+    const d = JSON.parse(t);
+    if (d.app !== "AS Cards") throw new Error("not a backup");
+    if (!confirm(`Restore progress from ${new Date(d.exported).toLocaleString()}? This replaces the progress on this device.`)) return;
+    KEYS.forEach(k => { if (d[k] !== null && d[k] !== undefined) store.set(k, d[k]); });
+    location.reload();
+  }).catch(() => alert("That file is not an AS Cards backup."));
+}
+function report() {
+  const lines = [`AS Cards progress report, ${new Date().toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" })}`];
+  const days7 = []; for (let i = 6; i >= 0; i--) days7.push(dkey(NOW() - i * DAY));
+  ["Chemistry", "Biology"].forEach(s => {
+    const cs = CARDS.filter(c => c.subject === s); if (!cs.length) return;
+    const wk = days7.map(k => dayStat(k, s)), r = wk.reduce((a, e) => a + e.r, 0), ok = wk.reduce((a, e) => a + e.c, 0);
+    let streak = 0; for (let i = 0; i < 3650; i++) { if (dayStat(dkey(NOW() - i * DAY), s).r) streak++; else if (i > 0) break; }
+    const seen = cs.filter(c => st(c.id)).length, m = cs.filter(c => mastered(c.id)).length, bm = cs.filter(c => isBm(c.id)).length;
+    lines.push("", `${s.toUpperCase()}`, `Streak: ${streak} day${streak === 1 ? "" : "s"}. Last 7 days: ${r} reviews, ${r ? Math.round(100 * ok / r) : 0}% right, active on ${wk.filter(e => e.r).length} of 7 days.`,
+      `Cards seen ${seen} of ${cs.length}; mastered ${m}; bookmarked to revisit ${bm}.`);
+    const areas = []; cs.forEach(c => { if (!areas.includes(c.area)) areas.push(c.area); });
+    areas.forEach(a => { const ac = cs.filter(c => c.area === a); lines.push(`  ${a}: ${ac.filter(c => st(c.id)).length}/${ac.length} seen, ${Math.round(100 * ac.filter(c => mastered(c.id)).length / ac.length)}% mastered`); });
+    const tp = {}; cs.forEach(c => { const t = st(c.id); if (!t) return; const k = c.topic; tp[k] = tp[k] || { n: 0, miss: 0 }; tp[k].n++; tp[k].miss += (t.lapses || 0) + (isBm(c.id) ? 1 : 0); });
+    const weak = Object.entries(tp).filter(([, v]) => v.miss).sort((a, b) => b[1].miss / b[1].n - a[1].miss / a[1].n).slice(0, 3).map(([k]) => k);
+    if (weak.length) lines.push(`  Needs work: ${weak.join(", ")}`);
+  });
+  return lines.join("\n");
+}
+async function shareReport() {
+  const text = report();
+  if (navigator.share) { try { await navigator.share({ title: "AS Cards progress", text }); return; } catch (e) { if (e.name === "AbortError") return; } }
+  try { await navigator.clipboard.writeText(text); alert("Report copied. Paste it into a message."); } catch (e) { alert(text); }
+}
+
+fetch("cards.json").then(r => r.json()).then(d => { CARDS = d; route(); })
+  .catch(() => { $("#app").innerHTML = `<section class="view end"><h1 class="title">Open once while online.</h1><p class="lede">The cards download the first time; after that the app works offline.</p></section>`; });
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
+</script>
+</body>
+</html>
