@@ -13,8 +13,9 @@ a spaced-repetition model schedules the next review.
 ## Machine learning
 
 Everything runs on the phone. A trained auto-marker ticks the mark points a typed answer earns (on 52 unseen cards:
-90% of ticks correct, wrong ticks halved against the old hand-set rule), and a personalised FSRS memory model schedules
-reviews. Protocol, results and limits, including that the marker was trained on synthetic answers, are in
+90% of ticks correct, wrong ticks halved against the old hand-set rule), a personalised FSRS memory model schedules
+reviews, an exam planner turns the exam date into cards a day, a mistake spotter points out the examiners' trap
+when an answer falls into it, and a "For you" session adapts to his level. Protocol, results and limits, including that the marker was trained on synthetic answers, are in
 [docs/ml-report.md](docs/ml-report.md).
 
 ## Repository layout

@@ -32,4 +32,29 @@ t("planner: when time is short, a bigger daily workload gives higher predicted r
   const r = [2, 5, 20].map(n => ML.simulatePlan(items, ML.W_DEF, now, exam, n));
   assert.ok(r[0] < r[1] && r[1] < r[2], r.join(","));
 });
+
+t("for you: due cards come first, lowest recall first, then caught mistakes and related cards", () => {
+  const now = Date.UTC(2026, 10, 29), DAY = 864e5;
+  const items = [
+    { id: "a", due: true, recall: 0.8, seen: true, mastered: false, p: 0, risk: 0.2 },
+    { id: "b", due: true, recall: 0.4, seen: true, mastered: false, p: 0, risk: 0.6 },
+    { id: "m", due: false, recall: 0.9, seen: true, mastered: false, p: 0, risk: 0.1, mistakeAt: now - 2 * DAY },
+    { id: "old", due: false, recall: 0.9, seen: true, mastered: false, p: 0, risk: 0.1, mistakeAt: now - 30 * DAY },
+    { id: "nb", due: false, recall: 0.6, seen: true, mastered: false, p: 0, risk: 0.1 },
+    { id: "nbsafe", due: false, recall: 0.95, seen: true, mastered: false, p: 0, risk: 0.05 },
+    { id: "nbm", due: false, recall: 0.99, seen: true, mastered: true, p: 0, risk: 0.0 },
+  ];
+  const r = ML.forYou(items, { n: 4, now, neighbours: { b: ["nbm", "nbsafe", "nb"] }, recentMisses: ["b"] });
+  assert.deepEqual(r.ids, ["b", "a", "m", "nb"]);
+  assert.equal(r.why.m, "mistake"); assert.equal(r.why.nb, "related");
+});
+
+t("for you: new cards get harder as mastery rises", () => {
+  const fresh = [0.9, 0.8, 0.7, 0.6, 0.5].map((p, k) => ({ id: "n" + k, due: false, recall: 0, seen: false, mastered: false, p, risk: 1 - p }));
+  const weak = ML.forYou(fresh, { n: 1 });
+  const strong = ML.forYou(fresh.concat([...Array(10).keys()].map(k => ({ id: "s" + k, due: false, recall: 1, seen: true, mastered: true, p: 1, risk: 0 }))), { n: 1 });
+  assert.ok(weak.target > strong.target);
+  const pOf = id => fresh.find(x => x.id === id).p;
+  assert.ok(pOf(strong.ids[0]) < pOf(weak.ids[0]), "a stronger student is given a harder new card");
+});
 console.log(`${passed} passed`);

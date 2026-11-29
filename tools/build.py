@@ -54,7 +54,7 @@ for old in glob.glob(os.path.join(APP, "img", "*.jpg")):
 for n in used:
     shutil.copy(os.path.join(IMG, n + ".jpg"), os.path.join(APP, "img", n + ".jpg"))
 
-files = ["./", "index.html", "cards.json", "manifest.webmanifest", "version.js", "ml.js", "marker.json", "vendor/transformers.min.js", "icons/icon-180.png", "icons/icon-192.png",
+files = ["./", "index.html", "cards.json", "manifest.webmanifest", "version.js", "ml.js", "marker.json", "neighbours.json", "vendor/transformers.min.js", "icons/icon-180.png", "icons/icon-192.png",
          "icons/icon-512.png", "icons/icon-32.png"] + [f"img/{n}.jpg" for n in used]
 h = hashlib.sha1()
 for f in files[1:]:
@@ -92,6 +92,14 @@ for c in cards:
     by[k] = by.get(k, 0) + 1
 for k, v in by.items():
     print(f"{k[0]:10s} {k[1]:28s} {v}")
+nb_path = os.path.join(APP, "neighbours.json")
+nb = json.load(open(nb_path)) if os.path.exists(nb_path) else {}
+ids = {c["id"] for c in cards}
+for cid in sorted(ids - set(nb)):
+    problems.append(f"{cid}: no related cards in app/neighbours.json (run python3 ml/neighbours.py)")
+for cid, lst in nb.items():
+    if cid in ids and any(x not in ids for x in lst):
+        problems.append(f"{cid}: app/neighbours.json points at a card that no longer exists")
 print("total", len(cards), "| images", len(used), "| cache", ver)
 if problems:
     print(f"{len(problems)} problems:")

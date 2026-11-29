@@ -1,0 +1,24 @@
+{
+  "trap_sim_min": 0.52,
+  "margin_min": -0.08,
+  "back_sim_min": 0.35,
+  "dev": {
+    "misconception_flagged": 0.26495726495726496,
+    "strong_flagged": 0.008547008547008548,
+    "partial_flagged": 0.08547008547008547,
+    "vague_flagged": 0.08547008547008547,
+    "precision_vs_kind": 0.5961538461538461,
+    "n": 468,
+    "f1_misconception": 0.3668639053254438
+  },
+  "contract": "strong answers flagged <= 0.02; maximise F1 for misconception answers",
+  "test": {
+    "misconception_flagged": 0.3333333333333333,
+    "strong_flagged": 0.06060606060606061,
+    "partial_flagged": 0.12121212121212122,
+    "vague_flagged": 0.09090909090909091,
+    "precision_vs_kind": 0.55,
+    "n": 132,
+    "f1_misconception": 0.41509433962264153
+  }
+}
