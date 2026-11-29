@@ -117,6 +117,9 @@ details.set summary::-webkit-details-marker{display:none}
 .bar{display:flex;align-items:center;gap:14px;margin-bottom:20px}
 .close{width:34px;height:34px;border-radius:50%;background:var(--raise);display:grid;place-items:center;color:var(--ink2)}
 .close svg{width:14px;height:14px}
+.nav{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:var(--ink2);background:var(--raise);flex:none;transition:opacity .2s}
+.nav svg{width:17px;height:17px}
+.nav:disabled{opacity:.3;cursor:default}
 .track{flex:1;height:3px;border-radius:2px;background:var(--raise2);overflow:hidden}
 .track i{display:block;height:100%;background:var(--acc);transition:width .4s var(--ease)}
 .count{font:500 13px var(--round);color:var(--ink3);min-width:52px;text-align:right}
@@ -250,6 +253,8 @@ const IC = {
   arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
   bm: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6.5 3.5h11a1 1 0 0 1 1 1V21l-6.5-4.6L5.5 21V4.5a1 1 0 0 1 1-1z"/></svg>',
   bmOn: '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6.5 3.5h11a1 1 0 0 1 1 1V21l-6.5-4.6L5.5 21V4.5a1 1 0 0 1 1-1z"/></svg>',
+  left: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>',
+  right: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>',
   chev: '<svg class="chev" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m1.5 1.5 5 5-5 5"/></svg>',
   bolt: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 2 4.5 13.5h6L9.5 22l9-11.5h-6z"/></svg>',
   tick: '<svg viewBox="0 0 12 12" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.2 5 8.6 9.6 3.6"/></svg>'
@@ -303,6 +308,13 @@ function buildQueue(pool) {
 function greet() { const h = new Date().getHours(); return h < 5 ? "Late night" : h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening"; }
 function dkey(t) { const d = new Date(t); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
 function dayStat(k, s) { const H = store.get("hist", {}); return (H[k] && H[k][s]) || { r: 0, c: 0, n: 0 }; }
+function unlogReview(c, g, isNew) {
+  const H = store.get("hist", {}), k = dkey(NOW()), e = H[k] && H[k][c.subject]; if (!e) return;
+  e.r = Math.max(0, e.r - 1); if (g >= 2) e.c = Math.max(0, e.c - 1); if (isNew) { e.n = Math.max(0, e.n - 1); store.set("newcount", { d: new Date().toDateString(), n: Math.max(0, newToday() - 1) }); }
+  store.set("hist", H);
+  const cs = CARDS.filter(x => x.subject === c.subject), SN = store.get("snap", {});
+  if (SN[k]) { SN[k][c.subject] = { seen: cs.filter(x => st(x.id)).length, mast: cs.filter(x => mastered(x.id)).length }; store.set("snap", SN); }
+}
 function logReview(c, g, isNew) {
   const H = store.get("hist", {}), k = dkey(NOW()), s = c.subject;
   H[k] = H[k] || {}; const e = H[k][s] = H[k][s] || { r: 0, c: 0, n: 0 };
@@ -390,18 +402,33 @@ function home() {
 /* ---------- study ---------- */
 function study(queue, srs) {
   $("#tabs").style.display = "none";
-  let i = 0; const total = queue.length;
+  let i = 0; const total = queue.length; const past = [];
+  function back() {
+    const r = past.pop(); if (!r) return;
+    if (r.prev) S[r.c.id] = r.prev; else delete S[r.c.id]; save();
+    setBm(r.c.id, r.bm);
+    if (r.counted) unlogReview(r.c, r.g, r.isNew);
+    if (r.ins >= 0) { const k = queue.lastIndexOf(r.c); if (k > r.i) queue.splice(k, 1); }
+    i = r.i; window.scrollTo(0, 0); show(true, true, r.g);
+  }
+  function skip() {
+    if (i >= queue.length - 1) return;
+    queue.push(queue.splice(i, 1)[0]); window.scrollTo(0, 0); show(false, false);
+  }
   function finish() {
     $("#app").innerHTML = `<section class="view end"><div class="eyebrow">Session complete</div><h1 class="title">${total} card${total > 1 ? "s" : ""}, <em>done</em>.</h1>
       <p class="lede">${dayStat(dkey(NOW()), P.subject).r} reviews today. Come back when cards fall due again.</p>
       <button class="cta" id="back"><span>Back to Today</span>${IC.arrow}</button></section>`;
     $("#back").onclick = () => { TAB = "today"; route(); };
   }
-  function show(flipped, turn) {
+  function show(flipped, turn, pre) {
     if (i >= queue.length) return finish();
     const c = queue[i], got = new Set(), marks = c.marks || [];
     $("#app").innerHTML = `<section class="view sv">
-      <div class="bar"><button class="close" id="x" aria-label="End session">${IC.x}</button><div class="track"><i style="width:${100 * i / queue.length}%"></i></div><div class="count">${i + 1} of ${queue.length}</div></div>
+      <div class="bar"><button class="close" id="x" aria-label="End session">${IC.x}</button>
+        <button class="nav" id="bk" aria-label="Previous card" ${past.length ? "" : "disabled"}>${IC.left}</button>
+        <div class="track"><i style="width:${100 * i / queue.length}%"></i></div><div class="count">${i + 1} of ${queue.length}</div>
+        <button class="nav" id="sk" aria-label="Skip this card" ${i < queue.length - 1 ? "" : "disabled"}>${IC.right}</button></div>
       <div class="stage"><article class="card ${turn ? "turn-in" : ""}" id="card">
         <div class="cmeta"><span class="ty">${TYPE[c.type] || c.type}</span><span class="dot"></span><span>${c.spec}</span>
           <span class="freq" title="How often examined">${[1, 2, 3].map(n => `<i class="${n <= (c.freq || 1) ? "on" : ""}"></i>`).join("")}</span>
@@ -420,6 +447,7 @@ function study(queue, srs) {
         : `<button class="reveal" id="rv">Show answer</button>`}
     </section>`;
     $("#x").onclick = () => { TAB = "today"; route(); };
+    $("#bk").onclick = back; $("#sk").onclick = skip;
     const card = $("#card");
     const bmb = $("#bmk");
     bmb.onclick = e => { e.stopPropagation(); const on = !isBm(c.id); setBm(c.id, on); bmb.classList.toggle("on", on); bmb.innerHTML = on ? IC.bmOn : IC.bm; };
@@ -429,11 +457,12 @@ function study(queue, srs) {
       $("#rv").onclick = go; card.onclick = go; return;
     }
     const grade = g => {
-      const wasNew = !st(c.id);
+      const wasNew = !st(c.id), rec = { c, g, i, prev: S[c.id] ? Object.assign({}, S[c.id]) : null, bm: isBm(c.id), isNew: wasNew && srs, counted: true, ins: -1 };
       if (srs) { if (wasNew) bumpNew(); schedule(c.id, g); }
       logReview(c, g, wasNew && srs);
       if (g === 0) setBm(c.id, true);
-      if (g === 0) queue.splice(Math.min(queue.length, i + 4), 0, c);
+      if (g === 0) { rec.ins = Math.min(queue.length, i + 4); queue.splice(rec.ins, 0, c); }
+      past.push(rec);
       i++; window.scrollTo(0, 0); show(false, false);
     };
     let chosen = null;
@@ -441,6 +470,7 @@ function study(queue, srs) {
       const n = $("#next"); n.classList.add("ready"); n.innerHTML = `Next ${IC.arrow}`; };
     document.querySelectorAll("#grades button").forEach(b => b.onclick = () => pick(+b.dataset.g));
     $("#next").onclick = () => { if (chosen !== null) grade(chosen); };
+    if (pre !== undefined) pick(pre);
     document.querySelectorAll(".mp li").forEach(li => li.onclick = () => {
       const k = +li.dataset.k; got.has(k) ? got.delete(k) : got.add(k); li.classList.toggle("got");
       $("#score").textContent = got.size + " / " + marks.length;
