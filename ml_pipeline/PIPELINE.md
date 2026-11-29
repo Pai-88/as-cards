@@ -20,7 +20,7 @@ Tooling note: marimo is not installed on this machine, so the step notebooks are
 | 6 | Split | done | guard.split grouped by card, seed 2027: train 1,580 pairs/151 cards, val 532/47, test 532/52 (frozen) |
 | 7 | Feature engineering | done | 9 features per pair (embedding similarity, scoring-word match, overlap, numbers, negation, length); no fitted statistics |
 | 8 | Preprocessing | done | StandardScaler inside each sklearn Pipeline, fit on training folds only |
-| B | Gate B | todo | |
+| B | Gate B | approved-gate | approved by the user 2026-11-29 |
 | 9 | Baseline | todo | |
 | 10 | Training | todo | |
 | 11 | Tuning | todo | |
@@ -34,6 +34,7 @@ Tooling note: marimo is not installed on this machine, so the step notebooks are
 
 ## Gate approvals
 - Gate A: approved 2026-11-29
+- Gate B: approved 2026-11-29
 
 ## Step 1: data inspection
 - Source: ml/data/answers.jsonl (written for this project: four answers per card, strong, partial, misconception,
