@@ -10,6 +10,13 @@ point and shows the wording AQA mark schemes credit, split into numbered mark po
 examiners' reports say students make. The student marks themselves (or types an answer that is auto-marked), and
 a spaced-repetition model schedules the next review.
 
+## Machine learning
+
+Everything runs on the phone. A trained auto-marker ticks the mark points a typed answer earns (on 52 unseen cards:
+90% of ticks correct, wrong ticks halved against the old hand-set rule), and a personalised FSRS memory model schedules
+reviews. Protocol, results and limits, including that the marker was trained on synthetic answers, are in
+[docs/ml-report.md](docs/ml-report.md).
+
 ## Repository layout
 
 | Path | What it holds |
