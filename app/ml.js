@@ -171,7 +171,7 @@
     for (let run = 0; run < runs; run++) {
       // outcomes are simulated, not assumed: a review succeeds with the model's own predicted recall (a new card with
       // its knowledge-tracing prediction); a miss is rated Again and comes back the next day. Seeded, so repeatable.
-      let seed = 1 + run * 7919; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+      const rnd = rng(1 + run);
       const st = new Map(cards.map(c => [c.id, c.state ? Object.assign({}, c.state) : null]));
       const queue = cards.filter(c => !c.state).sort((a, b) => (1 - b.pUnseen) * b.weight - (1 - a.pUnseen) * a.weight);
       let qi = 0;
@@ -216,8 +216,68 @@
     return { ids: picked, why, target };
   }
 
+  /* ---------------- 6. marks forecast with a range ---------------- */
+  /** Seeded generator and a normal draw (Box-Muller). */
+  function rng(seed) {   // mulberry32: well mixed from any seed (the plain LCG used before starts near 0 for small seeds)
+    let a = (seed >>> 0) + 0x9E3779B9;
+    return () => { a = (a + 0x6D2B79F5) >>> 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  }
+  const gauss = r => Math.sqrt(-2 * Math.log(Math.max(1e-12, r()))) * Math.cos(2 * Math.PI * r());
+  const logit = p => { const q = clamp(p, 1e-4, 1 - 1e-4); return Math.log(q / (1 - q)); };
+  /** One-parameter recalibration: how far his real results sit from the model's predictions, on the logit scale.
+   *  MAP with a N(0, priorSd) prior; sd from the curvature (Laplace). pairs: [{p, y}] from spaced reviews. */
+  function fitOffset(pairs, priorSd = 0.5) {
+    let d = 0, H = 1 / (priorSd * priorSd);
+    for (let it = 0; it < 25; it++) {
+      let g = -d / (priorSd * priorSd); H = 1 / (priorSd * priorSd);
+      for (const { p, y } of pairs) { const q = sigmoid(logit(p) + d); g += y - q; H += q * (1 - q); }
+      const step = g / H; d += step; if (Math.abs(step) < 1e-8) break;
+    }
+    return { mean: d, sd: Math.sqrt(1 / H), n: pairs.length };
+  }
+  /**
+   * Marks if a paper were sat now: draws a paper of nCards by exam weight, shifts every prediction by an uncertain
+   * personal offset and an uncertain per-topic effect, then draws each card right or wrong.
+   * items: [{p, weight, topic, seen}]. Returns {mean, lo, hi} (80% range) as shares.
+   */
+  function forecast(items, { offset = { mean: 0, sd: 0.5 }, topicSd = 0, unseenSd = 0.5, nCards = 40, runs = 400, seed = 1, level = 0.8 } = {}) {
+    const r = rng(seed), L = items.map(x => logit(x.p)), topics = [...new Set(items.map(x => x.topic))], out = [], k = Math.min(nCards, items.length);
+    for (let t = 0; t < runs; t++) {
+      const d = offset.mean + offset.sd * gauss(r), du = unseenSd * gauss(r), te = {};
+      topics.forEach(q => { te[q] = topicSd * gauss(r); });
+      const keys = items.map((x, i) => [Math.log(Math.max(1e-12, r())) / x.weight, i]).sort((a, b) => b[0] - a[0]).slice(0, k);  // weighted, without replacement
+      let m = 0;
+      for (const [, i] of keys) { const x = items[i]; if (r() < sigmoid(L[i] + te[x.topic] + (x.seen ? d : du))) m++; }
+      out.push(m / k);
+    }
+    out.sort((a, b) => a - b);
+    const q = v => out[Math.min(out.length - 1, Math.max(0, Math.round(v * (out.length - 1))))];
+    return { mean: out.reduce((a, b) => a + b, 0) / out.length, lo: q((1 - level) / 2), hi: q(1 - (1 - level) / 2) };
+  }
+
+  /* ---------------- 7. word search + rank fusion ---------------- */
+  /** docs: arrays of stemmed tokens. BM25 (k1 1.2, b 0.75), the same scoring as ml/search_index.py. */
+  function bm25Index(docs, k1 = 1.2, b = 0.75) {
+    const n = docs.length, avg = docs.reduce((a, d) => a + d.length, 0) / Math.max(1, n), df = {}, tf = docs.map(d => { const t = {}; d.forEach(w => { t[w] = (t[w] || 0) + 1; }); Object.keys(t).forEach(w => { df[w] = (df[w] || 0) + 1; }); return t; });
+    return { score(query) {
+      const s = new Array(n).fill(0);
+      for (const w of new Set(query)) { if (!df[w]) continue; const idf = Math.log(1 + (n - df[w] + 0.5) / (df[w] + 0.5));
+        for (let i = 0; i < n; i++) { const f = tf[i][w]; if (f) s[i] += idf * f * (k1 + 1) / (f + k1 * (1 - b + b * docs[i].length / avg)); } }
+      return s;
+    } };
+  }
+  /** Reciprocal rank fusion of several score arrays (constant 60). */
+  function fuse(lists) {
+    const n = lists[0].length, s = new Array(n).fill(0);
+    lists.forEach(sc => {   // tied scores share the worst rank of their block, as in ml/search_index.py
+      const o = sc.map((v, i) => [v, i]).sort((a, b) => b[0] - a[0]);
+      for (let r = 0; r < n;) { let e = r; while (e + 1 < n && o[e + 1][0] === o[r][0]) e++; for (let k = r; k <= e; k++) s[o[k][1]] += 1 / (60 + e + 1); r = e + 1; }
+    });
+    return s;
+  }
+
   const api = { DAY, W_DEF, retr, ivOf, fsrsStep, byCard, fsrsPredict, fsrsMetrics, fitFSRS, evaluateFSRS,
     TYPES, itemFeatures, historyFeatures, ktFeatures, ktRows, fitLogistic, fitKT, predictKT, evaluateKT, markerProb, tuneMarker,
-    simulatePlan, planFor, forYou, logLoss, auc, binnedRmse, sigmoid, dot, clamp };
+    simulatePlan, planFor, forYou, rng, fitOffset, forecast, bm25Index, fuse, logLoss, auc, binnedRmse, sigmoid, dot, clamp };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.ML = api;
 })(typeof self !== "undefined" ? self : this);

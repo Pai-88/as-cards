@@ -7,7 +7,7 @@ export const ML = require("../app/ml.js");
 const { DAY, W_DEF, fsrsStep, ivOf, retr } = ML;
 
 export function simulate({ cards, days = 90, perDay = 40, newPerDay = 12, forget = 2.2, seed = 7, start = Date.UTC(2026, 8, 1) }) {
-  let s = seed; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const rnd = ML.rng(seed);
   const st = {}, topicPractice = {}, log = [];
   const firstP = c => { const base = c.type === "calculation" ? 0.3 : c.type === "definition" ? 0.7 : 0.55;
     const k = c.subject + "|" + c.topic, n = topicPractice[k] || 0; return Math.min(0.92, base + 0.25 * (1 - Math.exp(-n / 6))); };

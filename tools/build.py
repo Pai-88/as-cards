@@ -54,7 +54,7 @@ for old in glob.glob(os.path.join(APP, "img", "*.jpg")):
 for n in used:
     shutil.copy(os.path.join(IMG, n + ".jpg"), os.path.join(APP, "img", n + ".jpg"))
 
-files = ["./", "index.html", "cards.json", "manifest.webmanifest", "version.js", "ml.js", "marker.json", "neighbours.json", "vendor/transformers.min.js", "icons/icon-180.png", "icons/icon-192.png",
+files = ["./", "index.html", "cards.json", "manifest.webmanifest", "version.js", "ml.js", "marker.json", "neighbours.json", "search.json", "search.bin", "vendor/transformers.min.js", "icons/icon-180.png", "icons/icon-192.png",
          "icons/icon-512.png", "icons/icon-32.png"] + [f"img/{n}.jpg" for n in used]
 h = hashlib.sha1()
 for f in files[1:]:
@@ -100,6 +100,9 @@ for cid in sorted(ids - set(nb)):
 for cid, lst in nb.items():
     if cid in ids and any(x not in ids for x in lst):
         problems.append(f"{cid}: app/neighbours.json points at a card that no longer exists")
+sj, sb = os.path.join(APP, "search.json"), os.path.join(APP, "search.bin")
+if not (os.path.exists(sj) and os.path.exists(sb)) or set(json.load(open(sj))) != ids or os.path.getsize(sb) != 384 * len(ids):
+    problems.append("app/search.json and app/search.bin do not match the card bank (run python3 ml/search_index.py build)")
 print("total", len(cards), "| images", len(used), "| cache", ver)
 if problems:
     print(f"{len(problems)} problems:")

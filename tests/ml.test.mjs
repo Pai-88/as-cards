@@ -57,4 +57,24 @@ t("for you: new cards get harder as mastery rises", () => {
   const pOf = id => fresh.find(x => x.id === id).p;
   assert.ok(pOf(strong.ids[0]) < pOf(weak.ids[0]), "a stronger student is given a harder new card");
 });
+
+t("rng: well mixed from small seeds, repeatable", () => {
+  const first = [1, 2, 3, 40].map(k => ML.rng(k)()); assert.ok(Math.max(...first) - Math.min(...first) > 0.3, "first draws must not cluster near 0");
+  assert.equal(ML.rng(5)(), ML.rng(5)());
+});
+t("fitOffset finds a student who does worse than predicted, and shrinks with little data", () => {
+  const r = ML.rng(3), pairs = [...Array(400)].map(() => { const p = 0.6 + 0.3 * r(); return { p, y: r() < ML.sigmoid(Math.log(p / (1 - p)) - 1) ? 1 : 0 }; });
+  const big = ML.fitOffset(pairs), small = ML.fitOffset(pairs.slice(0, 5));
+  assert.ok(big.mean < -0.6 && big.mean > -1.4, big.mean); assert.ok(small.sd > big.sd);
+});
+t("forecast: range is ordered, contains the mean, widens with more uncertainty", () => {
+  const items = [...Array(200)].map((_, i) => ({ p: 0.7, weight: 1, topic: "t" + (i % 5), seen: true }));
+  const a = ML.forecast(items, { offset: { mean: 0, sd: 0 } }), b = ML.forecast(items, { offset: { mean: 0, sd: 1 } });
+  assert.ok(a.lo < a.mean && a.mean < a.hi && b.hi - b.lo > a.hi - a.lo); assert.ok(Math.abs(a.mean - 0.7) < 0.03);
+});
+t("bm25 ranks the document with the rarer shared word first; fuse rewards agreement", () => {
+  const idx = ML.bm25Index([["acid", "base"], ["acid", "enzyme"], ["acid", "acid", "acid"]]), s = idx.score(["enzyme", "acid"]);
+  assert.ok(s[1] > s[0] && s[1] > s[2]); assert.equal(idx.score(["zzz"]).reduce((a, b) => a + b, 0), 0);
+  const f = ML.fuse([[3, 2, 1, 0], [3, 1, 2, 0]]); assert.ok(f[0] > f[1] && f[0] > f[2]);
+});
 console.log(`${passed} passed`);

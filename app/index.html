@@ -381,6 +381,28 @@ function refitModels() {
   fitWeak();
 }
 
+/* card vectors for the Library's search by meaning (ml/search_index.py) */
+let SV = null;
+async function searchVectors() {
+  if (SV) return SV;
+  const [b, ids] = await Promise.all([fetch("search.bin").then(r => r.arrayBuffer()), fetch("search.json").then(r => r.json())]);
+  const a = new Int8Array(b), row = {}; ids.forEach((id, i) => { row[id] = i; });
+  return SV = { a, d: a.length / ids.length, row };
+}
+async function modelCached() { try { return !!(EMB || await caches.match("https://huggingface.co/Xenova/all-MiniLM-L6-v2/resolve/main/onnx/model_quantized.onnx")); } catch (e) { return !!EMB; } }
+/* marks if a paper were sat now, with an 80% range (ML.forecast; checked on simulated learners in ml/forecast_eval.mjs) */
+let FC = null;
+function marksForecast(sub) {
+  const log = store.get("log", []), key = P.subject + "|" + log.length + "|" + Math.floor(NOW() / 36e5);
+  if (FC && FC.key === key) return FC;
+  const ids = new Set(sub.map(c => c.id)), pairs = [];
+  const mine = log.filter(r => ids.has(r[0]));
+  ML.byCard(mine).forEach(revs => { let s = null; revs.forEach(([t, g]) => { if (s) { const dt = (t - s.last) / DAY; if (dt >= 0.5) pairs.push({ t, p: retr(dt, s.s), y: g > 0 ? 1 : 0 }); } s = fsrsStep(s, g + 1, t, W()); }); });
+  const last = pairs.sort((a, b) => a.t - b.t).slice(-300);
+  const items = sub.map(c => ({ p: pKnow(c), weight: examWeight(c), topic: c.topic, seen: !!st(c.id) }));
+  return FC = Object.assign(ML.forecast(items, { offset: ML.fitOffset(last), seed: 7 }), { n: last.length, key });
+}
+
 /* ---------- ML 3: type and auto-mark (MiniLM sentence embeddings, on-device) + scoring-word match ---------- */
 let EMB = null;
 async function embedder(onProg) {
@@ -701,14 +723,32 @@ function library() {
   $("#app").innerHTML = `<section class="view"><div class="eyebrow">Library</div><h1 class="title">Every card, <em>searchable</em>.</h1>${subjSwitch()}
     <button class="chip fchip" id="bmf">${IC.bm}Bookmarked only (${bmCards().length})</button>
     <input class="search" id="q" type="search" placeholder="Search ${pool.length} ${P.subject} cards" autocomplete="off"><div id="list"></div></section>`;
-  let onlyBm = false;
+  let onlyBm = false, sem = null, timer = null, seq = 0;      // sem: scores of the last meaning search
+  const idx = ML.bm25Index(pool.map(c => toks(plain(c.front) + " " + plain(c.back)).map(stem)));
+  const wordy = q => q.split(/\s+/).filter(w => w.length > 1).length >= 3;
+  function rankedFor(q) {   // word search, fused with meaning search when its scores are in (ml/search_index.py)
+    const lex = idx.score(toks(q).map(stem)), both = sem && sem.q === q, sc = both ? ML.fuse([lex, sem.s]) : lex;
+    return pool.map((c, i) => [sc[i], lex[i], c]).filter(x => both || x[1] > 0).sort((a, b) => b[0] - a[0]).slice(0, 20).map(x => x[2]);
+  }
+  async function meaning(q, force) {
+    const my = ++seq;
+    if (!force && !(await modelCached())) { if (my === seq && $("#smsg")) { $("#smsg").innerHTML = `<button class="link" id="smgo">Search by meaning (23 MB download, once)</button>`; $("#smgo").onclick = () => { $("#smsg").textContent = "Getting the search model ready..."; meaning(q, true); }; } return; }
+    try {
+      const v = await searchVectors(), e = (await (await embedder())([q], { pooling: "mean", normalize: true })).tolist()[0];
+      const s = pool.map(c => { const r = v.row[c.id]; if (r === undefined) return -1; let d = 0, n = 0; for (let k = 0; k < v.d; k++) { const x = v.a[r * v.d + k]; d += x * e[k]; n += x * x; } return d / Math.sqrt(n || 1); });
+      if (my === seq) { sem = { q, s }; draw(); }
+    } catch (err) { if (my === seq && $("#smsg")) $("#smsg").textContent = "Search by meaning needs a connection the first time."; }
+  }
   $("#bmf").onclick = () => { onlyBm = !onlyBm; $("#bmf").classList.toggle("on", onlyBm); draw(); };
   bindSubj();
   const strip = h => h.replace(/<[^>]+>/g, "").toLowerCase();
   function draw() {
     const q = $("#q").value.trim().toLowerCase();
-    const res = pool.filter(c => !onlyBm || isBm(c.id)).filter(c => !q || strip(c.front + " " + c.back + " " + c.topic + " " + c.spec + " " + (c.marks || []).join(" ")).includes(q)).slice(0, 120);
-    $("#list").innerHTML = res.map(c => `<div class="li"><div class="f">${c.front}</div><div class="m">${c.spec} · ${c.topic}${mastered(c.id) ? " · mastered" : st(c.id) ? " · learning" : ""}${isBm(c.id) ? " · bookmarked" : ""}</div>
+    const hits = pool.filter(c => !q || strip(c.front + " " + c.back + " " + c.topic + " " + c.spec + " " + (c.marks || []).join(" ")).includes(q)).slice(0, 120);
+    const deep = q && (wordy(q) || !hits.length), res = (deep ? [...new Set([...hits, ...rankedFor(q)])] : hits).filter(c => !onlyBm || isBm(c.id));
+    const msg = deep ? `<div id="smsg" class="note">${sem && sem.q === q ? "Ranked by wording and meaning" : "Ranked by wording"}</div>` : "";
+    clearTimeout(timer); if (deep && !(sem && sem.q === q)) timer = setTimeout(() => meaning(q), 250);
+    $("#list").innerHTML = msg + res.map(c => `<div class="li"><div class="f">${c.front}</div><div class="m">${c.spec} · ${c.topic}${mastered(c.id) ? " · mastered" : st(c.id) ? " · learning" : ""}${isBm(c.id) ? " · bookmarked" : ""}</div>
       <div class="b"><div><div class="model">${c.back}</div>${(c.marks || []).length ? `<ul class="mp" style="margin-top:12px">${c.marks.map(m => `<li><span class="box"></span><span>${m}</span></li>`).join("")}</ul>` : ""}
       ${c.trap ? `<div class="trap"><span class="t">Examiners see this mistake</span>${c.trap}</div>` : ""}${c.img ? `<div class="fig"><img src="img/${c.img}.jpg" alt="" loading="lazy"></div>` : ""}<div class="src">${c.source || ""}</div>
       <button class="link unbm" data-id="${c.id}" style="margin-top:12px">${isBm(c.id) ? "Remove bookmark" : "Bookmark this card"}</button></div></div></div>`).join("")
@@ -765,6 +805,7 @@ function readyBlock(sub) {
     : `Using the general FSRS memory model. It personalises itself after 100 reviews spaced a day or more apart (${f.n || 0} so far).`;
   return `<div class="chart"><h2 class="h2">Exam readiness</h2><div class="tip">Predicted share of marks if these cards were examined today, weighted by how often AQA asks them.</div>
     <div class="ready"><b>${Math.round(100 * all)}%</b><span>${P.subject} overall</span></div>
+    ${(() => { const fc = marksForecast(sub); return `<p class="note">If a paper were today: likely <b>${Math.round(100 * fc.lo)} to ${Math.round(100 * fc.hi)}%</b> (4 in 5 chance), ${fc.n >= 30 ? `adjusted from your last ${fc.n} spaced reviews` : "a wide guess until you have 30 spaced reviews"}. It counts a card as right or wrong, not part marks.</p>`; })()}
     ${areas.map(a => { const cs = sub.filter(c => c.area === a); const r = readiness(cs); return `<div class="tb ah"><span class="nm">${a}</span><span class="tr"><i style="width:0"></i><i style="width:${100 * r}%"></i></span><span class="pc">${Math.round(100 * r)}%</span></div>`; }).join("")}
     <h3 class="h3">Weakest topics</h3>
     ${weakest.map(x => `<div class="tb"><span class="nm">${x.t}<small style="display:block;color:var(--ink3)">${x.a}</small></span><span class="tr"><i style="width:0"></i><i style="width:${100 * x.r}%;background:var(--again)"></i></span><span class="pc">${Math.round(100 * x.r)}%</span></div>`).join("")}

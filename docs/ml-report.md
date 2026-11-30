@@ -1,15 +1,17 @@
 # Recall: machine-learning report
 
-Recall uses machine learning in seven places, all on the phone (no server, nothing leaves the device):
+Recall uses machine learning in nine places, all on the phone (no server, nothing leaves the device):
 
 | Model | Job in the app | Status | Evaluated on | Headline result |
 |---|---|---|---|---|
 | Auto-marker | Ticks the mark points a typed answer earns | **Live** (`app/marker.json`) | 2,644 labelled (answer, mark point) pairs, test set touched once | Hard-answer ROC-AUC 0.835; 90% of ticks correct; wrong ticks 6.7% vs 14.4% for the old rule |
-| Memory model (FSRS-4.5) | Predicts recall probability and schedules reviews | **Live** (`ML.fitFSRS`) | Simulated learners, temporal hold-out | Personalising cuts calibration error from 0.104 to 0.045 |
-| Weak-spot predictor (knowledge tracing) | Predicts success on cards not yet seen | **Live** (`ML.fitKT`) | Simulated learners, temporal hold-out | AUC 0.633 against an oracle ceiling of 0.649 |
+| Memory model (FSRS-4.5) | Predicts recall probability and schedules reviews | **Live** (`ML.fitFSRS`) | 24 simulated learners, temporal hold-out | Personalising cuts calibration error from 0.112 to 0.050, winning in 24 of 24 |
+| Weak-spot predictor (knowledge tracing) | Predicts success on cards not yet seen | **Live** (`ML.fitKT`) | 24 simulated learners, temporal hold-out | Small gain: AUC 0.571 against a ceiling of 0.584; beats the base rate in 16 of 24 |
 | Exam planner | Cards a day needed to reach a target by the exam | **Live** (Progress) | Unit tests; simulation of the two models above | Readiness rises with workload when time is short |
 | Mistake spotter | Highlights the examiner trap when a typed answer matches it | **Live** | 600 labelled answers, test cards scored once | Catches 33% of misconception answers; flags 6% of strong ones (2 of 33) |
 | Related cards | Queues the closest cards in meaning after a miss | **Live** (`app/neighbours.json`) | Proxy: shared specification sub-topic | 68% of neighbours share the sub-topic vs 10% at random |
+| Marks forecast | A likely range for a paper sat today | **Live** (Progress) | 60 new simulated learners, 600 papers | 80% range held the mark 77% to 89% of the time; mean miss 4.6 marks in 100 |
+| Search by meaning | Finds cards from a sentence, not exact words | **Live** (Library) | 1,000 synthetic answers as queries | Right card in the top 5 for 59% of vague queries, word search 42% |
 | "For you" session | Picks an adaptive 20-card session from the models above | **Live** (Today) | Unit tests of its ordering rules | Harder new cards as mastery rises |
 
 Read the limits section before quoting any number: the auto-marker data is AI-written and AI-labelled, and the two
@@ -176,18 +178,18 @@ reviews better, and are then refitted on everything. It reruns every 20 reviews,
 **Evaluation (`node ml/evaluate_sim.mjs`).** No real review log exists yet, so the models are tested on simulated
 learners (`ml/simulate.mjs`): the Chemistry deck (581 cards), 90 days, 40 reviews and 12 new cards a day, a learner
 who forgets 2.2 times faster than the default model assumes. The last 20% of the timeline is held out (temporal
-split, no look-ahead). Five seeds, two study orders.
+split, no look-ahead). 24 independent learners, two study orders.
 
-| Study order | Model | Log loss | Calibration RMSE (binned) |
-|---|---|---|---|
-| Mixed | Default FSRS weights | 0.560 | 0.104 |
-| Mixed | Personalised (`fitFSRS`) | **0.526** | **0.045** |
-| Spec order | Default FSRS weights | 0.553 | 0.106 |
-| Spec order | Personalised (`fitFSRS`) | **0.522** | **0.035** |
+| Study order | Model | Log loss | Calibration RMSE (binned) | Runs where personal wins |
+|---|---|---|---|---|
+| Mixed | Default FSRS weights | 0.568 | 0.112 | |
+| Mixed | Personalised (`fitFSRS`) | **0.531** | **0.050** | 24 of 24 |
+| Spec order | Default FSRS weights | 0.571 | 0.114 | |
+| Spec order | Personalised (`fitFSRS`) | **0.535** | **0.051** | 24 of 24 |
 
-Personalising more than halves the calibration error, so the "you will remember 90%" promise holds for a learner who
-forgets faster than average. AUC barely moves (0.60 to 0.59): FSRS ranks reviews by elapsed time either way; the gain is
-in the size of the intervals.
+Paired log loss difference in mixed order: -0.037 (95% interval -0.043 to -0.031). Personalising more than
+halves the calibration error for a learner who forgets faster than average. AUC barely moves (0.64 to 0.63): the gain is in
+the size of the intervals, not the ranking.
 
 ## 3. Weak-spot predictor (knowledge tracing)
 
@@ -201,16 +203,22 @@ card; before that it falls back to a smoothed per-topic success rate. On a simul
 learned that calculation cards are harder (predicted 0.25 success for new calculation cards against 0.58 for the rest,
 matching the simulator's built-in difficulty).
 
-| Study order | Model | Log loss | AUC | Oracle AUC |
-|---|---|---|---|---|
-| Mixed | Base rate | 0.552 | 0.5 | |
-| Mixed | `fitKT` | **0.515** | **0.633** | 0.649 |
-| Spec order | Base rate | 0.680 | 0.5 | |
-| Spec order | `fitKT` | **0.660** | **0.576** | 0.630 |
+| Study order | Model | Log loss | AUC | Oracle AUC | Runs that beat the base rate |
+|---|---|---|---|---|---|
+| Mixed | Base rate | 0.551 | 0.5 | | |
+| Mixed | `fitKT` | 0.540 | 0.571 | 0.584 | 16 of 24 |
+| Spec order | Base rate | 0.663 | 0.5 | | |
+| Spec order | `fitKT` | 0.644 | 0.610 | 0.634 | 21 of 24 |
 
-The oracle AUC uses the simulator's true success probabilities, so it is the best any model can do on these data.
-In mixed order the model nearly reaches it. In spec order the held-out cards come from topics barely seen in training,
-a distribution shift the model handles less well. Test sets are small (117 first attempts per seed).
+The oracle uses the simulator's true success probabilities, so it is the best any model can do on these data. The model
+is close to that ceiling, but the ceiling is low and the gain over the base rate is small: the paired log loss difference
+is -0.011 (95% interval -0.021 to -0.0002) in mixed order and -0.019 in specification order.
+
+**Correction, 30 November 2026.** An earlier version of this section reported AUC 0.633 (oracle 0.649) from 5 runs. The
+random generator behind those runs started near zero for small seeds, so the runs were not independent, and 5 runs of 117
+cards are too few. The generator was replaced (`ML.rng`) and the evaluation rerun with 24 learners. The memory-model
+result held; the knowledge-tracing result was weaker than first reported. The planner also used the old generator; its
+answer on the browser test history did not change (30 cards a day for 80%).
 
 ## 4. Exam planner
 
@@ -237,11 +245,11 @@ maximise F1 on misconception answers, then scored once on the test cards.
 
 | | Development cards (468 answers) | Test cards (132 answers, scored once) |
 |---|---|---|
-| Misconception answers flagged | {d['misconception_flagged']:.0%} | {t['misconception_flagged']:.0%} |
-| Partial answers flagged | {d['partial_flagged']:.0%} | {t['partial_flagged']:.0%} |
-| Vague answers flagged | {d['vague_flagged']:.0%} | {t['vague_flagged']:.0%} |
-| Strong answers flagged | {d['strong_flagged']:.1%} | **{t['strong_flagged']:.1%}** (2 of 33; contract was 2%) |
-| Flags that are misconception answers | {d['precision_vs_kind']:.0%} | {t['precision_vs_kind']:.0%} |
+| Misconception answers flagged | 26% | 33% |
+| Partial answers flagged | 9% | 12% |
+| Vague answers flagged | 9% | 9% |
+| Strong answers flagged | 0.9% | **6.1%** (2 of 33; contract was 2%) |
+| Flags that are misconception answers | 60% | 55% |
 
 The test missed the 2% limit. Both false flags were correct answers to cards whose trap is written as advice ("use the
 mass of 2 mol ethanol, not 1 mol"; "the name or formula of the acid must be correct"), so a correct answer sits close
@@ -256,9 +264,9 @@ its 5 nearest cards in the same subject are stored in `app/neighbours.json` (108
 card Again in a spaced session, the two closest neighbours that are not mastered and not already at 90% or higher
 predicted recall are added a few cards later, tagged "related"; re-rating the card removes them again.
 
-There are no labels for "related", so the check is a proxy over all 1,208 cards: {nb['same_subtopic']:.0%} of neighbours share
-the card's specification sub-topic (against {nb['rand_subtopic']:.0%} for random cards of the same subject) and {nb['same_area']:.0%} share its area
-(against {nb['rand_area']:.0%}). `tools/build.py --check` fails if a card has no entry, so the file is rebuilt with the card bank.
+There are no labels for "related", so the check is a proxy over all 1,208 cards: 68% of neighbours share
+the card's specification sub-topic (against 10% for random cards of the same subject) and 79% share its area
+(against 29%). `tools/build.py --check` fails if a card has no entry, so the file is rebuilt with the card bank.
 
 ## 7. "For you" session (`ML.forYou`)
 
@@ -270,7 +278,48 @@ harder new cards. Unit tests check the ordering, the 14-day window, the related-
 with mastery. It is a rule built on the models above, not a trained model, and has not been evaluated against learning
 outcomes.
 
-## 8. Reproduce
+## 8. Marks forecast (`ML.forecast`)
+
+Progress shows a likely range for a paper sat today, beside the single readiness figure. It simulates 400 papers of 40
+cards drawn by exam weight. Each card is right with its predicted probability, shifted by a personal offset fitted to his
+last 300 spaced reviews (one parameter on the logit scale, with its own uncertainty) or, for unseen cards, by a N(0, 0.5)
+shift. Cards count as right or wrong, with no part marks.
+
+**Check (`node ml/forecast_eval.mjs`).** Simulated learners differ in forgetting speed (0.8 to 3.2 times the default),
+study load and hidden topic strengths. 40 development learners chose the one free parameter (the per-topic spread; 0 was
+best), then 60 new learners were scored once, 10 real papers each. A 40-card paper moves in 2.5-mark steps, so coverage
+is given with and without the end points; the target of 80% lies between them.
+
+| 60 test learners, 600 papers | Strictly inside | Including ends | Mean miss (marks in 100) | Bias | Mean width |
+|---|---|---|---|---|---|
+| Forecast | 77% | 89% | 4.6 | +0.0 | 17 |
+| Without the personal offset and shift | 69% | 86% | 4.7 | +0.6 | 15 |
+
+The range is well calibrated here, but only modestly better than the simple version, and only on simulated learners. An
+earlier run of this evaluation used a broken random generator (all learners forgot at nearly the same speed); it was
+discarded, and the test learners used here are different from the ones it scored.
+
+## 9. Search by meaning (`ml/search_index.py`)
+
+Every card has an int8 MiniLM vector (`app/search.bin`, 464 KB, cached offline). A Library query of three or more words,
+or one with no exact hits, is ranked by BM25 and, once the 23 MB embedding model is on the phone, fused with meaning by
+reciprocal rank fusion. Short queries and specification numbers keep the old exact search.
+
+**Check.** The 1,000 synthetic answers are the queries and the card each was written for is the target. Nothing was fitted.
+
+| Right card in the top 5 | Old substring | Word search (BM25) | Meaning | Fused (shipped) |
+|---|---|---|---|---|
+| All | 0% | 80% | 83% | 85% |
+| Strong answers | 0% | 98% | 98% | 98% |
+| Partial | 2% | 94% | 87% | 93% |
+| Misconception | 0% | 84% | 84% | 90% |
+| Vague (closest to searching) | 0% | 42% | 63% | 59% |
+
+Meaning alone does best on vague wording (63%); the fused ranking was kept because it is the best overall. These queries
+are answers, not searches, and they were written from the card text, which favours word search. In use, a
+query about the idea can still miss: "why does it get harder to pull electrons off" does not surface ionisation energy.
+
+## 10. Reproduce
 
 ```bash
 python3 ml/get_model.py                 # download and hash-check the MiniLM ONNX files into ml/model/
@@ -282,12 +331,14 @@ python3 ml_pipeline/04_eval.py export   # step 15: writes app/marker.json
 node ml/evaluate_sim.mjs                # FSRS and knowledge tracing on simulated learners
 python3 ml/spotter.py features && python3 ml/spotter.py select   # mistake spotter thresholds (development cards)
 python3 ml/neighbours.py                # related cards: app/neighbours.json + proxy check
+python3 ml/search_index.py build && python3 ml/search_index.py eval
+node ml/forecast_eval.mjs               # marks forecast coverage on simulated learners
 node --test tests/ml.test.mjs
 ```
 
 `04_eval.py test` (step 14) is deliberately not listed: the guard refuses a second scoring of the test set.
 
-## 9. Limits
+## 11. Limits
 
 - Auto-marker data is synthetic: AI-written answers, labelled by one AI examiner. The numbers show the marker learns
   that marking standard on unseen cards; accuracy on real students is unknown until real answers are labelled. The

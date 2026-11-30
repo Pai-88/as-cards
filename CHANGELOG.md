@@ -1,6 +1,12 @@
 # Changelog
 
 ## Unreleased
+- Marks forecast on Progress: a likely range for a paper sat today, with its coverage checked on simulated learners.
+- Library search ranks sentences by wording and meaning (`app/search.bin`, BM25 plus MiniLM, fused).
+- Fixed: the random generator used by the planner and the simulator started near zero for small seeds. Replaced by
+  `ML.rng`. Re-evaluated on 24 learners: the memory model gain holds; the knowledge-tracing gain is smaller than first
+  reported (see docs/ml-report.md, section 3).
+- Fixed: unfilled template placeholders in the spotter and related-cards sections of the ML report.
 - The app now runs the evaluated models: FSRS personalised with `ML.fitFSRS` (kept only if it predicts his later
   reviews better) and knowledge tracing (`ML.fitKT`) for unseen cards.
 - Exam plan on Progress: enter the exam date and a target; it simulates both models forward (with simulated successes
