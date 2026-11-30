@@ -1,0 +1,90 @@
+{
+ "what": "80% range of the marks forecast against real marks on simulated 40-card papers (10 per learner); hidden topic strengths, forgetting speed 0.8 to 3.2 times the default",
+ "development": [
+  {
+   "topicSd": 0,
+   "coverage": 0.863,
+   "coverageExcludingEnds": 0.723,
+   "realMarkMean": 0.834,
+   "realMarkSd": 0.087,
+   "meanWidth": 0.162,
+   "meanAbsError": 0.049,
+   "bias": 0.003,
+   "learners": 40,
+   "papers": 400
+  },
+  {
+   "topicSd": 0.2,
+   "coverage": 0.87,
+   "coverageExcludingEnds": 0.735,
+   "realMarkMean": 0.834,
+   "realMarkSd": 0.087,
+   "meanWidth": 0.165,
+   "meanAbsError": 0.049,
+   "bias": 0.002,
+   "learners": 40,
+   "papers": 400
+  },
+  {
+   "topicSd": 0.4,
+   "coverage": 0.87,
+   "coverageExcludingEnds": 0.718,
+   "realMarkMean": 0.834,
+   "realMarkSd": 0.087,
+   "meanWidth": 0.164,
+   "meanAbsError": 0.049,
+   "bias": 0,
+   "learners": 40,
+   "papers": 400
+  },
+  {
+   "topicSd": 0.6,
+   "coverage": 0.873,
+   "coverageExcludingEnds": 0.728,
+   "realMarkMean": 0.834,
+   "realMarkSd": 0.087,
+   "meanWidth": 0.167,
+   "meanAbsError": 0.05,
+   "bias": -0.005,
+   "learners": 40,
+   "papers": 400
+  },
+  {
+   "topicSd": 0.8,
+   "coverage": 0.875,
+   "coverageExcludingEnds": 0.715,
+   "realMarkMean": 0.834,
+   "realMarkSd": 0.087,
+   "meanWidth": 0.169,
+   "meanAbsError": 0.051,
+   "bias": -0.012,
+   "learners": 40,
+   "papers": 400
+  }
+ ],
+ "chosenTopicSd": 0,
+ "test": {
+  "naive": {
+   "coverage": 0.86,
+   "coverageExcludingEnds": 0.692,
+   "realMarkMean": 0.815,
+   "realMarkSd": 0.092,
+   "meanWidth": 0.146,
+   "meanAbsError": 0.047,
+   "bias": 0.006,
+   "learners": 60,
+   "papers": 600
+  },
+  "forecast": {
+   "coverage": 0.892,
+   "coverageExcludingEnds": 0.772,
+   "realMarkMean": 0.815,
+   "realMarkSd": 0.092,
+   "meanWidth": 0.17,
+   "meanAbsError": 0.046,
+   "bias": 0,
+   "learners": 60,
+   "papers": 600
+  }
+ }
+}

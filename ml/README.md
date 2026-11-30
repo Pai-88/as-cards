@@ -13,6 +13,8 @@ Code and data for Recall's on-device models. Results, protocol and limits are in
 | `data/sample_cards.json` | The 250 cards those answers belong to |
 | `spotter.py` | Mistake spotter: features, threshold choice on development cards, one test scoring (`reports/spotter_rule.json`) |
 | `neighbours.py` | Related cards: writes `app/neighbours.json` and a proxy check (`reports/neighbours_eval.json`) |
+| `search_index.py` | Library search vectors (`app/search.bin`) and a comparison with word search (`reports/search_eval.json`) |
+| `forecast_eval.mjs` | Coverage of the marks forecast on simulated learners (`reports/forecast_eval.json`) |
 | `simulate.mjs` | Seeded simulated learner used to test the memory and weak-spot models before real review data exists |
 | `evaluate_sim.mjs` | Evaluates FSRS and knowledge tracing on simulated learners; writes `reports/simulated_eval.json` |
 | `reports/` | Saved evaluation outputs |
