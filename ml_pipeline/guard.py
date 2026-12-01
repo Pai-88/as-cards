@@ -1,7 +1,6 @@
-"""Runtime guard for the ml-pipeline skill: a leakage-safe split and a single-use test set.
+"""Runtime guard for the ML pipeline: a leakage-safe split and a single-use test set.
 
-Copy this file into your project as ``ml_pipeline/guard.py`` (the skill tells the agent where the
-canonical copy lives). Requires pandas and numpy, nothing else.
+Lives at ``ml_pipeline/guard.py``. Requires pandas and numpy, nothing else.
 
     train, val, test = guard.split(df, target="y", time_col="date")          # step 6
     ...
@@ -186,8 +185,8 @@ def final_test(
 ) -> float:
     """Step 14: score ``predict_fn`` on the frozen test set, once, and log the number.
 
-    A second call needs an ``- Override: final test - ...`` line in PIPELINE.md, which the skill
-    only writes after the user agreed a new test strategy.
+    A second call needs an ``- Override: final test - ...`` line in PIPELINE.md, which is
+    only added after a new test strategy has been agreed.
     """
     state_path = Path(state_dir) / STATE_FILE
     pipeline_md = Path(pipeline_md)
